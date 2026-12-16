@@ -28,11 +28,14 @@ public final class ChatManager {
 	private final Map<String, Tracked> tracked = new ConcurrentHashMap<>();
 	private final List<Pending> pending = new CopyOnWriteArrayList<>();
 	private final Map<String, Deque<String>> npcHistory = new ConcurrentHashMap<>();
+	/** HOVER-режим: оригинал сообщения + перевод в hover (не заменяет текст). */
+	private final Map<String, HoverTracked> hoverTracked = new ConcurrentHashMap<>();
 	private volatile boolean altDown = false;
 	private volatile boolean accessorBroken = false;
 
 	private record Tracked(String originalFull, String translatedFull, Component originalComponent) {}
-	private record Pending(String originalFull, String bodyText, String prefix) {}
+	private record Pending(String originalFull, String bodyText, String prefix, boolean hoverOnly) {}
+	private record HoverTracked(String originalFull, String translation) {}
 
 	public ChatManager(SkyTranslateClient client) {
 		this.client = client;
@@ -47,9 +50,11 @@ public final class ChatManager {
 			String plain = message.getString();
 			if (plain.isBlank()) return message;
 			ChatClassifier.Parts p = ChatClassifier.classify(plain);
+			boolean hoverOnly = false;
 			if (p.kind() == ChatClassifier.ChatKind.PLAYER) {
 				String mode = client.config().chat.playerMode == null ? "OFF" : client.config().chat.playerMode.toUpperCase(java.util.Locale.ROOT);
-				if (!mode.equals("ALL")) return message;
+				if (!mode.equals("ALL") && !mode.equals("HOVER")) return message;
+				hoverOnly = mode.equals("HOVER");
 			}
 			if (p.body() == null || p.body().isBlank()) return message;
 			TranslationKind kind = switch (p.kind()) {
@@ -61,11 +66,17 @@ public final class ChatManager {
 			String context = context(p);
 			TranslationService.Result r = service.translateBatch(List.of(new TranslationService.Query(kind, p.body())), context, "chat", null).get(0);
 			if (r == null || r.pending()) {
-				pending.add(new Pending(plain, p.body(), p.prefix()));
+				pending.add(new Pending(plain, p.body(), p.prefix(), hoverOnly));
 				if (pending.size() > 256) pending.remove(0);
 				return message;
 			}
 			if (!r.translated() || r.text() == null || r.text().isBlank()) return message;
+			if (hoverOnly) {
+				Component hov = Component.literal(r.text());
+				hoverTracked.put(plain, new HoverTracked(plain, r.text()));
+				if (hoverTracked.size() > 2000) hoverTracked.clear();
+				return ComponentTranslator.withHover(message, hov);
+			}
 			String full = p.prefix() + r.text();
 			if (full.equals(plain)) return message;
 			Component translated = ComponentTranslator.rebuild(message, full, true, AltState.down() ? message : null);
@@ -119,6 +130,13 @@ public final class ChatManager {
 				for (int i = list.size() - 1; i >= 0; i--) {
 					GuiMessage msg = list.get(i);
 					if (!msg.content().getString().equals(p.originalFull())) continue;
+					if (p.hoverOnly()) {
+						Component tr = ComponentTranslator.withHover(msg.content(), Component.literal(ev.translation()));
+						list.set(i, new GuiMessage(msg.addedTime(), tr, msg.signature(), msg.source(), msg.tag()));
+						hoverTracked.put(p.originalFull(), new HoverTracked(p.originalFull(), ev.translation()));
+						changed = true;
+						break;
+					}
 					String full = p.prefix() + ev.translation();
 					if (full.equals(p.originalFull())) continue;
 					Component tr = ComponentTranslator.rebuild(msg.content(), full, true, altDown ? msg.content() : null);

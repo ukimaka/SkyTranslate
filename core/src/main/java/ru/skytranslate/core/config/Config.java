@@ -65,7 +65,7 @@ public final class Config {
 	}
 
 	public static final class Chat {
-		/** OFF — не переводить игроков; ALL — переводить всё. Режим HOVER из SPEC пока отложен. */
+		/** OFF — не переводить игроков; ALL — заменять текст переводом; HOVER — оригинал остаётся, перевод показывается в hover. */
 		public String playerMode = "OFF";
 		public boolean hoverOriginal = true;
 		public int contextLines = 3;

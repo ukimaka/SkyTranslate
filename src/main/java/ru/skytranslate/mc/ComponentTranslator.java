@@ -99,6 +99,19 @@ public final class ComponentTranslator {
 		return true;
 	}
 
+	/** Оставить оригинальный текст и стили, навесив hover с переведённым текстом (режим чата HOVER). */
+	public static Component withHover(Component original, Component hover) {
+		if (original == null) return hover == null ? Component.empty() : hover;
+		if (hover == null) return original;
+		List<Run> runs = flatten(original);
+		if (runs.isEmpty()) return Component.literal(plain(original)).withStyle(Style.EMPTY.withHoverEvent(new HoverEvent.ShowText(hover)));
+		MutableComponent out = Component.empty();
+		for (Run r : runs) {
+			out.append(Component.literal(r.text()).withStyle(sanitize(r.style(), true, hover)));
+		}
+		return out;
+	}
+
 	/** Простой литерал с цветом (для служебных строк). */
 	public static MutableComponent literal(String text, int color) {
 		return Component.literal(text).withStyle(Style.EMPTY.withColor(color));
