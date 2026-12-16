@@ -139,6 +139,11 @@ def prepare(mod_version: str, data_version: str, skip_build: bool) -> dict:
 - **База переводов:** {data_version} (`{dm['asset']}`, SHA-256 `{dm['sha256']}`)
 - **Собрано:** {datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace('+00:00','Z')}
 
+## Что нового в alpha.6
+
+- **Названия эффектов в инвентаре переведены:** список активных эффектов (Поглощение, Ночное зрение II, Регенерация IX, Прыгучесть VI, Сила VIII…) больше не на английском. `MobEffectMixin` переводит `MobEffect.getDisplayName()` через `TranslationKind.UI`; для 39 ванильных эффектов берутся готовые названия из `ru_ru.json` (загрузчик ванильных имён расширен префиксом `effect.minecraft.*`, 2870 → 2909 названий), **без LLM-запросов и без токенов**. Неизвестные эффекты — через LLM и кэш; амплификатор (II, IX) остаётся римскими цифрами; Alt показывает оригинал.
+- 54 теста, 0 падений.
+
 ## Что нового в alpha.5
 
 - **Полный промпт короче:** контракт для тултипов/лоры/NPC/квестов 1 932 → 1 564 символа (системный промпт 2 002 → 1 634). Все правила сохранены, формулировки сжаты. Живой замер на «Ваших навыках»: 5-строчный тултип — **854–869 prompt** вместо 1 034; item_name отдельно — 300 prompt.
@@ -270,7 +275,7 @@ def main() -> int:
     ap.add_argument("--skip-data", action="store_true", help="не публиковать data-релиз (уже опубликован)")
     ap.add_argument("--repo", default="ukimaka/SkyTranslate")
     args = ap.parse_args()
-    mod_version = args.version or read_prop("mod_version", "0.1.0-alpha.5")
+    mod_version = args.version or read_prop("mod_version", "0.1.0-alpha.6")
     if args.data_version:
         data_version = args.data_version
     else:

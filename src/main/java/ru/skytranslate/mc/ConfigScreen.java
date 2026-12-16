@@ -387,7 +387,7 @@ public final class ConfigScreen extends Screen {
 		section("Что переводить");
 		toggle("Названия предметов", "Имена предметов и заголовки в tooltip'ах. Ручные переводы из базы всегда приоритетнее LLM.", () -> cfg.groups.itemNames, v -> { cfg.groups.itemNames = v; save(); });
 		toggle("Lore предметов", "Описания, статы и способности в tooltip'ах. Ручные статы и способности из базы защищены.", () -> cfg.groups.itemLore, v -> { cfg.groups.itemLore = v; save(); });
-		toggle("Ванильные названия", "Переводить обычные предметы/мобы по языковым файлам Minecraft (Diamond Sword → Алмазный меч, Zombie → Зомби), если их нет в ручной базе. LLM для них не вызывается.", () -> cfg.groups.vanillaNames, v -> { cfg.groups.vanillaNames = v; save(); });
+		toggle("Ванильные названия", "Переводить обычные предметы/мобы/эффекты по языковым файлам Minecraft (Diamond Sword → Алмазный меч, Zombie → Зомби, Night Vision → Ночное зрение), если их нет в ручной базе. LLM для них не вызывается.", () -> cfg.groups.vanillaNames, v -> { cfg.groups.vanillaNames = v; save(); });
 		toggle("Имена мобов и голограмм", "Имена над мобами, армор-стендами и голограммами. Ники игроков не переводим.", () -> cfg.groups.mobs, v -> { cfg.groups.mobs = v; save(); });
 		toggle("Диалоги NPC", "Реплики NPC и квестовые сообщения.", () -> cfg.groups.npcDialogue, v -> { cfg.groups.npcDialogue = v; save(); });
 		toggle("Системные сообщения", "Объявления сервера, награды, предупреждения.", () -> cfg.groups.systemMessages, v -> { cfg.groups.systemMessages = v; save(); });

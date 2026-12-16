@@ -284,9 +284,10 @@ public final class TranslationService {
 			String review = reviewBase(b, q, source);
 			if (review != null) return new Result(review, Origin.BASE, false, q.kind().id, source);
 		}
-		// Ванильные названия из языковых файлов игры: только если в ручной базе нет записи/KEEP/REVIEW.
+		// Ванильные названия из языковых файлов игры (предметы/мобы/эффекты в UI): только если в ручной базе нет записи/KEEP/REVIEW.
 		if (baseRu == null && !baseKeep && !baseReview && config.groups.vanillaNames
-				&& (q.kind() == TranslationKind.ITEM_NAME || q.kind() == TranslationKind.MOB_NAME)) {
+				&& (q.kind() == TranslationKind.ITEM_NAME || q.kind() == TranslationKind.MOB_NAME
+				|| q.kind() == TranslationKind.UI)) {
 			String vanilla = b.lookupVanilla(source);
 			if (vanilla != null && !vanilla.isBlank()) {
 				return new Result(vanilla, Origin.BASE, false, q.kind().id, source);

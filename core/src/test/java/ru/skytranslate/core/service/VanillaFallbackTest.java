@@ -18,6 +18,7 @@ class VanillaFallbackTest {
 		b.vanillaNames.put("diamond sword", "Алмазный меч");
 		b.vanillaNames.put("cobblestone", "Булыжник");
 		b.vanillaNames.put("zombie", "Зомби");
+		b.vanillaNames.put("night vision", "Ночное зрение");
 		Config cfg = new Config();
 		TranslationStore store = null;
 		TranslationService svc = null;
@@ -30,6 +31,10 @@ class VanillaFallbackTest {
 			var m = svc.translate(TranslationKind.MOB_NAME, "Zombie");
 			assertEquals("Зомби", m.text());
 			assertEquals(TranslationService.Origin.BASE, m.origin());
+			// Эффекты (список эффектов в инвентаре) — тоже из ru_ru, без LLM.
+			var e = svc.translate(TranslationKind.UI, "Night Vision");
+			assertEquals("Ночное зрение", e.text());
+			assertEquals(TranslationService.Origin.BASE, e.origin());
 			// Отключили группу — ванильный fallback не используется (LLM без ключа -> оригинал).
 			cfg.groups.vanillaNames = false;
 			var off = svc.translate(TranslationKind.ITEM_NAME, "Cobblestone");

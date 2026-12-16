@@ -11,7 +11,8 @@
 		"BossHealthOverlayMixin",
 		"PlayerTabOverlayMixin",
 		"EntityRendererMixin",
-		"SignEditScreenMixin"
+		"SignEditScreenMixin",
+		"MobEffectMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1

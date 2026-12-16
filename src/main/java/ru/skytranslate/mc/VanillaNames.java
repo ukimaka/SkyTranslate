@@ -17,7 +17,7 @@ import java.util.Optional;
 
 /**
  * Словарь ванильных названий из языковых файлов игры (en_us.json -> ru_ru.json).
- * Используется только как fallback для предметов/мобов, которых нет в ручной базе; LLM не вызывается.
+ * Используется как fallback для предметов/мобов/эффектов, которых нет в ручной базе; LLM не вызывается.
  */
 public final class VanillaNames {
 	private VanillaNames() {}
@@ -33,7 +33,7 @@ public final class VanillaNames {
 				SkyTranslateMod.LOGGER.warn("Vanilla names: language files not found (en={}, ru={})", en.size(), ru.size());
 				return out;
 			}
-			String[] prefixes = {"item.minecraft.", "block.minecraft.", "entity.minecraft."};
+			String[] prefixes = {"item.minecraft.", "block.minecraft.", "entity.minecraft.", "effect.minecraft."};
 			for (String prefix : prefixes) {
 				for (var e : en.entrySet()) {
 					if (!e.getKey().startsWith(prefix)) continue;
