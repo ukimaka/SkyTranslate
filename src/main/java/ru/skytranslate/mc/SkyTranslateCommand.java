@@ -46,6 +46,15 @@ public final class SkyTranslateCommand {
 					}
 					return 1;
 				}))
+				.then(ClientCommands.literal("dump").executes(ctx -> {
+					try {
+						Path file = DebugDump.write(client);
+						feedback(ctx.getSource(), "Debug-дамп (локально; может содержать тексты предметов/чата): " + file);
+					} catch (Exception e) {
+						feedback(ctx.getSource(), "Ошибка дампа: " + e.getMessage());
+					}
+					return 1;
+				}))
 				.then(ClientCommands.literal("report").executes(ctx -> {
 					try {
 						BaseValidator.Report r = BaseValidator.validate(client.base());
