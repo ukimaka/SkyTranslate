@@ -139,6 +139,13 @@ def prepare(mod_version: str, data_version: str, skip_build: bool) -> dict:
 - **База переводов:** {data_version} (`{dm['asset']}`, SHA-256 `{dm['sha256']}`)
 - **Собрано:** {datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace('+00:00','Z')}
 
+## Что нового в alpha.5
+
+- **Полный промпт короче:** контракт для тултипов/лоры/NPC/квестов 1 932 → 1 564 символа (системный промпт 2 002 → 1 634). Все правила сохранены, формулировки сжаты. Живой замер на «Ваших навыках»: 5-строчный тултип — **854–869 prompt** вместо 1 034; item_name отдельно — 300 prompt.
+- **Контекст тултипа без дублей:** раньше в context повторялся весь lore (до 1 400 символов, в среднем 447), хотя те же строки уже в запросе. Теперь context — имя предмета + только непереведённые (базовые) строки: **40–47 символов**; prompt тултипа ещё −~100 токенов, качество перевода проверено (Taming LIII → Приручение LIII, George → Джорджа, Starlyn сохранены, иконки/числа/цвета на месте).
+- **Батчинг чата подтверждён вживую:** 2 системных сообщения ушли одним запросом — **353 prompt** вместо ~650 двумя (items=2, sys=770) — −46%.
+- 54 теста, 0 падений.
+
 ## Что нового в alpha.4
 
 - **Компактный промпт для чата:** системные объявления и чат игроков переводятся средним контрактом (770 символов вместо 2 002; без правил про предметы/абзацы/вики). Живой замер: объявления входа `[MVP+] … slid into the lobby!` — **323–335 prompt + 17–30 completion** вместо 754 prompt (−56%).
@@ -263,7 +270,7 @@ def main() -> int:
     ap.add_argument("--skip-data", action="store_true", help="не публиковать data-релиз (уже опубликован)")
     ap.add_argument("--repo", default="ukimaka/SkyTranslate")
     args = ap.parse_args()
-    mod_version = args.version or read_prop("mod_version", "0.1.0-alpha.4")
+    mod_version = args.version or read_prop("mod_version", "0.1.0-alpha.5")
     if args.data_version:
         data_version = args.data_version
     else:

@@ -40,7 +40,6 @@ public final class TooltipTranslator {
 			String namePlain = TextNormalizer.clean(stack.getHoverName().getString());
 			String nameKey = TextNormalizer.normalizeKey(namePlain);
 			Set<String> loreKeys = new HashSet<>();
-			StringBuilder loreContext = new StringBuilder();
 			ItemLore lore = stack.get(DataComponents.LORE);
 			if (lore != null) {
 				List<Component> all = new ArrayList<>(lore.lines());
@@ -49,10 +48,6 @@ public final class TooltipTranslator {
 					String s = TextNormalizer.clean(c.getString());
 					String k = TextNormalizer.normalizeKey(s);
 					if (!k.isEmpty()) loreKeys.add(k);
-					if (!s.isBlank() && loreContext.length() < 1400) {
-						if (loreContext.length() > 0) loreContext.append('\n');
-						loreContext.append(s);
-					}
 				}
 			}
 			String itemId = itemId(stack);
@@ -104,8 +99,20 @@ public final class TooltipTranslator {
 			for (Unit u : units) {
 				queries.add(new TranslationService.Query(u.name ? TranslationKind.ITEM_NAME : TranslationKind.LORE_LINE, u.text, itemId));
 			}
+			// Контекст — только имя предмета и строки, которые НЕ уходят на перевод (например, статы из базы).
+			// Раньше сюда дублировался весь lore (до 1400 символов), хотя те же строки уже лежат в items запроса.
+			Set<Integer> sentIdx = new HashSet<>();
+			for (Unit u : units) sentIdx.addAll(u.indices);
+			StringBuilder residual = new StringBuilder();
+			for (int i = 0; i < lines.size() && residual.length() < 500; i++) {
+				if (sentIdx.contains(i) || lines.get(i) == null) continue;
+				String s = TextNormalizer.clean(lines.get(i).getString());
+				if (s.isBlank()) continue;
+				if (residual.length() > 0) residual.append('\n');
+				residual.append(s);
+			}
 			StringBuilder ctx = new StringBuilder("Hypixel SkyBlock item tooltip: ").append(namePlain);
-			if (loreContext.length() > 0) ctx.append("\nLore:\n").append(loreContext);
+			if (residual.length() > 0) ctx.append("\nДругие строки предмета:\n").append(residual);
 			List<TranslationService.Result> results = client.service().translateBatch(queries, ctx.toString(), "tooltip", null);
 			for (int j = 0; j < units.size(); j++) {
 				TranslationService.Result r = results.get(j);
