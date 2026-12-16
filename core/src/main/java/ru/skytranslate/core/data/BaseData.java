@@ -33,6 +33,8 @@ public final class BaseData {
 	/** Пользовательские перекрытия терминов (normalized en -> ru); база stats/abilities не изменяется. */
 	private final Map<String, String> userTermOverrides = new LinkedHashMap<>();
 	public final Map<String, String> vanillaAliases = new LinkedHashMap<>();
+	/** Английское название ванильного предмета/моба (normalized) -> русское из языковых файлов игры. */
+	public final Map<String, String> vanillaNames = new LinkedHashMap<>();
 	public final List<PatternEntry> patterns = new ArrayList<>();
 	/** Список KEEP-терминов, отсортированный по длине (для маскирования). */
 	public List<String> keepTerms = new ArrayList<>();
@@ -182,6 +184,11 @@ public final class BaseData {
 		pretranslatedTerms = preList;
 		pretranslatedExact.clear();
 		pretranslatedExact.putAll(pre);
+	}
+
+	public String lookupVanilla(String en) {
+		if (en == null || en.isBlank()) return null;
+		return vanillaNames.get(TextNormalizer.normalizeKey(en));
 	}
 
 	/** Русский перевод, если строка целиком совпадает с ручным термином (не зависит от склонения). */

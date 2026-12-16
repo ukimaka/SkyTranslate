@@ -34,7 +34,7 @@ public final class SkyTranslateCommand {
 				.then(ClientCommands.literal("check").executes(ctx -> {
 					feedback(ctx.getSource(), "База " + client.base().dataVersion + " • предметов: " + client.base().itemsByName.size()
 							+ " • способностей: " + client.base().abilities.size() + " • статов: " + client.base().stats.size()
-							+ " • глоссарий: " + client.base().glossary.size());
+							+ " • глоссарий: " + client.base().glossary.size() + " • ванильных названий: " + client.base().vanillaNames.size());
 					feedback(ctx.getSource(), client.service().statusSummary());
 					try {
 						BaseValidator.Report r = BaseValidator.validate(client.base());

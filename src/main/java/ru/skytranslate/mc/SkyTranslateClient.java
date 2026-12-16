@@ -1,6 +1,7 @@
 package ru.skytranslate.mc;
 
 import net.fabricmc.fabric.api.client.command.v2.ClientCommandRegistrationCallback;
+import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientLifecycleEvents;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.fabricmc.fabric.api.client.item.v1.ItemTooltipCallback;
 import net.fabricmc.fabric.api.client.keymapping.v1.KeyMappingHelper;
@@ -31,6 +32,7 @@ import ru.skytranslate.core.update.DataUpdater;
 import ru.skytranslate.core.wiki.WikiClient;
 
 import java.nio.file.Files;
+import java.util.Map;
 import java.nio.file.Path;
 import java.util.Locale;
 
@@ -49,6 +51,7 @@ public final class SkyTranslateClient {
 	private KeyMapping menuKey;
 	private KeyMapping deepKey;
 	private WikiClient wiki;
+	private Map<String, String> vanillaNames = Map.of();
 	private String initError = "";
 	private boolean initialized = false;
 	private volatile String updateStatus = "";
@@ -86,6 +89,7 @@ public final class SkyTranslateClient {
 		Path modDir = gameDir.resolve("skytranslate");
 		store = new TranslationStore(modDir.resolve("skytranslate.db"), modDir.resolve("native"));
 		base.applyUserGlossary(store.userGlossaryAll());
+		loadVanillaNames();
 		LlmClient llm = new LlmClient(config, configManager::resolveApiKey);
 		service = new TranslationService(base, store, config, llm);
 		chat = new ChatManager(this);
@@ -109,6 +113,8 @@ public final class SkyTranslateClient {
 		menuKey = KeyMappingHelper.registerKeyMapping(new KeyMapping("key.skytranslate.menu", InputConstants.KEY_F8, KeyMapping.Category.MISC));
 		deepKey = KeyMappingHelper.registerKeyMapping(new KeyMapping("key.skytranslate.deep", InputConstants.KEY_H, KeyMapping.Category.MISC));
 		ClientCommandRegistrationCallback.EVENT.register((dispatcher, registryAccess) -> SkyTranslateCommand.register(dispatcher, this));
+		// Ресурсы (языковые файлы) доступны только после reload ResourceManager; boot() происходит раньше.
+		ClientLifecycleEvents.CLIENT_STARTED.register(mc -> loadVanillaNames());
 		ClientTickEvents.END_CLIENT_TICK.register(mc -> {
 			if (!initialized) return;
 			try {
@@ -193,8 +199,24 @@ public final class SkyTranslateClient {
 		DataResources.Loaded loaded = DataResources.load(configDir);
 		this.base = loaded.data();
 		if (this.store != null) this.base.applyUserGlossary(this.store.userGlossaryAll());
+		loadVanillaNames();
 		if (this.service != null) this.service.reloadBase(this.base);
 		reloadRuntimePrompt();
+	}
+
+	/** Загрузить ванильные названия из языковых файлов игры и применить к текущей базе. */
+	private void loadVanillaNames() {
+		try {
+			Map<String, String> loaded = VanillaNames.load();
+			if (!loaded.isEmpty()) vanillaNames = loaded;
+			if (this.base != null) {
+				this.base.vanillaNames.clear();
+				this.base.vanillaNames.putAll(vanillaNames);
+			}
+			SkyTranslateMod.LOGGER.info("Loaded {} vanilla names ({} -> {})", vanillaNames.size(), "en_us", "ru_ru");
+		} catch (Throwable t) {
+			SkyTranslateMod.LOGGER.warn("Vanilla names apply failed: {}", t.toString());
+		}
 	}
 
 	/** Перечитать пользовательский стиль config/skytranslate/agents.md. */
