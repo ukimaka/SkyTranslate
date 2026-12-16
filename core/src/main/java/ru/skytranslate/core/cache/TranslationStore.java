@@ -1,5 +1,10 @@
 package ru.skytranslate.core.cache;
 
+import com.google.gson.JsonArray;
+import com.google.gson.JsonElement;
+import com.google.gson.JsonObject;
+import com.google.gson.JsonParser;
+
 import ru.skytranslate.core.data.UserGlossaryTerm;
 
 import java.io.IOException;
@@ -173,6 +178,126 @@ public final class TranslationStore implements AutoCloseable {
 		if (u != null) return u;
 		StoredTranslation t = memory.get(llmKey);
 		return t != null && !t.isUser() ? t : null;
+	}
+
+	public record ImportResult(int users, int autos, int skipped, String error) {}
+
+	/** Экспорт кэша (auto + ручные правки) в JSON для бэкапа/переноса. */
+	public synchronized int exportCacheJson(Path file) throws IOException {
+		JsonObject root = new JsonObject();
+		root.addProperty("format", 1);
+		root.addProperty("exported_at", System.currentTimeMillis() / 1000L);
+		root.addProperty("kind", "skytranslate-cache");
+		JsonArray arr = new JsonArray();
+		for (StoredTranslation t : all()) {
+			JsonObject o = new JsonObject();
+			o.addProperty("cache_key", t.cacheKey());
+			o.addProperty("kind", t.kind());
+			o.addProperty("source_text", t.sourceText());
+			o.addProperty("normalized", t.normalized());
+			o.addProperty("translation", t.translation());
+			o.addProperty("source", t.source());
+			o.addProperty("status", t.status());
+			o.addProperty("context", t.context());
+			o.addProperty("model", t.model());
+			o.addProperty("prompt_hash", t.promptHash());
+			o.addProperty("updated_at", t.updatedAt());
+			arr.add(o);
+		}
+		root.add("entries", arr);
+		Files.createDirectories(file.toAbsolutePath().getParent());
+		Files.writeString(file, new com.google.gson.GsonBuilder().setPrettyPrinting().disableHtmlEscaping().create().toJson(root), StandardCharsets.UTF_8);
+		return arr.size();
+	}
+
+	/** Импорт JSON-кэша: USER перекрывает всё; LLM не перекрывает USER для той же строки. */
+	public synchronized ImportResult importCacheJson(Path file) throws IOException {
+		if (file == null || !Files.isRegularFile(file)) return new ImportResult(0, 0, 0, "Файл не найден: " + file);
+		if (Files.size(file) > 32L * 1024 * 1024) return new ImportResult(0, 0, 0, "Файл слишком большой (>32 МБ)");
+		String text = Files.readString(file, StandardCharsets.UTF_8);
+		JsonArray arr;
+		try {
+			JsonElement root = JsonParser.parseString(text);
+			if (root.isJsonArray()) arr = root.getAsJsonArray();
+			else if (root.isJsonObject() && root.getAsJsonObject().has("entries") && root.getAsJsonObject().get("entries").isJsonArray()) arr = root.getAsJsonObject().getAsJsonArray("entries");
+			else return new ImportResult(0, 0, 0, "Неверный формат: ожидается объект entries или массив");
+		} catch (Exception e) {
+			return new ImportResult(0, 0, 0, "Некорректный JSON: " + e.getMessage());
+		}
+		int users = 0, autos = 0, skipped = 0;
+		int limit = Math.min(arr.size(), 200_000);
+		if (arr.size() > limit) skipped += arr.size() - limit;
+		for (int i = 0; i < limit; i++) {
+			try {
+				if (!arr.get(i).isJsonObject()) { skipped++; continue; }
+				JsonObject o = arr.get(i).getAsJsonObject();
+				String key = str(o, "cache_key");
+				String kind = str(o, "kind");
+				String sourceText = str(o, "source_text");
+				String translation = str(o, "translation");
+				String source = str(o, "source").toUpperCase(Locale.ROOT);
+				if (key.isBlank() || kind.isBlank() || sourceText.isBlank() || translation.isBlank()) { skipped++; continue; }
+				if (!source.equals("USER") && !source.equals("LLM")) { skipped++; continue; }
+				boolean user = source.equals("USER");
+				String normalized = str(o, "normalized");
+				if (normalized.isBlank()) normalized = ru.skytranslate.core.text.TextNormalizer.normalizeKey(sourceText);
+				String status = str(o, "status");
+				if (status.isBlank()) status = user ? "MANUAL" : "AUTO";
+				String ctx = str(o, "context");
+				String model = str(o, "model");
+				String hash = str(o, "prompt_hash");
+				long updated = o.has("updated_at") && o.get("updated_at").isJsonPrimitive() ? o.get("updated_at").getAsLong() : System.currentTimeMillis() / 1000L;
+				if (!user) {
+					// auto не должен перекрывать ручную правку той же строки
+					boolean userExists = false;
+					for (StoredTranslation t : memory.values()) {
+						if (t.isUser() && t.kind().equals(kind) && t.sourceText().equals(sourceText)) { userExists = true; break; }
+					}
+					if (userExists) { skipped++; continue; }
+				}
+				StoredTranslation t = new StoredTranslation(key, kind, sourceText, normalized, translation, source, status, ctx.isBlank() ? "" : ctx, model.isBlank() ? "" : model, hash.isBlank() ? "" : hash, updated);
+				if (putRaw(t)) { if (user) users++; else autos++; } else skipped++;
+			} catch (Exception e) { skipped++; }
+		}
+		return new ImportResult(users, autos, skipped, "");
+	}
+
+	private static String str(JsonObject o, String key) {
+		if (o == null || !o.has(key) || o.get(key).isJsonNull() || !o.get(key).isJsonPrimitive()) return "";
+		try { return o.get(key).getAsString(); } catch (Exception e) { return ""; }
+	}
+
+	private synchronized boolean putRaw(StoredTranslation t) {
+		long now = System.currentTimeMillis() / 1000L;
+		try {
+			synchronized (writeLock) {
+			try (PreparedStatement ps = conn.prepareStatement("""
+					INSERT INTO translations(cache_key, kind, source_text, normalized, translation, source, status, context, model, prompt_hash, created_at, updated_at, hits)
+					VALUES(?,?,?,?,?,?,?,?,?,?,?,?,0)
+					ON CONFLICT(cache_key) DO UPDATE SET kind=excluded.kind, source_text=excluded.source_text, normalized=excluded.normalized,
+						translation=excluded.translation, source=excluded.source, status=excluded.status, context=excluded.context,
+						model=excluded.model, prompt_hash=excluded.prompt_hash, updated_at=excluded.updated_at
+					""")) {
+				ps.setString(1, t.cacheKey());
+				ps.setString(2, t.kind());
+				ps.setString(3, t.sourceText());
+				ps.setString(4, t.normalized());
+				ps.setString(5, t.translation());
+				ps.setString(6, t.source());
+				ps.setString(7, t.status());
+				ps.setString(8, t.context());
+				ps.setString(9, t.model());
+				ps.setString(10, t.promptHash());
+				ps.setLong(11, t.updatedAt() > 0 ? t.updatedAt() : now);
+				ps.setLong(12, now);
+				ps.executeUpdate();
+			}
+			memory.put(t.cacheKey(), new StoredTranslation(t.cacheKey(), t.kind(), t.sourceText(), t.normalized(), t.translation(), t.source(), t.status(), t.context(), t.model(), t.promptHash(), t.updatedAt() > 0 ? t.updatedAt() : now));
+			return true;
+			}
+		} catch (SQLException e) {
+			return false;
+		}
 	}
 
 	/** Сохранить перевод LLM; ручную правку не перезаписывает. */

@@ -158,6 +158,11 @@ public final class ConfigScreen extends Screen {
 				() -> { if (onNo != null) onNo.run(); save(); reopen(); }));
 	}
 
+	/** Показать сообщение в футере (в т.ч. на только что открытом экране). */
+	public void flashMessage(String message) {
+		setFlash(message);
+	}
+
 	private void setFlash(String message) {
 		this.flash = message == null ? "" : message;
 		this.flashUntil = System.currentTimeMillis() + 10_000L;
@@ -468,6 +473,46 @@ public final class ConfigScreen extends Screen {
 		section("Действия");
 		actionConfirm("Очистить auto-кэш", "Удалить все переводы LLM. Ручные правки и база остаются. При следующем показе строки будут переведены заново.", 100, "Очистить",
 				"Удалить все auto-переводы из кэша?", () -> svc.store().clearAuto());
+		action("Экспорт кэша (JSON)", "Сохранить все auto-переводы и ручные правки в skytranslate/exports/cache-*.json (бэкап/перенос).", 100, "Экспорт", () -> {
+			try {
+				Path dir = client.gameDir().resolve("skytranslate").resolve("exports");
+				Files.createDirectories(dir);
+				String name = "cache-" + LocalDateTime.now().format(DateTimeFormatter.ofPattern("yyyyMMdd-HHmmss")) + ".json";
+				Path file = dir.resolve(name);
+				int n = svc.store().exportCacheJson(file);
+				setFlash("Экспортировано записей: " + n + " → " + file);
+			} catch (Exception e) {
+				setFlash("Ошибка экспорта кэша: " + e.getMessage());
+			}
+		});
+		action("Импорт кэша (JSON)", "Загрузить cache-*.json из skytranslate/exports/ (последний по имени). Ручные правки USER важнее auto; auto не перекрывает USER.", 100, "Импорт", () -> {
+			String[] finalMsg = {"Импорт завершён"};
+			try {
+				Path dir = client.gameDir().resolve("skytranslate").resolve("exports");
+				if (!Files.isDirectory(dir)) { finalMsg[0] = "Нет каталога exports — сначала сделай экспорт."; }
+				else {
+					Path latest = null;
+					try (var stream = Files.list(dir)) {
+						latest = stream.filter(p -> p.getFileName().toString().startsWith("cache-") && p.getFileName().toString().endsWith(".json"))
+								.max(java.util.Comparator.comparing(p -> p.getFileName().toString())).orElse(null);
+					}
+					if (latest == null) { finalMsg[0] = "В exports нет cache-*.json."; }
+					else {
+						var res = svc.store().importCacheJson(latest);
+						if (!res.error().isBlank()) finalMsg[0] = "Импорт не выполнен: " + res.error();
+						else finalMsg[0] = "Импорт " + latest.getFileName() + ": ручных " + res.users() + ", auto " + res.autos() + ", пропущено " + res.skipped();
+					}
+				}
+			} catch (Exception e) {
+				finalMsg[0] = "Ошибка импорта кэша: " + e.getMessage();
+			}
+			Minecraft mc = Minecraft.getInstance();
+			if (mc != null && mc.gui.screen() == this) {
+				ConfigScreen ns = new ConfigScreen(client, 4);
+				ns.flashMessage(finalMsg[0]);
+				mc.setScreenAndShow(ns);
+			}
+		});
 		action("Редактор кэша", "Поиск по оригиналу/переводу, фильтр, пагинация, ручная правка, сброс к auto, удаление и повторный запрос LLM.", 100, "Открыть", () -> {
 			Minecraft mc = Minecraft.getInstance();
 			if (mc != null) mc.setScreenAndShow(new CacheEditorScreen(client));
@@ -684,10 +729,10 @@ public final class ConfigScreen extends Screen {
 		// Футер
 		int fy = panelY + panelH - FOOTER_H;
 		g.fill(panelX, fy, panelX + panelW, fy + 1, Theme.BORDER);
-		g.text(font, "Настройки сохраняются автоматически", panelX + 14, fy + 9, Theme.TEXT_MUTED, false);
+		g.text(font, "Автосохранение", panelX + 14, fy + 9, Theme.TEXT_MUTED, false);
 		if (!flash.isBlank() && System.currentTimeMillis() < flashUntil) {
-			String f = trim(flash, panelW - 330);
-			int fx = panelX + 180;
+			String f = trim(flash, panelW - 280);
+			int fx = panelX + 118;
 			g.text(font, f, fx, fy + 9, Theme.WARN, false);
 		}
 		super.extractRenderState(g, mouseX, mouseY, delta);
