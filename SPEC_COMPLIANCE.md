@@ -94,11 +94,12 @@
 | --- | --- | --- |
 | `manifest.json`, ZIP, SHA-256, release-ассеты | ✅ | `tools/publish_data.py`; локальные артефакты `dist/data/`; data-репо 2026121603. |
 | Проверка обновлений при запуске/раз в 24 ч | ✅ | `DataUpdater` + `SkyTranslateClient`; локальный релиз-сервер: 1601→1602→1603, бэкап и горячая замена проверены. |
-| Публикация на GitHub и проверка реального обновления | ⛔ | **Блокер:** токен GitHub без права записи (`git push` → 403). Код и data-репо не запушены, release `data-2026121603` не создан. |
-| Тесты | ✅ | 17 тестовых классов (core), 44 теста: база, маскирование, склонения, lore, RAG, приоритеты, REVIEW/KEEP/бюджет, обмен кэшем, валидатор, чат-классификатор, LLM-мок, ванильные названия, пользовательский глоссарий. |
+| Публикация на GitHub и проверка реального обновления | ✅ | Опубликованы: код `v0.1.0-alpha.1` (https://github.com/ukimaka/SkyTranslate/releases/tag/v0.1.0-alpha.1) и база `data-2026121603` (https://github.com/ukimaka/SkyTranslate-data/releases/tag/data-2026121603). Реальное автообновление проверено на GitHub: тестовая сборка 1602 → скачивание `data-2026121603`, SHA-256, бэкап, горячая замена, 1603. |
+| Тесты | ✅ | 18 тестовых классов (core), 45 тестов: база, маскирование, склонения, lore, RAG, приоритеты, REVIEW/KEEP/бюджет, обмен кэшем, валидатор, чат-классификатор, LLM-мок, ванильные названия, пользовательский глоссарий. |
 | Сборка | ✅ | `./gradlew build`; `skytranslate-0.1.0-alpha.1.jar` ~13 МБ. |
-| Релиз мода (GitHub Release/Modrinth/CurseForge) | 🟡 | Подготовлен `dist/release/` (jar, data ZIP, manifest, SHA256SUMS, RELEASE_NOTES) и `tools/release_mod.py --prepare-only`; сама публикация (data-релиз, push, тег, GitHub Release) блокирована токеном. Modrinth/CurseForge не публиковались. |
+| Релиз мода (GitHub Release/Modrinth/CurseForge) | ✅ | GitHub Release `v0.1.0-alpha.1` опубликован (jar, data ZIP, manifest, SHA256SUMS, RELEASE_NOTES); data-релиз `data-2026121603` опубликован; ассеты и SHA-256 сверены скачиванием. Modrinth/CurseForge не публиковались. |
 | Проверка на реальном XFCE-дисплее | ⛔ | Игра проверялась на Xvfb :99 (llvmpipe, 1600×900, GUI scale 2); физический дисплей не трогали (тихий режим). |
+| CUA Driver MCP (установка по просьбе владельца) | ✅ | Cua Driver 0.76.2 Linux + локальный бандл DSH `dsh-plugins/cua-driver-mcp`; `application: applied`; инструменты `mcp__cua-driver-mcp__*` доступны (`get_screen_size`, `list_windows`), MCP-процесс жив; телеметрия CUA отключена. Подробности — в README бандла и дневнике. |
 
 ## 8. Согласованные с владельцем отклонения
 

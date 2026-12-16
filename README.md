@@ -88,7 +88,10 @@ python3 tools/publish_data.py --version 2026121603
 
 Нужен токен GitHub с правом **Contents: Read and write** для `ukimaka/SkyTranslate-data` (файл `~/.config/skytranslate/github_token` или `GITHUB_TOKEN`). Публичные репозитории; токен в мод не встраивается. Для локальной проверки: `--no-push`.
 
-**Текущее состояние:** data-версия `2026121603` собрана локально (ZIP + manifest + бэкап-тест автообновления); релизный набор `dist/release/` подготовлен (jar, data ZIP, manifest, SHA256SUMS, RELEASE_NOTES, README, SPEC_COMPLIANCE). Публикация в GitHub не выполнена, потому что токен в окружении разработки пока не имеет права записи (git push → 403). После исправления токена достаточно выполнить команду выше.
+**Текущее состояние (опубликовано):**
+- код и тег: <https://github.com/ukimaka/SkyTranslate/releases/tag/v0.1.0-alpha.1> (jar, data ZIP, manifest, SHA256SUMS);
+- база: <https://github.com/ukimaka/SkyTranslate-data/releases/tag/data-2026121603> (`data_version=2026121603`, manifest/ZIP SHA-256 совпадают с ассетами кода);
+- реальное автообновление с GitHub проверено (1602→1603, см. выше).
 
 ### Релиз мода одной командой
 
@@ -112,7 +115,7 @@ python3 tools/release_mod.py                  # data-релиз + push кода 
 
 ## Проверка
 
-- `./gradlew build` — успешно; `:core:test` — 17 классов, 44 теста, 0 падений.
+- `./gradlew build` — успешно; `:core:test` — 18 классов, 45 тестов, 0 падений.
 - Чистый клон репозитория собирается без локальной папки владельца: jar использует `data_snapshot/` (2026121603), тесты — его же.
 - В jar нет тестовых классов/инструментов/секретов; 36 CSV внутри; `release/SHA256SUMS` сходится.
 - В игре проверены: tooltip'ы/lore-конвейер, чат и Alt-hover, меню, sidebar, Tab, титры, H/Alt+H, редакторы кэша/глоссария, экспорт/импорт кэша, проверка подключения и базы, debug-дамп; автообновление — на локальном релиз-сервере.

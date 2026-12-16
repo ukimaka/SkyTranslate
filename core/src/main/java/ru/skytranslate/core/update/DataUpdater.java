@@ -158,7 +158,17 @@ public final class DataUpdater {
 	private record HttpResult(int status, byte[] bytes, String body) {}
 
 	private HttpResult get(String url) throws IOException, InterruptedException {
-		return getBytes(url, 2 * 1024 * 1024);
+		// GitHub отдаёт manifest.json как application/octet-stream (и больше 4 КБ), поэтому
+		// тело всегда декодируем как UTF-8, не глядя на Content-Type.
+		HttpRequest req = HttpRequest.newBuilder(URI.create(url))
+				.timeout(Duration.ofSeconds(45))
+				.header("User-Agent", "SkyTranslate/0.1 (+https://github.com/ukimaka/SkyTranslate)")
+				.header("Accept", "application/json, application/octet-stream, */*")
+				.GET().build();
+		HttpResponse<byte[]> resp = http.send(req, HttpResponse.BodyHandlers.ofByteArray());
+		byte[] bytes = resp.body() == null ? new byte[0] : resp.body();
+		if (bytes.length > 2 * 1024 * 1024) throw new IOException("Ответ слишком большой");
+		return new HttpResult(resp.statusCode(), bytes, new String(bytes, StandardCharsets.UTF_8));
 	}
 
 	private HttpResult getBytes(String url, int maxBytes) throws IOException, InterruptedException {
