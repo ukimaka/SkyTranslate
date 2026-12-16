@@ -342,8 +342,6 @@ public final class TranslationService {
 			Map<String, Query> queryByKey, String context, Consumer<List<Result>> onReady) {
 		try {
 			BaseData b = base;
-			String hash = LlmPrompt.hash(b, llm.model());
-			lastPromptHash = hash;
 			// Термины, которые встретились в исходниках батча: LLM обязана их использовать (в любой словоформе).
 			Map<String, List<TermHint>> requiredByKey = new LinkedHashMap<>();
 			List<TermHint> batchHints = new ArrayList<>();
@@ -356,7 +354,10 @@ public final class TranslationService {
 					if (hintSeen.add(h.en().toLowerCase(Locale.ROOT))) batchHints.add(h);
 				}
 			}
-			String sysBase = LlmPrompt.systemPrompt(b, batchHints);
+			boolean compact = compactBatch(chunk, queryByKey);
+			String sysBase = compact ? LlmPrompt.systemPromptCompact(batchHints) : LlmPrompt.systemPrompt(b, batchHints);
+			String hash = LlmPrompt.hash(b, llm.model() + (compact ? "|compact" : ""));
+			lastPromptHash = hash;
 			List<LlmItem> itemsForReq = new ArrayList<>();
 			for (var e : chunk) itemsForReq.add(e.getValue());
 			// RAG: для описаний/диалогов (AUTO/ALWAYS) подтягиваем контекст вики по названию предмета/NPC.
@@ -524,6 +525,25 @@ public final class TranslationService {
 			if (en.contains(" ") || en.length() >= 7) return true;
 		}
 		return false;
+	}
+
+	/** Короткие одиночные подписи: можно использовать компактный системный промпт. */
+	static boolean compactKind(TranslationKind kind) {
+		if (kind == null) return false;
+		return switch (kind) {
+			case ITEM_NAME, MOB_NAME, NPC_NAME, MENU_TITLE, RARITY, ENCHANTMENT, REFORGE, LOCATION, SIGN -> true;
+			default -> false;
+		};
+	}
+
+	/** Батч целиком состоит из коротких подписей — значит, компактный промпт применим ко всем строкам. */
+	static boolean compactBatch(List<Map.Entry<String, LlmItem>> chunk, Map<String, Query> queryByKey) {
+		if (chunk == null || chunk.isEmpty()) return false;
+		for (var e : chunk) {
+			Query q = queryByKey.get(e.getKey());
+			if (q == null || !compactKind(q.kind())) return false;
+		}
+		return true;
 	}
 
 	/** Малые числа оставляем цифрами только в связном тексте, где важно согласование числа. */

@@ -4,13 +4,18 @@ import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.network.chat.Component;
+import ru.skytranslate.core.cache.StoredTranslation;
 import ru.skytranslate.core.llm.LlmClient;
 import ru.skytranslate.core.prompt.DeepPrompt;
+import ru.skytranslate.core.text.TextNormalizer;
 import ru.skytranslate.core.wiki.WikiClient;
 import ru.skytranslate.mc.ui.ActionButton;
 import ru.skytranslate.mc.ui.Theme;
 
+import java.nio.charset.StandardCharsets;
+import java.security.MessageDigest;
 import java.util.ArrayList;
+import java.util.HexFormat;
 import java.util.List;
 
 /**
@@ -21,6 +26,8 @@ public final class DeepTranslateScreen extends Screen {
 	private final SkyTranslateClient client;
 	private final HoverCapture.Capture capture;
 	private boolean started = false;
+	private boolean force = false;
+	private volatile boolean cachedHit = false;
 	private volatile boolean loading = true;
 	private volatile String result = "";
 	private volatile String error = "";
@@ -64,6 +71,8 @@ public final class DeepTranslateScreen extends Screen {
 
 	private void retry() {
 		if (loading) return;
+		force = true;
+		cachedHit = false;
 		started = false;
 		result = "";
 		error = "";
@@ -74,6 +83,25 @@ public final class DeepTranslateScreen extends Screen {
 		start();
 	}
 
+	/** Ключ кэша глубокого перевода: одна и та же пара name+lore не оплачивается повторно. */
+	private static String deepKey(HoverCapture.Capture cap) {
+		String src = deepSource(cap);
+		try {
+			MessageDigest md = MessageDigest.getInstance("SHA-256");
+			byte[] d = md.digest(src.getBytes(StandardCharsets.UTF_8));
+			return "deep|" + HexFormat.of().formatHex(d, 0, 16);
+		} catch (Exception e) {
+			return "deep|" + Integer.toHexString(src.hashCode());
+		}
+	}
+
+	private static String deepSource(HoverCapture.Capture cap) {
+		StringBuilder b = new StringBuilder(cap.chat() ? "chat\n" : "item\n");
+		b.append(cap.name() == null ? "" : cap.name());
+		if (cap.lore() != null) for (String l : cap.lore()) b.append('\n').append(l == null ? "" : l);
+		return b.toString();
+	}
+
 	private void start() {
 		started = true;
 		loading = true;
@@ -82,6 +110,23 @@ public final class DeepTranslateScreen extends Screen {
 		List<String> lore = capture.lore();
 		boolean isChat = capture.chat();
 		Thread t = new Thread(() -> {
+			String cacheKey = deepKey(capture);
+			String cacheSource = deepSource(capture);
+			// Повторный H по тому же предмету/строке: отдаём сохранённый глубокий разбор без запроса к LLM и вики.
+			if (!force) {
+				try {
+					StoredTranslation cached = client.store().get(cacheKey);
+					if (cached != null && !cached.isUser() && cached.translation() != null && !cached.translation().isBlank()) {
+						result = cached.translation();
+						status = "Из кэша (0 токенов)";
+						error = "";
+						cachedHit = true;
+						loading = false;
+						finish(List.of(), "");
+						return;
+					}
+				} catch (Throwable ignored) { }
+			}
 			String wikiCtx = "";
 			List<String> src = List.of();
 			try {
@@ -112,6 +157,13 @@ public final class DeepTranslateScreen extends Screen {
 			if (cr.ok()) {
 				client.store().addUsage(1, cr.promptTokens(), cr.completionTokens());
 				result = cr.text();
+				// Кэшируем именно глубокий разбор в отдельном пространстве ключей "deep|...",
+				// чтобы он не подменял обычные auto-переводы тултипов/чата.
+				try {
+					client.store().putLlm(cacheKey, "deep", cacheSource, TextNormalizer.normalizeKey(cacheSource),
+							result, isChat ? "chat" : "item", client.service().llm().model(), "deep");
+				} catch (Throwable ignored) { }
+				cachedHit = false;
 				status = "Готово" + (wikiCtx.isBlank() ? " (без вики)" : " (с контекстом вики)");
 				error = "";
 			} else {
@@ -127,7 +179,8 @@ public final class DeepTranslateScreen extends Screen {
 
 	private void finish(List<String> src, String wikiCtx) {
 		sources = src;
-		note = wikiCtx != null && !wikiCtx.isBlank() ? "Вики: " + src.size() + " источник(ов)" : "Вики не использовалась";
+		note = cachedHit ? "Из кэша — повторный запрос не потребовался"
+				: (wikiCtx != null && !wikiCtx.isBlank() ? "Вики: " + src.size() + " источник(ов)" : "Вики не использовалась");
 		Minecraft mc = Minecraft.getInstance();
 		if (mc != null) mc.execute(() -> { if (mc.gui.screen() == this) rebuildLines(); });
 	}

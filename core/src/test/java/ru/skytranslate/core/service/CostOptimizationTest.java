@@ -133,4 +133,23 @@ class CostOptimizationTest {
 		String withHints = LlmPrompt.systemPrompt(b, hints);
 		assertTrue(withHints.contains("magic find => Магическое везение"), withHints);
 	}
+
+	@Test
+	void compactPromptIsMuchShorterForShortLabels() {
+		BaseData b = new BaseData();
+		b.glossary.add(new GlossaryTerm("Magic Find", "Магическое везение", "APPROVED", false, ""));
+		b.rebuildTermIndex();
+		var hints = b.findTermHints("Magic Find");
+		String full = LlmPrompt.systemPrompt(b, hints);
+		String compact = LlmPrompt.systemPromptCompact(hints);
+		assertTrue(compact.length() < full.length() - 800, "компактный промпт должен быть заметно короче: " + compact.length() + " vs " + full.length());
+		assertTrue(compact.contains("JSON"), "формат ответа должен остаться");
+		assertTrue(compact.contains("magic find => Магическое везение"), "термины должны передаваться и в компактном промпте");
+		assertFalse(compact.contains("Глоссарий"));
+		assertTrue(TranslationService.compactKind(TranslationKind.ITEM_NAME));
+		assertTrue(TranslationService.compactKind(TranslationKind.MOB_NAME));
+		assertTrue(TranslationService.compactKind(TranslationKind.MENU_TITLE));
+		assertFalse(TranslationService.compactKind(TranslationKind.LORE_LINE));
+		assertFalse(TranslationService.compactKind(TranslationKind.CHAT_SYSTEM));
+	}
 }
