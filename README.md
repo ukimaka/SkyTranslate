@@ -16,6 +16,7 @@
 
 - [SPEC.md](SPEC.md) — техническое задание.
 - [PLAN.md](PLAN.md) — план и журнал решений.
+- [SPEC_COMPLIANCE.md](SPEC_COMPLIANCE.md) — карта соответствия SPEC: что реализовано, что частично и почему.
 - [AGENT_DIARY.md](AGENT_DIARY.md) — внутренний журнал разработки (не часть поставки).
 - [Hypixel SkyBlock для локализатора.md](Hypixel%20SkyBlock%20для%20локализатора.md) — исследование и стилевые заметки.
 
