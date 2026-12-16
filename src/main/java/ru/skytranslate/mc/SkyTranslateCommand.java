@@ -22,6 +22,10 @@ public final class SkyTranslateCommand {
 		LiteralArgumentBuilder<FabricClientCommandSource> root = ClientCommands.literal("skytranslate")
 				.executes(ctx -> { client.openConfig(); return 1; })
 				.then(ClientCommands.literal("config").executes(ctx -> { client.openConfig(); return 1; }))
+				.then(ClientCommands.literal("help").executes(ctx -> {
+					feedback(ctx.getSource(), "/skytranslate — открыть настройки; config — то же; reload — перечитать базу; check — сводка + отчёт проверки базы; report — только отчёт; dump — debug-дамп; missing — счётчик непереведённого; export — экспорт CSV; cache — статистика кэша; cache clear — очистить auto; update — проверить data-релиз; help — эта справка.");
+					return 1;
+				}))
 				.then(ClientCommands.literal("reload").executes(ctx -> {
 					try {
 						client.reloadBase();

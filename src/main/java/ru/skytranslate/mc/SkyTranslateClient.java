@@ -280,6 +280,36 @@ public final class SkyTranslateClient {
 		t.start();
 	}
 
+	/** Сбросить настройки к значениям по умолчанию; API-ключ, кэш, база, глоссарий и заметки об обновлении сохраняются. */
+	public void resetConfigToDefaults() {
+		try {
+			Config d = new Config();
+			d.provider.apiKey = config.provider.apiKey;
+			d.update.lastCheckEpoch = config.update.lastCheckEpoch;
+			d.update.installedVersion = config.update.installedVersion;
+			config.enabled = d.enabled;
+			config.safeMode = d.safeMode;
+			config.translateEverywhere = d.translateEverywhere;
+			config.showOriginalOnAlt = d.showOriginalOnAlt;
+			config.llmEnabled = d.llmEnabled;
+			config.forceLlmEverything = d.forceLlmEverything;
+			config.showReview = d.showReview;
+			config.collectMissing = d.collectMissing;
+			config.debug = d.debug;
+			config.groups = d.groups;
+			config.surfaces = d.surfaces;
+			config.chat = d.chat;
+			config.provider = d.provider;
+			config.update = d.update;
+			config.limits = d.limits;
+			config.wiki = d.wiki;
+			if (configManager != null) configManager.save();
+			SkyTranslateMod.LOGGER.info("Config reset to defaults (api key preserved)");
+		} catch (Throwable t) {
+			SkyTranslateMod.LOGGER.warn("Config reset failed: {}", t.toString());
+		}
+	}
+
 	public String updateStatus() { return updateStatus; }
 
 	public boolean ready() { return initialized && service != null && chat != null; }
