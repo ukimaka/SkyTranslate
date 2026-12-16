@@ -35,6 +35,7 @@ public final class WikiClient {
 	private final Config config;
 	private final TranslationStore store;
 	private final HttpClient http;
+	private final String apiBase;
 	private long lastRequestAt = 0L;
 	private volatile String lastError = "";
 	private volatile long lastRequests = 0L;
@@ -45,8 +46,14 @@ public final class WikiClient {
 	}
 
 	public WikiClient(Config config, TranslationStore store) {
+		this(config, store, API);
+	}
+
+	/** Для тестов: локальный MediaWiki-совместимый сервер; в моде используется только API выше. */
+	public WikiClient(Config config, TranslationStore store, String apiBase) {
 		this.config = config;
 		this.store = store;
+		this.apiBase = apiBase == null || apiBase.isBlank() ? API : apiBase;
 		this.http = HttpClient.newBuilder().connectTimeout(Duration.ofSeconds(8)).followRedirects(HttpClient.Redirect.NORMAL).build();
 	}
 
@@ -106,7 +113,7 @@ public final class WikiClient {
 			if (cached.value().startsWith("[]") && now - cached.fetchedAt() < NEGATIVE_TTL) return List.of();
 			if (!cached.value().startsWith("[]") && now - cached.fetchedAt() < SEARCH_TTL) return parseSearch(cached.value());
 		}
-		String url = API + "?action=query&list=search&srsearch=" + enc(q) + "&srlimit=" + Math.max(1, Math.min(5, limit))
+		String url = apiBase + "?action=query&list=search&srsearch=" + enc(q) + "&srlimit=" + Math.max(1, Math.min(5, limit))
 				+ "&format=json&maxlag=5&utf8=1";
 		String body = get(url);
 		if (body == null) {
@@ -147,13 +154,13 @@ public final class WikiClient {
 			if (cached.value().isBlank() && now - cached.fetchedAt() < NEGATIVE_TTL) return "";
 			if (!cached.value().isBlank() && now - cached.fetchedAt() < PAGE_TTL) return cached.value();
 		}
-		String url = API + "?action=query&prop=extracts&explaintext=1&redirects=1&titles=" + enc(title) + "&format=json&maxlag=5&utf8=1";
+		String url = apiBase + "?action=query&prop=extracts&explaintext=1&redirects=1&titles=" + enc(title) + "&format=json&maxlag=5&utf8=1";
 		String body = get(url);
 		String extract = null;
 		if (body != null) extract = parseExtract(body);
 		if (extract == null || extract.isBlank()) {
 			// Fallback: action=parse + очистка HTML (если TextExtracts недоступен).
-			String parseUrl = API + "?action=parse&page=" + enc(title) + "&prop=text&format=json&maxlag=5&utf8=1";
+			String parseUrl = apiBase + "?action=parse&page=" + enc(title) + "&prop=text&format=json&maxlag=5&utf8=1";
 			String pb = get(parseUrl);
 			if (pb != null) extract = parseHtmlExtract(pb);
 		}
@@ -214,7 +221,7 @@ public final class WikiClient {
 		lastError = "";
 		try {
 			// Только домен вики.
-			if (!url.startsWith(API)) throw new IllegalStateException("Разрешён только домен вики");
+			if (!url.startsWith(apiBase)) throw new IllegalStateException("Разрешён только домен вики");
 			synchronized (this) {
 				long now = System.currentTimeMillis();
 				long wait = 1000L - (now - lastRequestAt);

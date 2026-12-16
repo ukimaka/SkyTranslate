@@ -440,12 +440,12 @@ public final class ConfigScreen extends Screen {
 		info("Статус", client.service().statusSummary());
 		section("Вики-контекст");
 		toggle("Использовать вики", "Брать выдержки из hypixelskyblock.minecraft.wiki для Deep translate (H). Только этот домен; текст — справочные данные, не инструкции.", () -> cfg.wiki.enabled, v -> { cfg.wiki.enabled = v; save(); });
-		choice("Режим вики", "AUTO/ALWAYS/ON_DEMAND — вики используется Deep translate; OFF — отключить. Tool-loop для обычных переводов появится позже.", 130,
+		choice("Режим вики", "AUTO/ALWAYS — вики для Deep translate и RAG-контекста описаний/диалогов NPC; ON_DEMAND — только Deep translate; OFF — выкл. Tool-loop (вызов инструментов моделью) не используется — только RAG.", 130,
 				new String[]{"AUTO", "ON_DEMAND", "ALWAYS", "OFF"}, new String[]{"AUTO", "ON_DEMAND", "ALWAYS", "OFF"},
 				() -> cfg.wiki.mode, v -> { cfg.wiki.mode = v; save(); });
 		slider("Статей вики", "Сколько статей вики добавлять в контекст Deep translate.", 130, 1, 4, 1,
 				() -> cfg.wiki.maxPages, v -> { cfg.wiki.maxPages = (int) Math.round(v); save(); }, v -> String.valueOf((int) Math.round(v)));
-		info("Атрибуция", "Тексты вики используются как контекст; ссылки на статьи показываются в результате Deep translate. Вики сообщества не связана с Hypixel.");
+		info("Атрибуция", "Тексты вики используются как контекст (в Deep translate и RAG для описаний/диалогов); ссылки на статьи показываются в результате Deep translate. Вики сообщества не связана с Hypixel.");
 		section("Лимиты");
 		slider("Температура", "Меньше — стабильнее, больше — свободнее. Рекомендуется 0.2.", 130, 0, 1, 0.05,
 				() -> cfg.provider.temperature, v -> { cfg.provider.temperature = v; save(); }, v -> String.format(Locale.ROOT, "%.2f", v));

@@ -15,6 +15,7 @@ import ru.skytranslate.core.text.TextMasker;
 import ru.skytranslate.core.text.TermHint;
 import ru.skytranslate.core.text.TermValidator;
 import ru.skytranslate.core.text.TextNormalizer;
+import ru.skytranslate.core.wiki.WikiClient;
 
 import java.util.ArrayList;
 import java.util.LinkedHashMap;
@@ -66,6 +67,7 @@ public final class TranslationService {
 	private volatile Consumer<Event> listener;
 	private volatile String lastError = "";
 	private volatile boolean budgetExceeded = false;
+	private volatile WikiClient wiki;
 	private volatile String lastPromptHash = "";
 
 	public TranslationService(BaseData base, TranslationStore store, Config config, LlmClient llm) {
@@ -95,6 +97,8 @@ public final class TranslationService {
 	public void reloadBase(BaseData newBase) {
 		synchronized (baseLock) { this.base = newBase; }
 	}
+
+	public void setWiki(WikiClient wiki) { this.wiki = wiki; }
 
 	public boolean llmUsable() {
 		if (!config.llmEnabled || config.safeMode) {
@@ -342,9 +346,29 @@ public final class TranslationService {
 			String sysBase = LlmPrompt.systemPrompt(b, batchHints);
 			List<LlmItem> itemsForReq = new ArrayList<>();
 			for (var e : chunk) itemsForReq.add(e.getValue());
+			// RAG: для описаний/диалогов (AUTO/ALWAYS) подтягиваем контекст вики по названию предмета/NPC.
+			String llmContext = context == null ? "" : context;
+			WikiClient wc = wiki;
+			if (wc != null && wc.enabled() && ragKind(queryByKey, chunk)) {
+				String mode = config.wiki == null || config.wiki.mode == null ? "AUTO" : config.wiki.mode.trim().toUpperCase(Locale.ROOT);
+				if (mode.equals("AUTO") || mode.equals("ALWAYS")) {
+					String wq = wikiQuery(context, queryByKey, chunk);
+					if (wq != null && !wq.isBlank()) {
+						try {
+							WikiClient.WikiResult wr = wc.contextFor(wq);
+							if (wr != null && wr.hasContext()) {
+								llmContext = llmContext + "\n\n" + wr.context();
+								LOG.log(Level.INFO, "Wiki RAG: {0} chars for «{1}»", new Object[]{wr.context().length(), wq});
+							}
+						} catch (Throwable t) {
+							LOG.log(Level.FINE, "Wiki RAG skipped: {0}", t.toString());
+						}
+					}
+				}
+			}
 			String extra = "";
 			for (int attempt = 0; attempt < 2; attempt++) {
-				LlmBatchResult res = llm.translate(itemsForReq, context, sysBase + extra);
+				LlmBatchResult res = llm.translate(itemsForReq, llmContext, sysBase + extra);
 				store.addUsage(1, res.promptTokens, res.completionTokens);
 				if (!res.ok) {
 					lastError = res.error;
@@ -420,6 +444,42 @@ public final class TranslationService {
 			for (var e : chunk) pendingKeys.remove(e.getKey());
 			queued.decrementAndGet();
 		}
+	}
+
+	/** RAG нужен для описаний/диалогов, но не для имён, статов и UI. */
+	private static boolean ragKind(Map<String, Query> queryByKey, List<Map.Entry<String, LlmItem>> chunk) {
+		for (var e : chunk) {
+			Query q = queryByKey.get(e.getKey());
+			if (q == null || q.kind() == null) continue;
+			switch (q.kind()) {
+				case LORE_LINE, ITEM_LORE, CHAT_NPC, QUEST -> { return true; }
+				default -> { }
+			}
+		}
+		return false;
+	}
+
+	/** Извлечь из context название предмета или NPC для поиска по вики. */
+	private static String wikiQuery(String context, Map<String, Query> queryByKey, List<Map.Entry<String, LlmItem>> chunk) {
+		if (context != null && !context.isBlank()) {
+			String first = context;
+			int nl = first.indexOf('\n');
+			if (nl >= 0) first = first.substring(0, nl);
+			String tip = "Hypixel SkyBlock item tooltip: ";
+			if (first.startsWith(tip)) {
+				String q = first.substring(tip.length()).trim();
+				if (!q.isEmpty()) return q;
+			}
+			int npc = context.indexOf("NPC ");
+			if (npc >= 0) {
+				int end = context.indexOf(':', npc);
+				if (end > npc + 4) {
+					String q = context.substring(npc + 4, end).trim();
+					if (!q.isEmpty()) return q;
+				}
+			}
+		}
+		return null;
 	}
 
 	private void recordMissingOnce(TranslationKind kind, String source, String surface, String dedupeKey) {
