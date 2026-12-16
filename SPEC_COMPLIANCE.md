@@ -97,7 +97,7 @@
 | Публикация на GitHub и проверка реального обновления | ⛔ | **Блокер:** токен GitHub без права записи (`git push` → 403). Код и data-репо не запушены, release `data-2026121603` не создан. |
 | Тесты | ✅ | 13 тестовых классов (core): база, маскирование, склонения, lore, RAG, приоритеты, REVIEW/KEEP/бюджет, обмен кэшем, валидатор, чат-классификатор, LLM-мок. |
 | Сборка | ✅ | `./gradlew build`; `skytranslate-0.1.0-alpha.1.jar` ~13 МБ. |
-| Релиз мода (GitHub Release/Modrinth/CurseForge) | ⛔ | Не выполнен; после починки токена — jar + data-релиз. |
+| Релиз мода (GitHub Release/Modrinth/CurseForge) | 🟡 | Подготовлен `dist/release/` (jar, data ZIP, manifest, SHA256SUMS, RELEASE_NOTES) и `tools/release_mod.py --prepare-only`; сама публикация (data-релиз, push, тег, GitHub Release) блокирована токеном. Modrinth/CurseForge не публиковались. |
 | Проверка на реальном XFCE-дисплее | ⛔ | Игра проверялась на Xvfb :99 (llvmpipe, 1600×900, GUI scale 2); физический дисплей не трогали (тихий режим). |
 
 ## 8. Согласованные с владельцем отклонения

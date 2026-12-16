@@ -87,7 +87,16 @@ python3 tools/publish_data.py --version 2026121603
 
 Нужен токен GitHub с правом **Contents: Read and write** для `ukimaka/SkyTranslate-data` (файл `~/.config/skytranslate/github_token` или `GITHUB_TOKEN`). Публичные репозитории; токен в мод не встраивается. Для локальной проверки: `--no-push`.
 
-**Текущее состояние:** data-версия `2026121603` собрана локально (ZIP + manifest + бэкап-тест автообновления). Публикация в GitHub не выполнена, потому что токен в окружении разработки пока не имеет права записи (git push → 403). После исправления токена достаточно выполнить команду выше.
+**Текущее состояние:** data-версия `2026121603` собрана локально (ZIP + manifest + бэкап-тест автообновления); релизный набор `dist/release/` подготовлен (jar, data ZIP, manifest, SHA256SUMS, RELEASE_NOTES, README, SPEC_COMPLIANCE). Публикация в GitHub не выполнена, потому что токен в окружении разработки пока не имеет права записи (git push → 403). После исправления токена достаточно выполнить команду выше.
+
+### Релиз мода одной командой
+
+```bash
+python3 tools/release_mod.py --prepare-only   # только собрать dist/release/ + SHA256SUMS, без сети
+python3 tools/release_mod.py                  # data-релиз + push кода + тег v0.1.0-alpha.1 + GitHub Release
+```
+
+`release_mod.py` вызывает `publish_data.py`, коммитит и пушит код, ставит тег `v<версия>` и создаёт GitHub Release с jar, data ZIP, manifest, SHA256SUMS и RELEASE_NOTES. Нужны права **Contents: Read and write** для обоих репозиториев. Для alpha релиз помечается `prerelease`.
 
 ## Сборка
 
