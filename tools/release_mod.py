@@ -176,11 +176,6 @@ def publish(args, mod_version: str, data_version: str, artifacts: dict) -> None:
         raise SystemExit("Токен GitHub не найден (~/.config/skytranslate/github_token или GITHUB_TOKEN). Запусти с --prepare-only или добавь токен.")
     env = askpass_env()
 
-    if not args.skip_data:
-        print("=== Публикация data-релиза ===")
-        cmd = [sys.executable, str(HERE / "publish_data.py"), "--version", data_version]
-        run(cmd, cwd=CODE_REPO, env=env)
-
     print("=== Публикация кода ===")
     run(["git", "add", "-A"], cwd=CODE_REPO, env=env)
     st = run(["git", "status", "--porcelain"], cwd=CODE_REPO, env=env, check=False)
@@ -251,10 +246,16 @@ def main() -> int:
     else:
         dm = DATA_DIST / "manifest.json"
         data_version = str(json.loads(dm.read_text(encoding="utf-8")).get("data_version")) if dm.is_file() else "0"
-    artifacts = prepare(mod_version, data_version, args.skip_build)
     if args.prepare_only:
+        artifacts = prepare(mod_version, data_version, args.skip_build)
         print("Готово (prepare-only). Для публикации: python3 tools/release_mod.py" + (" --skip-data" if args.skip_data else ""))
         return 0
+    # Важно: сначала публикуем data-релиз (он пересобирает ZIP/manifest и data_snapshot),
+    # и только потом готовим релизный набор и jar — иначе ассеты кода и data-релиза разойдутся по SHA.
+    if not args.skip_data:
+        print("=== Публикация data-релиза ===")
+        run([sys.executable, str(HERE / "publish_data.py"), "--version", data_version], cwd=CODE_REPO, env=askpass_env())
+    artifacts = prepare(mod_version, data_version, args.skip_build)
     publish(args, mod_version, data_version, artifacts)
     return 0
 
