@@ -13,7 +13,11 @@ import java.util.List;
 public final class HoverCapture {
 	private HoverCapture() {}
 
-	public record Capture(String name, List<String> lore, String itemId, long at) {}
+	public record Capture(String name, List<String> lore, String itemId, long at, boolean chat) {
+		public Capture(String name, List<String> lore, String itemId, long at) {
+			this(name, lore, itemId, at, false);
+		}
+	}
 
 	private static volatile Capture current;
 
@@ -29,8 +33,13 @@ public final class HoverCapture {
 					if (s != null && !s.isBlank()) lore.add(s);
 				}
 			}
-			current = new Capture(name, List.copyOf(lore), itemId(stack), System.currentTimeMillis());
+			current = new Capture(name, List.copyOf(lore), itemId(stack), System.currentTimeMillis(), false);
 		} catch (Throwable ignored) { }
+	}
+
+	/** Захват строки чата для Alt+H; срок свежести не нужен — экран открывается сразу. */
+	public static Capture chatLine(String text) {
+		return new Capture(text == null ? "" : text.trim(), List.of(), null, System.currentTimeMillis(), true);
 	}
 
 	public static Capture fresh(long maxAgeMs) {

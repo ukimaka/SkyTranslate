@@ -12,6 +12,7 @@ import net.minecraft.client.KeyMapping;
 import net.minecraft.client.gui.components.EditBox;
 import net.minecraft.client.gui.components.MultiLineEditBox;
 import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
+import net.minecraft.client.gui.screens.ChatScreen;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.multiplayer.ServerData;
@@ -120,6 +121,28 @@ public final class SkyTranslateClient {
 		});
 		// H в экранах контейнеров (тултип предмета внутри инвентаря/сундука); в чате H не перехватываем, чтобы не мешать вводу.
 		ScreenEvents.AFTER_INIT.register((mc, screen, scaledWidth, scaledHeight) -> {
+			if (screen instanceof ChatScreen) {
+				// Alt+H в открытом чате: глубокий перевод наведённой строки. H без Alt не трогаем, чтобы не мешать вводу.
+				ScreenKeyboardEvents.allowKeyPress(screen).register((s, event) -> {
+					try {
+						if (event.key() != deepKeyCode() || !AltState.down()) return true;
+						if (mc == null || mc.gui.screen() != s) return true;
+						var win = mc.getWindow();
+						double mx = mc.mouseHandler.getScaledXPos(win);
+						double my = mc.mouseHandler.getScaledYPos(win);
+						String line = ChatHoverCapture.hoveredLine(mc, mx, my);
+						if (line == null || line.isBlank()) return true;
+						mc.execute(() -> {
+							if (mc.gui.screen() == s) mc.setScreenAndShow(new DeepTranslateScreen(this, HoverCapture.chatLine(line)));
+						});
+						return false; // не даём ввести букву
+					} catch (Throwable t) {
+						SkyTranslateMod.LOGGER.warn("Chat deep key hook failed: {}", t.toString());
+						return true;
+					}
+				});
+				return;
+			}
 			if (!(screen instanceof AbstractContainerScreen<?>)) return;
 			ScreenKeyboardEvents.afterKeyPress(screen).register((s, event) -> {
 				try {

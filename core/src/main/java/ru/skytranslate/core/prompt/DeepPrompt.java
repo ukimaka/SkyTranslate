@@ -6,7 +6,7 @@ public final class DeepPrompt {
 
 	public static String system() {
 		return """
-				Ты — опытный русский локализатор Hypixel SkyBlock и эксперт по его механикам. Тебе дают объект (<source>) — название предмета и его lore, а также, возможно, выдержки из вики (<wiki>).
+				Ты — опытный русский локализатор Hypixel SkyBlock и эксперт по его механикам. Тебе дают объект (<source>) — название предмета и его lore или сообщение чата, а также, возможно, выдержки из вики (<wiki>).
 				Сделай глубокий перевод и краткий разбор. Верни обычный текст на русском, без markdown-таблиц и без JSON, строго в таком формате:
 
 				ПЕРЕВОД:
@@ -33,6 +33,23 @@ public final class DeepPrompt {
 
 	public static String user(String name, java.util.List<String> lore, String wikiContext) {
 		return user(name, lore, wikiContext, java.util.List.of());
+	}
+
+	public static String userChat(String line, String wikiContext, java.util.List<ru.skytranslate.core.text.TermHint> hints) {
+		StringBuilder b = new StringBuilder();
+		b.append("<source>\nСообщение чата (тип и ник уже определены; переводи только смысл):\n")
+				.append(line == null ? "" : line).append("\n</source>\n");
+		if (hints != null && !hints.isEmpty()) {
+			b.append("\nТермины из ручной базы (обязательно используй в правильной форме):\n");
+			int n = 0;
+			for (var h : hints) {
+				if (h == null || h.en().isBlank() || h.ru().isBlank() || h.en().equalsIgnoreCase(h.ru())) continue;
+				b.append("- ").append(h.en()).append(" => ").append(h.ru()).append('\n');
+				if (++n >= 80) break;
+			}
+		}
+		b.append("\nПереведи сообщение и кратко поясни смысл/термины по формату. Если это системное сообщение или диалог NPC — объясни, что происходит. Верни только текст в заданном формате.");
+		return b.toString();
 	}
 
 	public static String user(String name, java.util.List<String> lore, String wikiContext, java.util.List<ru.skytranslate.core.text.TermHint> hints) {

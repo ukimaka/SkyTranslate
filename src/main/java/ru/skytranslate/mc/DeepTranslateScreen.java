@@ -80,6 +80,7 @@ public final class DeepTranslateScreen extends Screen {
 		status = "Ищу в вики и перевожу…";
 		String name = capture.name();
 		List<String> lore = capture.lore();
+		boolean isChat = capture.chat();
 		Thread t = new Thread(() -> {
 			String wikiCtx = "";
 			List<String> src = List.of();
@@ -103,7 +104,8 @@ public final class DeepTranslateScreen extends Screen {
 				StringBuilder srcAll = new StringBuilder(name == null ? "" : name).append('\n');
 				if (lore != null) for (String l : lore) srcAll.append(l == null ? "" : l).append('\n');
 				var hints = client.base() == null ? java.util.List.<ru.skytranslate.core.text.TermHint>of() : client.base().findTermHints(srcAll.toString());
-				cr = client.service().llm().complete(DeepPrompt.system(), DeepPrompt.user(name, lore, wikiCtx, hints), 1100);
+				String userPrompt = isChat ? DeepPrompt.userChat(name, wikiCtx, hints) : DeepPrompt.user(name, lore, wikiCtx, hints);
+				cr = client.service().llm().complete(DeepPrompt.system(), userPrompt, 1100);
 			} catch (Throwable e) {
 				cr = new LlmClient.CompletionResult(false, "", 0, 0, "Ошибка: " + e.getMessage(), 0);
 			}
@@ -167,7 +169,7 @@ public final class DeepTranslateScreen extends Screen {
 		g.fill(panelX + panelW - 1, panelY, panelX + panelW, panelY + panelH, Theme.BORDER);
 		g.text(font, "Глубокий перевод", panelX + 14, panelY + 8, Theme.TEXT, true);
 		g.text(font, status == null ? "" : status, panelX + 14 + font.width("Глубокий перевод") + 10, panelY + 9, Theme.TEXT_DIM, false);
-		g.text(font, "Оригинал: " + trim(capture.name(), contentW - 110), contentX, panelY + 34, Theme.ACCENT, true);
+		g.text(font, (capture.chat() ? "Строка чата: " : "Оригинал: ") + trim(capture.name(), contentW - 130), contentX, panelY + 34, Theme.ACCENT, true);
 		if (loading) {
 			g.text(font, "Обычно занимает 5–15 секунд. Закрыть можно в любой момент.", contentX, contentY + 4, Theme.TEXT_MUTED, false);
 		}
