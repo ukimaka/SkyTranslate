@@ -8,6 +8,7 @@ import ru.skytranslate.SkyTranslateMod;
 import ru.skytranslate.core.service.ChatClassifier;
 import ru.skytranslate.core.service.TranslationKind;
 import ru.skytranslate.core.service.TranslationService;
+import ru.skytranslate.core.text.TextNormalizer;
 import ru.skytranslate.mixin.ChatComponentAccessor;
 
 import java.util.ArrayDeque;
@@ -47,7 +48,7 @@ public final class ChatManager {
 		if (message == null || overlay || client == null || !client.ready() || !client.active()) return message;
 		if (!client.config().surfaces.chat) return message;
 		try {
-			String plain = message.getString();
+			String plain = TextNormalizer.clean(message.getString());
 			if (plain.isBlank()) return message;
 			ChatClassifier.Parts p = ChatClassifier.classify(plain);
 			boolean hoverOnly = false;
@@ -80,6 +81,7 @@ public final class ChatManager {
 			String full = p.prefix() + r.text();
 			if (full.equals(plain)) return message;
 			Component translated = ComponentTranslator.rebuild(message, full, true, AltState.down() ? message : null);
+			if (client.config().debug) SkyTranslateMod.LOGGER.info("Chat ready debug: '{}' -> '{}'\n  before={}\n  after={}", plain, full, ComponentTranslator.describe(message), ComponentTranslator.describe(translated));
 			tracked.put(full, new Tracked(plain, full, message));
 			if (tracked.size() > 4000) tracked.clear();
 			return translated;
@@ -129,12 +131,13 @@ public final class ChatManager {
 			for (Pending p : hits) {
 				for (int i = list.size() - 1; i >= 0; i--) {
 					GuiMessage msg = list.get(i);
-					if (!msg.content().getString().equals(p.originalFull())) continue;
+					if (!TextNormalizer.clean(msg.content().getString()).equals(p.originalFull())) continue;
 					if (p.hoverOnly()) {
 						Component tr = ComponentTranslator.withHover(msg.content(), Component.literal(ev.translation()));
 						list.set(i, new GuiMessage(msg.addedTime(), tr, msg.signature(), msg.source(), msg.tag()));
 						hoverTracked.put(p.originalFull(), new HoverTracked(p.originalFull(), ev.translation()));
 						changed = true;
+						if (client.config().debug) SkyTranslateMod.LOGGER.info("Chat HOVER debug: '{}' -> '{}'; orig runs={}", p.originalFull(), ev.translation(), ComponentTranslator.describe(msg.content()));
 						break;
 					}
 					String full = p.prefix() + ev.translation();
@@ -143,6 +146,7 @@ public final class ChatManager {
 					list.set(i, new GuiMessage(msg.addedTime(), tr, msg.signature(), msg.source(), msg.tag()));
 					tracked.put(full, new Tracked(p.originalFull(), full, msg.content()));
 					changed = true;
+					if (client.config().debug) SkyTranslateMod.LOGGER.info("Chat async debug: '{}' -> '{}'\n  before={}\n  after={}", p.originalFull(), full, ComponentTranslator.describe(msg.content()), ComponentTranslator.describe(tr));
 					break; // одна pending-запись -> одно последнее подходящее сообщение
 				}
 			}
@@ -171,7 +175,7 @@ public final class ChatManager {
 			int matched = 0;
 			for (int i = 0; i < list.size(); i++) {
 				GuiMessage msg = list.get(i);
-				String plain = msg.content().getString();
+				String plain = TextNormalizer.clean(msg.content().getString());
 				Tracked t = tracked.get(plain);
 				if (t == null) continue;
 				matched++;

@@ -54,6 +54,7 @@ public final class SkyTranslateClient {
 	private Map<String, String> vanillaNames = Map.of();
 	private String initError = "";
 	private boolean initialized = false;
+	private volatile int pendingOpenConfig = -1;
 	private volatile String updateStatus = "";
 	private final Object updateLock = new Object();
 
@@ -119,6 +120,11 @@ public final class SkyTranslateClient {
 			if (!initialized) return;
 			try {
 				if (menuKey != null && menuKey.consumeClick()) openConfig();
+				if (pendingOpenConfig >= 0) {
+					int cat = pendingOpenConfig;
+					pendingOpenConfig = -1;
+					openConfig(cat);
+				}
 				if (chat != null) chat.tick();
 				// H в мире/без экрана — через KeyMapping; в экранах контейнеров — через ScreenKeyboardEvents ниже.
 				if (deepKey != null && deepKey.consumeClick()) tryDeepTranslate(mc);
@@ -188,6 +194,11 @@ public final class SkyTranslateClient {
 	}
 
 	public void openConfig() { openConfig(0); }
+
+	/** Открыть настройки из команды: чат закрывается после ввода команды, поэтому открываем на следующем тике. */
+	public void requestOpenConfig(int category) {
+		this.pendingOpenConfig = Math.max(0, category);
+	}
 
 	public void openConfig(int category) {
 		Minecraft mc = Minecraft.getInstance();

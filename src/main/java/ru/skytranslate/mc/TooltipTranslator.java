@@ -37,7 +37,7 @@ public final class TooltipTranslator {
 		if (client.config().showOriginalOnAlt && AltState.down()) return;
 		try {
 			BaseData base = client.service().base();
-			String namePlain = stack.getHoverName().getString();
+			String namePlain = TextNormalizer.clean(stack.getHoverName().getString());
 			String nameKey = TextNormalizer.normalizeKey(namePlain);
 			Set<String> loreKeys = new HashSet<>();
 			StringBuilder loreContext = new StringBuilder();
@@ -46,7 +46,7 @@ public final class TooltipTranslator {
 				List<Component> all = new ArrayList<>(lore.lines());
 				all.addAll(lore.styledLines());
 				for (Component c : all) {
-					String s = c.getString();
+					String s = TextNormalizer.clean(c.getString());
 					String k = TextNormalizer.normalizeKey(s);
 					if (!k.isEmpty()) loreKeys.add(k);
 					if (!s.isBlank() && loreContext.length() < 1400) {
@@ -70,7 +70,7 @@ public final class TooltipTranslator {
 			for (int i = 0; i < lines.size(); i++) {
 				Component line = lines.get(i);
 				if (line == null) { flush.run(); continue; }
-				String plain = line.getString();
+				String plain = TextNormalizer.clean(line.getString());
 				if (plain.isBlank()) { flush.run(); continue; }
 				String k = TextNormalizer.normalizeKey(plain);
 				if (k.isEmpty()) { flush.run(); continue; }
@@ -115,7 +115,9 @@ public final class TooltipTranslator {
 					int li = u.indices.get(0);
 					Component orig = lines.get(li);
 					if (orig == null || r.text().equals(orig.getString())) continue;
-					lines.set(li, ComponentTranslator.rebuild(orig, r.text(), false, null));
+					Component rebuilt = ComponentTranslator.rebuild(orig, r.text(), false, null);
+					if (client.config().debug) SkyTranslateMod.LOGGER.info("Tooltip debug: '{}' -> '{}'\n  before={}\n  after={}", TextNormalizer.clean(orig.getString()), r.text(), ComponentTranslator.describe(orig), ComponentTranslator.describe(rebuilt));
+					lines.set(li, rebuilt);
 				} else {
 					List<String> parts = LorePipeline.splitProportional(r.text(), u.originals);
 					for (int q = 0; q < u.indices.size() && q < parts.size(); q++) {
@@ -124,7 +126,9 @@ public final class TooltipTranslator {
 						int li = u.indices.get(q);
 						Component orig = lines.get(li);
 						if (orig == null || part.equals(orig.getString())) continue;
-						lines.set(li, ComponentTranslator.rebuild(orig, part, false, null));
+						Component rebuilt = ComponentTranslator.rebuild(orig, part, false, null);
+					if (client.config().debug) SkyTranslateMod.LOGGER.info("Tooltip para debug: '{}' -> '{}'\n  before={}\n  after={}", TextNormalizer.clean(orig.getString()), part, ComponentTranslator.describe(orig), ComponentTranslator.describe(rebuilt));
+					lines.set(li, rebuilt);
 					}
 				}
 			}

@@ -47,7 +47,13 @@ public final class MaskedText {
 			last = m.end();
 		}
 		b.append(t, last, t.length());
-		return TextNormalizer.stripStress(b.toString());
+		String out = b.toString();
+		// «Даёт ++125» / «+ +125» при исходном «+125»: модель иногда дублирует плюс.
+		if (!masked.contains("++")) {
+			String prev;
+			do { prev = out; out = out.replaceAll("\\+\\s*\\+(?=\\s*\\d)", "+"); } while (!out.equals(prev));
+		}
+		return TextNormalizer.stripStress(out);
 	}
 
 	/** Для отладки: ключи и значения. */

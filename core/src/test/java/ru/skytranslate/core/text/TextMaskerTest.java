@@ -49,6 +49,14 @@ class TextMaskerTest {
 	}
 
 	@Test
+	void doublePlusCleanup() {
+		BaseData b = new BaseData();
+		MaskedText m = TextMasker.mask("Gain +125 Health.", b);
+		assertEquals("Даёт +125 к здоровью.", m.restore("Даёт +⟦n0⟧ к здоровью."));
+		assertEquals("Даёт +125 к здоровью.", m.restore("Даёт + +⟦n0⟧ к здоровью."));
+	}
+
+	@Test
 	void romanNumeralsAndSignsKeptInPlaceholder() {
 		MaskedText m = TextMasker.mask("Sharpness VII +150% Damage", new BaseData());
 		assertEquals("Sharpness VII ⟦n0⟧ Damage", m.masked);
