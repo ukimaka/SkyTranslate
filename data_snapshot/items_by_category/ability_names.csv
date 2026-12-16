@@ -1,0 +1,658 @@
+name_en,ru_name,items,item_count,example_line
+2-Piece Set Bonus: Mist Aura,Бонус 2 частей: Обличие тумана,SORROW_BOOTS;SORROW_CHESTPLATE;SORROW_HELMET;SORROW_LEGGINGS,4,2-Piece Set Bonus: Mist Aura
+A bit of Impalement,Лёгенькое пронзание,SHARP_STEAK_STAKE;STEAK_STAKE,2,Ability: A bit of Impalement  LEFT CLICK
+Absorption,Поглощение,APEX_PRAEDATOR;CURSUS_FERAE;NEX_TITANUM;SILVA_DOMINUS;VENATOR_GENESIS,5,Ability: Absorptio  RIGHT CLICK
+Absorption Potion,Зелье поглощения,TANK_DUNGEON_ABILITY_2,1,Ability: Absorption Potion  RIGHT CLICK
+Abundant Harvest,Богатый урожай,ELEPHANT;5,1,Abundant Harvest
+Acupuncture,Иглотерапия,VOODOO_DOLL;VOODOO_DOLL_WILTED,2,Ability: Acupuncture  RIGHT CLICK
+Adaptive Predator,Приспосабливающийся хищник,SPINOSAURUS;4,1,Adaptive Predator
+Aged Like Fine Dark Chocolate,"Выдержан, как премиальный тёмный шоколад",REFINED_DARK_CACAO_TRUFFLE,1,Aged Like Fine Dark Chocolate
+Aged Like Fine Jyrre,"Выдержан, как благородный Джирре",REFINED_BOTTLE_OF_JYRRE,1,Aged Like Fine Jyrre
+Aged Like Fine Mold,"Выдержан, как благородная плесень",VERY_MOLDY_BREAD,1,Aged Like Fine Mold
+Aged Like Fine Wine,"Выдержан, как благородное вино",FILLED_ROSEWATER_FLASK,1,Aged Like Fine Wine
+Aged like Premium Ores,Выдержан в лучах славы,SPOTLITE,1,Aged like Premium Ores
+Alchemism,Прирождённый алхимик,WITCH;2;WITCH;3;WITCH;4,3,Alchemism
+Alchemist's Bliss,Счастье алхимика,NETHER_WART_POUCH,1,Ability: Alchemist's Bliss  RIGHT CLICK
+Alpha Dog,Вожак стаи,WOLF;0;WOLF;1;WOLF;2;WOLF;3;WOLF;4,5,Alpha Dog
+Amphibious,Амфибия,SEAL;4,1,Amphibious
+Analyze,Анализ,PLANT_DIAGNOSTICS_TOOL,1,Ability: Analyze  RIGHT CLICK
+Ancient Earth,Древняя земля,GRIFFIN;5,1,Ancient Earth
+Ancient Recall,Возврат к истокам,RECALL_POTION,1,Ability: Ancient Recall  RIGHT CLICK
+Angered,Разъярённый,TORMENTOR,1,Ability: Angered
+Apex Minion,Высший миньон,INFERNO_GENERATOR_10;INFERNO_GENERATOR_11,2,Ability: Apex Minion
+Apex Predator,Высший хищник,JADE_DRAGON;4;TIGER;4,2,Apex Predator
+Aquaburst,Аквавзрыв,AQUAMASTER_X;HYDRO_CAN_ULTRA_3000,2,Ability: Aquaburst
+Aquaburst EX,Аквавзрыв: Про Макс,AQUAMASTER_HYDROMAX,1,Ability: Aquaburst EX
+Arachnid Slayer,Убийца пауков,TARANTULA;4;TARANTULA;5,2,Arachnid Slayer
+Archimedes,Архимед,BLUE_WHALE;4,1,Archimedes
+Area Planner,Планировщик области,BUILDERS_RULER,1,Ability: Area Planner  RIGHT CLICK
+Armored Tank,Бронированный танк,ANKYLOSAURUS;4,1,Armored Tank
+Army of the Dead,Армия мертвецов,GHOUL;3;GHOUL;4,2,Army of the Dead
+Arrow Infusion,Насыщение стрел,MAGMA_BOW;PRISMARINE_BOW;SLIME_BOW;SULPHUR_BOW,4,Ability: Arrow Infusion  ON SHOOT
+Aspiring Leap,Прыжок к союзнику,ASPIRING_LEAP,1,Ability: Aspiring Leap  RIGHT CLICK
+Attunement,Перенастройка,BURSTFIRE_DAGGER;BURSTMAW_DAGGER;FIREDUST_DAGGER;HEARTFIRE_DAGGER;HEARTMAW_DAGGER;MAWDUST_DAGGER,6,Ability: Attunement  RIGHT CLICK
+Bacon Farmer,Беконовод,PIGMAN;0;PIGMAN;1;PIGMAN;2;PIGMAN;3;PIGMAN;4,5,Bacon Farmer
+Bad Health,Слабое здоровье,SWORD_OF_BAD_HEALTH,1,Ability: Bad Health  RIGHT CLICK
+Bat Swarm,Стая летучих мышей,VAMPIRE_WITCH_MASK;WITCH_MASK,2,Ability: Bat Swarm
+Beam depending on your selected,Луч (зависит от выбранного режима),PRECURSOR_EYE_OCULUS,1,Beam depending on your selected
+Beat Saver,Бит-Сейвер,MUSIC_PANTS,1,Ability: Beat Saver
+Bejeweled Blade,Драгоценный клинок,FANCY_SWORD,1,Ability: Bejeweled Blade
+Bejeweled Eyes,Глаза-самоцветы,SCATHA;4,1,Bejeweled Eyes
+Big Heal,Сильная регенерация,WAND_OF_RESTORATION,1,Ability: Big Heal  RIGHT CLICK
+Big Pull,Сильное притяжение ,MOODY_GRAPPLESHOT,1,Ability: Big Pull  RIGHT CLICK
+Bingo Blast,Бинго-банго-бах!,BINGO_BLASTER,1,Ability: Bingo Blast  RIGHT CLICK
+Bird Discourse,Птичий базар,PARROT;4,1,Bird Discourse
+Black Hole,Чёрная дыра,LARGE_POCKET_BLACK_HOLE;MEDIUM_POCKET_BLACK_HOLE;SMALL_POCKET_BLACK_HOLE,3,Ability: Black Hole  RIGHT CLICK
+Blaze Slayer,Убийца блейзов,DROPLET_WISP;1;FROST_WISP;2;GLACIAL_WISP;3;SUBZERO_WISP;4,4,Blaze Slayer
+Blazing Palisade,Огненный заслон,BLAZE_BELT;VANQUISHED_BLAZE_BELT,2,Ability: Blazing Palisade
+Blazing Restoration,Огненное восстановление,GHAST_CLOAK;VANQUISHED_GHAST_CLOAK,2,Ability: Blazing Restoration
+Blessing from the Dark,Благословение тьмы,MEDIUM_POCKET_BLACK_HOLE,1,Ability: Blessing from the Dark
+Blessing from the Void,Благословение пустоты,LARGE_POCKET_BLACK_HOLE,1,Ability: Blessing from the Void
+Bling Armor,Огненный шик,BLAZE;2;BLAZE;3;BLAZE;4,3,Bling Armor
+Blizzard,Метель,SNOWMAN;4;SNOWMAN;5,2,Blizzard
+Block Damage,Блокирование урона,GUARDIAN_CHESTPLATE,1,Ability: Block Damage
+Blood Scent,Чутьё на кровь,MEGALODON;3;MEGALODON;4,2,Blood Scent
+Bloodcrave,Жажда крови,SHARP_STEAK_STAKE,1,Ability: Bloodcrave
+Bloodsucker's Betrayal,Стукач-кровосися,MOSQUITO;4,1,Bloodsucker's Betrayal
+Bone Arrows,Костяные стрелы 	,SKELETON;0;SKELETON;1;SKELETON;2;SKELETON;3;SKELETON;4,5,Bone Arrows
+Bone Shield,Костяной щит,SKELETON_HELMET,1,Ability: Bone Shield
+Bookworm,Книжный червь,MOBY_DUCK_COLLECTOR_EDITION,1,Bookworm
+Bounce Bonanza,Прыг-скок,BOUNCY_BEACH_BALL,1,Ability: Bounce Bonanza  RIGHT CLICK
+Bounce Bonanza EX,Прыг-скок до небес,GIANT_BOUNCY_BEACH_BALL,1,Ability: Bounce Bonanza EX  RIGHT CLICK
+Bouncy,Батут,SLUG_BOOTS,1,Ability: Bouncy  SNEAK
+Bovine Blessing,Коровий деликатес,MOOSHROOM_COW;4,1,Bovine Blessing
+Brute Force,Грубая сила,WARDEN_HELMET,1,Ability: Brute Force
+Built-in Storage,Встроенное хранилище,BUILDERS_RULER;BUILDERS_WAND,2,Ability: Built-in Storage  LEFT CLICK
+Bulk,На массе,BLUE_WHALE;2;BLUE_WHALE;3;BLUE_WHALE;4,3,Bulk
+Bullet Time,Буллет-тайм,SATELITE,1,Ability: Bullet Time
+Bulwark,Оплот против блейзов,DROPLET_WISP;1;FROST_WISP;2;GLACIAL_WISP;3;SUBZERO_WISP;4,4,Bulwark
+Burning Souls,Пылающие души,PIGMAN_SWORD,1,Ability: Burning Souls  RIGHT CLICK
+Burning Vengeance ﬗ,Огненная расплата ﬗ,BURSTFIRE_DAGGER;FIREDUST_DAGGER;HEARTFIRE_DAGGER,3,Ability: Burning Vengeance ﬗ
+Burrowing,Кладокоп,SCATHA;2;SCATHA;3;SCATHA;4,3,Burrowing
+Busy Buzz Buzz,Деловая пчелка,BEE;2;BEE;3;BEE;4;BEE;5,4,Busy Buzz Buzz
+Buzzin' Barterer,Жужжащий барыга,MOSQUITO;2;MOSQUITO;3;MOSQUITO;4,3,Buzzin' Barterer
+Buzzy Little Bee,Пчелка-прокачивалка,BEE_MASK,1,Ability: Buzzy Little Bee
+Camouflage,Камуфляж,CROW;2;CROW;3;CROW;4,3,Camouflage
+Candy Lover,Сладкоежка,BAT;0;BAT;1;BAT;2;BAT;3;BAT;4;BAT;5,6,Candy Lover
+Cannibal,Каннибал,BAL;4,1,Cannibal
+Capture,Захват,CRITTER_CAPSULE,1,Ability: Capture  RIGHT CLICK
+Cells Alignment,Танец смерти,GYROKINETIC_WAND,1,Ability: Cells Alignment  RIGHT CLICK
+Certain Capture,Гарантированный захват,MASTERFUL_CRITTER_CAPSULE,1,Ability: Certain Capture  RIGHT CLICK
+Chain of Agony,Цепная реакция,TORMENTOR,1,Ability: Chain of Agony  RIGHT CLICK
+CHEESE!,СЫР!,RAT;4;RAT;5,2,CHEESE!
+Chilly Reception,Холодный приём,PENGUIN;4,1,Chilly Reception
+Chimera,Химера,BINGO;2;BINGO;3;BINGO;4;BINGO;5,4,Chimera
+Chimeric Core,Ядро химеры,MANTICORE_CLAW,1,Ability: Chimeric Core
+Chocolate Injections,Шоколадные инъекции,RABBIT;5,1,Chocolate Injections
+Cleave,Рассечение,CLEAVER;GIANT_CLEAVER;HYPER_CLEAVER;SUPER_CLEAVER,4,Ability: Cleave
+Climb!,Выше!,LARGE_SCAFFOLDING;MEDIUM_SCAFFOLDING;TINY_SCAFFOLDING,3,Ability: Climb!  RIGHT CLICK
+Climber,Альпинист,BINGO;0;BINGO;1;BINGO;2;BINGO;3;BINGO;4;BINGO;5,6,Climber
+Close Combat,Ближний бой,TYRANNOSAURUS;4,1,Close Combat
+Clownin' Around,Клоунада,BONZO_MASK;STARRED_BONZO_MASK,2,Ability: Clownin' Around
+Clubbed Tail,Хвостом по башке,ANKYLOSAURUS;4,1,Clubbed Tail
+Coin Conversion,Трансмутация,ALCHEMISTS_STAFF,1,Ability: Coin Conversion  RIGHT CLICK
+Cold Breeze,Морозная бодрость,BABY_YETI;2;BABY_YETI;3;BABY_YETI;4;BABY_YETI;5,4,Cold Breeze
+Combat Wisdom Boost,Боевой опыт,WOLF;4,1,Combat Wisdom Boost
+Combo,Комбо,SKELETON;2;SKELETON;3;SKELETON;4,3,Combo
+Combo Mania,Комбо-мания,COMBO_MANIA_TALISMAN,1,Ability: Combo Mania
+Comfort Zone,Зона комфорта,HERMIT_CRAB;0;HERMIT_CRAB;1;HERMIT_CRAB;2;HERMIT_CRAB;3;HERMIT_CRAB;4;HERMIT_CRAB;5,6,Comfort Zone
+Commander Whip,Ремня прописать,ZOMBIE_COMMANDER_WHIP,1,Ability: Commander Whip
+Configure,Настройка,JUICY_SPRAYONATOR;SALTY_SPRAYONATOR;SPRAYONATOR,3,Ability: Configure  LEFT CLICK
+Conflicts:,Конфликтует:,EXECUTE;1;FROST_WALKER;1;FROST_WALKER;2,3,Conflicts:
+Consolidated,Искусство - это взрыв!,IMPLOSION_BELT,1,Ability: Consolidated
+Consumer,Потребитель,BINGO;4;BINGO;5,2,Consumer
+Contaminate,Заражение,GAUNTLET_OF_CONTAGION,1,Ability: Contaminate
+Contraband,Контрабанда,CONTRABAND,1,Contraband
+Copycat,Подражатель,DITTO_SKIN;DITTO_SKULL,2,Ability: Copycat  RIGHT CLICK
+Corpse Crusher,Морозный мародёр,MAMMOTH;4,1,Corpse Crusher
+Crab Rave,Краб рейв,HERMIT_CRAB;4;HERMIT_CRAB;5,2,Crab Rave
+Creative Mind,Творческое мышление,PRECURSOR_DRONE;4,1,Creative Mind
+Creeper Veil,Завеса криперов,WITHER_CLOAK,1,Ability: Creeper Veil  RIGHT CLICK
+Crimson,Багряная дань,KUUDRA;0;KUUDRA;1;KUUDRA;2;KUUDRA;3;KUUDRA;4,5,Crimson
+Critter Capturer,Ловец криттеров,EAGLE;0;EAGLE;1;EAGLE;2;EAGLE;3;EAGLE;4,5,Critter Capturer
+Cropshot,Кропшот,CROPSHOT_GARDEN_CHIP;TUTORIAL_GARDEN_CHIP,2,Ability: Cropshot
+Cube Fanatic,Кубомания,MAGMA_NECKLACE;VANQUISHED_MAGMA_NECKLACE,2,Ability: Cube Fanatic
+Death's Touch,Длань смерти,WITHER_SKELETON;4,1,Death's Touch
+Deep Sea Diver,Глубоководник,FLYING_FISH;4,1,Deep Sea Diver
+Deploy,Активировать,ALERT_FLARE;GLACITE_LANTERN;LANTERN;MANA_FLUX_POWER_ORB;MITHRIL_LANTERN;OVERFLUX_POWER_ORB;PLASMAFLUX_POWER_ORB;RADIANT_POWER_ORB,14,Ability: Deploy  RIGHT CLICK
+Depth Coating,Шахтёрская закалка,TANK_MINER_BOOTS;TANK_MINER_CHESTPLATE;TANK_MINER_HELMET;TANK_MINER_LEGGINGS,4,Ability: Depth Coating
+Detect!,Улика!,DETECTIVE_SCANNER,1,Ability: Detect!  RIGHT CLICK
+Detonate,Взрыв,CREEPER_LEGGINGS,2,Ability: Detonate
+Dexterity,Сноровка шахтёра,SILVERFISH;4,1,Dexterity
+Dispersion,Теплоотвод,BAL;3;BAL;4,2,Dispersion
+Double Jump,Двойной прыжок,PRIMORDIAL_BOOTS,1,Ability: Double Jump
+Double Jump DOUBLE TAP JUMP,Двойной прыжок НАЖМИТЕ ПРЫЖОК ДВАЖДЫ,SPIDER_BOOTS;TARANTULA_BOOTS,2,Ability: Double Jump  DOUBLE TAP JUMP
+Dragon Rage,Ярость дракона,ASPECT_OF_THE_DRAGON,1,Ability: Dragon Rage  RIGHT CLICK
+Dragon Stalker,Драконобой,DRAGON_SHORTBOW,1,Ability: Dragon Stalker
+Dragon's Gluttony,Обжорство дракона,ROSE_DRAGON;4,1,Dragon's Gluttony
+Dragon's Greed,Алчность дракона,GOLDEN_DRAGON;4,1,Dragon's Greed
+Dragon's Pride,Гордыня дракона,JADE_DRAGON;4,1,Dragon's Pride
+Dreadlord,Дредлорд,CRYPT_DREADLORD_SWORD,1,Ability: Dreadlord  RIGHT CLICK
+Drill Infusion,Насыщение бура,SCATHA;3;SCATHA;4,2,Drill Infusion
+Drophammer,Гидромолот,DROPLET_WISP;1,1,Drophammer
+Dungeon Breaker DIG,Крушитель катакомб,DUNGEONBREAKER,1,Ability: Dungeon Breaker DIG
+Echo,Эхо,ANCESTRAL_SPADE;ARCHAIC_SPADE;DEIFIC_SPADE,3,Ability: Echo  RIGHT CLICK
+Echolocation,Эхолокация,DOLPHIN;2;DOLPHIN;3;DOLPHIN;4,4,Echolocation
+Efficient Farming,Ускорение миньонов,RABBIT;4;RABBIT;5,2,Efficient Farming
+Efficient Trainer,Профессиональный тренер,OWL;4,1,Efficient Trainer
+Egglocator,Яйцелокатор,EGGLOCATOR,1,Ability: Egglocator  RIGHT CLICK
+Eggsecute,Яйца всмятку,MOSQUITO_BOW;SCORPION_BOW,2,Ability: Eggsecute
+Eggstra Loot,Яйцо в придачу,CHICKEN;2;CHICKEN;3;CHICKEN;4,3,Eggstra Loot
+Eight Legs,Восемь лап,TARANTULA;3;TARANTULA;4;TARANTULA;5,3,Eight Legs
+Empyrean Intuition,Чутьё эмпирея,GOLDEN_FLEECE,1,Ability: Empyrean Intuition
+Enchanting Wisdom Boost,Опыт зачарования,GUARDIAN;2;GUARDIAN;3;GUARDIAN;4;GUARDIAN;5,4,Enchanting Wisdom Boost
+End Strike,Удар по Энду,ENDER_DRAGON;3;ENDER_DRAGON;4,2,End Strike
+Ender Warp,Эндер телепорт *энд-рывок,ENDER_BOW,1,Ability: Ender Warp  LEFT CLICK
+Enderian,Эндерианец,ENDERMAN;0;ENDERMAN;1;ENDERMAN;2;ENDERMAN;3;ENDERMAN;4;ENDERMAN;5,6,Enderian
+Enderman Slayer,Убийца эндерменов,ENDERMAN;5,1,Enderman Slayer
+Enhanced Scales,Укрепленная чешуя,MEGALODON;3;MEGALODON;4,2,Enhanced Scales
+Enrage,Провокация,ENRAGER,1,Ability: Enrage  RIGHT CLICK
+Ephemeral Stability,Зыбкая постоянность,SUBZERO_WISP;4,1,Ephemeral Stability
+Eternal Coins,Вечные монеты,PHOENIX;8,1,Eternal Coins
+Ether Transmission,Эфирный скачок,ETHERWARP_CONDUIT,1,Ability: Ether Transmission  RIGHT CLICK
+Everburning Bonus: 5% extra speed on,Бонус неугасимого пламени: +5% скорости для,EVERBURNING_FLAME,1,Everburning Bonus: 5% extra speed on
+Evergreen,Вечнозелёный,EVERGREEN_GARDEN_CHIP,1,Ability: Evergreen
+Evil Incarnate,Воплощение зла,REAPER_MASK,1,Ability: Evil Incarnate
+Evolved Axes,Эволюция топора,MONKEY;4,1,Evolved Axes
+Exanimate Blessing,Благословение мертвецов,ZOMBIE_MASK,1,Ability: Exanimate Blessing
+Experienced Burrower,Опытный шахтёр,SILVERFISH;2;SILVERFISH;3;SILVERFISH;4,3,Experienced Burrower
+Expert Cave Fisher,Ископаемый рыболов,AMMONITE;4,1,Expert Cave Fisher
+Explode,Взрыв,STAFF_OF_THE_VOLCANO,1,Ability: Explode  RIGHT CLICK
+Explosive Shot,Разрывной выстрел,EXPLOSIVE_BOW,1,Ability: Explosive Shot
+Extinguish,Огнетушитель,FROST_WISP;2;GLACIAL_WISP;3;SUBZERO_WISP;4,3,Extinguish
+Extra Bonus: Brood,Доп. бонус: Паучье потомство,PRIMORDIAL_LEGGINGS;TARANTULA_LEGGINGS,2,Extra Bonus: Brood
+Extra Bonus: Radioactive,Доп. бонус: Радиоактивность,PRIMORDIAL_HELMET;TARANTULA_HELMET,2,Extra Bonus: Radioactive
+Extreme Focus,Предельная концентрация,END_STONE_BOW,2,Ability: Extreme Focus  LEFT CLICK
+Extreme Measures,Крайние меры,GLOOMLOCK_GRIMOIRE,1,Ability: Extreme Measures  RIGHT CLICK
+Extreme Speed,Запредельная скорость,RAT;5,1,Extreme Speed
+Eye Beam,Испепеляющий взгляд,GIANTS_EYE_SWORD,2,Ability: Eye Beam  RIGHT CLICK
+Faces All The Way Down,"Лица, и снова лица, и снова...",DETRANSFIGURED_MASK,1,Ability: Faces All The Way Down
+Family Gathering,Родня подтянулась,BABY_YETI;5,1,Family Gathering
+Farmer's Delight,Восторг фермера,BASKET_OF_SEEDS,1,Ability: Farmer's Delight  RIGHT CLICK
+Farmer's Grace,Грациозный фермер,CROPIE_BOOTS;FERMENTO_BOOTS;HELIANTHUS_BOOTS;MELON_BOOTS;RANCHERS_BOOTS;SQUASH_BOOTS,6,Ability: Farmer's Grace
+Farmer's Speed,Фермерский разгон,RANCHERS_BOOTS,1,Ability: Farmer's Speed  LEFT CLICK
+Farming Strength,Крепкие руки,MOOSHROOM_COW;2;MOOSHROOM_COW;3;MOOSHROOM_COW;4,3,Farming Strength
+Farming Wisdom Boost,Опыт фермерства,RABBIT;2;RABBIT;3;RABBIT;4;RABBIT;5,4,Farming Wisdom Boost
+Fast Learner,Схватывает на лету,BINGO;1;BINGO;2;BINGO;3;BINGO;4;BINGO;5;OWL;4,6,Fast Learner
+Fearama,Страшное зрелище,EERIE;2;EERIE;4,2,Fearama
+Fearcreasing,Нагнетание страха,EERIE;4,1,Fearcreasing
+Fearsome Farmer,Грозный фермер,HEDGEHOG;4,1,Fearsome Farmer
+Feeding Frenzy,Кормовое безумие,MEGALODON;4,1,Feeding Frenzy
+Feelin' Festive,Праздничный настрой,SNOWMAN_MASK,1,Ability: Feelin' Festive
+Ferocious Roar,Свирепый рёв,TYRANNOSAURUS;4,1,Ferocious Roar
+Fetid Thief,Смердящий вор,GOBLIN;4,1,Fetid Thief
+Field Mice are 3x more likely to be,Полевые мыши попадаются в 3 раза,MOUSE_PEST_TRAP,1,Field Mice are 3x more likely to be
+Field Mice are 4x more likely to be,Полевые мыши попадаются в 4 раза,VERMIN_PEST_TRAP,1,Field Mice are 4x more likely to be
+Fill,Наполнить,AQUAMASTER_HYDROMAX;AQUAMASTER_X;HYDRO_CAN_1000;HYDRO_CAN_TURBO_2000;HYDRO_CAN_ULTRA_3000,5,Ability: Fill  RIGHT CLICK
+Finder,Ищейка,HOUND;3;HOUND;4,2,Finder
+Fire Blast,Огненный залп,EMBER_ROD,1,Ability: Fire Blast  RIGHT CLICK
+Fire Freeze,Огненная заморозка,FIRE_FREEZE_STAFF,1,Ability: Fire Freeze  RIGHT CLICK
+Fire Veil,Огненная завеса,FIRE_VEIL_WAND,1,Ability: Fire Veil  RIGHT CLICK
+Firestorm,Огненный шторм,FIRE_FURY_STAFF,1,Ability: Firestorm  RIGHT CLICK
+First Pounce,Первый прыжок,LION;2;LION;3;LION;4,3,First Pounce
+Fishing Wisdom Boost,Опыт рыбалки,SQUID;4,1,Fishing Wisdom Boost
+Flamboyant,Пёстрая угроза,PARROT;3;PARROT;4,2,Flamboyant
+Flay,рассечь,FLAMING_FLAY;SOUL_WHIP,2,Ability: Flay  RIGHT CLICK
+Flock Mentality,Стадный инстинкт,EAGLE;4,1,Flock Mentality
+Foraging Wisdom Boost,Опыт лесорубства,OCELOT;0;OCELOT;1;OCELOT;2;OCELOT;3;OCELOT;4,5,Foraging Wisdom Boost
+Forced Metamorphosis,Принудительный метаморфоз,THE_PRIMORDIAL,1,Ability: Forced Metamorphosis
+Forest Power,Сила леса,JADE_DRAGON;4,1,Forest Power
+Forta,Forta,RETIA_FORTA,1,Ability: Forta
+Fortify,Укрепление,ROCK;2;ROCK;3;ROCK;4,3,Fortify
+Fourth Flare,Четвёртая вспышка,PHOENIX;7;PHOENIX;8,2,Fourth Flare
+Free Range,Свободный выгул,CHICKEN;0;CHICKEN;1;CHICKEN;2;CHICKEN;3;CHICKEN;4,5,Free Range
+Free-range Eggs,Яйца вольного выгула,GOBLIN;4,1,Free-range Eggs
+Frenzy,Неистовство,FIG_AXE,1,Ability: Frenzy
+Friendship is Power,Дружба — это сила,LEGGINGS_OF_THE_COVEN;WIZARDMAN_LEGGINGS,2,Ability: Friendship is Power
+Frostbite,Обморожение,SNOWMAN;4;SNOWMAN;5,2,Frostbite
+Frosty Familiarity,Братья по морозу,BABY_YETI;4;BABY_YETI;5,2,Frosty Familiarity
+Frozen Perfection,Обледеневшее совершенство,GLACITE_GOLEM;4,1,Frozen Perfection
+Full Set Bonus: Absorb (0/4),Бонус полного комплекта: Впитывание (0/4),ARMOR_OF_MAGMA_BOOTS;ARMOR_OF_MAGMA_CHESTPLATE;ARMOR_OF_MAGMA_HELMET;ARMOR_OF_MAGMA_LEGGINGS;ARMOR_OF_YOG_BOOTS;ARMOR_OF_YOG_CHESTPLATE;ARMOR_OF_YOG_HELMET;ARMOR_OF_YOG_LEGGINGS,8,Full Set Bonus: Absorb (0/4)
+Full Set Bonus: Absorption (0/4),Бонус полного комплекта: Поглощение (0/4),GOLEM_ARMOR_BOOTS;GOLEM_ARMOR_CHESTPLATE;GOLEM_ARMOR_HELMET;GOLEM_ARMOR_LEGGINGS,4,Full Set Bonus: Absorption (0/4)
+Full Set Bonus: Armor of the Pack (0/4),Бонус полного комплекта: Броня стаи (0/4),BOOTS_OF_THE_PACK;CHESTPLATE_OF_THE_PACK;HELMET_OF_THE_PACK;LEGGINGS_OF_THE_PACK,4,Full Set Bonus: Armor of the Pack (0/4)
+Full Set Bonus: Bat Powers Activate!,Бонус полного комплекта: Сила Бэт-костюма!,BAT_PERSON_BOOTS;BAT_PERSON_CHESTPLATE;BAT_PERSON_HELMET;BAT_PERSON_LEGGINGS,4,Full Set Bonus: Bat Powers Activate!
+Full Set Bonus: Beginner's Boost (0/4),Бонус полного комплекта: Ускорение новичка (0/4),MINER_OUTFIT_BOOTS;MINER_OUTFIT_CHESTPLATE;MINER_OUTFIT_HELMET;MINER_OUTFIT_LEGGINGS,4,Full Set Bonus: Beginner's Boost (0/4)
+Full Set Bonus: Blazing Aura (0/4),Бонус полного комплекта: Пылающая аура (0/4),BLAZE_BOOTS;BLAZE_CHESTPLATE;BLAZE_HELMET;BLAZE_LEGGINGS,4,Full Set Bonus: Blazing Aura (0/4)
+Full Set Bonus: Bonus Speed (0/4),Бонус полного комплекта: Я скорость (0/4),SPEEDSTER_BOOTS;SPEEDSTER_CHESTPLATE;SPEEDSTER_HELMET;SPEEDSTER_LEGGINGS,4,Full Set Bonus: Bonus Speed (0/4)
+Full Set Bonus: Bouncing Arrow (0/4),Бонус полного комплекта: Рикошет (0/4),BOUNCY_BOOTS;BOUNCY_CHESTPLATE;BOUNCY_HELMET;BOUNCY_LEGGINGS,4,Full Set Bonus: Bouncing Arrow (0/4)
+Full Set Bonus: Candy Man (0/4),Бонус полного комплекта: Кэндимэн (0/4),SPOOKY_BOOTS;SPOOKY_CHESTPLATE;SPOOKY_HELMET;SPOOKY_LEGGINGS,4,Full Set Bonus: Candy Man (0/4)
+Full Set Bonus: Cold Thumb (0/4),Бонус полного комплекта: Ледяная хватка (0/4),NUTCRACKER_BOOTS;NUTCRACKER_CHESTPLATE;NUTCRACKER_HELMET;NUTCRACKER_LEGGINGS,4,Full Set Bonus: Cold Thumb (0/4)
+Full Set Bonus: Cold Thumb (0/8),Бонус полного комплекта: Ледяная хватка (0/8),SNOW_BELT;SNOW_CLOAK;SNOW_GLOVES;SNOW_NECKLACE;SNOW_SUIT_BOOTS;SNOW_SUIT_CHESTPLATE;SNOW_SUIT_HELMET;SNOW_SUIT_LEGGINGS,8,Full Set Bonus: Cold Thumb (0/8)
+Full Set Bonus: Dashing (0/3),Бонус полного комплекта: Красота требует жертв (0/3),CHEAP_TUXEDO_BOOTS;CHEAP_TUXEDO_CHESTPLATE;CHEAP_TUXEDO_LEGGINGS;ELEGANT_TUXEDO_BOOTS;ELEGANT_TUXEDO_CHESTPLATE;ELEGANT_TUXEDO_LEGGINGS;FANCY_TUXEDO_BOOTS;FANCY_TUXEDO_CHESTPLATE,9,Full Set Bonus: Dashing (0/3)
+Full Set Bonus: Death Tax (0/4),Бонус полного комплекта: Налог на смерть (0/4),MERCENARY_BOOTS;MERCENARY_CHESTPLATE;MERCENARY_HELMET;MERCENARY_LEGGINGS,4,Full Set Bonus: Death Tax (0/4)
+Full Set Bonus: Deflect (0/4),Бонус полного комплекта: Острые колючки (0/4),CACTUS_BOOTS;CACTUS_CHESTPLATE;CACTUS_HELMET;CACTUS_LEGGINGS,4,Full Set Bonus: Deflect (0/4)
+Full Set Bonus: Dungeon Lord (0/4),Бонус полного комплекта: Владыка подземелий (0/4),SKELETON_LORD_BOOTS;SKELETON_LORD_CHESTPLATE;SKELETON_LORD_HELMET;SKELETON_LORD_LEGGINGS;ZOMBIE_LORD_BOOTS;ZOMBIE_LORD_CHESTPLATE;ZOMBIE_LORD_HELMET;ZOMBIE_LORD_LEGGINGS,8,Full Set Bonus: Dungeon Lord (0/4)
+Full Set Bonus: Dwarf Wannabe (0/4),Бонус полного комплекта: Ларп под дварфа (0/4),MITHRIL_BELT;MITHRIL_CLOAK;MITHRIL_GAUNTLET;MITHRIL_NECKLACE,4,Full Set Bonus: Dwarf Wannabe (0/4)
+Full Set Bonus: Efficient training (0/4),Бонус полного комплекта: Учение — свет (0/4),ADAPTIVE_BOOTS;ADAPTIVE_CHESTPLATE;ADAPTIVE_HELMET;ADAPTIVE_LEGGINGS;STARRED_ADAPTIVE_BOOTS;STARRED_ADAPTIVE_CHESTPLATE;STARRED_ADAPTIVE_HELMET;STARRED_ADAPTIVE_LEGGINGS,8,Full Set Bonus: Efficient training (0/4)
+Full Set Bonus: Enrage,Бонус полного комплекта: Ярость,REAPER_BOOTS;REAPER_CHESTPLATE;REAPER_LEGGINGS,3,Full Set Bonus: Enrage SNEAK
+Full Set Bonus: Expert Miner (0/4),Бонус полного комплекта: Опытный шахтёр (0/4),GLACITE_BOOTS;GLACITE_CHESTPLATE;GLACITE_HELMET;GLACITE_LEGGINGS,4,Full Set Bonus: Expert Miner (0/4)
+Full Set Bonus: Fairy's Outfit (0/4),Бонус полного комплекта: Наряд феи (0/4),FAIRY_BOOTS;FAIRY_CHESTPLATE;FAIRY_HELMET;FAIRY_LEGGINGS,4,Full Set Bonus: Fairy's Outfit (0/4)
+Full Set Bonus: Fearsome (0/4),Бонус полного комплекта: Устрашающий (0/4),GREAT_SPOOK_BOOTS;GREAT_SPOOK_CHESTPLATE;GREAT_SPOOK_HELMET;GREAT_SPOOK_LEGGINGS,4,Full Set Bonus: Fearsome (0/4)
+Full Set Bonus: Follower,Бонус полного комплекта: Адепт,KUUDRA_FOLLOWER_BOOTS;KUUDRA_FOLLOWER_CHESTPLATE;KUUDRA_FOLLOWER_LEGGINGS,3,Full Set Bonus: Follower
+Full Set Bonus: Follower (0/4),Бонус полного комплекта: Адепт (0/4),KUUDRA_FOLLOWER_HELMET,1,Full Set Bonus: Follower (0/4)
+Full Set Bonus: Frozen Blazing Aura (0/4),Бонус полного комплекта: Обжигающе-морозная аура (0/4),FROZEN_BLAZE_BOOTS;FROZEN_BLAZE_CHESTPLATE;FROZEN_BLAZE_HELMET;FROZEN_BLAZE_LEGGINGS,4,Full Set Bonus: Frozen Blazing Aura (0/4)
+Full Set Bonus: Gemstone Gatherer (0/4),Бонус полного комплекта: Охотник за самоцветами (0/4),AMBER_NECKLACE;AMETHYST_GAUNTLET;JADE_BELT;SAPPHIRE_CLOAK,4,Full Set Bonus: Gemstone Gatherer (0/4)
+Full Set Bonus: Heat Shield (0/4),Бонус полного комплекта: Тепловой щит (0/4),HEAT_BOOTS;HEAT_CHESTPLATE;HEAT_HELMET;HEAT_LEGGINGS,4,Full Set Bonus: Heat Shield (0/4)
+Full Set Bonus: Holy Blood (0/4),Бонус полного комплекта: Святая кровь (0/4),HOLY_DRAGON_BOOTS;HOLY_DRAGON_CHESTPLATE;HOLY_DRAGON_HELMET;HOLY_DRAGON_LEGGINGS,4,Full Set Bonus: Holy Blood (0/4)
+Full Set Bonus: Intimidate (0/4),Бонус полного комплекта: Угроза (0/4),BURNING_FERVOR_BOOTS;BURNING_FERVOR_CHESTPLATE;BURNING_FERVOR_HELMET;BURNING_FERVOR_LEGGINGS;FERVOR_BOOTS;FERVOR_CHESTPLATE;FERVOR_HELMET;FERVOR_LEGGINGS,20,Full Set Bonus: Intimidate (0/4)
+Full Set Bonus: Nether Lord (0/4),Бонус полного комплекта: Владыка Незера (0/4),EMBER_BOOTS;EMBER_CHESTPLATE;EMBER_HELMET;EMBER_LEGGINGS,4,Full Set Bonus: Nether Lord (0/4)
+Full Set Bonus: Newton's Demise (0/4),Бонус полного комплекта: Ньютон в гробу перевернулся (0/4),THERMODYNAMIC_BOOTS;THERMODYNAMIC_CHESTPLATE;THERMODYNAMIC_HELMET;THERMODYNAMIC_LEGGINGS,4,Full Set Bonus: Newton's Demise (0/4)
+Full Set Bonus: Night Affinity (0/4),Бонус полного комплекта: Ночное зрение (0/4),MUSHROOM_BOOTS;MUSHROOM_CHESTPLATE;MUSHROOM_HELMET;MUSHROOM_LEGGINGS,4,Full Set Bonus: Night Affinity (0/4)
+Full Set Bonus: Octodexterity (0/4),Бонус полного комплекта: Восьмилапая ловкость (0/4),TARANTULA_BOOTS;TARANTULA_CHESTPLATE;TARANTULA_HELMET;TARANTULA_LEGGINGS,4,Full Set Bonus: Octodexterity (0/4)
+Full Set Bonus: Old Blood (0/4),Бонус полного комплекта: Древняя кровь (0/4),OLD_DRAGON_BOOTS;OLD_DRAGON_CHESTPLATE;OLD_DRAGON_HELMET;OLD_DRAGON_LEGGINGS,4,Full Set Bonus: Old Blood (0/4)
+Full Set Bonus: One with the Fish (0/4),Бонус полного комплекта: Как рыба в воде (0/4),ABYSSAL_BOOTS;ABYSSAL_CHESTPLATE;ABYSSAL_HELMET;ABYSSAL_LEGGINGS;DIVER_BOOTS;DIVER_CHESTPLATE;DIVER_HELMET;DIVER_LEGGINGS,8,Full Set Bonus: One with the Fish (0/4)
+Full Set Bonus: Power of the Resistance (0/4),Бонус полного комплекта: Долой тирана! (0/4),ARMOR_OF_THE_RESISTANCE_BOOTS;ARMOR_OF_THE_RESISTANCE_CHESTPLATE;ARMOR_OF_THE_RESISTANCE_HELMET;ARMOR_OF_THE_RESISTANCE_LEGGINGS;GENERALS_ARMOR_OF_THE_RESISTANCE_BOOTS;GENERALS_ARMOR_OF_THE_RESISTANCE_CHESTPLATE;GENERALS_ARMOR_OF_THE_RESISTANCE_HELMET;GENERALS_ARMOR_OF_THE_RESISTANCE_LEGGINGS,8,Full Set Bonus: Power of the Resistance (0/4)
+Full Set Bonus: Projectile Absorption (0/3),Бонус полного комплекта: Поглощение снарядов (0/3),ZOMBIE_BOOTS;ZOMBIE_CHESTPLATE;ZOMBIE_LEGGINGS,3,Full Set Bonus: Projectile Absorption (0/3)
+Full Set Bonus: Protective Blood (0/4),Бонус полного комплекта: Стальная кровь (0/4),PROTECTOR_DRAGON_BOOTS;PROTECTOR_DRAGON_CHESTPLATE;PROTECTOR_DRAGON_HELMET;PROTECTOR_DRAGON_LEGGINGS,4,Full Set Bonus: Protective Blood (0/4)
+Full Set Bonus: Refraction (0/4),Бонус полного комплекта: Преломление (0/4),CRYSTAL_BOOTS;CRYSTAL_CHESTPLATE;CRYSTAL_HELMET;CRYSTAL_LEGGINGS,4,Full Set Bonus: Refraction (0/4)
+Full Set Bonus: Regenerative Howl (0/4),Бонус полного комплекта: Исцеляющий вой (0/4),WEREWOLF_BOOTS;WEREWOLF_CHESTPLATE;WEREWOLF_HELMET;WEREWOLF_LEGGINGS,4,Full Set Bonus: Regenerative Howl (0/4)
+Full Set Bonus: Shadow Assassin (0/4),Бонус полного комплекта: Владыка теней (0/4),SHADOW_ASSASSIN_BOOTS;SHADOW_ASSASSIN_CHESTPLATE;SHADOW_ASSASSIN_HELMET;SHADOW_ASSASSIN_LEGGINGS;STARRED_SHADOW_ASSASSIN_BOOTS;STARRED_SHADOW_ASSASSIN_CHESTPLATE;STARRED_SHADOW_ASSASSIN_HELMET;STARRED_SHADOW_ASSASSIN_LEGGINGS,8,Full Set Bonus: Shadow Assassin (0/4)
+Full Set Bonus: Shoal (0/4),Бонус полного комплекта: Строй (0/4),ZOMBIE_SOLDIER_BOOTS;ZOMBIE_SOLDIER_CHESTPLATE;ZOMBIE_SOLDIER_HELMET;ZOMBIE_SOLDIER_LEGGINGS,4,Full Set Bonus: Shoal (0/4)
+Full Set Bonus: Sieve Body (0/4),Бонус полного комплекта: Решето (0/4),ROTTEN_BOOTS;ROTTEN_CHESTPLATE;ROTTEN_HELMET;ROTTEN_LEGGINGS,4,Full Set Bonus: Sieve Body (0/4)
+Full Set Bonus: Skeleton Soldier (0/4),Бонус полного комплекта: Скелет-солдат (0/4),SKELETON_SOLDIER_BOOTS;SKELETON_SOLDIER_CHESTPLATE;SKELETON_SOLDIER_HELMET;SKELETON_SOLDIER_LEGGINGS,4,Full Set Bonus: Skeleton Soldier (0/4)
+Full Set Bonus: Skeletor (0/4),Бонус полного комплекта: Скелетор (0/4),SKELETOR_BOOTS;SKELETOR_CHESTPLATE;SKELETOR_HELMET;SKELETOR_LEGGINGS,4,Full Set Bonus: Skeletor (0/4)
+Full Set Bonus: Smart Miner (0/4),Бонус полного комплекта: Сила есть — ума не надо (0/4),GOBLIN_BOOTS;GOBLIN_CHESTPLATE;GOBLIN_HELMET;GOBLIN_LEGGINGS,4,Full Set Bonus: Smart Miner (0/4)
+Full Set Bonus: Soul Whisper (0/4),Бонус полного комплекта: Шёпот душ (0/4),NECROMANCER_LORD_BOOTS;NECROMANCER_LORD_CHESTPLATE;NECROMANCER_LORD_HELMET;NECROMANCER_LORD_LEGGINGS,4,Full Set Bonus: Soul Whisper (0/4)
+Full Set Bonus: Spooky (0/4),Бонус полного комплекта: Бу! (0/4),GREAT_SPOOK_BOOTS;GREAT_SPOOK_CHESTPLATE;GREAT_SPOOK_HELMET;GREAT_SPOOK_LEGGINGS,4,Full Set Bonus: Spooky (0/4)
+Full Set Bonus: Springsneak,Бонус полного комплекта: Прыжок из засады,RABBIT_BOOTS;RABBIT_CHESTPLATE;RABBIT_HELMET;RABBIT_LEGGINGS,4,Full Set Bonus: Springsneak SNEAK
+Full Set Bonus: Star Fisher (0/4),Бонус полного комплекта: Звёздный рыбак (0/4),BRONZE_HUNTER_BOOTS;BRONZE_HUNTER_CHESTPLATE;BRONZE_HUNTER_HELMET;BRONZE_HUNTER_LEGGINGS;DIAMOND_HUNTER_BOOTS;DIAMOND_HUNTER_CHESTPLATE;DIAMOND_HUNTER_HELMET;DIAMOND_HUNTER_LEGGINGS,16,Full Set Bonus: Star Fisher (0/4)
+Full Set Bonus: Starpower (0/4),Бонус полного комплекта: Звёздная сила (0/4),STARLIGHT_BOOTS;STARLIGHT_CHESTPLATE;STARLIGHT_HELMET;STARLIGHT_LEGGINGS,4,Full Set Bonus: Starpower (0/4)
+Full Set Bonus: Strong Blood (0/4),Бонус полного комплекта: Сильная кровь (0/4),STRONG_DRAGON_BOOTS;STRONG_DRAGON_CHESTPLATE;STRONG_DRAGON_HELMET;STRONG_DRAGON_LEGGINGS,4,Full Set Bonus: Strong Blood (0/4)
+Full Set Bonus: Superior Blood (0/4),Бонус полного комплекта: Высшая кровь (0/4),SUPERIOR_DRAGON_BOOTS;SUPERIOR_DRAGON_CHESTPLATE;SUPERIOR_DRAGON_HELMET;SUPERIOR_DRAGON_LEGGINGS,4,Full Set Bonus: Superior Blood (0/4)
+Full Set Bonus: Tank (0/4),Бонус полного комплекта: Танк (0/4),EMERALD_ARMOR_BOOTS;EMERALD_ARMOR_CHESTPLATE;EMERALD_ARMOR_HELMET;EMERALD_ARMOR_LEGGINGS,4,Full Set Bonus: Tank (0/4)
+Full Set Bonus: Training (0/4),Бонус полного комплекта: Боевая закалка (0/4),ZOMBIE_COMMANDER_BOOTS;ZOMBIE_COMMANDER_CHESTPLATE;ZOMBIE_COMMANDER_HELMET;ZOMBIE_COMMANDER_LEGGINGS,4,Full Set Bonus: Training (0/4)
+Full Set Bonus: Trolling The Reaper (0/3),Бонус полного комплекта: Троллинг Жнеца (0/3),REAPER_BOOTS;REAPER_CHESTPLATE;REAPER_LEGGINGS;REVENANT_BOOTS;REVENANT_CHESTPLATE;REVENANT_LEGGINGS,6,Full Set Bonus: Trolling The Reaper (0/3)
+Full Set Bonus: True Dwarf (0/4),Бонус полного комплекта: Настоящий дварф (0/4),TITANIUM_BELT;TITANIUM_CLOAK;TITANIUM_GAUNTLET;TITANIUM_NECKLACE,4,Full Set Bonus: True Dwarf (0/4)
+Full Set Bonus: Unstable Blood (0/4),Бонус полного комплекта: Нестабильная кровь (0/4),UNSTABLE_DRAGON_BOOTS;UNSTABLE_DRAGON_CHESTPLATE;UNSTABLE_DRAGON_HELMET;UNSTABLE_DRAGON_LEGGINGS,4,Full Set Bonus: Unstable Blood (0/4)
+Full Set Bonus: Vindicate (0/4),Бонус полного комплекта: Вернуть былое величие (0/4),HEAVY_BOOTS;HEAVY_CHESTPLATE;HEAVY_HELMET;HEAVY_LEGGINGS;SUPER_HEAVY_BOOTS;SUPER_HEAVY_CHESTPLATE;SUPER_HEAVY_HELMET;SUPER_HEAVY_LEGGINGS,8,Full Set Bonus: Vindicate (0/4)
+Full Set Bonus: Vivacious Darkness (0/4),Бонус полного комплекта: Неуемная тьма (0/4),FINAL_DESTINATION_BOOTS;FINAL_DESTINATION_CHESTPLATE;FINAL_DESTINATION_HELMET;FINAL_DESTINATION_LEGGINGS,4,Full Set Bonus: Vivacious Darkness (0/4)
+Full Set Bonus: Wise Blood (0/4),Бонус полного комплекта: Мудрая кровь (0/4),WISE_DRAGON_BOOTS;WISE_DRAGON_CHESTPLATE;WISE_DRAGON_HELMET;WISE_DRAGON_LEGGINGS,4,Full Set Bonus: Wise Blood (0/4)
+Full Set Bonus: Witherborn (0/4),Бонус полного комплекта: Порождение Иссушителя (0/4),POWER_WITHER_BOOTS;POWER_WITHER_CHESTPLATE;POWER_WITHER_HELMET;POWER_WITHER_LEGGINGS;SPEED_WITHER_BOOTS;SPEED_WITHER_CHESTPLATE;SPEED_WITHER_HELMET;SPEED_WITHER_LEGGINGS,20,Full Set Bonus: Witherborn (0/4)
+Full Set Bonus: Young Blood (0/4),Бонус полного комплекта: Молодая кровь (0/4),YOUNG_DRAGON_BOOTS;YOUNG_DRAGON_CHESTPLATE;YOUNG_DRAGON_HELMET;YOUNG_DRAGON_LEGGINGS,4,Full Set Bonus: Young Blood (0/4)
+Full Set Bonus: Zombie Knight,Бонус полного комплекта: Зомби-рыцарь,ZOMBIE_KNIGHT_SWORD,1,Full Set Bonus: Zombie Knight
+Full Set Bonus: Zombie Knight (0/4),Бонус полного комплекта: Зомби-рыцарь (0/4),ZOMBIE_KNIGHT_BOOTS;ZOMBIE_KNIGHT_CHESTPLATE;ZOMBIE_KNIGHT_HELMET;ZOMBIE_KNIGHT_LEGGINGS,4,Full Set Bonus: Zombie Knight (0/4)
+Furnace,Огненная огранка,BAL;3;BAL;4,2,Furnace
+Fusion-Style Potato,Картофель по-фьюжн,BLAZE;4,1,Fusion-Style Potato
+Future Footsteps,Следы к будущему,WIZARD_BREADCRUMBS,1,Ability: Future Footsteps RIGHT CLICK
+Garden Power,Сила сада,ROSE_DRAGON;4,1,Garden Power
+Genius Amniote,Гениальный амниот,TURTLE;3;TURTLE;4,2,Genius Amniote
+Giant Slayer,Убийца гигантов,PIGMAN;4,1,Giant Slayer
+Giant's Slam,Удар гиганта,GIANTS_SWORD,1,Ability: Giant's Slam  RIGHT CLICK
+Gift of the Ammonite,Дар аммонита,AMMONITE;4,1,Gift of the Ammonite
+Gladiator's Will,Воля гладиатора,BONE_NECKLACE;STARRED_BONE_NECKLACE,2,Ability: Gladiator's Will
+Glyph Incantation,Заклятие глифов,WAND_OF_WARDING,1,Ability: Glyph Incantation
+Gold's Power,Мощь Мидаса,GOLDEN_DRAGON;4,1,Gold's Power
+"Gold, but broken into fragments. This","Золото, но разбитое на осколки. Это",GOLDEN_FRAGMENT,1,"Gold, but broken into fragments. This"
+Good Heart,Мощное сердце,GIRAFFE;0;GIRAFFE;1;GIRAFFE;2;GIRAFFE;3;GIRAFFE;4,5,Good Heart
+Gorilla Tactics,Тактика гориллы,TACTICAL_INSERTION,1,Ability: Gorilla Tactics  RIGHT CLICK
+Grab,Хвать,MEDIUM_FISHING_NET,1,Ability: Grab
+Grand Architect,Главный архитектор,BUILDERS_WAND,1,Ability: Grand Architect  RIGHT CLICK
+Grand... Zapper?,Великий... Испепелитель?,BLOCK_ZAPPER,1,Ability: Grand... Zapper?  RIGHT CLICK
+Gravity Falls,Гравити Фолз,GOLDEN_BELT,1,Ability: Gravity Falls
+Gravity Storm,Гравитационный шторм,GYROKINETIC_WAND,1,Ability: Gravity Storm  LEFT CLICK
+Greed,Алчность,MIDAS_STAFF;MIDAS_SWORD;STARRED_MIDAS_STAFF;STARRED_MIDAS_SWORD,4,Ability: Greed
+Ground Pound,Сокрушающий топот,BURNING_FERVOR_BOOTS;BURNING_FERVOR_CHESTPLATE;BURNING_FERVOR_HELMET;BURNING_FERVOR_LEGGINGS;FERVOR_BOOTS;FERVOR_CHESTPLATE;FERVOR_HELMET;FERVOR_LEGGINGS,20,Ability: Ground Pound SNEAK
+Growth,Живучесть,GROWTH_BOOTS;GROWTH_CHESTPLATE;GROWTH_HELMET;GROWTH_LEGGINGS,4,Ability: Growth
+Grungle,Грангл,GRUNGLE,1,Grungle
+Grunt Work,Грязная работёнка,GOBLIN;4,1,Grunt Work
+Guided Bat,Мышь-камикадзе,BAT_WAND;STARRED_BAT_WAND,2,Ability: Guided Bat  RIGHT CLICK
+Half Life,Период полураспада,SPIRIT;4,1,Half Life
+Hamfisted,Загребущие лапы,PIG;0;PIG;1;PIG;2;PIG;3;PIG;4,5,Hamfisted
+Happy Feet,Резвые лапки,RABBIT;0;RABBIT;1;RABBIT;2;RABBIT;3;RABBIT;4;RABBIT;5,6,Happy Feet
+Happy Tree Friends,Счастливые лесные друзья,FROG;2;FROG;3;FROG;4;FROG;5,4,Happy Tree Friends
+Haul,Хап,TURBO_FISHING_NET,1,Ability: Haul
+Haunt,Явиться,HAUNT_ABILITY,1,Ability: Haunt  RIGHT CLICK
+Haymaker,На вилы!,POLTERGEIST_PITCHFORK,1,Ability: Haymaker  RIGHT CLICK
+Heart of the Sea,Сердце моря,AMMONITE;4,1,Heart of the Sea
+Heat-Seeking Rose,Самонаводящаяся роза,FLOWER_OF_TRUTH,1,Ability: Heat-Seeking Rose  RIGHT CLICK
+Hellstorm,Адский шторм,HELLSTORM_STAFF,1,Ability: Hellstorm  RIGHT CLICK
+Helmets All The Way Around,Шлемы со всех сторон,ANTI_BITE_SCARF;ANTI_BITE_SCARF_2,2,Ability: Helmets All The Way Around
+Helmets All The Way Down,Шлемы до самого низа,AGARICUS_CAP_CAP;WYLD_HELMET,2,Ability: Helmets All The Way Down
+Helmets All The Way Up,Шлемы до самого верха,NOT_DEADGEHOG_MASK,1,Ability: Helmets All The Way Up
+Hemorrhage,Кровотечение,TIGER;2;TIGER;3;TIGER;4,3,Hemorrhage
+Hi-Vis Wormhole Helmet,Сигнальный шлем червоточин,FROGGLES_DIAMOND;FROGGLES_GOLD,2,Ability: Hi-Vis Wormhole Helmet
+High Stride,Высокий шаг,HORSE;0;HORSE;1;HORSE;2;HORSE;3;HORSE;4;SKELETON_HORSE;4,6,High Stride
+Higher Ground,На высоте,GIRAFFE;2;GIRAFFE;3;GIRAFFE;4,3,Higher Ground
+Hive,Улей,BEE;0;BEE;1;BEE;2;BEE;3;BEE;4;BEE;5,6,Hive
+Hollow Spirit LEFT/RIGHT CLICK,Полый дух ЛКМ/ПКМ,HOLLOW_WAND,1,Ability: Hollow Spirit LEFT/RIGHT CLICK
+Home Sweet Home,"Дом, милый дом",FROG;5,1,Home Sweet Home
+Homing Missiles,Самонаводящиеся ракеты,AURORA_BOOTS;AURORA_CHESTPLATE;AURORA_HELMET;AURORA_LEGGINGS;BURNING_AURORA_BOOTS;BURNING_AURORA_CHESTPLATE;BURNING_AURORA_HELMET;BURNING_AURORA_LEGGINGS,20,Ability: Homing Missiles SNEAK
+Honey Harvester,Медосбор,BEE;4;BEE;5,2,Honey Harvester
+Hop,Прыг,FROG;0;FROG;1;FROG;2;FROG;3;FROG;4;FROG;5,6,Hop
+Hot Ember,Горячий уголёк,MAGMA_CUBE;4,1,Hot Ember
+Hotspot Hazard,Опасный клёв,HERMIT_CRAB;5,1,Hotspot Hazard
+Hotspotter,Клёвоискатель,HOTSPOT_RADAR,1,Ability: Hotspotter  RIGHT CLICK
+Howl,Вой,WEIRDER_TUBA;WEIRD_TUBA,2,Ability: Howl  RIGHT CLICK
+Huge Heal,Мощная регенерация,WAND_OF_ATONEMENT,1,Ability: Huge Heal  RIGHT CLICK
+Hunter,Охотник,BLACK_CAT;4;BLACK_CAT;5,2,Hunter
+Hunter's Insight,Чутьё охотника,HEDGEHOG;4,1,Hunter's Insight
+Hunting Enjoyer,Любитель охоты,FROG;4;FROG;5,2,Hunting Enjoyer
+Hydrate HOLD,Полить (УДЕРЖИВАТЬ),AQUAMASTER_HYDROMAX;AQUAMASTER_X;HYDRO_CAN_1000;HYDRO_CAN_TURBO_2000;HYDRO_CAN_ULTRA_3000,5,Ability: Hydrate  HOLD RIGHT CLICK
+Hypercharge,Гиперзаряд,HYPERCHARGE_GARDEN_CHIP,1,Ability: Hypercharge
+Ice Bolt,Ледяной снаряд,FROZEN_SCYTHE;GLACIAL_SCYTHE;STARRED_GLACIAL_SCYTHE,3,Ability: Ice Bolt  RIGHT CLICK
+Ice Spray,Ледяной залп,ICE_SPRAY_WAND;STARRED_ICE_SPRAY_WAND,2,Ability: Ice Spray  RIGHT CLICK
+Iceborn,Ледорождённый,GLACITE_GOLEM;2;GLACITE_GOLEM;3;GLACITE_GOLEM;4,3,Iceborn
+Icehammer,Ледоруб,FROST_WISP;2;GLACIAL_WISP;3;SUBZERO_WISP;4,3,Icehammer
+Icy Wind,Ледяной ветер,REINDEER;4,1,Icy Wind
+Implosion,Имплозия,IMPLOSION_SCROLL,1,Ability: Implosion  RIGHT CLICK
+Indulgence,Соблазн,CROWN_OF_GREED,1,Ability: Indulgence
+Infused,Новогоднее настроение,REINDEER;4,1,Infused
+Ingest,Заглатывание,BLUE_WHALE;0;BLUE_WHALE;1;BLUE_WHALE;2;BLUE_WHALE;3;BLUE_WHALE;4,5,Ingest
+Inhale,Вдохнуть,BUBBLES_OF_AIR,1,Ability: Inhale  RIGHT CLICK
+Ink Bomb,Чернильная бомба,INK_WAND,1,Ability: Ink Bomb  RIGHT CLICK
+Ink Specialty,Чернильный мастер,SQUID;2;SQUID;3;SQUID;4,3,Ink Specialty
+Insightful,Проницательный,CROW;4,1,Insightful
+Instant Heal,Мгновенное исцеление,FLORID_ZOMBIE_SWORD;ORNATE_ZOMBIE_SWORD;ZOMBIE_SWORD,3,Ability: Instant Heal  RIGHT CLICK
+Instant Transmission,Мгновенный скачок,ASPECT_OF_THE_END;ASPECT_OF_THE_VOID,2,Ability: Instant Transmission  RIGHT CLICK
+Intelligent Specimen,Разумный образец,ORCHID_MANTIS;0;ORCHID_MANTIS;1;ORCHID_MANTIS;2;ORCHID_MANTIS;3;ORCHID_MANTIS;4,5,Intelligent Specimen
+Iron Punch,Железный удар,GOLEM_SWORD,1,Ability: Iron Punch  RIGHT CLICK
+Jade Scale,Нефритовая чешуя,JADE_DRAGON;4,1,Jade Scale
+Jerry,Джерри,JERRY;0;JERRY;1;JERRY;2;JERRY;3;JERRY;4;JERRY;5,6,Jerry
+Jingle Bells,Бубенцы,JINGLE_BELLS,1,Ability: Jingle Bells  RIGHT CLICK
+Kill Combo,Серия убийств,GRANDMA_WOLF;0;GRANDMA_WOLF;1;GRANDMA_WOLF;2;GRANDMA_WOLF;3;GRANDMA_WOLF;4,5,Kill Combo
+Kinetic,Кинетика,GEMSTONE_GAUNTLET,1,Ability: Kinetic
+King of Kings,Царь царей,GRIFFIN;4;GRIFFIN;5,2,King of Kings
+King of the Jungle,Король джунглей,LION;4,1,King of the Jungle
+Kuudra Fortune,Удача Кудры,KUUDRA;2;KUUDRA;3;KUUDRA;4,3,Kuudra Fortune
+Kuudra Specialist,Знаток Кудры,KUUDRA;4,1,Kuudra Specialist
+Laserbeam,Лазерный луч,GUARDIAN;0;GUARDIAN;1;GUARDIAN;2;GUARDIAN;3;GUARDIAN;4;GUARDIAN;5,6,Laserbeam
+Last Stand,Последний рубеж,GOLEM;3;GOLEM;4,2,Last Stand
+Lava Bender,Покоритель лавы,FLYING_FISH;5,1,Lava Bender
+Lazer,Лазер,EMMETT_POINTER,1,Ability: Lazer RIGHT CLICK
+Leap,Прыгнуть,LEAPING_SWORD;SILK_EDGE_SWORD,2,Ability: Leap  RIGHT CLICK
+Leapfrog DOUBLE TAP JUMP,Лягушка попрыгушка ДВОЙНОЙ ПРЫЖОК,FROGS_SPIRIT_SCROLL,1,Ability: Leapfrog  DOUBLE TAP JUMP
+Legendary Treasure,Легендарное сокровище,GOLDEN_DRAGON;4,1,Legendary Treasure
+Life Blood,Живительная кровь,WAND_OF_STRENGTH,1,Ability: Life Blood  RIGHT CLICK
+Life Tap,Жизнеотвод,GLOOMLOCK_GRIMOIRE,1,Ability: Life Tap  LEFT CLICK
+Light Feet,Лёгкие лапки,CHICKEN;4,1,Light Feet
+Lightning Strike,Удар молнии,CELESTE_WAND,1,Ability: Lightning Strike  RIGHT CLICK
+Living Dead,Живой мертвец,ZOMBIE;4,1,Living Dead
+Long Claws,Длинные когти,ARMADILLO;4;ARMADILLO;5,2,Long Claws
+Long Neck,Длинная шея,GIRAFFE;4,1,Long Neck
+Looting,Добыча,BLACK_CAT;5,1,Looting
+Love Tap,Прикосновение любви,ZOMBIE_SOLDIER_CUTLASS,1,Ability: Love Tap
+Lucky Looting,Удачная добыча,BINGO;0;BINGO;1;BINGO;2;BINGO;3;BINGO;4;BINGO;5,6,Lucky Looting
+Lucky Seven,Счастливая семёрка,GUARDIAN;5,1,Lucky Seven
+Magic Bird,Жар-птица,PHOENIX;8,1,Magic Bird
+Magmatic Diver,Магмовый дайвер,FLYING_FISH;5,1,Magmatic Diver
+Magnetic,Магнетизм,SILVERFISH;0;SILVERFISH;1;SILVERFISH;2;SILVERFISH;3;SILVERFISH;4,5,Magnetic
+ME SMASH HEAD,Я ЛОМАТЬ БАШКА,EDIBLE_MACE,1,Ability: ME SMASH HEAD  RIGHT CLICK
+Mechamind,Мехамозг,MECHAMIND_GARDEN_CHIP,1,Ability: Mechamind
+Medium Heal,Средняя регенерация,WAND_OF_MENDING,1,Ability: Medium Heal  RIGHT CLICK
+Mega Frenzy,Безумная рубка,HELIX_CHOPPER,1,Ability: Mega Frenzy
+Meliora,Мелиора,RETIA_MELIORA,1,Ability: Meliora
+Meownar,Мяунар,DEAD_CAT_DETECTOR,1,Ability: Meownar  RIGHT CLICK
+Merciless Swipe,Беспощадный выпад,TIGER;0;TIGER;1;TIGER;2;TIGER;3;TIGER;4,5,Merciless Swipe
+Mining Off Camera,Добыча за кадром,MINING_OFF_CAMERA,1,Mining Off Camera
+Mite Bait,Приманка для эндермитов,ENDERMITE;4;ENDERMITE;5,2,Mite Bait
+Mithril Affinity,Сродство с мифрилом,MITHRIL_GOLEM;0;MITHRIL_GOLEM;1;MITHRIL_GOLEM;2;MITHRIL_GOLEM;3;MITHRIL_GOLEM;4;MITHRIL_GOLEM;5,6,Mithril Affinity
+Mithril's Protection,Мифриловый покров,MITHRIL_COAT,1,Ability: Mithril's Protection
+Molten Wave,Золотой прибой,MIDAS_STAFF;STARRED_MIDAS_STAFF,2,Ability: Molten Wave  RIGHT CLICK
+More Ink,Больше чернил,SQUID;0;SQUID;1;SQUID;2;SQUID;3;SQUID;4,5,More Ink
+More Stonks,Больше стонксов,ENDERMITE;0;ENDERMITE;1;ENDERMITE;2;ENDERMITE;3;ENDERMITE;4;ENDERMITE;5,6,More Stonks
+Morph,Превращение,RAT;4;RAT;5,2,Morph
+Mushroom Eater,Грибоед,MOOSHROOM_COW;0;MOOSHROOM_COW;1;MOOSHROOM_COW;2;MOOSHROOM_COW;3;MOOSHROOM_COW;4,5,Mushroom Eater
+Mythos' Might,Мифическая мощь,CHALLENGER_BELT;CHALLENGER_BOOTS;CHALLENGER_BRACELET;CHALLENGER_CHESTPLATE;CHALLENGER_CLOAK;CHALLENGER_HELMET;CHALLENGER_LEGGINGS;CHALLENGER_NECKLACE,16,Ability: Mythos' Might
+Nasty Bite,Мерзкий укус,MOSQUITO_BOW,1,Ability: Nasty Bite  LEFT CLICK
+Nether Embodiment,Воплощение Незера,BLAZE;0;BLAZE;1;BLAZE;2;BLAZE;3;BLAZE;4,5,Nether Embodiment
+Nether Wart Storage,Хранилище нароста,NETHER_WART_POUCH,1,Ability: Nether Wart Storage  LEFT CLICK
+Nightmare,Ночной кошмар,BAT;2;BAT;3;BAT;4;BAT;5,4,Nightmare
+Nine Lives,Девять жизней,FRACTURED_MONTEZUMA_SOUL;2;FRACTURED_MONTEZUMA_SOUL;3,2,Nine Lives
+Nucleic Veins,Сокровища ядра,MOLE;4,1,Nucleic Veins
+Omen,Знамение,BLACK_CAT;4;BLACK_CAT;5,2,Omen
+One With The Dragon,Единство с драконом,ENDER_DRAGON;3;ENDER_DRAGON;4,2,One With The Dragon
+One With The Spider,Единство с пауком,SPIDER;0;SPIDER;1;SPIDER;2;SPIDER;3;SPIDER;4;SPIDER;5,6,One With The Spider
+Open Shop,Открыть магазин,KUUDRA_SHOP_ITEM,1,Ability: Open Shop RIGHT CLICK
+Orbs are Fun,Сферы — это весело,RIFT_FERRET;3,1,Orbs are Fun
+Orchid Nectar,Нектар орхидеи,ORCHID_MANTIS;4,1,Orchid Nectar
+Organized Builder SNEAK,Аккуратный строитель ПРИСЕСТЬ,BUILDERS_RULER,1,Ability: Organized Builder  SNEAK RIGHT CLICK
+Ouch!,Ай!,SNOWMAN;5,1,Ouch!
+Overdrive,Форсаж,OVERDRIVE_GARDEN_CHIP,1,Ability: Overdrive
+Overflow Mana,Избыточная мана,SOULFLOW_BATTERY;SOULFLOW_PILE;SOULFLOW_SUPERCELL,3,Ability: Overflow Mana
+Overhaul,Мегахап,GIGANTIC_FISHING_NET,1,Ability: Overhaul
+Overheal,Избыток сил,SHEEP;2;SHEEP;3;SHEEP;4,3,Overheal
+Overindulgence,Ненасытность,CROWN_OF_AVARICE;CROWN_OF_AVARICE_CELEBRATION,2,Ability: Overindulgence
+Pack Leader,Вожак стаи,WOLF;2;WOLF;3;WOLF;4,3,Pack Leader
+Pack Mentality,Стайный инстинкт,POOCH_SWORD,1,Ability: Pack Mentality
+Pack Slayer,Истребитель стаи,HOUND;4,1,Pack Slayer
+Park Enjoyer,Любитель парка,JUNGLE_AXE,1,Ability: Park Enjoyer
+Park Enthusiast,Знаток Парка,TREECAPITATOR_AXE,1,Ability: Park Enthusiast
+Parley,Переговоры,ASPECT_OF_THE_JERRY;ASPECT_OF_THE_JERRY_SIGNATURE,2,Ability: Parley  RIGHT CLICK
+Parrot Feather Infusion,Настойка из пера попугая,PARROT;4,1,Parrot Feather Infusion
+Party Flock,Весёлая стайка,PARROT_MASK,1,Ability: Party Flock
+Party Time!,Время вечеринки!,BALLOON_HAT_2024_AQUA;BALLOON_HAT_2024_BLACK;BALLOON_HAT_2024_GREEN;BALLOON_HAT_2024_LIME;BALLOON_HAT_2024_ORANGE;BALLOON_HAT_2024_PINK;BALLOON_HAT_2024_PURPLE;BALLOON_HAT_2024_RED,55,Ability: Party Time!
+Peak Performance,На пике формы,SEAL;2;SEAL;3;SEAL;4,3,Peak Performance
+Pest Friends,Друзья-вредители,SLUG;3;SLUG;4,2,Pest Friends
+Pest Tracker,Поиск вредителей,INFINI_VACUUM;INFINI_VACUUM_HOOVERIUS;SKYMART_HYPER_VACUUM;SKYMART_TURBO_VACUUM;SKYMART_VACUUM,5,Ability: Pest Tracker  LEFT CLICK
+Petal Barrage,Шквал лепестков,BOUQUET_OF_LIES,1,Ability: Petal Barrage  RIGHT CLICK
+Phwomp,Пфу!,CARNIVAL_DART_TUBE,1,Ability: Phwomp  RIGHT CLICK
+Piece Bonus: Blaze Consumer,Бонус части: Блейзоед,VANQUISHED_BLAZE_BELT,1,Piece Bonus: Blaze Consumer
+Piece Bonus: Bloodrush,Бонус части: Кровавый выпад,SHADOW_ASSASSIN_CLOAK;STARRED_SHADOW_ASSASSIN_CLOAK,2,Piece Bonus: Bloodrush
+Piece Bonus: Enderman Bulwark,Бонус части: Оплот против эндерменов,FINAL_DESTINATION_BOOTS;FINAL_DESTINATION_CHESTPLATE;FINAL_DESTINATION_HELMET;FINAL_DESTINATION_LEGGINGS,4,Piece Bonus: Enderman Bulwark
+Piece Bonus: Florist,Бонус части: Садовник,BLOSSOM_BELT;BLOSSOM_BRACELET;BLOSSOM_CLOAK;BLOSSOM_NECKLACE,4,Piece Bonus: Florist
+Piece Bonus: Fluxation,Бонус части: Приток маны,SHADOW_ASSASSIN_BOOTS;STARRED_SHADOW_ASSASSIN_BOOTS,2,Piece Bonus: Fluxation
+Piece Bonus: Ghast Blaster,Бонус части: Истребитель гастов,VANQUISHED_GHAST_CLOAK,1,Piece Bonus: Ghast Blaster
+Piece Bonus: Glowing,Бонус части: Свечение,VANQUISHED_GLOWSTONE_GAUNTLET,1,Piece Bonus: Glowing
+Piece Bonus: Magma Cube Absorber,Бонус части: Магмоед,VANQUISHED_MAGMA_NECKLACE,1,Piece Bonus: Magma Cube Absorber
+Piece Bonus: Magnetic,Бонус части: Магнетизм,LAPIS_ARMOR_BOOTS;LAPIS_ARMOR_CHESTPLATE;LAPIS_ARMOR_HELMET;LAPIS_ARMOR_LEGGINGS,4,Piece Bonus: Magnetic
+Piece Bonus: Pursuit,Бонус части: Неуловимость,SHADOW_ASSASSIN_HELMET;STARRED_SHADOW_ASSASSIN_HELMET,2,Piece Bonus: Pursuit
+Piece Bonus: Salesperson,Бонус части: Продавец,LOTUS_BELT;LOTUS_BRACELET;LOTUS_CLOAK;LOTUS_NECKLACE,4,Piece Bonus: Salesperson
+Piece Bonus: Salubrious,Бонус части: Исцеление,SHADOW_ASSASSIN_LEGGINGS;STARRED_SHADOW_ASSASSIN_LEGGINGS,2,Piece Bonus: Salubrious
+Piece Bonus: Sinew,Бонус части: Жилка к силе,SHADOW_ASSASSIN_CHESTPLATE;STARRED_SHADOW_ASSASSIN_CHESTPLATE,2,Piece Bonus: Sinew
+Piece Bonus: Spider Bulwark,Бонус части: Оплот против пауков,PRIMORDIAL_BOOTS;PRIMORDIAL_CHESTPLATE;PRIMORDIAL_HELMET;PRIMORDIAL_LEGGINGS;TARANTULA_BOOTS;TARANTULA_CHESTPLATE;TARANTULA_HELMET;TARANTULA_LEGGINGS,8,Piece Bonus: Spider Bulwark
+Piece Bonus: Zombie Bulwark,Бонус части: Оплот против зомби,REAPER_BOOTS;REAPER_CHESTPLATE;REAPER_LEGGINGS;REVENANT_BOOTS;REVENANT_CHESTPLATE;REVENANT_LEGGINGS,6,Piece Bonus: Zombie Bulwark
+Pig Parade,Парад свиней,PIG;4,1,Pig Parade
+Pipeline,Водопровод,PRISMAPUMP,1,Ability: Pipeline  RIGHT CLICK
+Place Dirt,Поставить землю,INFINIDIRT_WAND,1,Ability: Place Dirt  RIGHT CLICK
+Pod Tactics,Тактика стаи,DOLPHIN;0;DOLPHIN;1;DOLPHIN;2;DOLPHIN;3;DOLPHIN;4,5,Pod Tactics
+Pork Master,Мастер свинины,PIGMAN;2;PIGMAN;3;PIGMAN;4,3,Pork Master
+Potato King,Картофельный король,POTATO_CROWN,1,Ability: Potato King
+Powder-powered,На гласитовой тяге,GLACITE_GOLEM;0;GLACITE_GOLEM;1;GLACITE_GOLEM;2;GLACITE_GOLEM;3;GLACITE_GOLEM;4,5,Powder-powered
+Power Of Completion,Дело сделано,BINGO;5,1,Power Of Completion
+Powered by Pollen,Ценитель пыльцы,BEE;5,1,Powered by Pollen
+Powerful Potions,Мощные зелья,JELLYFISH;4,1,Powerful Potions
+Pressurized Coating,Герметичное покрытие,HEAT_BOOTS;HEAT_CHESTPLATE;HEAT_HELMET;HEAT_LEGGINGS,4,Ability: Pressurized Coating
+Primal Force,Первобытная сила,LION;0;LION;1;LION;2;LION;3;LION;4,5,Primal Force
+Punch in!,Пробей табель!,PUNCHCARD_ARTIFACT,1,Ability: Punch in!  LEFT CLICK
+Pursuit,Охота за трофеями,SPINOSAURUS;4,1,Pursuit
+Puzzle,Головоломка,PUZZLE_CUBE,1,Ability: Puzzle  RIGHT CLICK
+Quantum Projection,Квантовая проекция,TIME_GUN,1,Ability: Quantum Projection  RIGHT CLICK
+Quick Hands,Ловкие руки,CROW;0;CROW;1;CROW;2;CROW;3;CROW;4,5,Quick Hands
+Quick Reel,Быстрая подмотка,FLYING_FISH;2;FLYING_FISH;3;FLYING_FISH;4;FLYING_FISH;5,4,Quick Reel
+Quickdraw,Наготове,QUICKDRAW_GARDEN_CHIP,1,Ability: Quickdraw
+Radiant Scyphozoa,Лучезарная медуза,JELLYFISH;3;JELLYFISH;4,2,Radiant Scyphozoa
+Ragnarock,Рагнарёк,RAGNAROCK_AXE,1,Ability: Ragnarock  RIGHT CLICK
+Raise Souls,Воскрешение душ,NECROMANCER_SWORD;REAPER_SCYTHE;SUMMONING_RING,3,Ability: Raise Souls  RIGHT CLICK
+Rapid Decay,Стремительный распад,FLYING_FISH;5,1,Rapid Decay
+Rapid Fire,Шквал из стрел,MACHINE_GUN_BOW,1,Ability: Rapid Fire  RIGHT CLICK
+Rapid-fire,Скорострел,JERRY_STAFF,1,Ability: Rapid-fire  RIGHT CLICK
+Rarefinder,Поиск редкостей,RAREFINDER_GARDEN_CHIP,1,Ability: Rarefinder
+Rat's Blessing,Крысиное благословение,RAT;4;RAT;5,2,Rat's Blessing
+Ray of Hope,Луч надежды,GENERALS_HOPE_OF_THE_RESISTANCE;HOPE_OF_THE_RESISTANCE;STAFF_OF_THE_RISING_MOON,3,Ability: Ray of Hope  RIGHT CLICK
+Reality Check,Проверка реальности,FROGGLES;FROGGLES_DIAMOND;FROGGLES_GOLD;FROGGLES_SILVER,4,Ability: Reality Check
+Reaper Soul,Душа жнеца,GHOUL;4,1,Reaper Soul
+Reaving Strike,Раздирающий удар,BONE_REAVER;FELTHORN_REAPER;STARRED_FELTHORN_REAPER,3,Ability: Reaving Strike  RIGHT CLICK
+Reduced To Atoms,Распылён на атомы,GEMSTONE_GAUNTLET,1,Ability: Reduced To Atoms
+Reel In,Подтянуть,ABYSMAL_LASSO;ENTANGLER_LASSO;EVERSTRETCH_LASSO;VINERIP_LASSO,4,Ability: Reel In  RIGHT CLICK
+Refined Senses,Обострённые чувства,MITHRIL_GOLEM;5,1,Refined Senses
+Rejuvenate,Заживление,VAMPIRE_MASK;VAMPIRE_WITCH_MASK,2,Ability: Rejuvenate
+Rekindle,Новое пламя,PHOENIX;7;PHOENIX;8,2,Rekindle
+Repeat,Повтор,PARROT;3;PARROT;4,2,Repeat
+Repugnant Aroma,Отвратительный аромат,SLUG;4,1,Repugnant Aroma
+Retentio,Удержание,RETIA_BASICA;RETIA_FORTA;RETIA_MELIORA;RETIA_ROBUSTA;RETIA_SUPREMA,5,Ability: Retentio  RIGHT CLICK
+Revive,Возродить,REVIVE_STONE,1,Ability: Revive  RIGHT CLICK
+Rezonate,Резонанс,FALLEN_STAR_TRACKER,1,Ability: Rezonate  RIGHT CLICK
+Ricochet,Рикошет,GOLEM;3;GOLEM;4,2,Ricochet
+Ridable,Ездовой,ARMADILLO;0;ARMADILLO;1;ARMADILLO;2;ARMADILLO;3;ARMADILLO;4;ARMADILLO;5;ROCK;0;ROCK;1,11,Ridable
+Rising Celsius,Градус накаляется,INFERNO_GENERATOR_1;INFERNO_GENERATOR_10;INFERNO_GENERATOR_11;INFERNO_GENERATOR_2;INFERNO_GENERATOR_3;INFERNO_GENERATOR_4;INFERNO_GENERATOR_5;INFERNO_GENERATOR_6,11,Ability: Rising Celsius
+Robusta,Робуста,RETIA_ROBUSTA,1,Ability: Robusta
+Rolling Miner,Катящийся шахтёр,ARMADILLO;2;ARMADILLO;3;ARMADILLO;4;ARMADILLO;5,4,Rolling Miner
+Rosy Scales,Розовая чешуя,ROSE_DRAGON;4,1,Rosy Scales
+Rotten,Гниль,ZOMBIE_PICKAXE,1,Ability: Rotten
+Rotten Blade,Гнилой клинок,ZOMBIE;2;ZOMBIE;3;ZOMBIE;4,3,Rotten Blade
+Runic Zap,Рунический разряд,RUNIC_STAFF,1,Ability: Runic Zap  RIGHT CLICK
+Sacred Strength,Сакральная сила,GRIFFIN;2;GRIFFIN;3;GRIFFIN;4;GRIFFIN;5,4,Sacred Strength
+Sacrificer,Жертвователь,ENDERMITE;5,1,Sacrificer
+Sailing Stone,Плывущий камень,ROCK;0;ROCK;1;ROCK;2;ROCK;3;ROCK;4,5,Sailing Stone
+Salt Blade,Соляной клинок,MAGMA_CUBE;2;MAGMA_CUBE;3;MAGMA_CUBE;4,3,Salt Blade
+Salvation,Избавление,TERMINATOR,1,Ability: Salvation  LEFT CLICK
+Sanity Check,Проверка на вменяемость,PLANT_DIAGNOSTICS_TOOL,1,Ability: Sanity Check  LEFT CLICK
+Scavenger,Нажива,BINGO;3;BINGO;4;BINGO;5;HOUND;3;HOUND;4,5,Scavenger
+Second Wind,Второе дыхание,SPIRIT_MASK;STARRED_SPIRIT_MASK,2,Ability: Second Wind
+Seed Storage,Хранилище семян,BASKET_OF_SEEDS,1,Ability: Seed Storage  LEFT CLICK
+Seek the King,Доклад королю,ROYAL_PIGEON,1,Ability: Seek the King  RIGHT CLICK
+Seer of the Skies,Небесный провидец,EAGLE;2;EAGLE;3;EAGLE;4,3,Seer of the Skies
+Set,Задать,SQUEAKY_MOUSEMAT,1,Ability: Set  RIGHT CLICK
+Shadow Fury,Ярость теней,SHADOW_FURY;STARRED_SHADOW_FURY,2,Ability: Shadow Fury  RIGHT CLICK
+Shadow Warp,Теневой разлом,SHADOW_WARP_SCROLL,1,Ability: Shadow Warp  RIGHT CLICK
+Shadowstep,Теневой шаг,SILENT_DEATH,1,Ability: Shadowstep  RIGHT CLICK
+Shining Scales,Сияющая чешуя,GOLDEN_DRAGON;4,1,Shining Scales
+Shining Stampede,Сияющий галоп,PIG;2;PIG;3;PIG;4,3,Shining Stampede
+Shoot,Пли!,HORSEZOOKA,1,Ability: Shoot  RIGHT CLICK
+Showboater,Выпендрёжник,SEAL;0;SEAL;1;SEAL;2;SEAL;3;SEAL;4,5,Showboater
+Showtime,Шоу начинается!,BONZO_STAFF;STARRED_BONZO_STAFF,2,Ability: Showtime  RIGHT CLICK
+Sinrecall Transmission,Отголосок греха,SINSEEKER_SCYTHE,1,Ability: Sinrecall Transmission  RIGHT CLICK
+Skeletal Defense,Костяная оборона,SKELETON;4,1,Skeletal Defense
+Slimy Minions,Слизистые миньоны,MAGMA_CUBE;0;MAGMA_CUBE;1;MAGMA_CUBE;2;MAGMA_CUBE;3;MAGMA_CUBE;4,5,Slimy Minions
+Slimy Reach,Слизистый охват,SNAIL;4,1,Slimy Reach
+Slippery Slope,Скользкая дорожка,SALMON_MASK,1,Ability: Slippery Slope
+Slow and Steady,"Медленно, но верно",SLUG;3;SLUG;4;SNAIL;2;SNAIL;3;SNAIL;4,5,Slow and Steady
+Slow Start,Ленивый разгон,SLOTH;0;SLOTH;1;SLOTH;2;SLOTH;3;SLOTH;4,5,Slow Start
+Small Heal,Малая регенерация,WAND_OF_HEALING,1,Ability: Small Heal  RIGHT CLICK
+Smooth Jazz,Ламповый джаз,MOSQUITO;0;MOSQUITO;1;MOSQUITO;2;MOSQUITO;3;MOSQUITO;4,5,Smooth Jazz
+Snake Taming HOLD,Приручение змей (УДЕРЖИВАТЬ),FROZEN_WATER_PUNGI,1,Ability: Snake Taming  HOLD RIGHT CLICK
+Snap,Щёлк,SQUEAKY_MOUSEMAT,1,Ability: Snap  LEFT CLICK
+Snow Cannon,Снежная пушка,SNOWMAN;4;SNOWMAN;5,2,Snow Cannon
+Snow Placer,Снегоукладчик,SNOW_SHOVEL,1,Ability: Snow Placer  RIGHT CLICK
+Snow Power,Сила снега,REINDEER;4,1,Snow Power
+Soiling! Soiling! Soiling!,Грязюка! Грязюка! Грязюка!,ARMADILLO_MASK,1,Ability: Soiling! Soiling! Soiling!
+Sonar,Сонар,BAT;5,1,Sonar
+Soulcry,Крик души,ATOMSPLIT_KATANA;VOIDEDGE_KATANA;VORPAL_KATANA,3,Ability: Soulcry  RIGHT CLICK
+Soulward,Оберег души,SOUL_ESOWARD,1,Ability: Soulward  RIGHT CLICK
+Sowledge,Мудросев,SOWLEDGE_GARDEN_CHIP,1,Ability: Sowledge
+Sparkle,Искриться,SUNFLOWER_HEAD,1,Ability: Sparkle  RIGHT CLICK
+Spawn,Призвать,LM_EGG_BOOTS;LM_EGG_CAP;LM_EGG_CHEST;LM_EGG_LEGS,4,Ability: Spawn  RIGHT CLICK
+Speed Boost,Ускорение,ROGUE_SWORD,1,Ability: Speed Boost  RIGHT CLICK
+Spider Whisperer,Заклинатель пауков,SPIDER;4;SPIDER;5,2,Spider Whisperer
+Spiky,Шипастый,PUFFERFISH_HAT;PUFFERFISH_HAT_CELEBRATION,2,Ability: Spiky
+Spiky Quills,Острые иглы,HEDGEHOG;4,1,Spiky Quills
+Spirit Ability: Spirit Bomb,Способность духа: Призрачная бомба,ITEM_SPIRIT_BOW;SPIRIT_SWORD;STARRED_ITEM_SPIRIT_BOW,3,Spirit Ability: Spirit Bomb
+Spirit Assistance,Помощь духа,SPIRIT;3;SPIRIT;4,2,Spirit Assistance
+Spirit Cooldowns,Перезарядка духа,SPIRIT;3;SPIRIT;4,2,Spirit Cooldowns
+Spirit Glide,Парение духа,STARRED_THORNS_BOOTS;THORNS_BOOTS,2,Ability: Spirit Glide
+Spirit Leap,Призрачный прыжок,INFINITE_SPIRIT_LEAP;SPIRIT_LEAP,2,Ability: Spirit Leap  RIGHT CLICK
+Spiritual Perfection,Духовное совершенство,ROSE_DRAGON;4,1,Spiritual Perfection
+Splash,Плеснуть,FISH_HAT;MAGMA_FISH_HAT,2,Ability: Splash  SNEAK
+Splash Surprise,Мокрый сюрприз,DOLPHIN;4,1,Splash Surprise
+Splash Yo Face,Брызнуть в рожу,HOLY_ICE,1,Ability: Splash Yo Face  RIGHT CLICK
+Split or Steal,Делить или красть,UBIKS_CUBE,1,Ability: Split or Steal  RIGHT CLICK
+Spook,Напугать,GREAT_SPOOK_STAFF,1,Ability: Spook  RIGHT CLICK
+Spooker,Запугиватель,GREAT_SPOOK_STAFF,1,Ability: Spooker LEFT CLICK
+Spooktacular,Жуть как хорош,GHOUL_BUSTER,1,Ability: Spooktacular
+Spray,Распылить,JUICY_SPRAYONATOR;SALTY_SPRAYONATOR;SPRAYONATOR,3,Ability: Spray  RIGHT CLICK
+Stampede,Бешеный галоп,HORSE;2;HORSE;3;HORSE;4;SKELETON_HORSE;4,4,Stampede
+Starfall,Звездопад,STARLIGHT_WAND,1,Ability: Starfall  RIGHT CLICK
+Starlyn's Favorite,Любимчик Старлин,SLOTH;4,1,Starlyn's Favorite
+Stats,Статистика,UBIKS_CUBE,1,Ability: Stats  LEFT CLICK
+Steady Ground,Твёрдая почва,ROCK;4,1,Steady Ground
+Stereo Harmony SNEAK,Стереогармония ПРИСЕСТЬ,INFINI_VACUUM_HOOVERIUS,1,Ability: Stereo Harmony  SNEAK LEFT CLICK
+Stick Around,Прижиться,FROG_MASK,1,Ability: Stick Around
+Sting,Ужалить,STINGER_BOW,1,Ability: Sting
+Stinger,Острое жало,STING,1,Ability: Stinger
+Stomp,Тяжёлая поступь,ELEPHANT;0;ELEPHANT;1;ELEPHANT;2;ELEPHANT;3;ELEPHANT;4;ELEPHANT;5,6,Stomp
+Stored Energy,Запас энергии,JELLYFISH;3;JELLYFISH;4,2,Stored Energy
+Stored Potential,Скрытый потенциал,PROMISING_PICKAXE,1,Ability: Stored Potential
+Stronger Bones,Крепкие кости,WITHER_SKELETON;0;WITHER_SKELETON;1;WITHER_SKELETON;2;WITHER_SKELETON;3;WITHER_SKELETON;4,5,Stronger Bones
+Stronk Arm,Рука-базука,SLOTH;2;SLOTH;3;SLOTH;4,3,Stronk Arm
+Stun Potion,Зелье оглушения,TANK_DUNGEON_ABILITY_1,1,Ability: Stun Potion  RIGHT CLICK
+Subterranean Battler,Подземный боец,MITHRIL_GOLEM;2;MITHRIL_GOLEM;3;MITHRIL_GOLEM;4;MITHRIL_GOLEM;5,4,Subterranean Battler
+Subzero Hero,Морозный герой,PENGUIN;4,1,Subzero Hero
+Succulence,Сочность,HEALING_MELON;JUICY_HEALING_MELON;LUSCIOUS_HEALING_MELON,3,Ability: Succulence  RIGHT CLICK
+Super Frenzy,Супербезумие,FIGSTONE_AXE,1,Ability: Super Frenzy
+Superior,Превосходство,ENDER_DRAGON;4,1,Superior
+Supernatural,Сверхъестественное,BLACK_CAT;4;BLACK_CAT;5,2,Supernatural
+Suprema,Верховная,RETIA_SUPREMA,1,Ability: Suprema
+Swhooomp,Пфьюють!,BERBERIS_BLOWGUN,1,Ability: Swhooomp  RIGHT CLICK
+Swift Sickles,Быстрые серпы,ORCHID_MANTIS;2;ORCHID_MANTIS;3;ORCHID_MANTIS;4,3,Swift Sickles
+Swift Slicer,Скоростной резак,CACTUS_KNIFE;CACTUS_KNIFE_2;CACTUS_KNIFE_3,3,Ability: Swift Slicer
+Swing,Замах,BONE_BOOMERANG;STARRED_BONE_BOOMERANG,2,Ability: Swing  RIGHT CLICK
+Symbiosis,Симбиоз,GOLDEN_DRAGON;4;JADE_DRAGON;4;ROSE_DRAGON;4,3,Symbiosis
+Synthesis,Синтез,SYNTHESIS_GARDEN_CHIP,1,Ability: Synthesis
+Telecommunications,Радиосвязь,BLAZETEKK_HAM_RADIO,1,Ability: Telecommunications
+Teleport Savvy,Мастер телепортов,ENDERMAN;2;ENDERMAN;3;ENDERMAN;4;ENDERMAN;5,4,Teleport Savvy
+Tempest,Буря,HURRICANE_BOW,1,Ability: Tempest
+Terrain Toss,Бросок глыбы,STARRED_YETI_SWORD;YETI_SWORD,2,Ability: Terrain Toss  RIGHT CLICK
+Thick Blubber,Толстый жирок,PENGUIN;4,1,Thick Blubber
+Think,Думать,JERRY_HELMET,1,Ability: Think
+Throw,Метнуть,ABYSMAL_LASSO;AXE_OF_THE_SHREDDED;ENTANGLER_LASSO;EVERSTRETCH_LASSO;LIVID_DAGGER;VINERIP_LASSO,6,Ability: Throw  RIGHT CLICK
+Throwing Axe,Метательный топор,DECENT_AXE;JUNGLE_AXE;SERIOUSLY_DAMAGED_AXE;TREECAPITATOR_AXE,4,Ability: Throwing Axe  RIGHT CLICK
+Thwack,Хрясь!,TRIBAL_SPEAR,1,Ability: Thwack  RIGHT CLICK
+Time Skip,Пропуск времени,ENCHANTED_CLOCK,1,Ability: Time Skip RIGHT CLICK
+Time Warp,Сдвиг времени,ENCHANTED_TIME_CLOCK,1,Ability: Time Warp  RIGHT CLICK
+Time Warp!,Искажение времени!,WIZARD_WAND,1,Ability: Time Warp!  RIGHT CLICK
+To the Moon!,На Луну!,SPRING_BOOTS,1,Ability: To the Moon!  SNEAK
+Toil and Trouble,Труды и беды,WITCH;0;WITCH;1;WITCH;2;WITCH;3;WITCH;4,5,Toil and Trouble
+Toss,Подбросить,GOLEM;4,1,Toss
+Track,Выследить,TALBOTS_THEODOLITE,1,Ability: Track  RIGHT CLICK
+Training Refunds,Кэшбэк за учёбу,OWL;4,1,Training Refunds
+Trample,Затоптать,HORSE;4;SKELETON_HORSE;4,2,Trample
+Tree Essence,Эссенция дерева,OCELOT;4,1,Tree Essence
+Tree Hugger,Обниматель деревьев,OCELOT;2;OCELOT;3;OCELOT;4,3,Tree Hugger
+Treeborn,Древорождённый,MONKEY;0;MONKEY;1;MONKEY;2;MONKEY;3;MONKEY;4,5,Treeborn
+Trickery,Хитрость,FRACTURED_MONTEZUMA_SOUL;3,1,Trickery
+Triple Shot,Тройной выстрел,RUNAANS_BOW,1,Ability: Triple Shot
+Trophy Bait,Трофейная наживка,KUUDRA;3;KUUDRA;4,2,Trophy Bait
+Trophy Fish pickups of BRONZE,Трофейная рыба БРОНЗОВОГО качества,BRONZE_TROPHY_FISHING_SACK,1,Trophy Fish pickups of BRONZE
+Trophy Fish pickups of SILVER,Трофейная рыба СЕРЕБРЯНОГО качества,SILVER_TROPHY_FISHING_SACK,1,Trophy Fish pickups of SILVER
+True Dwarth,Истинный дварвер,ROYAL_COMPASS,1,Ability: True Dwarth  RIGHT CLICK
+Trunk Efficiency,КПД хобота,ELEPHANT;4;ELEPHANT;5,2,Trunk Efficiency
+Try Your Luck,Испытать удачу,ARCHFIEND_DICE;HIGH_CLASS_ARCHFIEND_DICE,2,Ability: Try Your Luck  RIGHT CLICK
+Tug,Рывок,ENTANGLER_LASSO,1,Ability: Tug
+Tuning 4 Dummies CLICK,Настройка для чайников КЛИК,BLAZETEKK_HAM_RADIO,1,Ability: Tuning 4 Dummies  CLICK
+Tunneller,Проходчик,ARMADILLO;0;ARMADILLO;1;ARMADILLO;2;ARMADILLO;3;ARMADILLO;4;ARMADILLO;5,6,Tunneller
+Turtle Shell,Панцирь черепахи,TURTLE;4,1,Turtle Shell
+Turtle Tactics,Тактика черепахи,TURTLE;3;TURTLE;4,2,Turtle Tactics
+Tusk Luck,Клыкастая удача,MAMMOTH;4,1,Tusk Luck
+Typo,Опечатка,SPELLING_STICK,1,Ability: Typo
+Tyrant,Тиран,TYRANNOSAURUS;4,1,Tyrant
+Undead Slayer,Убийца нежити,GHOUL;3;GHOUL;4,2,Undead Slayer
+Unflippable,Неопрокидываемый,TURTLE;4,1,Unflippable
+Unyielding,Несгибаемый,ANKYLOSAURUS;4,1,Unyielding
+Vacuum HOLD,Пылесосить (УДЕРЖИВАТЬ),INFINI_VACUUM;INFINI_VACUUM_HOOVERIUS;SKYMART_HYPER_VACUUM;SKYMART_TURBO_VACUUM;SKYMART_VACUUM;TURBOMAX_VACUUM,6,Ability: Vacuum  HOLD RIGHT CLICK
+Venom Mold,Ядовитая закалка,ARACK,1,Ability: Venom Mold
+Vermin Vaporizer,Дезинсектор,VERMIN_VAPORIZER_GARDEN_CHIP,1,Ability: Vermin Vaporizer
+Vine Swing,Полёт на лианах,MONKEY;2;MONKEY;3;MONKEY;4,3,Vine Swing
+Vis Temperata,Сдержанная сила,APEX_PRAEDATOR;CURSUS_FERAE;NEX_TITANUM;SILVA_DOMINUS;VENATOR_GENESIS,5,Ability: Vis Temperata
+Walking Fortress,Ходячая крепость,ELEPHANT;2;ELEPHANT;3;ELEPHANT;4;ELEPHANT;5,4,Walking Fortress
+Wasssaaaaa?,Чё каааак?,AATROX_BADPHONE,1,Ability: Wasssaaaaa?  RIGHT CLICK
+Water Bender,Покоритель воды,FLYING_FISH;2;FLYING_FISH;3;FLYING_FISH;4,3,Water Bender
+Water Burst,Водный рывок,SALMON_BOOTS;SALMON_BOOTS_NEW;SALMON_CHESTPLATE;SALMON_CHESTPLATE_NEW;SALMON_HAT;SALMON_HAT_CELEBRATION;SALMON_HELMET;SALMON_HELMET_NEW,10,Ability: Water Burst  SNEAK
+Weather,Смена погоды,WEATHER_STICK,1,Ability: Weather  RIGHT CLICK
+Web Battlefield,Паутинная арена,SPIDER;5;TARANTULA;5,2,Web Battlefield
+Web-weaver,Ткач паутины,SPIDER;2;SPIDER;3;SPIDER;4;SPIDER;5,4,Web-weaver
+Webcutter,Паутинорез,RECLUSE_FANG;SCORPION_FOIL;STING;TARANTULA_FANG,4,Ability: Webcutter
+Weird Transmission,Странный скачок,ASPECT_OF_THE_LEECH_1;ASPECT_OF_THE_LEECH_2;ASPECT_OF_THE_LEECH_3,3,Ability: Weird Transmission  RIGHT CLICK
+Well-Worked,Сноровка,ARMADILLO;5,1,Well-Worked
+Whassup?,Чё как?,AATROX_BATPHONE,1,Ability: Whassup?  RIGHT CLICK
+Wings of Steel,Стальные крылья,BAT;4;BAT;5,2,Wings of Steel
+Winter Sprint,Зимний спринт,REINDEER;4,1,Winter Sprint
+Witching Hour,Ведьмин час,WITCH;4,1,Witching Hour
+Wither Bait,Наживка на Иссушителя,KUUDRA;0;KUUDRA;1;KUUDRA;2;KUUDRA;3;KUUDRA;4,5,Wither Bait
+Wither Blood,Кровь Иссушителя,WITHER_SKELETON;2;WITHER_SKELETON;3;WITHER_SKELETON;4,3,Wither Blood
+Wither Shield,Щит иссушителя,WITHER_SHIELD_SCROLL,1,Ability: Wither Shield  RIGHT CLICK
+Witherlord,Владыка Иссушения,CRYPT_WITHERLORD_SWORD,1,Ability: Witherlord  RIGHT CLICK
+Wizards All The Way Around,Волшебники со всех сторон,WARM_WIZARD_FACE;WARM_WIZARD_FACE_2,2,Ability: Wizards All The Way Around
+Wooly Coat,Шерстяная шуба,MAMMOTH;4,1,Wooly Coat
+Wraith Drain,Призрачный вампиризм,BURSTMAW_DAGGER;HEARTMAW_DAGGER;MAWDUST_DAGGER,3,Ability: Wraith Drain
+Wrangle,Укрощение,EVERSTRETCH_LASSO,1,Ability: Wrangle
+Yeti Fury,Ярость йети,BABY_YETI;0;BABY_YETI;1;BABY_YETI;2;BABY_YETI;3;BABY_YETI;4;BABY_YETI;5,6,Yeti Fury
+Yoink,Йоинк,BASIC_FISHING_NET;GIGANTIC_FISHING_NET;MEDIUM_FISHING_NET;TURBO_FISHING_NET,4,Ability: Yoink  RIGHT CLICK
+Zealot Madness,Безумие зилотов,ENDERMAN;4;ENDERMAN;5,2,Zealot Madness
+ Farming Fortune increases your, Фермерская удача повышает ваш,ROOKIE_FARMING_AXE;ROOKIE_HOE,2, Farming Fortune increases your
+Beasts' Biggest Fear!,Главный кошмар зверей!,VENGEFUL_MONARCH_GLOVES,1,Ability: Beasts' Biggest Fear!
+Double or Nothing,Всё или ничего,HIGH_CLASS_ARCHFIEND_HELMET,1,Ability: Double or Nothing
+SILENCE!,ТИШИНА!,WOLF_REPELLENT,1,Ability: SILENCE!
+Full Set Bonus: Absolute Unit (0/4),Бонус полного комплекта: Амбал (0/4),WOLFHOUND_HELMET;WOLFHOUND_CHESTPLATE;WOLFHOUND_LEGGINGS;WOLFHOUND_BOOTS;STARRED_WOLFHOUND_HELMET;STARRED_WOLFHOUND_CHESTPLATE;STARRED_WOLFHOUND_LEGGINGS;STARRED_WOLFHOUND_BOOTS,8,Full Set Bonus: Absolute Unit (0/4)
+Full Set Bonus: Beast Swipe (0/4),Бонус полного комплекта: Звериный размах (0/4),WOLFHOUND_HELMET;WOLFHOUND_CHESTPLATE;WOLFHOUND_LEGGINGS;WOLFHOUND_BOOTS;STARRED_WOLFHOUND_HELMET;STARRED_WOLFHOUND_CHESTPLATE;STARRED_WOLFHOUND_LEGGINGS;STARRED_WOLFHOUND_BOOTS,8,Full Set Bonus: Beast Swipe (0/4)
+Full Set Bonus: Bite Proof (0/4),Бонус полного комплекта: Укусостойкость (0/4),WOLFHOUND_HELMET;WOLFHOUND_CHESTPLATE;WOLFHOUND_LEGGINGS;WOLFHOUND_BOOTS;STARRED_WOLFHOUND_HELMET;STARRED_WOLFHOUND_CHESTPLATE;STARRED_WOLFHOUND_LEGGINGS;STARRED_WOLFHOUND_BOOTS,8,Full Set Bonus: Bite Proof (0/4)
+Tiered Bonus: Season of Giving,Новогодняя щедрость,NUTCRACKER_HELMET; NUTCRACKER_CHESTPLATE; NUTCRACKER_LEGGINGS; NUTCRACKER_BOOTS,4,Tiered Bonus: Season of Giving

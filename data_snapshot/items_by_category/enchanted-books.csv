@@ -1,0 +1,2383 @@
+id,base_id,name_en,kind,category,tags,variants,tier,itemid,ru_name,name_status,lore_en,ru_lore,lore_status,wiki_url,source
+VICIOUS;5,VICIOUS,Enchanted Book,item,Enchanted Books,,3,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Vicious V
+Grants +5 Ferocity.
+Sources:
+- Dark Auction (III-V)
+- Bazaar (III-V)
+Applied To:
+- Sword
+- Longsword
+- Gauntlet
+- Bow
+Requirements:
+- Enchanting Level 26
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Vicious,neu
+VENOMOUS;7,VENOMOUS,Enchanted Book,item,Enchanted Books,,7,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Venomous VII
+Reduces the target's walk speed by
+20% and deals +2% of your damage
+per second per hit, stacking globally
+up to 40 hits. Lasts 5s.
+Sources:
+- Enchantment Table (I-V)
+- Experiments (VI)
+- Bazaar (VI)
+- Fateful Stinger (VII)
+Applied To:
+- Sword
+- Longsword
+- Gauntlet
+Requirements:
+- Enchanting Level 17
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Venomous,neu
+VAMPIRISM;6,VAMPIRISM,Enchanted Book,item,Enchanted Books,event,6,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Vampirism VI
+Heal 30❤ every time you kill a mob.
+(0.5s Cooldown).
+Sources:
+- Enchantment Table (I-V)
+- Spooky Festival (VI)
+- Bazaar (VI)
+Applied To:
+- Sword
+- Longsword
+- Gauntlet
+Requirements:
+- Enchanting Level 15
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Vampirism,neu
+ULTIMATE_WISE;5,ULTIMATE_WISE,Enchanted Book,item,Enchanted Books,"dungeon,farming,fishing,foraging,mining",5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Ultimate Wise V
+Reduces the ability mana cost of
+this item by 50%.
+You can only have 1 Ultimate
+Enchantment on an item!
+Sources:
+- Catacombs (I-V)
+- Bazaar (I-V)
+Applied To:
+- Fishing Rod
+- Wand
+- Shovel
+- Pickaxe
+- Drill
+- Precursor Eye
+- Shears
+- Sword
+- Farming Tool
+- Longsword
+- Axe
+- Bow
+- Gauntlet
+Requirements:
+- Enchanting Level 20
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ultimate_Wise,neu
+ULTIMATE_WISDOM;5,ULTIMATE_WISDOM,Enchanted Book,item,Enchanted Books,dungeon,5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Wisdom V
+Gain 5 Intelligence for
+every 5 levels of exp you
+have on you. Capped at 100
+Intelligence.
+You can only have 1 Ultimate
+Enchantment on an item!
+Sources:
+- Catacombs (I-V)
+- Bazaar (I-V)
+Applied To:
+- Armor
+Requirements:
+- Enchanting Level 27
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Wisdom_(Enchantment),neu
+ULTIMATE_THE_ONE;5,ULTIMATE_THE_ONE,Enchanted Book,item,Enchanted Books,"foraging,rift,slayer",2,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+The One V
+Grants +1 Health and
++0.2 Strength per maxed out
+collection. You have 73
+collections maxed.
+You can only have 1 Ultimate
+Enchantment on an item!
+Sources:
+- Riftstalker Bloodfiend (IV)
+- Bazaar (IV-V)
+Applied To:
+- Necklace
+Requirements:
+- Enchanting Level 25
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/The_One,neu
+ULTIMATE_SWARM;5,ULTIMATE_SWARM,Enchanted Book,item,Enchanted Books,dungeon,5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Swarm V
+Increases your damage by 10%
+for each enemy within 10
+blocks. Maximum of 10
+enemies.
+You can only have 1 Ultimate
+Enchantment on an item!
+Sources:
+- Catacombs (I-V)
+- Bazaar (I-V)
+Applied To:
+- Sword
+- Longsword
+- Bow
+Requirements:
+- Enchanting Level 35
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Swarm,neu
+ULTIMATE_SUNSET;5,ULTIMATE_SUNSET,Enchanted Book,item,Enchanted Books,farming,5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Sunset V
+During the day, +5 Overbloom.
+During the night, -5% Visitor Cooldown.
+You can only have 1 Ultimate
+Enchantment on an item!
+Sources:
+- Lunar Moth Pest (I)
+- Bazaar (I-V)
+Applied To:
+- Armor
+Requirements:
+- Enchanting Level 27
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Sunset,neu
+ULTIMATE_SOUL_EATER;5,ULTIMATE_SOUL_EATER,Enchanted Book,item,Enchanted Books,dungeon,5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Soul Eater V
+Your weapon gains 10x the Damage of
+the latest monster killed and adds it
+at the end of your next critical hit.
+(Max 1M outside Dungeons).
+You can only have 1 Ultimate
+Enchantment on an item!
+Sources:
+- Catacombs (I-V)
+- Bazaar (I-V)
+Applied To:
+- Sword
+- Longsword
+- Bow
+Requirements:
+- Enchanting Level 36
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Soul_Eater,neu
+ULTIMATE_REND;5,ULTIMATE_REND,Enchanted Book,item,Enchanted Books,dungeon,5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Rend V
+Use Left Click ability to rip
+your arrows out of nearby
+enemies. Each arrow deals 25%
+of your last critical shot on
+the target, up to 5 arrows.
+2s Cooldown.
+You can only have 1 Ultimate
+Enchantment on an item!
+Sources:
+- Catacombs (I-V)
+- Bazaar (I-V)
+Applied To:
+- Bow
+Requirements:
+- Enchanting Level 32
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rend,neu
+ULTIMATE_REITERATE;5,ULTIMATE_REITERATE,Enchanted Book,item,Enchanted Books,slayer,5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Duplex V
+Shoot a second arrow dealing 20%
+of the first arrow's damage.
+Targets hit take 1.5x fire
+damage for 60s.
+You can only have 1 Ultimate
+Enchantment on an item!
+Sources:
+- Inferno Demonlord (I-V)
+- Bazaar (I-V)
+Applied To:
+- Bow
+Requirements:
+- Enchanting Level 28
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Duplex,neu
+ULTIMATE_REFRIGERATE;5,ULTIMATE_REFRIGERATE,Enchanted Book,item,Enchanted Books,,5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Refrigerate V
+Convert 6% of  Mana used as 
+Defense for 10s.
+(Max 150 Defense)
+You can only have 1 Ultimate
+Enchantment on an item!
+Sources:
+- Einary's Shop (I)
+- Bazaar (I-V)
+Applied To:
+- Armor
+Requirements:
+- Enchanting Level 20
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Refrigerate,neu
+ULTIMATE_ONE_FOR_ALL;1,ULTIMATE_ONE_FOR_ALL,Enchanted Book,item,Enchanted Books,dungeon,1,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+One For All I
+Removes all other enchants but
+increases your weapon damage by
+500%.
+You can only have 1 Ultimate
+Enchantment on an item!
+▲ One For All cannot be combined!
+Sources:
+- Catacombs (I)
+- Bazaar (I)
+Applied To:
+- Sword
+- Longsword
+Requirements:
+- Enchanting Level 38
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/One_For_All,neu
+ULTIMATE_NO_PAIN_NO_GAIN;5,ULTIMATE_NO_PAIN_NO_GAIN,Enchanted Book,item,Enchanted Books,dungeon,5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+No Pain No Gain V
+You have 100% chance to gain
+10 experience orbs every
+time you take hits from mobs.
+You can only have 1 Ultimate
+Enchantment on an item!
+Sources:
+- Catacombs (I-V)
+- Bazaar (I-V)
+Applied To:
+- Armor
+Requirements:
+- Enchanting Level 29
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/No_Pain_No_Gain,neu
+ULTIMATE_MISSILE;5,ULTIMATE_MISSILE,Enchanted Book,item,Enchanted Books,foraging,5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Missile V
+The Log penalty on Throwing Axe is
+reduced by 50%.
+You can only have 1 Ultimate
+Enchantment on an item!
+Sources:
+- Tree Gifts (I)
+- Bazaar (I-V)
+Applied To:
+- Axe
+Requirements:
+- Enchanting Level 14
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Missile,neu
+ULTIMATE_LEGION;5,ULTIMATE_LEGION,Enchanted Book,item,Enchanted Books,dungeon,5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Legion V
+Increases all Combat stats and 
+Magic Find by 0.35% per player within
+30 blocks of you, up to 20 players.
+You can only have 1 Ultimate
+Enchantment on an item!
+Sources:
+- Catacombs (I-V)
+- Bazaar (I-V)
+Applied To:
+- Armor
+Requirements:
+- Enchanting Level 34
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Legion,neu
+ULTIMATE_LAST_STAND;5,ULTIMATE_LAST_STAND,Enchanted Book,item,Enchanted Books,dungeon,5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Last Stand V
+When falling below 40%  Health:
+- Gain +12.5%  Defense for 10s.
+- Regen 10 Vitality.
+Cooldown: 30s
+You can only have 1 Ultimate
+Enchantment on an item!
+Sources:
+- Catacombs (I-V)
+- Bazaar (I-V)
+Applied To:
+- Armor
+Requirements:
+- Enchanting Level 30
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Last_Stand,neu
+ULTIMATE_JERRY;5,ULTIMATE_JERRY,Enchanted Book,item,Enchanted Books,"dungeon,event",5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Ultimate Jerry V
+Increases the base damage of
+Aspect of the Jerry by
+5000%.
+You can only have 1 Ultimate
+Enchantment on an item!
+Sources:
+- Catacombs (I-V)
+- Bazaar (I-V)
+Applied To:
+- Aspect of the Jerry, Signature Edition
+- Aspect of the Jerry
+Requirements:
+- Enchanting Level 18
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ultimate_Jerry,neu
+ULTIMATE_INFERNO;5,ULTIMATE_INFERNO,Enchanted Book,item,Enchanted Books,"fishing,foraging,kuudra",5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Inferno V
+Every 10th hit on a mob
+spawns an inferno which traps
+the mob and deals 225% of
+your last hit.
+You can only have 1 Ultimate
+Enchantment on an item!
+Sources:
+- Kuudra (I-V)
+- Bazaar (I-V)
+Applied To:
+- Fishing Rod
+- Sword
+- Longsword
+- Axe
+- Bow
+- Gauntlet
+Requirements:
+- Enchanting Level 37
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Inferno,neu
+ULTIMATE_HABANERO_TACTICS;5,ULTIMATE_HABANERO_TACTICS,Enchanted Book,item,Enchanted Books,"mining,slayer",2,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Habanero Tactics V
+ℏ Heal +7.5% more from wands.
+ℏ Deal +25% damage against Slayer Bosses
+with Slayer weapons.
+ℏ Gain +5☯ Combat Wisdom with Slayer
+weapons.
+ℏ With Smoldering Polarization, gain +15
+Magic Find on your slayer weapon.
+You can only have 1 Ultimate
+Enchantment on an item!
+Sources:
+- Chili Pepper Collection (IV)
+- Bazaar (IV-V)
+Applied To:
+- Armor
+Requirements:
+- Enchanting Level 28
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Habanero_Tactics,neu
+ULTIMATE_FLOWSTATE;3,ULTIMATE_FLOWSTATE,Enchanted Book,item,Enchanted Books,"event,foraging,mining",3,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Flowstate III
+Consecutive blocks broken grant
++3 Mining Speed. Stops after 10s
+of not mining and caps at 200 blocks.
+You can only have 1 Ultimate
+Enchantment on an item!
+Sources:
+- Mining Events (I)
+- Bazaar (I-III)
+Applied To:
+- Pickaxe
+- Drill
+- Gauntlet
+Requirements:
+- Enchanting Level 15
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Flowstate,neu
+ULTIMATE_FLASH;5,ULTIMATE_FLASH,Enchanted Book,item,Enchanted Books,fishing,5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Flash V
+Gain a 5% chance to
+instantly attract a fish.
+You can only have 1 Ultimate
+Enchantment on an item!
+Sources:
+- Fishing (I-V)
+- Bazaar (I-V)
+Applied To:
+- Fishing Rod
+Requirements:
+- Enchanting Level 30
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Flash,neu
+ULTIMATE_FIRST_IMPRESSION;5,ULTIMATE_FIRST_IMPRESSION,Enchanted Book,item,Enchanted Books,foraging,5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+First Impression V
+Grants +5 Sweep on melee Log
+Breaks, and your first melee Log
+Break on a tree grants you +10
+Sweep.
+You can only have 1 Ultimate
+Enchantment on an item!
+Sources:
+- Tree Gifts (I)
+- Bazaar (I-V)
+Applied To:
+- Axe
+Requirements:
+- Enchanting Level 14
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/First_Impression,neu
+ULTIMATE_FATAL_TEMPO;5,ULTIMATE_FATAL_TEMPO,Enchanted Book,item,Enchanted Books,"fishing,foraging,kuudra",5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Fatal Tempo V
+Attacking increases your 
+Ferocity by 50% per hit,
+capped at 200% for 3 seconds
+after your last attack.
+You can only have 1 Ultimate
+Enchantment on an item!
+Sources:
+- Kuudra (I-V)
+- Bazaar (I-V)
+Applied To:
+- Fishing Rod
+- Sword
+- Longsword
+- Axe
+- Bow
+- Gauntlet
+Requirements:
+- Enchanting Level 37
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fatal_Tempo,neu
+ULTIMATE_CROP_FEVER;5,ULTIMATE_CROP_FEVER,Enchanted Book,item,Enchanted Books,farming,5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Crop Fever V
+When breaking crops, there is a
+0.005% chance to trigger Crop
+Fever for 60s which grants:
+- Additional crop rolls
+- +15 Overbloom
+- +100 Farming Fortune
+You can only have 1 Ultimate
+Enchantment on an item!
+Sources:
+- Moonflower Collection (I)
+- Bazaar (I-V)
+Applied To:
+- Farming Tool
+Requirements:
+- Enchanting Level 32
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Crop_Fever,neu
+ULTIMATE_COMBO;5,ULTIMATE_COMBO,Enchanted Book,item,Enchanted Books,dungeon,5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Combo V
+Increases your damage by +5%
+per kill up to 10 kills
+within 10s.
+You can only have 1 Ultimate
+Enchantment on an item!
+Sources:
+- Catacombs (I-V)
+- Bazaar (I-V)
+Applied To:
+- Sword
+- Longsword
+- Gauntlet
+Requirements:
+- Enchanting Level 24
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Combo,neu
+ULTIMATE_CHIMERA;5,ULTIMATE_CHIMERA,Enchanted Book,item,Enchanted Books,"event,foraging,pet",5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Chimera V
+Copies 100% of your active
+pet's stats.
+You can only have 1 Ultimate
+Enchantment on an item!
+Sources:
+- Mythological Event (I-V)
+- Bazaar (I-V)
+Applied To:
+- Sword
+- Longsword
+- Gauntlet
+Requirements:
+- Enchanting Level 31
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Chimera,neu
+ULTIMATE_BOBBIN_TIME;5,ULTIMATE_BOBBIN_TIME,Enchanted Book,item,Enchanted Books,fishing,3,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Bobbin' Time V
+Increases all Fishing Stats and  Magic Find by
+1.0% per fishing bobber within 30 blocks, up to
+5 bobbers.
+You can only have 1 Ultimate
+Enchantment on an item!
+Sources:
+- Fishing (III)
+- Bazaar (III-V)
+Applied To:
+- Armor
+Requirements:
+- Enchanting Level 24
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bobbin%27_Time,neu
+ULTIMATE_BANK;5,ULTIMATE_BANK,Enchanted Book,item,Enchanted Books,dungeon,5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Bank V
+Saves 50% of your coins on
+death. Additionally, enemies
+drop +2.5 coins when killed.
+You can only have 1 Ultimate
+Enchantment on an item!
+Sources:
+- Catacombs (I-V)
+- Bazaar (I-V)
+Applied To:
+- Armor
+Requirements:
+- Enchanting Level 16
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bank,neu
+TURBO_WHEAT;7,TURBO_WHEAT,Enchanted Book,item,Enchanted Books,farming,7,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Turbo-Wheat VII
+Grants +35 Wheat Fortune.
+Sources:
+- Jacob's Farming Contest (I)
+- Bazaar (I-V)
+- Turbo Gourd (VI)
+- Enchanted Turbo Gourd (VII)
+Applied To:
+- Farming Tool
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Turbo-Wheat,neu
+TURBO_WARTS;7,TURBO_WARTS,Enchanted Book,item,Enchanted Books,farming,7,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Turbo-Warts VII
+Grants +35 Nether Wart Fortune.
+Sources:
+- Jacob's Farming Contest (I)
+- Bazaar (I-V)
+- Turbo Gourd (VI)
+- Enchanted Turbo Gourd (VII)
+Applied To:
+- Farming Tool
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Turbo-Warts,neu
+TURBO_SUNFLOWER;7,TURBO_SUNFLOWER,Enchanted Book,item,Enchanted Books,farming,7,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Turbo-Sunflower VII
+Grants +35 Sunflower Fortune.
+Sources:
+- Jacob's Farming Contest (I)
+- Bazaar (I-V)
+- Turbo Gourd (VI)
+- Enchanted Turbo Gourd (VII)
+Applied To:
+- Farming Tool
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Turbo-Sunflower,neu
+TURBO_ROSE;7,TURBO_ROSE,Enchanted Book,item,Enchanted Books,farming,7,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Turbo-Rose VII
+Grants +35 Wild Rose Fortune.
+Sources:
+- Jacob's Farming Contest (I)
+- Bazaar (I-V)
+- Turbo Gourd (VI)
+- Enchanted Turbo Gourd (VII)
+Applied To:
+- Farming Tool
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Turbo-Rose,neu
+TURBO_PUMPKIN;7,TURBO_PUMPKIN,Enchanted Book,item,Enchanted Books,farming,7,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Turbo-Pumpkin VII
+Grants +35 Pumpkin Fortune.
+Sources:
+- Jacob's Farming Contest (I)
+- Bazaar (I-V)
+- Turbo Gourd (VI)
+- Enchanted Turbo Gourd (VII)
+Applied To:
+- Farming Tool
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Turbo-Pumpkin,neu
+TURBO_POTATO;7,TURBO_POTATO,Enchanted Book,item,Enchanted Books,farming,7,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Turbo-Potato VII
+Grants +35 Potato Fortune.
+Sources:
+- Jacob's Farming Contest (I)
+- Bazaar (I-V)
+- Turbo Gourd (VI)
+- Enchanted Turbo Gourd (VII)
+Applied To:
+- Farming Tool
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Turbo-Potato,neu
+TURBO_MUSHROOMS;7,TURBO_MUSHROOMS,Enchanted Book,item,Enchanted Books,farming,7,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Turbo-Mushrooms VII
+Grants +35 Mushroom Fortune.
+Sources:
+- Jacob's Farming Contest (I)
+- Bazaar (I-V)
+- Turbo Gourd (VI)
+- Enchanted Turbo Gourd (VII)
+Applied To:
+- Farming Tool
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Turbo-Mushrooms,neu
+TURBO_MOONFLOWER;7,TURBO_MOONFLOWER,Enchanted Book,item,Enchanted Books,farming,7,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Turbo-Moonflower VII
+Grants +35 Moonflower Fortune.
+Sources:
+- Jacob's Farming Contest (I)
+- Bazaar (I-V)
+- Turbo Gourd (VI)
+- Enchanted Turbo Gourd (VII)
+Applied To:
+- Farming Tool
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Turbo-Moonflower,neu
+TURBO_MELON;7,TURBO_MELON,Enchanted Book,item,Enchanted Books,farming,7,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Turbo-Melon VII
+Grants +35 Melon Slice Fortune.
+Sources:
+- Jacob's Farming Contest (I)
+- Bazaar (I-V)
+- Turbo Gourd (VI)
+- Enchanted Turbo Gourd (VII)
+Applied To:
+- Farming Tool
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Turbo-Melon,neu
+TURBO_COCO;7,TURBO_COCO,Enchanted Book,item,Enchanted Books,farming,7,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Turbo-Cocoa VII
+Grants +35 Cocoa Beans Fortune.
+Sources:
+- Jacob's Farming Contest (I)
+- Bazaar (I-V)
+- Turbo Gourd (VI)
+- Enchanted Turbo Gourd (VII)
+Applied To:
+- Farming Tool
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Turbo-Cocoa,neu
+TURBO_CARROT;7,TURBO_CARROT,Enchanted Book,item,Enchanted Books,farming,7,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Turbo-Carrot VII
+Grants +35 Carrot Fortune.
+Sources:
+- Jacob's Farming Contest (I)
+- Bazaar (I-V)
+- Turbo Gourd (VI)
+- Enchanted Turbo Gourd (VII)
+Applied To:
+- Farming Tool
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Turbo-Carrot,neu
+TURBO_CANE;7,TURBO_CANE,Enchanted Book,item,Enchanted Books,farming,7,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Turbo-Cane VII
+Grants +35 Sugar Cane Fortune.
+Sources:
+- Jacob's Farming Contest (I)
+- Bazaar (I-V)
+- Turbo Gourd (VI)
+- Enchanted Turbo Gourd (VII)
+Applied To:
+- Farming Tool
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Turbo-Cane,neu
+TURBO_CACTUS;7,TURBO_CACTUS,Enchanted Book,item,Enchanted Books,farming,7,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Turbo-Cacti VII
+Grants +35 Cactus Fortune.
+Sources:
+- Jacob's Farming Contest (I)
+- Bazaar (I-V)
+- Turbo Gourd (VI)
+- Enchanted Turbo Gourd (VII)
+Applied To:
+- Farming Tool
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Turbo-Cacti,neu
+TRUE_PROTECTION;1,TRUE_PROTECTION,Enchanted Book,item,Enchanted Books,,1,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+True Protection I
+Grants +5 True Defense.
+Sources:
+- Old Shaman Nyko (I)
+- Bazaar (I)
+Applied To:
+- Chestplate
+Requirements:
+- Enchanting Level 15
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/True_Protection,neu
+TRIPLE_STRIKE;5,TRIPLE_STRIKE,Enchanted Book,item,Enchanted Books,,5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Triple-Strike V
+Increases melee damage dealt by
+50% for the first three hits
+on a mob.
+Sources:
+- Enchantment Table (I-IV)
+- Experiments (I-V)
+- Bazaar (V)
+Applied To:
+- Sword
+- Longsword
+- Gauntlet
+Requirements:
+- Enchanting Level 19
+Conflicts:
+- First Strike
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Triple-Strike,neu
+TRANSYLVANIAN;5,TRANSYLVANIAN,Enchanted Book,item,Enchanted Books,,2,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Transylvanian V
+Heal 4❤/s per enemy within 10
+blocks, up to 40❤/s.
+Sources:
+- Hemovibe Collection (IV)
+- Bazaar (IV-V)
+Applied To:
+- Helmet
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Transylvanian,neu
+TOXOPHILITE;1,TOXOPHILITE,Enchanted Book,item,Enchanted Books,,1,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Toxophilite I
+Gain 3% extra Combat XP. Grants
++3.7 Crit Chance.
+50k Combat XP to tier up!
+Gain 50k Combat XP for Tier II
+Gain 100k Combat XP for Tier III
+Gain 250k Combat XP for Tier IV
+Gain 500k Combat XP for Tier V
+Gain 1m Combat XP for Tier VI
+Gain 1,5m Combat XP for Tier VII
+Gain 2m Combat XP for Tier VIII
+Gain 2,5m Combat XP for Tier IX
+Gain 3m Combat XP for Tier X
+▲ Toxophilite cannot be combined!
+Sources:
+- Community Shop (I)
+- Bazaar (I)
+Applied To:
+- Bow
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Toxophilite,neu
+TITAN_KILLER;7,TITAN_KILLER,Enchanted Book,item,Enchanted Books,,7,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Titan Killer VII
+Increases damage dealt by 20%
+for every 100 defense your
+target has up to 80%.
+Sources:
+- Enchantment Table (I-V)
+- Experiments (VI-VII)
+- Bazaar (VI-VII)
+Applied To:
+- Sword
+- Longsword
+- Gauntlet
+Requirements:
+- Enchanting Level 28
+Conflicts:
+- Giant Killer
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Titan_Killer,neu
+TIDAL;3,TIDAL,Enchanted Book,item,Enchanted Books,fishing,3,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Tidal III
+Increases your  Defense by +15%
+against Sea Creatures.
+Sources:
+- Lukas the Aquarist (I)
+- Bazaar (I-III)
+Applied To:
+- Leggings
+Requirements:
+- Enchanting Level 13
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Tidal,neu
+THUNDERLORD;7,THUNDERLORD,Enchanted Book,item,Enchanted Books,dungeon,7,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Thunderlord VII
+Every 3 hits on a monster,
+strike lightning, dealing
+60% of the hit's damage.
+Sources:
+- Enchantment Table (I-V)
+- Experiments (VI)
+- Catacombs (VI-VII)
+- Bazaar (VI-VII)
+Applied To:
+- Sword
+- Longsword
+- Gauntlet
+Requirements:
+- Enchanting Level 14
+Conflicts:
+- Thunderbolt
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Thunderlord,neu
+THUNDERBOLT;7,THUNDERBOLT,Enchanted Book,item,Enchanted Books,,7,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Thunderbolt VII
+Every 3 hits on a monster, strike
+lightning, dealing 30% of the hit's
+damage to up to 10 monsters within 2
+blocks.
+Sources:
+- Enchantment Table (I-V)
+- Experiments (VI-VII)
+- Bazaar (VI-VII)
+Applied To:
+- Sword
+- Longsword
+- Gauntlet
+Requirements:
+- Enchanting Level 20
+Conflicts:
+- Thunderlord
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Thunderbolt,neu
+THORNS;4,THORNS,Enchanted Book,item,Enchanted Books,dungeon,4,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Thorns IV
+Grants a 50% chance to rebound 12%
+of damage dealt back at the attacker.
+Sources:
+- Enchantment Table (I-III)
+- Prickly Creeper (IV)
+Applied To:
+- Armor
+Conflicts:
+- Reflection
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Thorns,neu
+TELEKINESIS;1,TELEKINESIS,Enchanted Book,item,Enchanted Books,"farming,fishing,foraging,mining",1,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Telekinesis I
+Block and mob drops go directly
+into your inventory.
+Source:
+I: Enchantment Table,
+Rusty
+Applied To:
+- Fishing Weapon
+- Fishing Rod
+- Axe
+- Hoe
+- Bow
+- Drill
+- Pickaxe
+- Sword
+- Shovel
+- Shears
+- Gauntlet
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Telekinesis,neu
+TABASCO;3,TABASCO,Enchanted Book,item,Enchanted Books,"fishing,foraging,pet",2,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Tabasco III
+Grants +3 weapon damage if
+you don't have a Dragon pet
+equipped.
+Sources:
+- Chili Pepper Collection (II)
+- Bazaar (II-III)
+Applied To:
+- Fishing Rod
+- Sword
+- Axe
+- Longsword
+- Gauntlet
+- Bow
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Tabasco,neu
+SYPHON;5,SYPHON,Enchanted Book,item,Enchanted Books,,5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Drain V
+Regen +2.5 Vitality every time you
+hit a mob.
+(1s Cooldown).
+Sources:
+- Enchantment Table (I-III)
+- Experiments (I-V)
+- Bazaar (IV-V)
+- Vargul (V)
+Applied To:
+- Sword
+- Longsword
+- Gauntlet
+Requirements:
+- Enchanting Level 15
+Conflicts:
+- Life Steal
+- Mana Steal
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Drain,neu
+SUNDER;6,SUNDER,Enchanted Book,item,Enchanted Books,"farming,foraging",6,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Sunder VI
+Grants +75 ☘ Farming
+Fortune, which increases your
+chance for multiple crops.
+Can be applied to Axes.
+Source:
+VI: Locust Pests
+Applied To:
+- Axe
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Sunder,neu
+SUGAR_RUSH;3,SUGAR_RUSH,Enchanted Book,item,Enchanted Books,event,3,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Sugar Rush III
+Grants +6  Speed.
+Sources:
+- Spooky Festival (I-III)
+- Bazaar (I-III)
+Applied To:
+- Boots
+Requirements:
+- Enchanting Level 7
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Sugar_Rush,neu
+STRONG_MANA;10,STRONG_MANA,Enchanted Book,item,Enchanted Books,kuudra,10,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Strong Vitality X
+Convert 20% of  Vitality used as 
+Strength for 10s. (Max 30
+Strength).
+Sources:
+- Kuudra (I-X)
+- Bazaar (I-X)
+Applied To:
+- Armor
+Requirements:
+- Enchanting Level 22
+Conflicts:
+- Hardened Vitality
+- Vivacious Vitality
+- Vampiric Vitality
+MYTHIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Strong_Vitality,neu
+STEALTH;6,STEALTH,Enchanted Book,item,Enchanted Books,,6,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Stealth VI
+ Timid mobs have a 60% chance to
+remain still instead of fleeing.
+Sources:
+- Chillblade and Chillshot (I)
+- Bazaar (I-V)
+- Distant Echo (VI)
+Applied To:
+- Boots
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Stealth,neu
+SPIKED_HOOK;7,SPIKED_HOOK,Enchanted Book,item,Enchanted Books,"fishing,mining",7,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Spiked Hook VII
+Fishing rod deals 35% more damage
+to monsters.
+Sources:
+- Enchantment Table (I-V)
+- Fishing (VI)
+- Bazaar (VI)
+- Octopus Tendril (VII)
+Applied To:
+- Fishing Rod
+Requirements:
+- Enchanting Level 18
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Spiked_Hook,neu
+SNIPE;4,SNIPE,Enchanted Book,item,Enchanted Books,,4,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Snipe IV
+Arrows deal +4% damage for
+every 10 blocks travelled.
+Sources:
+- Enchantment Table (I-III)
+- Experiments (IV)
+- Bazaar (IV)
+Applied To:
+- Bow
+Requirements:
+- Enchanting Level 6
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Snipe,neu
+SMOLDERING;5,SMOLDERING,Enchanted Book,item,Enchanted Books,,5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Smoldering V
+Increases damage dealt to 
+Infernal mobs by 30%.
+Sources:
+- Smoldering Blazes (I)
+- Bazaar (I-V)
+Applied To:
+- Sword
+- Longsword
+- Gauntlet
+- Bow
+Requirements:
+- Enchanting Level 23
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Smoldering,neu
+SMITE;7,SMITE,Enchanted Book,item,Enchanted Books,dungeon,7,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Smite VII
+Increases damage dealt to 
+Skeletal,  Wither and  Undead
+mobs by 50%.
+Sources:
+- Enchantment Table (I-V)
+- Bazaar (VI)
+- Catacombs (VII)
+- Severed Hand (VII)
+Applied To:
+- Sword
+- Longsword
+- Gauntlet
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Smite,neu
+SMELTING_TOUCH;1,SMELTING_TOUCH,Enchanted Book,item,Enchanted Books,"foraging,mining",1,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Smelting Touch I
+Automatically smelts broken
+blocks into their smelted form.
+Source:
+- Enchantment Table (I)
+Applied To:
+- Shovel
+- Pickaxe
+- Axe
+- Drill
+- Gauntlet
+Conflicts:
+- Silk Touch
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Smelting_Touch,neu
+SMARTY_PANTS;5,SMARTY_PANTS,Enchanted Book,item,Enchanted Books,slayer,5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Smarty Pants V
+Grants +25 Intelligence.
+Sources:
+- Voidgloom Seraph (I-V)
+- Bazaar (I-V)
+Applied To:
+- Leggings
+Requirements:
+- Enchanting Level 21
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Smarty_Pants,neu
+SMALL_BRAIN;5,SMALL_BRAIN,Enchanted Book,item,Enchanted Books,,3,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Small Brain V
+Grants -15 Intelligence and +3
+True Defense.
+Sources:
+- Raffle of the Century (III)
+- Bazaar (III-V)
+Applied To:
+- Helmet
+Requirements:
+- Enchanting Level 21
+Conflicts:
+- Big Brain
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Small_Brain,neu
+SILK_TOUCH;1,SILK_TOUCH,Enchanted Book,item,Enchanted Books,,1,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Silk Touch I
+Allows you to collect normally
+unobtainable block drops.
+Source:
+- Enchantment Table (I)
+Applied To:
+- Tools
+Conflicts:
+- Fortune
+- Smelting Touch
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Silk_Touch,neu
+SHARPNESS;7,SHARPNESS,Enchanted Book,item,Enchanted Books,,7,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Sharpness VII
+Increases melee damage dealt by
+65%
+Sources:
+- Enchantment Table (I-V)
+- Dark Auction (VI)
+- Experiments (VI-VII)
+- Bazaar (VI-VII)
+- Scorpius (VII)
+Applied To:
+- Sword
+- Longsword
+- Gauntlet
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Sharpness,neu
+SCUBA;5,SCUBA,Enchanted Book,item,Enchanted Books,,5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Scuba 5
+Grants +5 Pressure Resistance.
+Sources:
+- Sea Lumies Collection (I)
+- Bazaar (I-V)
+- Vibrant Coral (V)
+Applied To:
+- Armor
+Requirements:
+- Enchanting Level 5
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Scuba,neu
+SCAVENGER;6,SCAVENGER,Enchanted Book,item,Enchanted Books,"dungeon,event",6,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Scavenger VI
+Scavenge 1.8 Coins per monster
+level on kill.
+Sources:
+- Enchantment Table (I-III)
+- Season of Jerry (IV)
+- Experiments (IV-V)
+- Bazaar (IV-V)
+- Catacombs (V)
+- Golden Bounty (VI)
+Applied To:
+- Sword
+- Longsword
+- Gauntlet
+Requirements:
+- Enchanting Level 1
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Scavenger,neu
+RESPITE;5,RESPITE,Enchanted Book,item,Enchanted Books,,5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Respite V
+Grants +15 Health Regen while out
+of combat.
+Sources:
+- Bayou Sludge (I)
+- Experiments (I-V)
+- Bazaar (I-V)
+Applied To:
+- Armor
+Requirements:
+- Enchanting Level 23
+Conflicts:
+- Rejuvenate
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Respite,neu
+RESPIRATION;4,RESPIRATION,Enchanted Book,item,Enchanted Books,,4,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Respiration IV
+Grants +60 Respiration, which
+increases the amount of time you
+can stay under water.
+Sources:
+- Enchantment Table (I-III)
+- Nemo's Shop (IV)
+- Bazaar (IV)
+Applied To:
+- Helmet
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Respiration,neu
+REPLENISH;1,REPLENISH,Enchanted Book,item,Enchanted Books,farming,1,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Replenish I
+Upon breaking crops, nether wart,
+cocoa, wild rose, or sunflower,
+automatically replant from materials
+in your inventory.
+Sources:
+- Bazaar (I)
+- Cocoa Beans Collection (I)
+Applied To:
+- Farming Tool
+Requirements:
+- Enchanting Level 7
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Replenish,neu
+REJUVENATE;5,REJUVENATE,Enchanted Book,item,Enchanted Books,dungeon,5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Rejuvenate V
+Grants +5 Health Regen.
+Sources:
+- Catacombs (I-V)
+- Bazaar (I-V)
+Applied To:
+- Armor
+Requirements:
+- Enchanting Level 10
+Conflicts:
+- Respite
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rejuvenate,neu
+REFLECTION;5,REFLECTION,Enchanted Book,item,Enchanted Books,"dungeon,rift",5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Reflection V
+Grants +10 Intelligence.
+Grants +5 True Defense.
+When damaged by an arrow, deal 30x your
+ Intelligence to its shooter.
+Sources:
+- Rift Mirrorverse (I-V)
+- Bazaar (I-V)
+Applied To:
+- Chestplate
+Requirements:
+- Enchanting Level 24
+Conflicts:
+- Thorns
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Reflection,neu
+RAINBOW;3,RAINBOW,Enchanted Book,item,Enchanted Books,,3,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Rainbow III
+Grants an 80% chance to
+change the color of a sheep when
+shearing it, which will also
+flip it, of course.
+Sources:
+- Enchantment Table (I)
+- Mollim (II)
+- Raffle of the Century (III)
+Applied To:
+- Shears
+Requirements:
+- Enchanting Level 6
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rainbow,neu
+QUICK_BITE;5,QUICK_BITE,Enchanted Book,item,Enchanted Books,fishing,5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Quick Bite V
+Makes fish swim 25% faster towards
+your bobber.
+Sources:
+- Fishing (I)
+- Bazaar (I-V)
+Applied To:
+- Fishing Rod
+Requirements:
+- Enchanting Level 23
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Quick_Bite,neu
+QUANTUM;5,QUANTUM,Enchanted Book,item,Enchanted Books,"rift,slayer",3,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Quantum V
+Grants +3 Vitality on weekdays and
++2☯ of a random Wisdom stat on
+weekends.
+Sources:
+- Riftstalker Bloodfiend (III)
+- Bazaar (III-V)
+Applied To:
+- Necklace
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Quantum,neu
+PUNCH;2,PUNCH,Enchanted Book,item,Enchanted Books,,2,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Punch II
+Increases arrow knockback by
+6 blocks.
+Source:
+- Enchantment Table (I-II)
+Applied To:
+- Bow
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Punch,neu
+PROTECTION;7,PROTECTION,Enchanted Book,item,Enchanted Books,,7,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Protection VII
+Grants +30  Defense.
+Sources:
+- Enchantment Table (I-V)
+- Dark Auction (VI)
+- Experiments (VI-VII)
+- Bazaar (VI-VII)
+- Scorpius (VII)
+Applied To:
+- Armor
+Conflicts:
+- Fire Protection
+- Blast Protection
+- Projectile Protection
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Protection,neu
+PROSPERITY;5,PROSPERITY,Enchanted Book,item,Enchanted Books,fishing,5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Prosperity V
+Grants +15  Health.
+Sources:
+- Fishing (I)
+- Bazaar (I-V)
+Applied To:
+- Gloves
+- Belt
+- Necklace
+- Bracelet
+- Cloak
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Prosperity,neu
+PROSECUTE;6,PROSECUTE,Enchanted Book,item,Enchanted Books,,6,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Prosecute VI
+Increases damage dealt by 1%
+for each percent of health
+your target has.
+Sources:
+- Enchantment Table (I-V)
+- Experiments (V-VI)
+- Bazaar (VI)
+Applied To:
+- Sword
+- Longsword
+- Gauntlet
+Requirements:
+- Enchanting Level 25
+Conflicts:
+- Execute
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Prosecute,neu
+PROJECTILE_PROTECTION;7,PROJECTILE_PROTECTION,Enchanted Book,item,Enchanted Books,,7,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Projectile Protection VII
+Grants +49  Defense against
+projectiles.
+Sources:
+- Enchantment Table (I-V)
+- Experiments (VI-VII)
+- Bazaar (VI-VII)
+Applied To:
+- Armor
+Conflicts:
+- Fire Protection
+- Blast Protection
+- Protection
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Projectile_Protection,neu
+PRISTINE;5,PRISTINE,Enchanted Book,item,Enchanted Books,"foraging,mining",5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Prismatic V
+Grants +2.5  Pristine, which
+increases the chance to improve the
+quality of dropped Gemstones.
+Sources:
+- Gemstone Collection (I)
+- Bazaar (I-V)
+Applied To:
+- Pickaxe
+- Drill
+- Gauntlet
+Requirements:
+- Enchanting Level 22
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Prismatic,neu
+POWER;7,POWER,Enchanted Book,item,Enchanted Books,,7,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Power VII
+Increases bow damage by 65%.
+Sources:
+- Enchantment Table (I-V)
+- Dark Auction (VI)
+- Experiments (VI-VII)
+- Bazaar (VI-VII)
+- Scorpius (VII)
+Applied To:
+- Bow
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Power,neu
+PISCARY;7,PISCARY,Enchanted Book,item,Enchanted Books,fishing,7,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Piscary VII
+Grants +7 Fishing Speed.
+Sources:
+- Enchantment Table (I-V)
+- Fishing (VI)
+- Bazaar (VI)
+- Troubled Bubble (VII)
+Applied To:
+- Fishing Rod
+Requirements:
+- Enchanting Level 8
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Piscary,neu
+PIERCING;1,PIERCING,Enchanted Book,item,Enchanted Books,,1,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Piercing I
+Arrows travel through enemies.
+The extra targets hit take 25%
+of the damage.
+Source:
+- Enchantment Table (I)
+Applied To:
+- Bow
+Requirements:
+- Enchanting Level 17
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Piercing,neu
+PETALFALL;5,PETALFALL,Enchanted Book,item,Enchanted Books,"foraging,pet",5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Petalfall V
+Grants +1 Timber.
+Sources:
+- Miria's Shop (Level 3+) (I)
+- Bazaar (I-V)
+Applied To:
+- Axe
+Requirements:
+- Enchanting Level 12
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Petalfall,neu
+PESTERMINATOR;6,PESTERMINATOR,Enchanted Book,item,Enchanted Books,farming,6,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Pesterminator VI
+Grants +12 Farming Fortune and
++6 Bonus Pest Chance, which
+increases your chance to spawn
+bonus Pests on The Garden.
+Sources:
+- Beetle Pest (I)
+- Bazaar (I-V)
+- A Beginner's Guide to Pesthunting (VI)
+Applied To:
+- Armor
+Requirements:
+- Enchanting Level 10
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pesterminator,neu
+PALEONTOLOGIST;5,PALEONTOLOGIST,Enchanted Book,item,Enchanted Books,"foraging,mining",5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Paleontologist V
+Increases chances of finding a
+Suspicious Scrap when mining in
+Glacite Mineshafts by 12.5%.
+Sources:
+- Fossil Excavation (I)
+- Bazaar (I-V)
+Applied To:
+- Pickaxe
+- Drill
+- Gauntlet
+Requirements:
+- Enchanting Level 27
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Paleontologist,neu
+OVERLOAD;5,OVERLOAD,Enchanted Book,item,Enchanted Books,dungeon,5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Overload V
+Increases  Crit Damage by 5% and
+ Crit Chance by 5%. Having a
+Critical chance above 100% grants a
+chance to perform a Mega Critical Hit
+dealing 50% extra damage.
+Sources:
+- Catacombs (I-V)
+- Bazaar (I-V)
+Applied To:
+- Bow
+Requirements:
+- Enchanting Level 33
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Overload,neu
+MANA_VAMPIRE;10,MANA_VAMPIRE,Enchanted Book,item,Enchanted Books,kuudra,10,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Vampiric Vitality X
+Heal for 1❤ per  Vitality used.
+Sources:
+- Kuudra (I-X)
+- Bazaar (I-X)
+Applied To:
+- Armor
+Requirements:
+- Enchanting Level 22
+Conflicts:
+- Hardened Vitality
+- Vivacious Vitality
+- Strong Vitality
+MYTHIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Vampiric_Vitality,neu
+MANA_STEAL;3,MANA_STEAL,Enchanted Book,item,Enchanted Books,slayer,3,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Mana Steal III
+Regain 0.75% of your mana on
+hit.
+Sources:
+- Voidgloom Seraph (I-III)
+- Bazaar (I-III)
+Applied To:
+- Sword
+- Longsword
+- Gauntlet
+Requirements:
+- Enchanting Level 20
+Conflicts:
+- Life Steal
+- Drain
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Mana_Steal,neu
+MAGNET;6,MAGNET,Enchanted Book,item,Enchanted Books,fishing,6,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Magnet VI
+Grants 6 additional
+experience orbs every time you
+successfully catch a fish.
+Sources:
+- Enchantment Table (I-V)
+- Fishing (VI)
+- Bazaar (VI)
+Applied To:
+- Fishing Rod
+Requirements:
+- Enchanting Level 13
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Magnet,neu
+MAGMARIZER;6,MAGMARIZER,Enchanted Book,item,Enchanted Books,fishing,6,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Pyroclasm VI
+Increases damage dealt to 
+Magmatic mobs by 80%.
+Sources:
+- Enchantment Table (I-V)
+- Fishing (VI)
+- Bazaar (VI)
+Applied To:
+- Fishing Rod
+- Sword
+- Longsword
+- Gauntlet
+Requirements:
+- Enchanting Level 9
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pyroclasm,neu
+LURE;6,LURE,Enchanted Book,item,Enchanted Books,fishing,6,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Lure VI
+Shortens the maximum time it
+takes to catch something by
+30%.
+Sources:
+- Enchantment Table (I-V)
+- Fishing (VI)
+- Bazaar (VI)
+Applied To:
+- Fishing Rod
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Lure,neu
+LUCK_OF_THE_SEA;7,LUCK_OF_THE_SEA,Enchanted Book,item,Enchanted Books,fishing,7,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Luck of the Sea VII
+Grants +3.5 Treasure Chance, which
+increases the chance of fishing
+treasure.
+Sources:
+- Enchantment Table (I-V)
+- Bazaar (VI)
+- Junker Joel (VI)
+- Gold Bottle Cap (VII)
+Applied To:
+- Fishing Rod
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Luck_of_the_Sea,neu
+LUCK;7,LUCK,Enchanted Book,item,Enchanted Books,event,7,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Luck VII
+Increases the chance for
+Monsters to drop their armor by
+35%
+Sources:
+- Enchantment Table (I-V)
+- Season of Jerry (VI)
+- Experiments (VI-VII)
+- Bazaar (VI-VII)
+Applied To:
+- Sword
+- Longsword
+- Gauntlet
+Requirements:
+- Enchanting Level 3
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Luck,neu
+LOOTING;5,LOOTING,Enchanted Book,item,Enchanted Books,"event,fishing",5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Looting V
+Increases the chance of a
+Monster dropping an item by
+75%.
+Sources:
+- Enchantment Table (I-III)
+- Season of Jerry (IV)
+- Experiments (IV-V)
+- Bazaar (IV-V)
+Applied To:
+- Fishing Rod
+- Sword
+- Longsword
+- Gauntlet
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Looting,neu
+LIFE_STEAL;5,LIFE_STEAL,Enchanted Book,item,Enchanted Books,event,5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Life Steal V
+Heal 12❤ every time you hit a mob.
+Sources:
+- Enchantment Table (I-III)
+- Spooky Festival (IV)
+- Experiments (IV-V)
+- Bazaar (IV-V)
+Applied To:
+- Sword
+- Longsword
+- Gauntlet
+Requirements:
+- Enchanting Level 5
+Conflicts:
+- Drain
+- Mana Steal
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Life_Steal,neu
+LETHALITY;6,LETHALITY,Enchanted Book,item,Enchanted Books,dungeon,6,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Lethality VI
+Reduces the  Defense of your
+target by 9% for 4s each time you
+hit them with melee. Stacks up to 4
+times.
+Sources:
+- Enchantment Table (I-V)
+- Catacombs (VI)
+- Experiments (VI)
+- Bazaar (VI)
+Applied To:
+- Sword
+- Longsword
+- Gauntlet
+Requirements:
+- Enchanting Level 14
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Lethality,neu
+LAPIDARY;5,LAPIDARY,Enchanted Book,item,Enchanted Books,"foraging,mining",5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Lapidary V
+Grants +50 Gemstone Fortune and
++100 Mining Speed while mining
+Gemstones.
+Sources:
+- Crystal Nucleus (I)
+- Bazaar (I-V)
+Applied To:
+- Pickaxe
+- Drill
+- Gauntlet
+Requirements:
+- Enchanting Level 22
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Lapidary,neu
+KNOCKBACK;2,KNOCKBACK,Enchanted Book,item,Enchanted Books,fishing,2,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Knockback II
+Increases knockback by 6
+blocks.
+Source:
+- Enchantment Table (I-II)
+Applied To:
+- Shiny Rod
+- Sword
+- Longsword
+- Gauntlet
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Knockback,neu
+KARMA;5,KARMA,Enchanted Book,item,Enchanted Books,"foraging,mining",5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Karma V
+Grants a 5% chance for Tree Gifts
+to contain double loot.
+Sources:
+- Tree Gifts (I)
+- Bazaar (I-V)
+- Forest's Favor (VI)
+Applied To:
+- Axe
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Karma,neu
+INFINITE_QUIVER;10,INFINITE_QUIVER,Enchanted Book,item,Enchanted Books,dungeon,10,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Infinite Quiver X
+Saves arrows 30% of the time
+when you fire your bow.
+Sources:
+- Enchantment Table (I-V)
+- Catacombs (VI-X)
+- Bazaar (VI-X)
+Applied To:
+- Bow
+Requirements:
+- Enchanting Level 2
+MYTHIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Infinite_Quiver,neu
+IMPALING;5,IMPALING,Enchanted Book,item,Enchanted Books,fishing,5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Impaling V
+Increases damage dealt to 
+Aquatic mobs by 30%.
+Source:
+- Enchantment Table (I-V)
+Applied To:
+- Fishing Rod
+- Sword
+- Longsword
+- Gauntlet
+- Bow
+Requirements:
+- Enchanting Level 12
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Impaling,neu
+ICE_COLD;5,ICE_COLD,Enchanted Book,item,Enchanted Books,,5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Ice Cold V
+Grants +5 Cold Resistance.
+Sources:
+- Frozen Corpses (I)
+- Bazaar (I-V)
+Applied To:
+- Armor
+Requirements:
+- Enchanting Level 30
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ice_Cold,neu
+HECATOMB;1,HECATOMB,Enchanted Book,item,Enchanted Books,dungeon,1,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Hecatomb I
+Gain +0.28% Catacombs XP & +0.56%
+Class XP, doubled on S+ runs.
+Grants +2.6❤ per 10 Catacombs levels.
+Complete 2 S runs for Tier II
+Complete 5 S runs for Tier III
+Complete 10 S runs for Tier IV
+Complete 20 S runs for Tier V
+Complete 30 S runs for Tier VI
+Complete 40 S runs for Tier VII
+Complete 60 S runs for Tier VIII
+Complete 80 S runs for Tier IX
+Complete 100 S runs for Tier X
+▲ Hecatomb cannot be combined!
+Sources:
+- Community Shop (I)
+- Bazaar (I)
+Applied To:
+- Helmet
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hecatomb,neu
+HARVESTING;6,HARVESTING,Enchanted Book,item,Enchanted Books,farming,6,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Harvesting VI
+Grants +75 ☘ Farming
+Fortune, which increases your
+chance for multiple crops.
+Sources:
+- Enchantment Table (I-V)
+- Shiny Pigs (VI)
+- Bazaar (VI)
+Applied To:
+- Farming Tool
+Requirements:
+- Enchanting Level 2
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Harvesting,neu
+HARDENED_MANA;10,HARDENED_MANA,Enchanted Book,item,Enchanted Books,kuudra,10,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Hardened Vitality X
+Convert 40% of  Vitality used as 
+Defense for 10s. (Max 25 Defense).
+Sources:
+- Kuudra (I-X)
+- Bazaar (I-X)
+Applied To:
+- Armor
+Requirements:
+- Enchanting Level 22
+Conflicts:
+- Strong Vitality
+- Vivacious Vitality
+- Vampiric Vitality
+MYTHIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hardened_Vitality,neu
+GROWTH;7,GROWTH,Enchanted Book,item,Enchanted Books,,7,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Growth VII
+Grants +105  Health.
+Sources:
+- Enchantment Table (I-V)
+- Dark Auction (VI)
+- Experiments (VI-VII)
+- Bazaar (VI-VII)
+- Scorpius (VII)
+Applied To:
+- Armor
+Requirements:
+- Enchanting Level 5
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Growth,neu
+GREEN_THUMB;5,GREEN_THUMB,Enchanted Book,item,Enchanted Books,farming,5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Green Thumb V
+Grants 0.25 Farming Fortune
+per unique visitor served.
+(Excludes SPECIAL Visitors)
+Can be applied to Equipment.
+Sources:
+- SkyMart (I)
+- Bazaar (I-V)
+Applied To:
+- Gloves
+- Belt
+- Necklace
+- Bracelet
+- Cloak
+Requirements:
+- Enchanting Level 24
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Green_Thumb,neu
+GREAT_SPOOK;1,GREAT_SPOOK,Enchanted Book,item,Enchanted Books,,1,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Great Spook I
+Grants +1 Fear on Great Spook
+Armor.
+Source:
+- Tyashoi Alchemist (I)
+Applied To:
+- Armor
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Great_Spook,neu
+GIANT_KILLER;7,GIANT_KILLER,Enchanted Book,item,Enchanted Books,,7,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Giant Killer VII
+Increases damage dealt by 1.2%
+for each percent of extra
+health that your target has
+above you up to 65%.
+Sources:
+- Enchantment Table (I-V)
+- Dark Auction (VI)
+- Experiments (VI-VII)
+- Bazaar (VI-VII)
+- Scorpius (VII)
+Applied To:
+- Sword
+- Longsword
+- Gauntlet
+Requirements:
+- Enchanting Level 8
+Conflicts:
+- Titan Killer
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Giant_Killer,neu
+FROST_WALKER;2,FROST_WALKER,Enchanted Book,item,Enchanted Books,,2,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Frost Walker II
+Ice blocks will be created below
+you when you walk above water in
+a radius of 2 blocks.
+Source:
+I-II: Enchantment Table,
+Ice Collection
+Applied To:
+- Boots
+Conflicts:
+- Depth Strider
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Frost_Walker,neu
+FRAIL;7,FRAIL,Enchanted Book,item,Enchanted Books,fishing,7,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Frail VII
+Sea creatures start with 17.5%
+reduced health.
+Sources:
+- Enchantment Table (I-V)
+- Fishing (VI)
+- Bazaar (VI)
+- Severed Pincer (VII)
+Applied To:
+- Fishing Rod
+Requirements:
+- Enchanting Level 14
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Frail,neu
+FORTUNE;4,FORTUNE,Enchanted Book,item,Enchanted Books,"foraging,mining",4,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Fortune IV
+Grants +45 ☘ Mining
+Fortune, which increases your
+chance for multiple drops.
+Sources:
+- Enchantment Table (I-III)
+- Bazaar (IV)
+- Crystal Nucleus (IV)
+Applied To:
+- Pickaxe
+- Drill
+- Gauntlet
+Conflicts:
+- Silk Touch
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fortune,neu
+FOREST_PLEDGE;6,FOREST_PLEDGE,Enchanted Book,item,Enchanted Books,"foraging,mining",4,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Forest Pledge VI
+Grants +12 Foraging Fortune.
+Sources:
+- Agatha's Shop (Level 3+) (III)
+- Bazaar (III-V)
+- Water Hyacinth (VI)
+Applied To:
+- Armor
+Requirements:
+- Enchanting Level 12
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Forest_Pledge,neu
+FLAME;2,FLAME,Enchanted Book,item,Enchanted Books,,2,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Flame II
+Arrows ignite your enemies for
+4s.
+Source:
+- Enchantment Table (I-II)
+Applied To:
+- Bow
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Flame,neu
+FIRST_STRIKE;5,FIRST_STRIKE,Enchanted Book,item,Enchanted Books,,5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+First Strike V
+Increases melee damage dealt by
+125% for the first hit on a
+mob.
+Sources:
+- Enchantment Table (I-IV)
+- Experiments (V)
+- Bazaar (V)
+Applied To:
+- Sword
+- Longsword
+- Gauntlet
+Requirements:
+- Enchanting Level 10
+Conflicts:
+- Triple-Strike
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/First_Strike,neu
+FIRE_PROTECTION;7,FIRE_PROTECTION,Enchanted Book,item,Enchanted Books,,7,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Fire Protection VII
+Grants +14 True Defense against
+ire and lava.
+Sources:
+- Enchantment Table (I-V)
+- Fireproof Witch (VI)
+- Experiments (VI-VII)
+- Bazaar (VI-VII)
+Applied To:
+- Armor
+Conflicts:
+- Protection
+- Blast Protection
+- Projectile Protection
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fire_Protection,neu
+FIRE_ASPECT;3,FIRE_ASPECT,Enchanted Book,item,Enchanted Books,slayer,3,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Fire Aspect III
+Ignites your enemies for 4s,
+dealing 9% of your damage
+per second.
+Sources:
+- Enchantment Table (I-II)
+- Inferno Demonlord (III)
+- Bazaar (III)
+Applied To:
+- Sword
+- Longsword
+- Gauntlet
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fire_Aspect,neu
+FEROCIOUS_MANA;10,FEROCIOUS_MANA,Enchanted Book,item,Enchanted Books,kuudra,10,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Vivacious Vitality X
+Convert 10% of  Vitality used as 
+Attack Speed for 10s. (Max 5
+Attack Speed).
+Sources:
+- Kuudra (I-X)
+- Bazaar (I-X)
+Applied To:
+- Armor
+Requirements:
+- Enchanting Level 22
+Conflicts:
+- Hardened Vitality
+- Strong Vitality
+- Vampiric Vitality
+MYTHIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Vivacious_Vitality,neu
+FEATHER_FALLING;10,FEATHER_FALLING,Enchanted Book,item,Enchanted Books,"dungeon,mining",10,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Feather Falling X
+Increases how high you can fall
+before taking fall damage by
+10 and reduces fall damage
+by 50%.
+Sources:
+- Enchantment Table (I-V)
+- Catacombs (VI-X)
+- Bazaar (VI-X)
+Applied To:
+- Boots
+MYTHIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Feather_Falling,neu
+FEAST;5,FEAST,Enchanted Book,item,Enchanted Books,farming,5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Feast V
+Grants +10 Overbloom.
+Sources:
+- Grand Bakery (I)
+- Bazaar (I-V)
+Applied To:
+- Farming Tool
+Requirements:
+- Enchanting Level 5
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Feast,neu
+EXPERTISE;1,EXPERTISE,Enchanted Book,item,Enchanted Books,fishing,1,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Expertise I
+Grants +0.6 Sea Creature
+Chance and +2☯ Fishing
+Wisdom when killing Sea
+Creatures.
+Kill 50 Sea Creatures for Tier II
+Kill 100 Sea Creatures for Tier III
+Kill 250 Sea Creatures for Tier IV
+Kill 500 Sea Creatures for Tier V
+Kill 1k Sea Creatures for Tier VI
+Kill 2,5k Sea Creatures for Tier VII
+Kill 5,5k Sea Creatures for Tier VIII
+Kill 10k Sea Creatures for Tier IX
+Kill 15k Sea Creatures for Tier X
+▲ Expertise cannot be combined!
+Sources:
+- Community Shop (I)
+- Bazaar (I)
+Applied To:
+- Fishing Rod
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Expertise,neu
+EXPERIENCE;5,EXPERIENCE,Enchanted Book,item,Enchanted Books,"foraging,mining",5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Experience V
+Grants a 62.5% chance for
+mobs and ores to drop double
+experience.
+Sources:
+- Enchantment Table (I-III)
+- Melancholic Viking (IV)
+- Bazaar (IV-V)
+- Frozen Alex (V)
+Applied To:
+- Sword
+- Pickaxe
+- Longsword
+- Drill
+- Gauntlet
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Experience,neu
+EXECUTE;6,EXECUTE,Enchanted Book,item,Enchanted Books,,6,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Execute VI
+Increases damage dealt by 1.25%
+for each percent of health
+missing on your target.
+Sources:
+- Enchantment Table (I-V)
+- Experiments (VI)
+- Bazaar (VI)
+Applied To:
+- Sword
+- Longsword
+- Gauntlet
+Requirements:
+- Enchanting Level 14
+Conflicts:
+- Prosecute
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Execute,neu
+ENDER_SLAYER;7,ENDER_SLAYER,Enchanted Book,item,Enchanted Books,slayer,7,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Ender Slayer VII
+Increases damage dealt to  Ender
+mobs by 50%.
+Sources:
+- Enchantment Table (I-V)
+- Pearl Dealer (VI)
+- Bazaar (VI)
+- End Stone Idol (VII)
+Applied To:
+- Sword
+- Longsword
+- Gauntlet
+Requirements:
+- Enchanting Level 11
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ender_Slayer,neu
+ENCHANTED_BOOK,ENCHANTED_BOOK,Enchanted Book,item,Enchanted Books,,1,,minecraft:enchanted_book,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Enchanted_Book,neu
+EFFICIENCY;5,EFFICIENCY,Enchanted Book,item,Enchanted Books,,5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Efficiency V
+Increases how quickly your tool
+breaks blocks.
+Sources:
+- Enchantment Table (I-V)
+- Silex (VI-X)
+Applied To:
+- Tools
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Efficiency,neu
+DRAGON_HUNTER;6,DRAGON_HUNTER,Enchanted Book,item,Enchanted Books,,6,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Gravity VI
+Increases damage dealt to 
+Airborne mobs by 40%.
+Sources:
+- Enchantment Table (I-V)
+- Pearl Dealer (VI)
+- Bazaar (VI)
+Applied To:
+- Sword
+- Longsword
+- Gauntlet
+- Bow
+Requirements:
+- Enchanting Level 16
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Gravity,neu
+DIVINE_GIFT;3,DIVINE_GIFT,Enchanted Book,item,Enchanted Books,,3,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Divine Gift III
+Grants +6 Magic Find.
+Sources:
+- Regalia Room (I)
+- Bazaar (I-III)
+Applied To:
+- Sword
+- Longsword
+- Gauntlet
+- Bow
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Divine_Gift,neu
+DEPTH_STRIDER;3,DEPTH_STRIDER,Enchanted Book,item,Enchanted Books,,3,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Depth Strider III
+Reduces how much you are slowed
+in the water by 100%.
+Source:
+- Enchantment Table (I-III)
+Applied To:
+- Boots
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Depth_Strider,neu
+DELICATE;5,DELICATE,Enchanted Book,item,Enchanted Books,farming,1,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Delicate V
+Avoids breaking stems and baby
+crops.
+▲ Delicate cannot be combined!
+Sources:
+- Anita (V)
+- Bazaar (V)
+Applied To:
+- Farming Tool
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Delicate,neu
+DEDICATION;4,DEDICATION,Enchanted Book,item,Enchanted Books,"farming,foraging",4,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Dedication IV
+Grants 2 Farming Fortune for
+crops, multiplied by your Garden
+milestone for that crop.
+Can be applied to Axes and Hoes.
+Sources:
+- SkyMart (I)
+- Bazaar (I-IV)
+- Librarian Garden Visitor (IV)
+- Ravenous Rhino Garden Visitor (IV)
+Applied To:
+- Farming Tool
+Requirements:
+- Enchanting Level 12
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Dedication,neu
+CULTIVATING;1,CULTIVATING,Enchanted Book,item,Enchanted Books,farming,1,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Cultivating I
+Gain +1☯ Farming Wisdom and
++2 Farming Fortune.
+Harvest 1k crops for Tier II
+Harvest 5k crops for Tier III
+Harvest 25k crops for Tier IV
+Harvest 100k crops for Tier V
+Harvest 300k crops for Tier VI
+Harvest 1.5M crops for Tier VII
+Harvest 5M crops for Tier VIII
+Harvest 20M crops for Tier IX
+Harvest 50M crops for Tier X
+▲ Cultivating cannot be combined!
+Sources:
+- Community Shop (I)
+- Bazaar (I)
+Applied To:
+- Farming Tool
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Cultivating,neu
+CUBISM;6,CUBISM,Enchanted Book,item,Enchanted Books,,6,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Cubism VI
+Increases damage dealt to  Cubic
+mobs by 40%.
+Sources:
+- Enchantment Table (I-V)
+- Experiments (VI)
+- Bazaar (VI)
+Applied To:
+- Sword
+- Longsword
+- Gauntlet
+- Bow
+Requirements:
+- Enchanting Level 3
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Cubism,neu
+CRITICAL;7,CRITICAL,Enchanted Book,item,Enchanted Books,slayer,7,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Critical VII
+Increases  Crit Damage by 100%.
+Sources:
+- Enchantment Table (I-V)
+- Sven Packmaster (VI)
+- Experiments (VI-VII)
+- Bazaar (VI-VII)
+Applied To:
+- Sword
+- Longsword
+- Gauntlet
+Requirements:
+- Enchanting Level 9
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Critical,neu
+COUNTER_STRIKE;5,COUNTER_STRIKE,Enchanted Book,item,Enchanted Books,,1,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Counter-Strike V
+Gain +10 Defense for 7s on the
+first hit from an enemy.
+Sources:
+- Dark Auction (V)
+- Bazaar (V)
+Applied To:
+- Chestplate
+Requirements:
+- Enchanting Level 22
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Counter-Strike,neu
+CORRUPTION;5,CORRUPTION,Enchanted Book,item,Enchanted Books,fishing,5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Corruption V
+Gain a 5% chance to spawn a
+Corrupted Sea Creature.
+Sources:
+- Crafting Recipe (I)
+- Bazaar (I-V)
+Applied To:
+- Fishing Rod
+Requirements:
+- Enchanting Level 25
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Corruption,neu
+COMPACT;1,COMPACT,Enchanted Book,item,Enchanted Books,"foraging,mining",1,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Compact I
+Gain +1☯ Mining Wisdom and a
+0.25% chance to drop an
+enchanted item.
+Break 100 blocks for Tier II
+Break 500 blocks for Tier III
+Break 1,5k blocks for Tier IV
+Break 5k blocks for Tier V
+Break 15k blocks for Tier VI
+Break 50k blocks for Tier VII
+Break 150k blocks for Tier VIII
+Break 500k blocks for Tier IX
+Break 1M blocks for Tier X
+▲ Compact cannot be combined!
+Sources:
+- Community Shop (I)
+- Bazaar (I)
+Applied To:
+- Pickaxe
+- Drill
+- Gauntlet
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Compact,neu
+CLEAVE;6,CLEAVE,Enchanted Book,item,Enchanted Books,,6,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Cleave VI
+Deals 30% of your damage
+dealt to other monsters within
+4.8 blocks of the target.
+Sources:
+- Enchantment Table (I-V)
+- Experiments (VI)
+- Bazaar (VI)
+Applied To:
+- Sword
+- Longsword
+- Gauntlet
+Requirements:
+- Enchanting Level 4
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Cleave,neu
+CHARM;6,CHARM,Enchanted Book,item,Enchanted Books,fishing,6,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Charm VI
+Increases the chance to catch
+higher-tiered Trophies by 12%.
+Sources:
+- Fishing (I-V)
+- Bazaar (I-V)
+- Chain of the End Times (VI)
+Applied To:
+- Fishing Rod
+Requirements:
+- Enchanting Level 25
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Charm,neu
+CHANCE;5,CHANCE,Enchanted Book,item,Enchanted Books,,5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Chance V
+Increases the chance of a
+Monster dropping an item by
+75%.
+Sources:
+- Enchantment Table (I-III)
+- Experiments (III-V)
+- Bazaar (IV-V)
+Applied To:
+- Bow
+Requirements:
+- Enchanting Level 11
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Chance,neu
+CHAMPION;1,CHAMPION,Enchanted Book,item,Enchanted Books,,1,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Champion I
+Gain 3% extra Combat XP. The
+2nd hit on a mob grants +1.4
+coins & +7 exp orbs.
+Gain 50k Combat XP for Tier II
+Gain 100k Combat XP for Tier III
+Gain 250k Combat XP for Tier IV
+Gain 500k Combat XP for Tier V
+Gain 1m Combat XP for Tier VI
+Gain 1,5m Combat XP for Tier VII
+Gain 2m Combat XP for Tier VIII
+Gain 2,5m Combat XP for Tier IX
+Gain 3m Combat XP for Tier X
+▲ Champion cannot be combined!
+Sources:
+- Community Shop (I)
+- Bazaar (I)
+Applied To:
+- Sword
+- Longsword
+- Gauntlet
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Champion,neu
+CAYENNE;5,CAYENNE,Enchanted Book,item,Enchanted Books,,2,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Cayenne V
+Grants +1 Health and +0.5 True
+Defense per digit in your Accessory
+Power.
+Sources:
+- Chili Pepper Collection (IV)
+- Bazaar (IV-V)
+Applied To:
+- Gloves
+- Belt
+- Necklace
+- Bracelet
+- Cloak
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Cayenne,neu
+CASTER;6,CASTER,Enchanted Book,item,Enchanted Books,fishing,6,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Caster VI
+30% chance to not consume
+bait.
+Sources:
+- Enchantment Table (I-V)
+- Fishing (VI)
+- Bazaar (VI)
+Applied To:
+- Fishing Rod
+Requirements:
+- Enchanting Level 15
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Caster,neu
+BUG_BLENDER;5,BUG_BLENDER,Enchanted Book,item,Enchanted Books,farming,5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Bug Blender V
+Grants +100 Farming Fortune when
+vacuuming  Pests.
+Sources:
+- Crafting Recipe (I)
+- Bazaar (I-V)
+Applied To:
+- Vacuum
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bug_Blender,neu
+BLESSING;6,BLESSING,Enchanted Book,item,Enchanted Books,fishing,6,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Blessing VI
+Increases the chance for Treasure
+catches to be GREAT or
+OUTSTANDING by 12%.
+Sources:
+- Enchantment Table (I-V)
+- Fishing (VI)
+- Bazaar (VI)
+Applied To:
+- Fishing Rod
+Requirements:
+- Enchanting Level 9
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Blessing,neu
+BLAST_PROTECTION;7,BLAST_PROTECTION,Enchanted Book,item,Enchanted Books,,7,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Blast Protection VII
+Grants +210  Defense against
+explosions.
+Sources:
+- Enchantment Table (I-V)
+- Experiments (VI-VII)
+- Bazaar (VI-VII)
+Applied To:
+- Armor
+Conflicts:
+- Fire Protection
+- Protection
+- Projectile Protection
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Blast_Protection,neu
+BIG_BRAIN;5,BIG_BRAIN,Enchanted Book,item,Enchanted Books,,3,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Big Brain V
+Grants +25 Intelligence.
+Sources:
+- Dark Auction (III-V)
+- Bazaar (III-V)
+Applied To:
+- Helmet
+Requirements:
+- Enchanting Level 21
+Conflicts:
+- Small Brain
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Big_Brain,neu
+BANE_OF_ARTHROPODS;7,BANE_OF_ARTHROPODS,Enchanted Book,item,Enchanted Books,slayer,7,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Bane of Arthropods VII
+Increases damage dealt to 
+Arthropod mobs by 50%.
+Sources:
+- Enchantment Table (I-V)
+- Tarantula Broodfather (VI)
+- Bazaar (VI)
+- Ensnared Snail (VII)
+Applied To:
+- Sword
+- Longsword
+- Gauntlet
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bane_of_Arthropods,neu
+ARCANE;6,ARCANE,Enchanted Book,item,Enchanted Books,foraging,6,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Woodsplitter VI
+Increases damage dealt to 
+Woodland mobs by 80%.
+Sources:
+- Enchantment Table (I-V)
+- Experiments (VI)
+- Chillblade and Chillshot (VI)
+- Bazaar (VI)
+Applied To:
+- Axe
+Requirements:
+- Enchanting Level 5
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Woodsplitter,neu
+AQUA_AFFINITY;1,AQUA_AFFINITY,Enchanted Book,item,Enchanted Books,mining,1,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Aqua Affinity I
+Increases your underwater mining
+rate.
+Source:
+- Enchantment Table (I)
+Applied To:
+- Helmet
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Aqua_Affinity,neu
+ANGLER;6,ANGLER,Enchanted Book,item,Enchanted Books,fishing,6,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Angler VI
+Grants +6 Sea Creature
+Chance.
+Sources:
+- Enchantment Table (I-V)
+- Fishing (VI)
+- Bazaar (VI)
+Applied To:
+- Fishing Rod
+Requirements:
+- Enchanting Level 4
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Angler,neu
+AIMING;5,AIMING,Enchanted Book,item,Enchanted Books,,5,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Dragon Tracer V
+Arrows home towards dragons if
+they are within 10 blocks.
+Source:
+- Enchantment Table (I-V)
+Applied To:
+- Bow
+Requirements:
+- Enchanting Level 8
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Dragon_Tracer,neu
+ABSORB;1,ABSORB,Enchanted Book,item,Enchanted Books,foraging,1,,minecraft:enchanted_book,,NONE,"Combinable in Anvil
+Absorb I
+Grants +1☯ Foraging Wisdom and
++2 Foraging Fortune.
+1k logs to tier up!
+Break 1k Logs for Tier II
+Break 5k Logs for Tier III
+Break 25k Logs for Tier IV
+Break 100k Logs for Tier V
+Break 300k Logs for Tier VI
+Break 1.5M Logs for Tier VII
+Break 5M Logs for Tier VIII
+Break 10M Logs for Tier IX
+Break 25M Logs for Tier X
+▲ Absorb cannot be combined!
+Sources:
+- Community Shop (I)
+- Bazaar (I)
+Applied To:
+- Axe
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Absorb,neu
+ENCHANTED_BOOK_BUNDLE_VICIOUS,ENCHANTED_BOOK_BUNDLE_VICIOUS,Enchanted Book Bundle,item,Enchanted Books,,1,UNCOMMON,minecraft:skull,,NONE,"Vicious III
+Grants +3 Ferocity.
+Right-click to open this bundle
+containing 5 enchanted
+books.
+* Soulbound *
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Enchanted_Book_Bundle,neu
+ENCHANTED_BOOK_BUNDLE_THE_ONE,ENCHANTED_BOOK_BUNDLE_THE_ONE,Enchanted Book Bundle,item,Enchanted Books,"foraging,rift",1,LEGENDARY,minecraft:skull,,NONE,"The One IV
+Grants +0.5 Health and +0.1
+Strength per maxed out collection.
+You have 76 collections maxed.
+Right-click to open this bundle
+containing 1 enchanted book.
+* Soulbound *
+X Rift-Transferable X
+LEGENDARY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Enchanted_Book_Bundle,neu
+ENCHANTED_BOOK_BUNDLE_SMALL_BRAIN,ENCHANTED_BOOK_BUNDLE_SMALL_BRAIN,Enchanted Book Bundle,item,Enchanted Books,,1,UNCOMMON,minecraft:skull,,NONE,"Consumable
+Consume to unwrap the bundle
+containing 1x Small Brain III Book.
+Right-click to consume!
+* Soulbound *
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Enchanted_Book_Bundle,neu
+ENCHANTED_BOOK_BUNDLE_REFLECTION,ENCHANTED_BOOK_BUNDLE_REFLECTION,Enchanted Book Bundle,item,Enchanted Books,rift,1,UNCOMMON,minecraft:skull,,NONE,"Reflection I
+Grants +2 Intelligence.
+Grants +1 True Defense.
+When damaged by an arrow, deal 2x your
+ Intelligence to its shooter.
+Right-click to open this bundle
+containing 3 enchanted
+books.
+* Soulbound *
+X Rift-Transferable X
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Enchanted_Book_Bundle,neu
+ENCHANTED_BOOK_BUNDLE_RAINBOW,ENCHANTED_BOOK_BUNDLE_RAINBOW,Enchanted Book Bundle,item,Enchanted Books,,1,UNCOMMON,minecraft:skull,,NONE,"Consumable
+Consume to unwrap the bundle
+containing 1x Rainbow III Book.
+Right-click to consume!
+* Soulbound *
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Enchanted_Book_Bundle,neu
+ENCHANTED_BOOK_BUNDLE_QUANTUM,ENCHANTED_BOOK_BUNDLE_QUANTUM,Enchanted Book Bundle,item,Enchanted Books,rift,1,UNCOMMON,minecraft:skull,,NONE,"Quantum III
+Grants +2.4 Vitality on weekdays
+and +1.2☯ of a random Wisdom stat
+on weekends.
+Right-click to open this bundle
+containing 1 enchanted book.
+* Soulbound *
+X Rift-Exportable X
+Loses motes value when crossing
+dimensions.
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Enchanted_Book_Bundle,neu
+ENCHANTED_BOOK_BUNDLE_PRISMATIC,ENCHANTED_BOOK_BUNDLE_PRISMATIC,Enchanted Book Bundle,item,Enchanted Books,,1,EPIC,minecraft:skull,,NONE,"Consumable
+Consume to unwrap the bundle
+containing 1x Prismatic V Book.
+Right-click to consume!
+* Soulbound *
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Enchanted_Book_Bundle,neu
+ENCHANTED_BOOK_BUNDLE_POWER,ENCHANTED_BOOK_BUNDLE_POWER,Enchanted Book Bundle,item,Enchanted Books,,1,EPIC,minecraft:skull,,NONE,"Consumable
+Consume to unwrap the bundle
+containing 1x Power VII Book.
+Right-click to consume!
+* Soulbound *
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Enchanted_Book_Bundle,neu
+ENCHANTED_BOOK_BUNDLE_ICE_COLD,ENCHANTED_BOOK_BUNDLE_ICE_COLD,Enchanted Book Bundle,item,Enchanted Books,,1,LEGENDARY,minecraft:skull,,NONE,"Consumable
+Consume to unwrap the bundle
+containing 4x Ice Cold V Book.
+Frosty to the touch - wherever this
+came from probably isn't a popular
+summer vacation spot.
+Right-click to consume!
+* Soulbound *
+LEGENDARY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Enchanted_Book_Bundle,neu
+ENCHANTED_BOOK_BUNDLE_CHIMERA,ENCHANTED_BOOK_BUNDLE_CHIMERA,Enchanted Book Bundle,item,Enchanted Books,,1,LEGENDARY,minecraft:skull,,NONE,"Consumable
+Consume to unwrap the bundle
+containing 1x Chimera V Book.
+It seems to react to your touch, as
+if adjusting to you in some way.
+Right-click to consume!
+* Soulbound *
+LEGENDARY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Enchanted_Book_Bundle,neu
+ENCHANTED_BOOK_BUNDLE_BIG_BRAIN,ENCHANTED_BOOK_BUNDLE_BIG_BRAIN,Enchanted Book Bundle,item,Enchanted Books,,1,UNCOMMON,minecraft:skull,,NONE,"Big Brain III
+Grants +15 Intelligence.
+Right-click to open this bundle
+containing 5 enchanted
+books.
+* Soulbound *
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Enchanted_Book_Bundle,neu
+ENCHANTED_BOOKSHELF,ENCHANTED_BOOKSHELF,Enchanted Bookshelf,item,Enchanted Books,,1,UNCOMMON,minecraft:paper,,NONE,"Legacy Item
+This item is no longer used in the
+game. It can be exchanged in your
+Legacy Trades menu - accessed with
+/legacytrades.
+* Co-op Soulbound *
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Enchanted_Bookshelf,neu

@@ -1,0 +1,13 @@
+id,base_id,name_en,kind,category,tags,variants,tier,itemid,ru_name,name_status,lore_en,ru_lore,lore_status,wiki_url,source
+SKYBLOCK_BIT,SKYBLOCK_BIT,Bit,item,Currencies,,1,,minecraft:skull,,NONE,"Used for NEU NPC-Shops
+a SPECIAL a",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bit,neu
+SKYBLOCK_COPPER,SKYBLOCK_COPPER,Copper,item,Currencies,,1,,minecraft:skull,,NONE,"Used for NEU NPC-Shops
+a SPECIAL a",,TODO,https://hypixelskyblock.minecraft.wiki/w/Copper,neu
+SKYBLOCK_MOTE,SKYBLOCK_MOTE,Mote,item,Currencies,,1,,minecraft:double_plant,,NONE,"Used for NEU NPC-Shops
+a SPECIAL a",,TODO,https://hypixelskyblock.minecraft.wiki/w/Mote,neu
+SKYBLOCK_NORTH_STAR,SKYBLOCK_NORTH_STAR,North Star,item,Currencies,,1,,minecraft:nether_star,,NONE,"Used for NEU NPC-Shops
+a SPECIAL a",,TODO,https://hypixelskyblock.minecraft.wiki/w/North_Star,neu
+SKYBLOCK_PELT,SKYBLOCK_PELT,Pelt,item,Currencies,,1,,minecraft:leather,,NONE,"Used for NEU NPC-Shops
+a SPECIAL a",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pelt,neu
+SKYBLOCK_PEST,SKYBLOCK_PEST,Pest,item,Currencies,farming,1,,minecraft:skull,,NONE,"Used for NEU NPC-Shops
+a SPECIAL a",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pest,neu

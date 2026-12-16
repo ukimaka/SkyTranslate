@@ -1,0 +1,230 @@
+package ru.skytranslate.mc;
+
+import net.fabricmc.fabric.api.client.command.v2.ClientCommandRegistrationCallback;
+import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
+import net.fabricmc.fabric.api.client.item.v1.ItemTooltipCallback;
+import net.fabricmc.fabric.api.client.keymapping.v1.KeyMappingHelper;
+import net.fabricmc.fabric.api.client.message.v1.ClientReceiveMessageEvents;
+import net.fabricmc.fabric.api.client.screen.v1.ScreenEvents;
+import net.fabricmc.fabric.api.client.screen.v1.ScreenKeyboardEvents;
+import net.fabricmc.loader.api.FabricLoader;
+import net.minecraft.client.KeyMapping;
+import net.minecraft.client.gui.components.EditBox;
+import net.minecraft.client.gui.components.MultiLineEditBox;
+import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
+import net.minecraft.client.gui.screens.Screen;
+import net.minecraft.client.Minecraft;
+import net.minecraft.client.multiplayer.ServerData;
+import net.minecraft.network.chat.Component;
+import com.mojang.blaze3d.platform.InputConstants;
+import ru.skytranslate.SkyTranslateMod;
+import ru.skytranslate.core.cache.TranslationStore;
+import ru.skytranslate.core.config.Config;
+import ru.skytranslate.core.config.ConfigManager;
+import ru.skytranslate.core.data.BaseData;
+import ru.skytranslate.core.llm.LlmClient;
+import ru.skytranslate.core.service.TranslationService;
+import ru.skytranslate.core.update.DataUpdater;
+import ru.skytranslate.core.wiki.WikiClient;
+
+import java.nio.file.Path;
+import java.util.Locale;
+
+/** Точка сборки клиентской части: конфиг, база, кэш, LLM, хуки. */
+public final class SkyTranslateClient {
+	private static SkyTranslateClient INSTANCE;
+
+	private final Path gameDir;
+	private final Path configDir;
+	private ConfigManager configManager;
+	private Config config;
+	private BaseData base;
+	private TranslationStore store;
+	private TranslationService service;
+	private ChatManager chat;
+	private KeyMapping menuKey;
+	private KeyMapping deepKey;
+	private WikiClient wiki;
+	private String initError = "";
+	private boolean initialized = false;
+	private volatile String updateStatus = "";
+	private final Object updateLock = new Object();
+
+	private SkyTranslateClient(Path gameDir) {
+		this.gameDir = gameDir;
+		this.configDir = gameDir.resolve("config").resolve("skytranslate");
+	}
+
+	public static synchronized SkyTranslateClient init() {
+		if (INSTANCE != null) return INSTANCE;
+		Path gameDir = FabricLoader.getInstance().getGameDir();
+		SkyTranslateClient c = new SkyTranslateClient(gameDir);
+		try {
+			c.boot();
+		} catch (Throwable t) {
+			c.initError = t.getClass().getSimpleName() + ": " + (t.getMessage() == null ? "" : t.getMessage());
+			SkyTranslateMod.LOGGER.error("SkyTranslate init failed: {}", c.initError, t);
+		}
+		INSTANCE = c;
+		return c;
+	}
+
+	public static SkyTranslateClient instance() { return INSTANCE; }
+
+	private void boot() throws Exception {
+		configManager = new ConfigManager(configDir);
+		config = configManager.load();
+		DataResources.Loaded loaded = DataResources.load(configDir);
+		base = loaded.data();
+		SkyTranslateMod.LOGGER.info("Loaded base {} ({} items by name, {} abilities, {} stats, {} glossary)",
+				base.dataVersion, base.itemsByName.size(), base.abilities.size(), base.stats.size(), base.glossary.size());
+		Path modDir = gameDir.resolve("skytranslate");
+		store = new TranslationStore(modDir.resolve("skytranslate.db"), modDir.resolve("native"));
+		LlmClient llm = new LlmClient(config, configManager::resolveApiKey);
+		service = new TranslationService(base, store, config, llm);
+		chat = new ChatManager(this);
+		service.setListener(chat::onEvent);
+		wiki = new WikiClient(config, store);
+		initializeHooks();
+		initialized = true;
+		startAutoUpdater();
+	}
+
+	private void initializeHooks() {
+		ItemTooltipCallback.EVENT.register((stack, context, flag, lines) -> TooltipTranslator.onTooltip(this, stack, lines));
+		ClientReceiveMessageEvents.MODIFY_GAME.register((message, overlay) -> {
+			try {
+				return chat == null ? message : chat.onMessage(message, overlay);
+			} catch (Throwable t) {
+				SkyTranslateMod.LOGGER.warn("Chat hook failed: {}", t.toString());
+				return message;
+			}
+		});
+		menuKey = KeyMappingHelper.registerKeyMapping(new KeyMapping("key.skytranslate.menu", InputConstants.KEY_F8, KeyMapping.Category.MISC));
+		deepKey = KeyMappingHelper.registerKeyMapping(new KeyMapping("key.skytranslate.deep", InputConstants.KEY_H, KeyMapping.Category.MISC));
+		ClientCommandRegistrationCallback.EVENT.register((dispatcher, registryAccess) -> SkyTranslateCommand.register(dispatcher, this));
+		ClientTickEvents.END_CLIENT_TICK.register(mc -> {
+			if (!initialized) return;
+			try {
+				if (menuKey != null && menuKey.consumeClick()) openConfig();
+				if (chat != null) chat.tick();
+				// H в мире/без экрана — через KeyMapping; в экранах контейнеров — через ScreenKeyboardEvents ниже.
+				if (deepKey != null && deepKey.consumeClick()) tryDeepTranslate(mc);
+			} catch (Throwable t) {
+				SkyTranslateMod.LOGGER.warn("Tick hook failed: {}", t.toString());
+			}
+		});
+		// H в экранах контейнеров (тултип предмета внутри инвентаря/сундука); в чате H не перехватываем, чтобы не мешать вводу.
+		ScreenEvents.AFTER_INIT.register((mc, screen, scaledWidth, scaledHeight) -> {
+			if (!(screen instanceof AbstractContainerScreen<?>)) return;
+			ScreenKeyboardEvents.afterKeyPress(screen).register((s, event) -> {
+				try {
+					if (event.key() != InputConstants.KEY_H || AltState.down()) return;
+					var focused = s.getFocused();
+					if (focused instanceof EditBox || focused instanceof MultiLineEditBox) return;
+					if (mc != null && mc.gui.screen() == s) tryDeepTranslate(mc);
+				} catch (Throwable t) {
+					SkyTranslateMod.LOGGER.warn("Deep key hook failed: {}", t.toString());
+				}
+			});
+		});
+		SkyTranslateMod.LOGGER.info("SkyTranslate hooks registered");
+	}
+
+	private void tryDeepTranslate(Minecraft mc) {
+		if (mc == null || !config.enabled || !config.llmEnabled) return;
+		Screen screen = mc.gui.screen();
+		if (screen != null) {
+			if (!(screen instanceof AbstractContainerScreen<?>)) return;
+			var focused = screen.getFocused();
+			if (focused instanceof EditBox || focused instanceof MultiLineEditBox) return;
+		}
+		HoverCapture.Capture cap = HoverCapture.fresh(2500L);
+		if (cap == null) return;
+		mc.setScreenAndShow(new DeepTranslateScreen(this, cap));
+	}
+
+	public void openConfig() { openConfig(0); }
+
+	public void openConfig(int category) {
+		Minecraft mc = Minecraft.getInstance();
+		if (mc != null) mc.setScreenAndShow(new ConfigScreen(this, category));
+	}
+
+	/** Перечитать базу (jar + config/skytranslate/base + config/skytranslate/data) без перезапуска. */
+	public void reloadBase() throws Exception {
+		DataResources.Loaded loaded = DataResources.load(configDir);
+		this.base = loaded.data();
+		if (this.service != null) this.service.reloadBase(this.base);
+	}
+
+	/** Проверить data-релиз и применить обновление. Блокирующий; вызывать из фонового потока. */
+	public DataUpdater.Outcome checkUpdatesNow(boolean manual) {
+		synchronized (updateLock) {
+			if (manual) updateStatus = "Проверяю обновления…";
+			try {
+				DataUpdater updater = new DataUpdater(config, configDir, base == null ? "0" : base.dataVersion);
+				DataUpdater.Outcome o = updater.checkAndUpdate();
+				if (o.updated() && o.base() != null) {
+					this.base = o.base();
+					if (this.service != null) this.service.reloadBase(this.base);
+					config.update.installedVersion = o.version() == null ? "" : o.version();
+					SkyTranslateMod.LOGGER.info("Data base updated to {} ({} items)", base.dataVersion, base.itemsByName.size());
+				}
+				updateStatus = o.message();
+				if (configManager != null) configManager.save();
+				SkyTranslateMod.LOGGER.info("Data update check: {}", o.message());
+				return o;
+			} catch (Throwable t) {
+				updateStatus = "Ошибка обновления: " + t;
+				SkyTranslateMod.LOGGER.warn("Data update failed: {}", t.toString());
+				return new DataUpdater.Outcome(false, false, updateStatus, null, base == null ? "0" : base.dataVersion, null);
+			}
+		}
+	}
+
+	private void startAutoUpdater() {
+		Thread t = new Thread(() -> {
+			try { Thread.sleep(4_000L); } catch (InterruptedException e) { return; }
+			if (config.update.autoUpdate) checkUpdatesNow(false);
+			while (!Thread.currentThread().isInterrupted()) {
+				try { Thread.sleep(30L * 60L * 1000L); } catch (InterruptedException e) { return; }
+				try {
+					if (!config.update.autoUpdate) continue;
+					long interval = Math.max(1, config.update.intervalHours) * 3600L;
+					long now = System.currentTimeMillis() / 1000L;
+					if (now - config.update.lastCheckEpoch >= interval) checkUpdatesNow(false);
+				} catch (Throwable ignored) { }
+			}
+		}, "SkyTranslate-data-updater");
+		t.setDaemon(true);
+		t.start();
+	}
+
+	public String updateStatus() { return updateStatus; }
+
+	public boolean ready() { return initialized && service != null && chat != null; }
+	public boolean active() {
+		if (config == null) return false;
+		if (config.translateEverywhere) return true;
+		try {
+			Minecraft mc = Minecraft.getInstance();
+			if (mc == null) return false;
+			ServerData sd = mc.getCurrentServer();
+			if (sd != null && sd.ip != null && sd.ip.toLowerCase(Locale.ROOT).contains("hypixel")) return true;
+		} catch (Throwable ignored) { }
+		return false;
+	}
+
+	public Config config() { return config; }
+	public ConfigManager configManager() { return configManager; }
+	public BaseData base() { return base; }
+	public TranslationService service() { return service; }
+	public TranslationStore store() { return store; }
+	public ChatManager chat() { return chat; }
+	public WikiClient wiki() { return wiki; }
+	public Path gameDir() { return gameDir; }
+	public Path configDir() { return configDir; }
+	public String initError() { return initError; }
+	public boolean initialized() { return initialized; }
+}

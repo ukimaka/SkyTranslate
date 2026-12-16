@@ -1,0 +1,18 @@
+{
+	"required": true,
+	"package": "ru.skytranslate.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"ChatComponentAccessor",
+		"ContainerScreenMixin",
+		"InventoryScreenMixin",
+		"HudMixin",
+		"BossHealthOverlayMixin",
+		"PlayerTabOverlayMixin",
+		"EntityRendererMixin",
+		"SignEditScreenMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

@@ -1,0 +1,3293 @@
+id,base_id,name_en,kind,category,tags,variants,tier,itemid,ru_name,name_status,lore_en,ru_lore,lore_status,wiki_url,source
+ABYSSAL_CHESTPLATE,ABYSSAL_CHESTPLATE,Abyssal Chestplate,item,Furniture & Blocks,"fishing,mining",1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Health: +200
+Defense: +200
+Sea Creature Chance: +2%
+Respiration: +5
+Pressure Resistance: +20
+Gemstones: [] []
+Full Set Bonus: One with the Fish (0/4)
+Grants the ability to breathe
+permanently while underwater.
+Tiered Bonus: Deep Sea Diver (0/4)
+Grants +0 Treasure Chance while
+underwater.
+This item can be reforged!
+❣ Requires Fishing Skill 22.
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Abyssal_Chestplate,neu
+ATTRIBUTE_SHARD_DWARVEN_SERENDIPITY;1,ATTRIBUTE_SHARD_DWARVEN_SERENDIPITY,Abyssal Lanternfish Shard,item,Furniture & Blocks,fishing,1,,minecraft:skull,,NONE,"Dwarven Serendipity I
+Increases the chance to find Golden
+and Diamond Goblins by +10%.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE WATER SHARD (ID R23)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Abyssal_Lanternfish_Shard,neu
+ACACIA_DOOR_ITEM,ACACIA_DOOR_ITEM,Acacia Door,item,Furniture & Blocks,,1,,minecraft:acacia_door,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Acacia_Door,neu
+ACACIA_FENCE,ACACIA_FENCE,Acacia Fence,item,Furniture & Blocks,,1,,minecraft:acacia_fence,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Acacia_Fence,neu
+ACACIA_FENCE_GATE,ACACIA_FENCE_GATE,Acacia Fence Gate,item,Furniture & Blocks,,1,,minecraft:acacia_fence_gate,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Acacia_Fence_Gate,neu
+WOOD-4,WOOD-4,Acacia Planks,item,Furniture & Blocks,foraging,1,,minecraft:planks,,NONE,COMMON,,TODO,,neu
+SAPLING-4,SAPLING-4,Acacia Sapling,item,Furniture & Blocks,,1,,minecraft:sapling,,NONE,COMMON,,TODO,,neu
+WOOD_STEP-4,WOOD_STEP-4,Acacia Slab,item,Furniture & Blocks,foraging,1,,minecraft:wooden_slab,,NONE,COMMON,,TODO,,neu
+ACACIA_STAIRS,ACACIA_STAIRS,Acacia Stairs,item,Furniture & Blocks,,1,,minecraft:acacia_stairs,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Acacia_Stairs,neu
+ACTIVATOR_RAIL,ACTIVATOR_RAIL,Activator Rail,item,Furniture & Blocks,,1,,minecraft:activator_rail,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Activator_Rail,neu
+ADAPTIVE_CHESTPLATE,ADAPTIVE_CHESTPLATE,Adaptive Chestplate,item,Furniture & Blocks,"dungeon,mining",1,EPIC,minecraft:leather_chestplate,,NONE,"Gear Score: 413
+Health: +170
+Defense: +85
+Strength: +15
+Intelligence: +15
+Gemstones: [☤]
+Full Set Bonus: Efficient training (0/4)
+Every 5 Catacombs levels, this armor piece
+gains +2% stats.
+Grants additional bonuses based on your
+selected dungeon class!
+Berserk: +20 Strength
+Healer: +5 Mending, +40 Health
+Mage: +50 Intelligence
+Tank: +30 Defense and reduces damage
+taken by 5% for each piece you have equipped
+if you are hit by the same monster within 10
+seconds.
+Archer: +5 Crit Chance, +15 Crit Damage
+This item can be reforged!
+❣ Requires The Catacombs Floor III Completion.
+EPIC DUNGEON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Adaptive_Chestplate,neu
+RED_ROSE-2,RED_ROSE-2,Allium,item,Furniture & Blocks,,1,,minecraft:red_flower,,NONE,COMMON,,TODO,,neu
+ANCIENT_ELEVATOR,ANCIENT_ELEVATOR,Ancient Elevator,item,Furniture & Blocks,rift,1,SPECIAL,minecraft:quartz_stairs,,NONE,"Manual operation.
+To: [ADMIN] Minikloon
+From: [ADMIN] Minikloon
+Edition #1
+September 2020
+X Rift-Transferable X
+SPECIAL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ancient_Elevator,neu
+ANGLER_CHESTPLATE,ANGLER_CHESTPLATE,Angler Chestplate,item,Furniture & Blocks,fishing,1,,minecraft:leather_chestplate,,NONE,"Defense: +40
+Sea Creature Chance: +1%
+Tiered Bonus: Depth Champion (0/8)
+Reduces the damage taken from Sea
+Creatures by 3%.
+Tiered Bonus: Deepness Within (0/4)
+Gain 6❤ per Fishing level.
+Fishing: Level 00
+This item can be reforged!
+COMMON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Angler_Chestplate,neu
+ANTIQUE_REMEDIES,ANTIQUE_REMEDIES,Antique Remedies,item,Furniture & Blocks,pet,1,EPIC,minecraft:red_flower,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Increases the pet's  Strength by
+80%.
+Right-click on your summoned pet to
+give it this item!
+EPIC PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Antique_Remedies,neu
+ANVIL,ANVIL,Anvil,item,Furniture & Blocks,,1,,minecraft:anvil,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Anvil,neu
+ARACHNE_CHESTPLATE,ARACHNE_CHESTPLATE,Arachne's Chestplate,item,Furniture & Blocks,,1,RARE,minecraft:leather_chestplate,,NONE,"Health: +85
+Defense: +60
+Tiered Bonus: Arachne's Faithful (0/8)
+Grants +5 Health and +5 Defense.
+This item is Arachnal !
+This item can be reforged!
+* Co-op Soulbound *
+RARE CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Arachne%27s_Chestplate,neu
+ARMOR_OF_MAGMA_CHESTPLATE,ARMOR_OF_MAGMA_CHESTPLATE,Armor of Magma Chestplate,item,Furniture & Blocks,,1,EPIC,minecraft:leather_chestplate,,NONE,"Health: +100
+Defense: +30
+Full Set Bonus: Absorb (0/4)
+Every 10 Magma Cubes killed gives
+the wearer +1  Health and 
+Intelligence while wearing the set.
+Max 200 each.
+Magma Cubes Killed: 0
+Bonus HP: 0
+Bonus Intelligence: 0
+This item can be reforged!
+EPIC CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Armor_of_Magma_Chestplate,neu
+ARMOR_STAND,ARMOR_STAND,Armor Stand,item,Furniture & Blocks,,1,,minecraft:armor_stand,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Armor_Stand,neu
+ARMOR_SHOWCASE,ARMOR_SHOWCASE,Armor Stand,item,Furniture & Blocks,"foraging,mining",1,UNCOMMON,minecraft:skull,,NONE,"Furniture
+Item Showcase
+Storage
+This armor showcase lets you show
+off a full set of armor, plus a single
+weapon (sword, pickaxe, or axe).
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Armor_Stand,neu
+AURORA_CHESTPLATE,AURORA_CHESTPLATE,Aurora Chestplate,item,Furniture & Blocks,"kuudra,mining",1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Health: +230
+Defense: +65
+Intelligence: +175
+Gemstones: [⚔] [⚔]
+Tiered Bonus: Arcane Energy (0/4)
+Every 1s, dealing Magic Damage from an
+ability grants 1 stack of Ѫ Arcane Energy.
+Lose 1 stack after 4s of not gaining a stack.
+Ability: Homing Missiles SNEAK
+At 10 stacks, sneak to reset your
+stacks and shoot 3 homing missiles
+dealing 5,000 Damage each.
+This item can be reforged!
+❣ Requires Combat Skill 22.
+❣ Requires Kuudra Basic Tier Completion.
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Aurora_Chestplate,neu
+RED_ROSE-3,RED_ROSE-3,Azure Bluet,item,Furniture & Blocks,,1,,minecraft:red_flower,,NONE,COMMON,,TODO,,neu
+BACHELOR_ROSE,BACHELOR_ROSE,Bachelor's Rose,item,Furniture & Blocks,farming,1,SPECIAL,minecraft:red_flower,,NONE,"Can be gifted to any eligible NPC to
+invite them to visit your Garden.
+Right-click on an NPC to use!
+SPECIAL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bachelor%27s_Rose,neu
+BACKWATER_CHESTPLATE,BACKWATER_CHESTPLATE,Backwater Chestplate,item,Furniture & Blocks,fishing,1,UNCOMMON,minecraft:leather_chestplate,,NONE,"Health: +50
+Defense: +25
+Sea Creature Chance: +2%
+Treasure Chance: +0.1%
+Tiered Bonus: Swamp Soldier (0/8)
+Increases damage dealt to Sea
+Creatures by 5%.
+This item can be reforged!
+❣ Requires Fishing Skill 5.
+UNCOMMON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Backwater_Chestplate,neu
+BARREL_OF_RICHES,BARREL_OF_RICHES,Barrel of Riches,item,Furniture & Blocks,"foraging,mining,pet",1,EPIC,minecraft:skull,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Trophies are +10% more likely to be
+GOLD.
+Right-click on your summoned pet to
+give it this item!
+A wooden barrel, stuffed to the brim
+with riches of all sorts. The lid won't
+even fit on it!
+EPIC PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Barrel_of_Riches,neu
+BAT_PERSON_CHESTPLATE,BAT_PERSON_CHESTPLATE,Bat Person Chestplate,item,Furniture & Blocks,event,1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Defense: +30
+All Combat Stats on this armor piece
+are multiplied by 2x at night, or by
+3x during the Spooky Festival!
+Additionally, it gives a +5% chance to
+get Candy from mobs during the
+event.
+Full Set Bonus: Bat Powers Activate!
+Upgrades your grappling hook and
+turns you into a true vigilante!
+Grants a +5% chance to find rare
+Candy.
+You are the hero this world needs.
+This item can be reforged!
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bat_Person_Chestplate,neu
+BEACH_CHAIR,BEACH_CHAIR,Beach Chair,item,Furniture & Blocks,,1,RARE,minecraft:skull,,NONE,"Furniture
+Summer Cosmetic
+This exclusive Summer cosmetic can
+be placed on your island or traded.
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Beach_Chair,neu
+BEACH_CHAIR_PLUS,BEACH_CHAIR_PLUS,Beach Chair+,item,Furniture & Blocks,,1,RARE,minecraft:skull,,NONE,"Furniture
+Summer Cosmetic
+This exclusive Summer cosmetic can
+be placed on your island or traded.
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Beach_Chair+,neu
+BEACON,BEACON,Beacon Block,item,Furniture & Blocks,,1,,minecraft:beacon,,NONE,"A cool cosmetic imitation of the real thing!
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Beacon_Block,neu
+BEACON_1,BEACON_1,Beacon I,item,Furniture & Blocks,,1,RARE,minecraft:beacon,,NONE,"Tier: I
+Can be placed on your private island.
+Grants special buffs to the island
+owners when powered by Power
+Crystals obtained from the forge in
+the Dwarven Mines.
+❣ Requires Any of the following:
+- Heart of the Mountain Tier 1
+- Stranded Profile
+.
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Beacon_I,neu
+BEACON_2,BEACON_2,Beacon II,item,Furniture & Blocks,,1,RARE,minecraft:beacon,,NONE,"Tier: II
+Can be placed on your private island.
+Grants special buffs to the island
+owners when powered by Power
+Crystals obtained from the forge in
+the Dwarven Mines.
+❣ Requires Any of the following:
+- Heart of the Mountain Tier 2
+- Stranded Profile
+.
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Beacon,neu
+BEACON_3,BEACON_3,Beacon III,item,Furniture & Blocks,,1,EPIC,minecraft:beacon,,NONE,"Tier: III
+Can be placed on your private island.
+Grants special buffs to the island
+owners when powered by Power
+Crystals obtained from the forge in
+the Dwarven Mines.
+❣ Requires Any of the following:
+- Heart of the Mountain Tier 3
+- Stranded Profile
+.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Beacon,neu
+BEACON_4,BEACON_4,Beacon IV,item,Furniture & Blocks,,1,EPIC,minecraft:beacon,,NONE,"Tier: IV
+Can be placed on your private island.
+Grants special buffs to the island
+owners when powered by Power
+Crystals obtained from the forge in
+the Dwarven Mines.
+❣ Requires Any of the following:
+- Heart of the Mountain Tier 4
+- Stranded Profile
+.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Beacon,neu
+BEACON_5,BEACON_5,Beacon V,item,Furniture & Blocks,,1,EPIC,minecraft:beacon,,NONE,"Tier: V
+Can be placed on your private island.
+Grants special buffs to the island
+owners when powered by Power
+Crystals obtained from the forge in
+the Dwarven Mines.
+❣ Requires Any of the following:
+- Heart of the Mountain Tier 5
+- Stranded Profile
+.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Beacon_V,neu
+ATTRIBUTE_SHARD_BEACON_ZEALOT;1,ATTRIBUTE_SHARD_BEACON_ZEALOT,Beaconmite Shard,item,Furniture & Blocks,"foraging,mining",1,,minecraft:skull,,NONE,"Beacon Zealot I
+The effects of Galatea's beacons
+are +10% stronger on you. Gain a
++0.1% chance to find Signal
+Enhancers in Tree Gifts.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE FOREST SHARD (ID R7)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Beaconmite_Shard,neu
+BEAR_BED,BEAR_BED,Bear Bed,item,Furniture & Blocks,,1,EPIC,minecraft:skull,,NONE,"Furniture
+Holiday Cosmetic
+This exclusive Holiday cosmetic can
+be placed on your island or traded.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bear_Bed,neu
+BEAR_CHAIR,BEAR_CHAIR,Bear Chair,item,Furniture & Blocks,,1,EPIC,minecraft:skull,,NONE,"Furniture
+Holiday Cosmetic
+This exclusive Holiday cosmetic can
+be placed on your island or traded.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bear_Chair,neu
+BEAR_SIDE_TABLE,BEAR_SIDE_TABLE,Bear Side Table,item,Furniture & Blocks,,1,EPIC,minecraft:skull,,NONE,"Furniture
+Holiday Cosmetic
+This exclusive Holiday cosmetic can
+be placed on your island or traded.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bear_Side_Table,neu
+BED,BED,Bed,item,Furniture & Blocks,,1,,minecraft:bed,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Bed,neu
+BEDROCK,BEDROCK,Bedrock,item,Furniture & Blocks,,1,LEGENDARY,minecraft:paper,,NONE,"I guess you have this now.
+* Co-op Soulbound *
+LEGENDARY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bedrock,neu
+BERBERIS_FUEL_INJECTOR,BERBERIS_FUEL_INJECTOR,Berberis Fuel Injector,item,Furniture & Blocks,"farming,minion,rift",1,RARE,minecraft:trapdoor,,NONE,"Minion Upgrade
+This item can be used as a minion
+upgrade, only for farming minions.
+Increases the speed of your minion
+by 15%.
+Your minion will occasionally
+generate Lush Berberis items.
+X Rift-Transferable X
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Berberis_Fuel_Injector,neu
+BERSERKER_CHESTPLATE,BERSERKER_CHESTPLATE,Berserker Chestplate,item,Furniture & Blocks,mining,1,EPIC,minecraft:leather_chestplate,,NONE,"Strength: +60
+Crit Damage: +60%
+Gemstones: [⚔]
+Tiered Bonus: Berserk (0/4)
+Reduces your health and defense by
+half and reduces the cost of
+health-consuming abilities by 20%.
+This item can be reforged!
+❣ Requires Combat Skill 22.
+EPIC CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Berserker_Chestplate,neu
+BIOHAZARD_SUIT,BIOHAZARD_SUIT,Biohazard Suit,item,Furniture & Blocks,farming,1,UNCOMMON,minecraft:leather_chestplate,,NONE,"Health: +20
+Defense: +20
+Bonus Pest Chance: +16.5%
+This item can be reforged!
+❣ Requires Garden Level 5.
+UNCOMMON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Biohazard_Suit,neu
+BIRCH_DOOR_ITEM,BIRCH_DOOR_ITEM,Birch Door,item,Furniture & Blocks,,1,,minecraft:birch_door,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Birch_Door,neu
+BIRCH_FENCE,BIRCH_FENCE,Birch Fence,item,Furniture & Blocks,,1,,minecraft:birch_fence,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Birch_Fence,neu
+BIRCH_FENCE_GATE,BIRCH_FENCE_GATE,Birch Fence Gate,item,Furniture & Blocks,,1,,minecraft:birch_fence_gate,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Birch_Fence_Gate,neu
+WOOD-2,WOOD-2,Birch Planks,item,Furniture & Blocks,foraging,1,,minecraft:planks,,NONE,COMMON,,TODO,,neu
+SAPLING-2,SAPLING-2,Birch Sapling,item,Furniture & Blocks,,1,,minecraft:sapling,,NONE,COMMON,,TODO,,neu
+WOOD_STEP-2,WOOD_STEP-2,Birch Slab,item,Furniture & Blocks,foraging,1,,minecraft:wooden_slab,,NONE,COMMON,,TODO,,neu
+BIRCH_WOOD_STAIRS,BIRCH_WOOD_STAIRS,Birch Stairs,item,Furniture & Blocks,foraging,1,,minecraft:birch_stairs,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Birch_Stairs,neu
+CARPET-15,CARPET-15,Black Carpet,item,Furniture & Blocks,pet,1,,minecraft:carpet,,NONE,COMMON,,TODO,,neu
+LAMP_BLACK,LAMP_BLACK,Black Lamp,item,Furniture & Blocks,,1,,minecraft:skull,,NONE,"Decorate your island with this
+eco-friendly lamp!
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Black_Lamp,neu
+STAINED_GLASS-15,STAINED_GLASS-15,Black Stained Glass,item,Furniture & Blocks,,1,,minecraft:stained_glass,,NONE,COMMON,,TODO,,neu
+STAINED_GLASS_PANE-15,STAINED_GLASS_PANE-15,Black Stained Glass Pane,item,Furniture & Blocks,,1,,minecraft:stained_glass_pane,,NONE,COMMON,,TODO,,neu
+WOOL-15,WOOL-15,Black Wool,item,Furniture & Blocks,,1,,minecraft:wool,,NONE,COMMON,,TODO,,neu
+BLACK_WOOLEN_YARN,BLACK_WOOLEN_YARN,Black Woolen Yarn,item,Furniture & Blocks,pet,1,MYTHIC,minecraft:paper,,NONE,"Use at Kat to upgrade Black Cat Pets
+to Mythic rarity.
+MYTHIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Black_Woolen_Yarn,neu
+PUMPKIN_BOMB,PUMPKIN_BOMB,Blast o' Lantern,item,Furniture & Blocks,event,1,RARE,minecraft:skull,,NONE,"Throwable explosive. Deals 2 damage
+to Spooky enemies and 3,021 damage
+against non-scary enemies!
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Blast_o%27_Lantern,neu
+BLAZE_CHESTPLATE,BLAZE_CHESTPLATE,Blaze Chestplate,item,Furniture & Blocks,"fishing,mining",1,EPIC,minecraft:leather_chestplate,,NONE,"Defense: +165
+Strength: +30
+Speed: +2
+Gemstones: []
+Full Set Bonus: Blazing Aura (0/4)
+Damages mobs within 5 blocks for 3%
+of their max  Health per second.
+Max 500 damage/s
+Blaze Rod Collection: 0
++100 per 5,000 rods
+This item can be reforged!
+❣ Requires Combat Skill 22.
+EPIC CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Blaze_Chestplate,neu
+COAL_BLOCK,COAL_BLOCK,Block of Coal,item,Furniture & Blocks,minion,1,,minecraft:coal_block,,NONE,"Minion Fuel
+Increases the speed of
+your minion by 5% for 5
+hours!
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Block_of_Coal,neu
+DIAMOND_BLOCK,DIAMOND_BLOCK,Block of Diamond,item,Furniture & Blocks,mining,1,,minecraft:diamond_block,,NONE,COMMON ORE,,TODO,https://hypixelskyblock.minecraft.wiki/w/Block_of_Diamond,neu
+EMERALD_BLOCK,EMERALD_BLOCK,Block of Emerald,item,Furniture & Blocks,,1,,minecraft:emerald_block,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Block_of_Emerald,neu
+GOLD_BLOCK,GOLD_BLOCK,Block of Gold,item,Furniture & Blocks,,1,,minecraft:gold_block,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Block_of_Gold,neu
+IRON_BLOCK,IRON_BLOCK,Block of Iron,item,Furniture & Blocks,,1,,minecraft:iron_block,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Block_of_Iron,neu
+QUARTZ_BLOCK,QUARTZ_BLOCK,Block of Quartz,item,Furniture & Blocks,,1,,minecraft:quartz_block,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Block_of_Quartz,neu
+REDSTONE_BLOCK,REDSTONE_BLOCK,Block of Redstone,item,Furniture & Blocks,,1,,minecraft:redstone_block,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Block_of_Redstone,neu
+BLOCK_ZAPPER,BLOCK_ZAPPER,Block Zapper,item,Furniture & Blocks,,1,EPIC,minecraft:flint,,NONE,"Ability: Grand... Zapper?  RIGHT CLICK
+Right-Click a block to zap all
+connected blocks of the same type.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Block_Zapper,neu
+CARPET-11,CARPET-11,Blue Carpet,item,Furniture & Blocks,pet,1,,minecraft:carpet,,NONE,COMMON,,TODO,,neu
+LAMP_BLUE,LAMP_BLUE,Blue Lamp,item,Furniture & Blocks,,1,,minecraft:skull,,NONE,"Decorate your island with this
+eco-friendly lamp!
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Blue_Lamp,neu
+RED_ROSE-1,RED_ROSE-1,Blue Orchid,item,Furniture & Blocks,,1,,minecraft:red_flower,,NONE,COMMON,,TODO,,neu
+STAINED_GLASS-11,STAINED_GLASS-11,Blue Stained Glass,item,Furniture & Blocks,,1,,minecraft:stained_glass,,NONE,COMMON,,TODO,,neu
+STAINED_GLASS_PANE-11,STAINED_GLASS_PANE-11,Blue Stained Glass Pane,item,Furniture & Blocks,,1,,minecraft:stained_glass_pane,,NONE,COMMON,,TODO,,neu
+WOOL-11,WOOL-11,Blue Wool,item,Furniture & Blocks,,1,,minecraft:wool,,NONE,COMMON,,TODO,,neu
+BOUNCY_CHESTPLATE,BOUNCY_CHESTPLATE,Bouncy Chestplate,item,Furniture & Blocks,"dungeon,mining",1,RARE,minecraft:leather_chestplate,,NONE,"Gear Score: 140
+Health: +120
+Crit Chance: +5%
+Full Set Bonus: Bouncing Arrow (0/4)
+Your arrows have a 25% chance to
+bounce to another target after it
+hits something.
+This item can be reforged!
+❣ Requires Catacombs Skill 12.
+RARE DUNGEON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bouncy_Chestplate,neu
+CLAY_BRICK,CLAY_BRICK,Brick,item,Furniture & Blocks,,1,,minecraft:brick,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Brick,neu
+STEP-4,STEP-4,Brick Slab,item,Furniture & Blocks,,1,,minecraft:stone_slab,,NONE,COMMON,,TODO,,neu
+BRICK_STAIRS,BRICK_STAIRS,Brick Stairs,item,Furniture & Blocks,,1,,minecraft:brick_stairs,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Brick_Stairs,neu
+BRICK,BRICK,Bricks,item,Furniture & Blocks,,1,,minecraft:brick_block,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Brick,neu
+BRONZE_HUNTER_CHESTPLATE,BRONZE_HUNTER_CHESTPLATE,Bronze Hunter Chestplate,item,Furniture & Blocks,"fishing,mining",1,UNCOMMON,minecraft:leather_chestplate,,NONE,"Health: +100
+Gemstones: [⚔]
+Tiered Bonus: Peace Treaty (0/2)
+Gain immunity to Sea Creatures but
+they are immune to you and you can
+no longer catch them.
+Tiered Bonus: Odger's Blessing (0/4)
+Grants +0 Trophy Chance.
+Full Set Bonus: Star Fisher (0/4)
+Grants +0.2 Fishing Speed per ✪
+Upgrade Star on your armor.
+This item can be reforged!
+❣ Requires Novice Trophy Fisher.
+* Soulbound *
+UNCOMMON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bronze_Hunter_Chestplate,neu
+CARPET-12,CARPET-12,Brown Carpet,item,Furniture & Blocks,pet,1,,minecraft:carpet,,NONE,COMMON,,TODO,,neu
+LAMP_BROWN,LAMP_BROWN,Brown Lamp,item,Furniture & Blocks,,1,,minecraft:skull,,NONE,"Decorate your island with this
+eco-friendly lamp!
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Brown_Lamp,neu
+HUGE_MUSHROOM_1,HUGE_MUSHROOM_1,Brown Mushroom Block,item,Furniture & Blocks,,1,,minecraft:brown_mushroom_block,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Brown_Mushroom_Block,neu
+STAINED_GLASS-12,STAINED_GLASS-12,Brown Stained Glass,item,Furniture & Blocks,,1,,minecraft:stained_glass,,NONE,COMMON,,TODO,,neu
+STAINED_GLASS_PANE-12,STAINED_GLASS_PANE-12,Brown Stained Glass Pane,item,Furniture & Blocks,,1,,minecraft:stained_glass_pane,,NONE,COMMON,,TODO,,neu
+WOOL-12,WOOL-12,Brown Wool,item,Furniture & Blocks,,1,,minecraft:wool,,NONE,COMMON,,TODO,,neu
+BUNNY_COFFEE_TABLE,BUNNY_COFFEE_TABLE,Bunny Coffee Table,item,Furniture & Blocks,,1,EPIC,minecraft:skull,,NONE,"Furniture
+Easter Cosmetic
+This exclusive Easter cosmetic can
+be placed on your island or traded.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bunny_Coffee_Table,neu
+BUNNY_SOFA,BUNNY_SOFA,Bunny Sofa,item,Furniture & Blocks,,1,EPIC,minecraft:skull,,NONE,"Furniture
+Easter Cosmetic
+This exclusive Easter cosmetic can
+be placed on your island or traded.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bunny_Sofa,neu
+BUNNY_TV,BUNNY_TV,Bunny TV,item,Furniture & Blocks,,1,EPIC,minecraft:skull,,NONE,"Furniture
+Easter Cosmetic
+This exclusive Easter cosmetic can
+be placed on your island or traded.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bunny_TV,neu
+BURNING_AURORA_CHESTPLATE,BURNING_AURORA_CHESTPLATE,Burning Aurora Chestplate,item,Furniture & Blocks,"kuudra,mining",1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Health: +365
+Defense: +103
+Intelligence: +278
+Gemstones: [⚔] [⚔]
+Tiered Bonus: Arcane Energy (0/4)
+Every 1s, dealing Magic Damage from an
+ability grants 1 stack of Ѫ Arcane Energy.
+Lose 1 stack after 4s of not gaining a stack.
+Ability: Homing Missiles SNEAK
+At 10 stacks, sneak to reset your
+stacks and shoot 4 homing missiles
+dealing 5,000 Damage each.
+This item can be reforged!
+❣ Requires Combat Skill 32.
+❣ Requires Kuudra Burning Tier Completion.
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Burning_Aurora_Chestplate,neu
+BURNING_CRIMSON_CHESTPLATE,BURNING_CRIMSON_CHESTPLATE,Burning Crimson Chestplate,item,Furniture & Blocks,"kuudra,mining",1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Health: +365
+Defense: +103
+Strength: +48
+Crit Damage: +32%
+Intelligence: +8
+Gemstones: [⚔] [⚔]
+Tiered Bonus: Dominus (0/4)
+Every 1.5s, melee attacks grant 1 stack of
+ᝐ Dominus. Lose 1 stack after 4s of not
+gaining a stack.
+Each stack grants +0.1 Swing Range
+and +1 Ferocity.
+At 10 stacks swipe in a random direction
+dealing 0.75x Swipe Damage to mobs in its
+path.
+This item can be reforged!
+❣ Requires Combat Skill 32.
+❣ Requires Kuudra Burning Tier Completion.
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Burning_Crimson_Chestplate,neu
+BURNING_FERVOR_CHESTPLATE,BURNING_FERVOR_CHESTPLATE,Burning Fervor Chestplate,item,Furniture & Blocks,"kuudra,mining",1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Health: +421
+Defense: +222
+True Defense: +8
+Intelligence: +8
+Gemstones: [⚔] [⚔]
+Tiered Bonus: Fervor (0/4)
+Every 1.5s, attacking a mob grants 1 stack of
+҉ Fervor. Lose 1 stack after 4s of not gaining
+a stack.
+Ability: Ground Pound SNEAK
+At 10 stacks, sneak to reset your stacks and
+perform 2 Ground Pounds dealing damage to
+mobs within 8 blocks. (Damage scales with your
+EHP, max 25M).
+Full Set Bonus: Intimidate (0/4)
+Attacking a mob has a 50% chance to direct
+aggro from 3 mobs to you.
+This item can be reforged!
+❣ Requires Combat Skill 32.
+❣ Requires Kuudra Burning Tier Completion.
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Burning_Fervor_Chestplate,neu
+BURNING_HOLLOW_CHESTPLATE,BURNING_HOLLOW_CHESTPLATE,Burning Hollow Chestplate,item,Furniture & Blocks,"kuudra,mining",1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Health: +391
+Defense: +109
+Intelligence: +135
+Mending: +8
+Speed: +8
+Gemstones: [⚔] [⚔]
+Tiered Bonus: Spirit (0/4)
+Every 3s, up to 5 nearby player's attacks
+grant 1 stack of ⚶ Spirit. (Max 20 Stacks)
+Lose 1 after 4s of not gaining a stack.
+Stacks can be used with a Hollow Wand to cast
+spells.
+This item can be reforged!
+❣ Requires Combat Skill 32.
+❣ Requires Kuudra Burning Tier Completion.
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Burning_Hollow_Chestplate,neu
+BURNING_TERROR_CHESTPLATE,BURNING_TERROR_CHESTPLATE,Burning Terror Chestplate,item,Furniture & Blocks,"kuudra,mining",1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Health: +365
+Defense: +103
+Crit Damage: +79%
+Intelligence: +8
+Speed: +19
+Gemstones: [⚔] [⚔]
+Tiered Bonus: Hydra Strike (0/4)
+Every 0.2s, arrow attacks grant 1
+stack of ⁑ Hydra Strike. Lose 1 stack
+after 4s of not gaining a stack.
+Each stack grants +3.5% Damage and +2%
+Arrow Speed.
+At 10 stacks shoot +2 arrows that deal 40%
+Arrow Damage.
+This item can be reforged!
+❣ Requires Combat Skill 32.
+❣ Requires Kuudra Burning Tier Completion.
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Burning_Terror_Chestplate,neu
+CACTUS_CHESTPLATE,CACTUS_CHESTPLATE,Cactus Chestplate,item,Furniture & Blocks,farming,1,,minecraft:leather_chestplate,,NONE,"Health: +15
+Defense: +25
+Full Set Bonus: Deflect (0/4)
+Rebound 33% of the damage you take
+back at your enemy.
+This item can be reforged!
+❣ Requires Farming Skill 5.
+COMMON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Cactus_Chestplate,neu
+CACTUS_FLOWER,CACTUS_FLOWER,Cactus Flower,item,Furniture & Blocks,event,1,UNCOMMON,minecraft:paper,,NONE,"Dropped rarely from Cactus during
+the Harvest Feast event.
+Right-click to view recipes!
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Cactus_Flower,neu
+CANDLE_TABLE,CANDLE_TABLE,Candle Table,item,Furniture & Blocks,,1,EPIC,minecraft:skull,,NONE,"Furniture
+Halloween Cosmetic
+This exclusive Halloween cosmetic
+can be placed on your island or
+traded.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Candle_Table,neu
+CANDY_CANE_TABLE,CANDY_CANE_TABLE,Candy Cane Table,item,Furniture & Blocks,,1,EPIC,minecraft:skull,,NONE,"Furniture
+Holiday Cosmetic
+This exclusive Holiday cosmetic can
+be placed on your island or traded.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Candy_Cane_Table,neu
+CANOPY_CHESTPLATE,CANOPY_CHESTPLATE,Canopy Shirt,item,Furniture & Blocks,foraging,1,UNCOMMON,minecraft:leather_chestplate,,NONE,"Health: +120
+Defense: +40
+Sweep: +6
+This item can be reforged!
+❣ Requires Foraging Skill 12.
+UNCOMMON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Canopy_Shirt,neu
+CARPENTRY_BENCH,CARPENTRY_BENCH,Carpentry Table,item,Furniture & Blocks,,1,,minecraft:skull,,NONE,"Furniture
+Used for crafting furniture for
+your world. View and craft all of
+your unlocked furniture through the
+Carpentry Table.
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Carpentry_Table,neu
+CARPET,CARPET,Carpet,item,Furniture & Blocks,pet,1,,minecraft:carpet,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Carpet,neu
+CARROT_BED,CARROT_BED,Carrot Bed,item,Furniture & Blocks,,1,EPIC,minecraft:skull,,NONE,"Furniture
+Easter Cosmetic
+This exclusive Easter cosmetic can
+be placed on your island or traded.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Carrot_Bed,neu
+CARROT_BEDSIDE_TABLE,CARROT_BEDSIDE_TABLE,Carrot Bedside Table,item,Furniture & Blocks,,1,EPIC,minecraft:skull,,NONE,"Furniture
+Easter Cosmetic
+This exclusive Easter cosmetic can
+be placed on your island or traded.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Carrot_Bedside_Table,neu
+CARROT_TABLE,CARROT_TABLE,Carrot Table,item,Furniture & Blocks,,1,EPIC,minecraft:skull,,NONE,"Furniture
+Easter Cosmetic
+This exclusive Easter cosmetic can
+be placed on your island or traded.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Carrot_Table,neu
+CASHMERE_JACKET,CASHMERE_JACKET,Cashmere Jacket,item,Furniture & Blocks,,1,RARE,minecraft:leather_chestplate,,NONE,"Health: +25
+Defense: +10
+This item can be reforged!
+RARE CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Cashmere_Jacket,neu
+CELESTE_CHESTPLATE,CELESTE_CHESTPLATE,Celeste Chestplate,item,Furniture & Blocks,,1,UNCOMMON,minecraft:leather_chestplate,,NONE,"Health: +25
+Defense: +25
+Intelligence: +60
+This item can be reforged!
+❣ Requires Combat Skill 4.
+UNCOMMON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Celeste_Chestplate,neu
+CHAINMAIL_CHESTPLATE,CHAINMAIL_CHESTPLATE,Chainmail Chestplate,item,Furniture & Blocks,,1,UNCOMMON,minecraft:chainmail_chestplate,,NONE,"Defense: +30
+This item can be reforged!
+UNCOMMON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Chainmail_Chestplate,neu
+CHALLENGER_CHESTPLATE,CHALLENGER_CHESTPLATE,Challenger's Chestplate,item,Furniture & Blocks,foraging,1,EPIC,minecraft:golden_chestplate,,NONE,"Health: +80
+Defense: +40
+Strength: +25
+Ability: Mythos' Might
+Grants 2x this armor's stats while in
+The Hub during Diana's Mythological
+Ritual.
+Tiered Bonus: Unearthed (0/8)
+Reduces damage taken from 
+Mythological mobs by 0%.
+This item can be reforged!
+EPIC CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Challenger%27s_Chestplate,neu
+CHEAP_TUXEDO_CHESTPLATE,CHEAP_TUXEDO_CHESTPLATE,Cheap Tuxedo Jacket,item,Furniture & Blocks,,1,EPIC,minecraft:leather_chestplate,,NONE,"Crit Damage: +50%
+Intelligence: +50
+Full Set Bonus: Dashing (0/3)
+Max health set to 75❤.
+Deal +50% damage!
+Very stylish.
+This item can be reforged!
+EPIC CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Cheap_Tuxedo_Jacket,neu
+CHEST,CHEST,Chest,item,Furniture & Blocks,,1,,minecraft:chest,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Chest,neu
+BUILDER_CHESTO_BERRY,BUILDER_CHESTO_BERRY,Chesto Berry,item,Furniture & Blocks,,1,,minecraft:skull,,NONE,"Decoration Item
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Chesto_Berry,neu
+DIVAN_CHESTPLATE,DIVAN_CHESTPLATE,Chestplate of Divan,item,Furniture & Blocks,mining,1,LEGENDARY,minecraft:golden_chestplate,,NONE,"Health: +200
+Defense: +130
+Mining Speed: +80
+Mining Fortune: +30
+Heat Resistance: +10
+Gemstones: [] [] [] [] []
+This item can be reforged!
+❣ Requires Heart of the Mountain Tier 6.
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Chestplate_of_Divan,neu
+GROWTH_CHESTPLATE,GROWTH_CHESTPLATE,Chestplate of Growth,item,Furniture & Blocks,,1,RARE,minecraft:leather_chestplate,,NONE,"Health: +100
+Defense: +50
+Ability: Growth
+Regen 5 Vitality when killing a mob.
+Increase the  Health bonus of this
+armor by 1 (Max 100)
+Cooldown: 5s
+Bonus HP: 0/100
+This item can be reforged!
+RARE CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Chestplate_of_Growth,neu
+CHESTPLATE_OF_THE_PACK,CHESTPLATE_OF_THE_PACK,Chestplate of the Pack,item,Furniture & Blocks,slayer,1,RARE,minecraft:leather_chestplate,,NONE,"Health: +100
+Defense: +95
+Gain +75 Defense against  Animal mobs.
+Gain +5 True Defense.
+Full Set Bonus: Armor of the Pack (0/4)
+Gain +35 Strength and +80
+Defense for each Armor of the Pack
+wearer within 30 blocks.
+Max of 3 players!
+This item can be reforged!
+☠ Requires Wolf Slayer 6.
+EPIC CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Chestplate_of_the_Pack,neu
+GENERALS_ARMOR_OF_THE_RESISTANCE_CHESTPLATE,GENERALS_ARMOR_OF_THE_RESISTANCE_CHESTPLATE,Chestplate of the Rising Sun,item,Furniture & Blocks,,1,EPIC,minecraft:golden_chestplate,,NONE,"Health: +15
+Defense: +15
+Full Set Bonus: Power of the Resistance (0/4)
+Provides a damage bonus while
+fighting against Dante, and reduces
+damage taken from Dante.
+This item can be reforged!
+EPIC CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Chestplate_of_the_Rising_Sun,neu
+ARMOR_OF_THE_RESISTANCE_CHESTPLATE,ARMOR_OF_THE_RESISTANCE_CHESTPLATE,Chestplate of the Rising Sun,item,Furniture & Blocks,,1,EPIC,minecraft:golden_chestplate,,NONE,"Health: +15
+Defense: +15
+Full Set Bonus: Power of the Resistance (0/4)
+Provides a damage bonus while
+fighting against Dante, and reduces
+damage taken from Dante.
+This item can be reforged!
+EPIC CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Chestplate_of_the_Rising_Sun,neu
+CHISEL,CHISEL,Chisel,item,Furniture & Blocks,,1,,minecraft:armor_stand,,NONE,"Can be placed in the Fossil
+Excavator alongside a Suspicious
+Scrap to begin the excavation
+process!
+Charges: 16
+COMMON CHISEL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Chisel,neu
+QUARTZ_BLOCK-1,QUARTZ_BLOCK-1,Chiseled Quartz Block,item,Furniture & Blocks,,1,,minecraft:quartz_block,,NONE,COMMON,,TODO,,neu
+SANDSTONE-1,SANDSTONE-1,Chiseled Sandstone,item,Furniture & Blocks,,1,,minecraft:sandstone,,NONE,COMMON,,TODO,,neu
+SMOOTH_BRICK-3,SMOOTH_BRICK-3,Chiseled Stone Bricks,item,Furniture & Blocks,,1,,minecraft:stonebrick,,NONE,COMMON,,TODO,,neu
+STEP-3,STEP-3,Cobblestone Slab,item,Furniture & Blocks,,1,,minecraft:stone_slab,,NONE,COMMON,,TODO,,neu
+COBBLESTONE_STAIRS,COBBLESTONE_STAIRS,Cobblestone Stairs,item,Furniture & Blocks,,1,,minecraft:stone_stairs,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Cobblestone_Stairs,neu
+COFFEE_TABLE,COFFEE_TABLE,Coffee Table,item,Furniture & Blocks,,1,,minecraft:skull,,NONE,"Furniture
+This cosmetic smaller table fits well
+with a single chair.
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Coffee_Table,neu
+COMMAND,COMMAND,Command Block,item,Furniture & Blocks,,1,,minecraft:command_block,,NONE,COMMON,,TODO,,neu
+SMOOTH_BRICK-2,SMOOTH_BRICK-2,Cracked Stone Bricks,item,Furniture & Blocks,,1,,minecraft:stonebrick,,NONE,COMMON,,TODO,,neu
+WORKBENCH,WORKBENCH,Crafting Table,item,Furniture & Blocks,,1,,minecraft:crafting_table,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Crafting_Table,neu
+CRAFTING_PLUS,CRAFTING_PLUS,Crafting Table+,item,Furniture & Blocks,,1,RARE,minecraft:skull,,NONE,"Furniture
+Opens the Crafting menu!
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Crafting_Table+,neu
+CREATIVE_MIND,CREATIVE_MIND,Creative Mind,item,Furniture & Blocks,,1,SPECIAL,minecraft:painting,,NONE,"Original, visionary, inventive
+and innovative! I would even add
+ingenious, clever! A
+masterpiece!
+This painting is a relic of
+the past, the writing on the
+back is unreadable.
+SPECIAL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Creative_Mind,neu
+CRIMSON_CHESTPLATE,CRIMSON_CHESTPLATE,Crimson Chestplate,item,Furniture & Blocks,"kuudra,mining",1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Health: +230
+Defense: +65
+Strength: +30
+Crit Damage: +20%
+Intelligence: +5
+Gemstones: [⚔] [⚔]
+Tiered Bonus: Dominus (0/4)
+Every 1.5s, melee attacks grant 1 stack of
+ᝐ Dominus. Lose 1 stack after 4s of not
+gaining a stack.
+Each stack grants +0.05 Swing Range.
+At 10 stacks swipe in a random direction
+dealing 0.5x Swipe Damage to mobs in its path.
+This item can be reforged!
+❣ Requires Combat Skill 22.
+❣ Requires Kuudra Basic Tier Completion.
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Crimson_Chestplate,neu
+CROPIE_CHESTPLATE,CROPIE_CHESTPLATE,Cropie Chestplate,item,Furniture & Blocks,"farming,mining",1,UNCOMMON,minecraft:leather_chestplate,,NONE,"Health: +165
+Defense: +30
+Bonus Pest Chance: +12.5%
+Farming Fortune: +25
+Speed: +4
+Gemstones: []
+Tiered Bonus: Squashbuckle (0/4)
+Farming Pumpkins, Melons, and Cocoa
+Beans have a 0.01% chance of
+dropping a Squash. Inside the
+Greenhouse gives a 4.0% chance to
+drop one from any crop grown
+inside. Grants 0 Farming Fortune.
+This item can be reforged!
+❣ Requires Farming Skill 30.
+UNCOMMON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Cropie_Chestplate,neu
+CRYPT_WITHERLORD_CHESTPLATE,CRYPT_WITHERLORD_CHESTPLATE,Crypt Witherlord Chestplate,item,Furniture & Blocks,"dungeon,mining",1,EPIC,minecraft:leather_chestplate,,NONE,"Gear Score: 250
+Defense: +120
+Speed: +5
+Reduces damage from Withers by
+5%
+This item can be reforged!
+❣ Requires Catacombs Skill
+18.
+EPIC DUNGEON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Crypt_Witherlord_Chestplate,neu
+CRYSTAL_CHESTPLATE,CRYSTAL_CHESTPLATE,Crystal Chestplate,item,Furniture & Blocks,,1,EPIC,minecraft:leather_chestplate,,NONE,"Defense: +35
+Intelligence: +120
+Full Set Bonus: Refraction (0/4)
+The stats of this armor change from
+0 to 200% depending on the current
+light level.
+Current Light Level
+0 (0%)
+This item can be reforged!
+EPIC CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Crystal_Chestplate,neu
+CARPET-9,CARPET-9,Cyan Carpet,item,Furniture & Blocks,pet,1,,minecraft:carpet,,NONE,COMMON,,TODO,,neu
+LAMP_CYAN,LAMP_CYAN,Cyan Lamp,item,Furniture & Blocks,,1,,minecraft:skull,,NONE,"Decorate your island with this
+eco-friendly lamp!
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Cyan_Lamp,neu
+STAINED_GLASS-9,STAINED_GLASS-9,Cyan Stained Glass,item,Furniture & Blocks,,1,,minecraft:stained_glass,,NONE,COMMON,,TODO,,neu
+STAINED_GLASS_PANE-9,STAINED_GLASS_PANE-9,Cyan Stained Glass Pane,item,Furniture & Blocks,,1,,minecraft:stained_glass_pane,,NONE,COMMON,,TODO,,neu
+WOOL-9,WOOL-9,Cyan Wool,item,Furniture & Blocks,,1,,minecraft:wool,,NONE,COMMON,,TODO,,neu
+YELLOW_FLOWER,YELLOW_FLOWER,Dandelion,item,Furniture & Blocks,,1,,minecraft:yellow_flower,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Dandelion,neu
+SKYBLOCK_CHAIR,SKYBLOCK_CHAIR,Dark Oak Chair,item,Furniture & Blocks,,1,,minecraft:skull,,NONE,"Furniture
+Seat
+This stylized chair seats a single
+player.
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Dark_Oak_Chair,neu
+DARK_OAK_DOOR_ITEM,DARK_OAK_DOOR_ITEM,Dark Oak Door,item,Furniture & Blocks,,1,,minecraft:dark_oak_door,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Dark_Oak_Door,neu
+DARK_OAK_FENCE,DARK_OAK_FENCE,Dark Oak Fence,item,Furniture & Blocks,,1,,minecraft:dark_oak_fence,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Dark_Oak_Fence,neu
+DARK_OAK_FENCE_GATE,DARK_OAK_FENCE_GATE,Dark Oak Fence Gate,item,Furniture & Blocks,,1,,minecraft:dark_oak_fence_gate,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Dark_Oak_Fence_Gate,neu
+WOOD-5,WOOD-5,Dark Oak Planks,item,Furniture & Blocks,foraging,1,,minecraft:planks,,NONE,COMMON,,TODO,,neu
+SAPLING-5,SAPLING-5,Dark Oak Sapling,item,Furniture & Blocks,,1,,minecraft:sapling,,NONE,COMMON,,TODO,,neu
+WOOD_STEP-5,WOOD_STEP-5,Dark Oak Slab,item,Furniture & Blocks,foraging,1,,minecraft:wooden_slab,,NONE,COMMON,,TODO,,neu
+DARK_OAK_STAIRS,DARK_OAK_STAIRS,Dark Oak Stairs,item,Furniture & Blocks,,1,,minecraft:dark_oak_stairs,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Dark_Oak_Stairs,neu
+SKYBLOCK_TABLE,SKYBLOCK_TABLE,Dark Oak Table,item,Furniture & Blocks,,1,,minecraft:skull,,NONE,"Furniture
+This stylized table is purely cosmetic.
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Dark_Oak_Table,neu
+DEAD_CAT_DETECTOR,DEAD_CAT_DETECTOR,Cat Detector,item,Furniture & Blocks,rift,1,RARE,minecraft:red_flower,,NONE,"Ability: Meownar  RIGHT CLICK
+Ping the Rift for parts of
+Montezuma's soul.
+Cooldown: 9s
+Found: 9/9 Soul Pieces
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Cat_Detector,neu
+DEAD_MANS_CHESTPLATE,DEAD_MANS_CHESTPLATE,Dead Man's Chestplate,item,Furniture & Blocks,,1,,minecraft:chainmail_chestplate,,NONE,"""That horribly rigid, overfrozen
+water in nearby lake almost kills
+everything.""
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Dead_Man%27s_Chestplate,neu
+DECK_CHAIR,DECK_CHAIR,Deck Chair,item,Furniture & Blocks,,1,RARE,minecraft:skull,,NONE,"Furniture
+Summer Cosmetic
+This exclusive Summer cosmetic can
+be placed on your island or traded.
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Deck_Chair,neu
+DETECTOR_RAIL,DETECTOR_RAIL,Detector Rail,item,Furniture & Blocks,,1,,minecraft:detector_rail,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Detector_Rail,neu
+DIAMOND_CHEST,DIAMOND_CHEST,Diamond Chest+,item,Furniture & Blocks,mining,1,RARE,minecraft:skull,,NONE,"Furniture
+Storage
+You can store three pages of items
+in this chest!
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Diamond_Chest+,neu
+DIAMOND_CHESTPLATE,DIAMOND_CHESTPLATE,Diamond Chestplate,item,Furniture & Blocks,,1,UNCOMMON,minecraft:diamond_chestplate,,NONE,"Defense: +40
+This item can be reforged!
+UNCOMMON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Diamond_Chestplate,neu
+DIAMOND_HUNTER_CHESTPLATE,DIAMOND_HUNTER_CHESTPLATE,Diamond Hunter Chestplate,item,Furniture & Blocks,"fishing,mining",1,LEGENDARY,minecraft:diamond_chestplate,,NONE,"Health: +175
+Gemstones: [] []
+Tiered Bonus: Peace Treaty (0/2)
+Gain immunity to Sea Creatures but
+they are immune to you and you can
+no longer catch them.
+Tiered Bonus: Odger's Blessing (0/4)
+Grants +0 Trophy Chance.
+Full Set Bonus: Star Fisher (0/4)
+Grants +1 Fishing Speed per ✪
+Upgrade Star on your armor.
+This item can be reforged!
+❣ Requires Master Trophy Fisher.
+* Soulbound *
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Diamond_Hunter_Chestplate,neu
+DINING_CHAIR,DINING_CHAIR,Dining Chair,item,Furniture & Blocks,,1,,minecraft:skull,,NONE,"Furniture
+Seat
+This simple dining chair can be sat
+on by a single player.
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Dining_Chair,neu
+DINING_TABLE,DINING_TABLE,Dining Table,item,Furniture & Blocks,,1,,minecraft:skull,,NONE,"Furniture
+This purely cosmetic item is great to
+place chairs around.
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Dining_Table,neu
+DIVER_CHESTPLATE,DIVER_CHESTPLATE,Diver's Shirt,item,Furniture & Blocks,"fishing,mining",1,EPIC,minecraft:golden_chestplate,,NONE,"Health: +200
+Defense: +100
+Sea Creature Chance: +2%
+Respiration: +3
+Pressure Resistance: +15
+Gemstones: []
+Full Set Bonus: One with the Fish (0/4)
+Grants the ability to breathe
+permanently while underwater.
+Tiered Bonus: Deep Sea Diver (0/4)
+Grants +0 Treasure Chance while
+underwater.
+This item can be reforged!
+❣ Requires Fishing Skill 20.
+EPIC CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Diver%27s_Shirt,neu
+LANTERN,LANTERN,Golemheart Lantern,item,Furniture & Blocks,mining,1,COMMON,minecraft:skull,,NONE,"Mining Deployable
+Ability: Deploy  RIGHT CLICK
+Place an orb for 5m buffing up to 5
+players within 30 blocks.
+Mana Cost: 50% of max
+Orb Buff: Dwarven Lantern
+• Grants +20 Mining Speed.
+Only one deployable buff applies.
+COMMON DEPLOYABLE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Golemheart_Lantern,neu
+DWARVEN_OS_BLOCK_BRAN,DWARVEN_OS_BLOCK_BRAN,Dwarven O's Block Bran,item,Furniture & Blocks,,1,RARE,minecraft:skull,,NONE,"Consumable
+The first 5 times you consume this,
+gain a permanent +2 Block Fortune.
+Right-click to consume!
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Dwarven_O%27s_Block_Bran,neu
+ECCENTRIC_PAINTING,ECCENTRIC_PAINTING,Eccentric Painting,item,Furniture & Blocks,,1,LEGENDARY,minecraft:paper,,NONE,"Combine x9 of this item at the
+Thaumaturgist in the Hub to unlock the
+Bizarre power.
+At 250 Accessory Power:
+-23.14 Strength
+-23.14 Crit Damage
++416.54 Intelligence
+Unique Power Bonus:
++5 Ability Damage
+❣ Requires Combat Skill 25.
+LEGENDARY POWER STONE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Eccentric_Painting,neu
+ECCENTRIC_PAINTING_BUNDLE,ECCENTRIC_PAINTING_BUNDLE,Eccentric Painting Bundle,item,Furniture & Blocks,,1,LEGENDARY,minecraft:skull,,NONE,"Consumable
+Consume to unwrap the bundle
+containing 9x Eccentric Painting.
+A peculiar set of paintings, all of
+which are said to be originals.
+Right-click to consume!
+LEGENDARY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Eccentric_Painting_Bundle,neu
+EGG_PAINTING_STATION,EGG_PAINTING_STATION,Egg Painting Station,item,Furniture & Blocks,,1,EPIC,minecraft:skull,,NONE,"Furniture
+Easter Cosmetic
+Workbench
+This exclusive Easter cosmetic can
+be placed on your island or traded.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Egg_Painting_Station,neu
+ELEANOR_TUNIC,ELEANOR_TUNIC,Eleanor's Tunic,item,Furniture & Blocks,"mining,rift",1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Health: +100
+Tiered Bonus: Riches (0/4)
+Gain 1.5x Scavenger Coins.
+Scavenger Coins Gained: 0
+A beautifully tailored tunic, featuring
+intricate stitching and a soft, radiant
+finish.
+This item can be reforged!
+* Soulbound *
+X Rift-Transferable X
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Eleanor%27s_Tunic,neu
+ELEGANT_TUXEDO_CHESTPLATE,ELEGANT_TUXEDO_CHESTPLATE,Elegant Tuxedo Jacket,item,Furniture & Blocks,,1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Crit Damage: +100%
+Intelligence: +300
+Full Set Bonus: Dashing (0/3)
+Max health set to 250❤.
+Deal +150% damage!
+Very stylish.
+This item can be reforged!
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Elegant_Tuxedo_Jacket,neu
+FLAMEBREAKER_CHESTPLATE,FLAMEBREAKER_CHESTPLATE,Ember Ash Chestplate,item,Furniture & Blocks,mining,1,UNCOMMON,minecraft:chainmail_chestplate,,NONE,"Mining Speed: +15
+Mining Fortune: +5
+An old charred shadow of the real
+thing leaving behind streaks of coal
+on the wearer from its shoddy
+construction.
+This item can be reforged!
+❣ Requires Hard Stone Collection V.
+* Co-op Soulbound *
+UNCOMMON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ember_Ash_Chestplate,neu
+EMBER_CHESTPLATE,EMBER_CHESTPLATE,Ember Chestplate,item,Furniture & Blocks,fishing,1,EPIC,minecraft:chainmail_chestplate,,NONE,"Health: +65
+Defense: +60
+Intelligence: +10
+Full Set Bonus: Nether Lord (0/4)
+Grants immunity to all damage from
+Lava and Fire.
+Walking over Lava creates Obsidian
+under your feet.
+Disabled in some zones and near
+Fishing Hotspots.
+This item can be reforged!
+❣ Requires Combat Skill 8.
+EPIC CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ember_Chestplate,neu
+EMERALD_ARMOR_CHESTPLATE,EMERALD_ARMOR_CHESTPLATE,Emerald Chestplate,item,Furniture & Blocks,,1,EPIC,minecraft:leather_chestplate,,NONE,"Defense: +100
+Full Set Bonus: Tank (0/4)
+Increases  Health by +1 and 
+Defense by +1 for every 3,000
+Emeralds in your collection. Max 350
+each.
+This item can be reforged!
+EPIC CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Emerald_Chestplate,neu
+EMERALD_CHEST,EMERALD_CHEST,Emerald Chest+,item,Furniture & Blocks,mining,1,RARE,minecraft:skull,,NONE,"Furniture
+Storage
+You can store three pages of items
+in this chest!
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Emerald_Chest+,neu
+EMPTY_ODONATA_BOTTLE,EMPTY_ODONATA_BOTTLE,Empty Odonata Bottle,item,Furniture & Blocks,,1,UNCOMMON,minecraft:glass_bottle,,NONE,"Hold this and look at an Odonata for
+3s while very close to bottle it.
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Empty_Odonata_Bottle,neu
+ENCHANTED_BONE_BLOCK,ENCHANTED_BONE_BLOCK,Enchanted Bone Block,item,Furniture & Blocks,,1,RARE,minecraft:paper,,NONE,"Collection Item
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Enchanted_Bone_Block,neu
+ENCHANTED_HUGE_MUSHROOM_1,ENCHANTED_HUGE_MUSHROOM_1,Enchanted Brown Mushroom Block,item,Furniture & Blocks,,1,RARE,minecraft:brown_mushroom_block,,NONE,"Collection Item
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Enchanted_Brown_Mushroom_Block,neu
+ENCHANTED_CLAY_BLOCK,ENCHANTED_CLAY_BLOCK,Enchanted Clay,item,Furniture & Blocks,,1,RARE,minecraft:clay,,NONE,"Collection Item
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Enchanted_Clay,neu
+ENCHANTED_COAL_BLOCK,ENCHANTED_COAL_BLOCK,Enchanted Coal Block,item,Furniture & Blocks,mining,1,RARE,minecraft:coal_block,,NONE,"Collection Item
+RARE ORE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Enchanted_Coal_Block,neu
+ENCHANTED_DANDELION,ENCHANTED_DANDELION,Enchanted Dandelion,item,Furniture & Blocks,,1,UNCOMMON,minecraft:yellow_flower,,NONE,"Machine Fuel
+Collection Item
+Adds +360 Fuel to a refuelable
+machine.
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Enchanted_Dandelion,neu
+ENCHANTED_DIAMOND_BLOCK,ENCHANTED_DIAMOND_BLOCK,Enchanted Diamond Block,item,Furniture & Blocks,mining,1,RARE,minecraft:diamond_block,,NONE,"Collection Item
+RARE ORE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Enchanted_Diamond_Block,neu
+ENCHANTED_EMERALD_BLOCK,ENCHANTED_EMERALD_BLOCK,Enchanted Emerald Block,item,Furniture & Blocks,mining,1,RARE,minecraft:emerald_block,,NONE,"Collection Item
+RARE ORE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Enchanted_Emerald_Block,neu
+ENCHANTED_GOLD_BLOCK,ENCHANTED_GOLD_BLOCK,Enchanted Gold Block,item,Furniture & Blocks,mining,1,RARE,minecraft:gold_block,,NONE,"Brewing Ingredient
+Collection Item
+RARE ORE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Enchanted_Gold_Block,neu
+ENCHANTED_HONEYCOMB_BLOCK,ENCHANTED_HONEYCOMB_BLOCK,Enchanted Honeycomb Block,item,Furniture & Blocks,,1,RARE,minecraft:paper,,NONE,"Collection Item
+A solid chunk of sweet-smelling
+honey. Its smell attracts all sorts of
+critters.
+Right-click to view recipes!
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Enchanted_Honeycomb_Block,neu
+ENCHANTED_IRON_BLOCK,ENCHANTED_IRON_BLOCK,Enchanted Iron Block,item,Furniture & Blocks,mining,1,RARE,minecraft:iron_block,,NONE,"Collection Item
+RARE ORE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Enchanted_Iron_Block,neu
+ENCHANTED_LAPIS_LAZULI_BLOCK,ENCHANTED_LAPIS_LAZULI_BLOCK,Enchanted Lapis Lazuli Block,item,Furniture & Blocks,mining,1,RARE,minecraft:lapis_block,,NONE,"Collection Item
+RARE ORE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Enchanted_Lapis_Lazuli_Block,neu
+ENCHANTED_MOONFLOWER,ENCHANTED_MOONFLOWER,Enchanted Moonflower,item,Furniture & Blocks,,1,UNCOMMON,minecraft:red_flower,,NONE,"Collection Item
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Enchanted_Moonflower,neu
+ENCHANTED_QUARTZ,ENCHANTED_QUARTZ,Enchanted Nether Quartz,item,Furniture & Blocks,mining,1,UNCOMMON,minecraft:quartz,,NONE,"Collection Item
+UNCOMMON ORE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Enchanted_Nether_Quartz,neu
+ENCHANTED_POPPY,ENCHANTED_POPPY,Enchanted Poppy,item,Furniture & Blocks,,1,UNCOMMON,minecraft:red_flower,,NONE,"Machine Fuel
+Collection Item
+Adds +1,024 Fuel to a refuelable
+machine.
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Enchanted_Poppy,neu
+ENCHANTED_QUARTZ_BLOCK,ENCHANTED_QUARTZ_BLOCK,Enchanted Quartz Block,item,Furniture & Blocks,mining,1,RARE,minecraft:quartz_block,,NONE,"Collection Item
+RARE ORE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Enchanted_Quartz_Block,neu
+ENCHANTED_HUGE_MUSHROOM_2,ENCHANTED_HUGE_MUSHROOM_2,Enchanted Red Mushroom Block,item,Furniture & Blocks,,1,RARE,minecraft:red_mushroom_block,,NONE,"Collection Item
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Enchanted_Red_Mushroom_Block,neu
+ENCHANTED_REDSTONE_BLOCK,ENCHANTED_REDSTONE_BLOCK,Enchanted Redstone Block,item,Furniture & Blocks,mining,1,RARE,minecraft:redstone_block,,NONE,"Brewing Ingredient
+Collection Item
+RARE ORE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Enchanted_Redstone_Block,neu
+ENCHANTED_REDSTONE_LAMP,ENCHANTED_REDSTONE_LAMP,Enchanted Redstone Lamp,item,Furniture & Blocks,,1,RARE,minecraft:redstone_lamp,,NONE,"Brewing Ingredient
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Enchanted_Redstone_Lamp,neu
+ENCHANTED_SLIME_BLOCK,ENCHANTED_SLIME_BLOCK,Enchanted Slime Block,item,Furniture & Blocks,,1,RARE,minecraft:slime,,NONE,"Collection Item
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Enchanted_Slime_Block,neu
+ENCHANTED_SNOW_BLOCK,ENCHANTED_SNOW_BLOCK,Enchanted Snow Block,item,Furniture & Blocks,,1,UNCOMMON,minecraft:snow,,NONE,"Collection Item
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Enchanted_Snow_Block,neu
+ENCHANTED_WOOL,ENCHANTED_WOOL,Enchanted Wool,item,Furniture & Blocks,,1,UNCOMMON,minecraft:wool,,NONE,"Collection Item
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Enchanted_Wool,neu
+ENCHANTING_PLUS,ENCHANTING_PLUS,Enchanting Table+,item,Furniture & Blocks,,1,RARE,minecraft:skull,,NONE,"Furniture
+Opens the Enchantment Table!
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Enchanting_Table+,neu
+ENCHANTMENT_TABLE,ENCHANTMENT_TABLE,Enchantment Table,item,Furniture & Blocks,,1,,minecraft:enchanting_table,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Enchantment_Table,neu
+ENDSTONE_CHEST,ENDSTONE_CHEST,End Stone Chest+,item,Furniture & Blocks,mining,1,RARE,minecraft:skull,,NONE,"Furniture
+Storage
+You can store three pages of items
+in this chest!
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/End_Stone_Chest+,neu
+ENDSTONE_ROSE,ENDSTONE_ROSE,Wilted Rose,item,Furniture & Blocks,,1,EPIC,minecraft:red_flower,,NONE,"""The Zealots have shown me so much
+love, I hope this simple rose shows
+how much I care for them."" - End
+Stone Protector
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Wilted_Rose,neu
+ENDER_CHEST,ENDER_CHEST,Ender Chest,item,Furniture & Blocks,,1,,minecraft:ender_chest,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Ender_Chest,neu
+ENDER_PLUS,ENDER_PLUS,Ender Chest+,item,Furniture & Blocks,mining,1,RARE,minecraft:skull,,NONE,"Furniture
+Storage
+You can store three pages of items
+in this chest!
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ender_Chest+,neu
+END_CHESTPLATE,END_CHESTPLATE,Ender Chestplate,item,Furniture & Blocks,,1,EPIC,minecraft:chainmail_chestplate,,NONE,"Health: +30
+Defense: +60
+All stats on this armor piece are
+multiplied by 2x while on the End
+Island!
+This item can be reforged!
+❣ Requires Combat Skill 12.
+* Co-op Soulbound *
+EPIC CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ender_Chestplate,neu
+ETALPTSEHC_NORI,ETALPTSEHC_NORI,etalptsehC norI,item,Furniture & Blocks,rift,1,RARE,minecraft:iron_chestplate,,NONE,"Rift Time: +30s
+RARE CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Etalptsehc_Nori,neu
+EXPERIMENTATION_TABLE,EXPERIMENTATION_TABLE,Experimentation Table,item,Furniture & Blocks,,1,RARE,minecraft:skull,,NONE,"Place this item on your island!
+Conduct wild enchanting experiments to
+gain bonus Enchanting Exp and items!
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Experimentation_Table,neu
+FAIRY_CHESTPLATE,FAIRY_CHESTPLATE,Fairy's Polo,item,Furniture & Blocks,,1,RARE,minecraft:leather_chestplate,,NONE,"Health: +1
+Defense: +1
+Intelligence: -1
+Speed: +10
+Full Set Bonus: Fairy's Outfit (0/4)
+Gain 1❤ per Fairy Soul.
+You found: 1 Fairy Soul
+This item can be reforged!
+RARE CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fairy%27s_Polo,neu
+FANCY_BEACH_CHAIR,FANCY_BEACH_CHAIR,Fancy Beach Chair,item,Furniture & Blocks,,1,EPIC,minecraft:skull,,NONE,"Furniture
+Summer Cosmetic
+This exclusive Summer cosmetic can
+be placed on your island or traded.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fancy_Beach_Chair,neu
+FANCY_TUXEDO_CHESTPLATE,FANCY_TUXEDO_CHESTPLATE,Fancy Tuxedo Jacket,item,Furniture & Blocks,,1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Crit Damage: +80%
+Intelligence: +150
+Full Set Bonus: Dashing (0/3)
+Max health set to 150❤.
+Deal +100% damage!
+Very stylish.
+This item can be reforged!
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fancy_Tuxedo_Jacket,neu
+FARM_SUIT_CHESTPLATE,FARM_SUIT_CHESTPLATE,Farmhand Chestplate,item,Furniture & Blocks,"farming,mining",1,,minecraft:leather_chestplate,,NONE,"Defense: +10
+Farming Fortune: +5
+⚑ TIP!
+The more  Farming Fortune you
+have, the more crops you will drop.
+This item can be reforged!
+❣ Requires Farming Skill 3.
+COMMON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Farmhand_Chestplate,neu
+FEL_ROSE,FEL_ROSE,Fel Rose,item,Furniture & Blocks,dungeon,1,EPIC,minecraft:red_flower,,NONE,"Right-click to view recipes!
+EPIC DUNGEON ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fel_Rose,neu
+FERMENTO_CHESTPLATE,FERMENTO_CHESTPLATE,Fermento Chestplate,item,Furniture & Blocks,"farming,mining",1,EPIC,minecraft:leather_chestplate,,NONE,"Health: +195
+Defense: +40
+Bonus Pest Chance: +17.5%
+Farming Fortune: +35
+Speed: +6
+Gemstones: [] []
+Tiered Bonus: Feast (0/4)
+Farming Wild Rose, Sunflower, and
+Moonflower have a 0.002% chance of
+dropping a Helianthus. Inside the
+Greenhouse gives a 0.8% chance to
+drop one from any crop grown
+inside. Also combines the Tiered
+Bonuses of wearing 0 pieces of the
+Tater Armor, Cropie Armor, and
+Squash Armor. Grants 0 Farming
+Fortune.
+This item can be reforged!
+❣ Requires Farming Skill 40.
+EPIC CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fermento_Chestplate,neu
+FERVOR_CHESTPLATE,FERVOR_CHESTPLATE,Fervor Chestplate,item,Furniture & Blocks,"kuudra,mining",1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Health: +265
+Defense: +140
+True Defense: +5
+Intelligence: +5
+Gemstones: [⚔] [⚔]
+Tiered Bonus: Fervor (0/4)
+Every 1.5s, attacking a mob grants 1 stack of
+҉ Fervor. Lose 1 stack after 4s of not gaining
+a stack.
+Ability: Ground Pound SNEAK
+At 10 stacks, sneak to reset your stacks and
+perform a Ground Pound dealing damage to
+mobs within 6 blocks. (Damage scales with your
+EHP, max 25M).
+Full Set Bonus: Intimidate (0/4)
+Attacking a mob has a 50% chance to direct
+aggro from 3 mobs to you.
+This item can be reforged!
+❣ Requires Combat Skill 22.
+❣ Requires Kuudra Basic Tier Completion.
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fervor_Chestplate,neu
+FIERY_AURORA_CHESTPLATE,FIERY_AURORA_CHESTPLATE,Fiery Aurora Chestplate,item,Furniture & Blocks,"kuudra,mining",1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Health: +460
+Defense: +130
+Intelligence: +350
+Gemstones: [⚔] [⚔]
+Tiered Bonus: Arcane Energy (0/4)
+Every 1s, dealing Magic Damage from an
+ability grants 1 stack of Ѫ Arcane Energy.
+Lose 1 stack after 4s of not gaining a stack.
+Ability: Homing Missiles SNEAK
+At 10 stacks, sneak to reset your
+stacks and shoot 5 homing missiles
+dealing 5,000 Damage each.
+This item can be reforged!
+❣ Requires Combat Skill 37.
+❣ Requires Kuudra Fiery Tier Completion.
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fiery_Aurora_Chestplate,neu
+FIERY_CRIMSON_CHESTPLATE,FIERY_CRIMSON_CHESTPLATE,Fiery Crimson Chestplate,item,Furniture & Blocks,"kuudra,mining",1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Health: +460
+Defense: +130
+Strength: +60
+Crit Damage: +40%
+Intelligence: +10
+Gemstones: [⚔] [⚔]
+Tiered Bonus: Dominus (0/4)
+Every 1.5s, melee attacks grant 1 stack of
+ᝐ Dominus. Lose 1 stack after 4s of not
+gaining a stack.
+Each stack grants +0.1 Swing Range
+and +2 Ferocity.
+At 10 stacks swipe in a random direction
+dealing 0.88x Swipe Damage to mobs in its
+path.
+This item can be reforged!
+❣ Requires Combat Skill 37.
+❣ Requires Kuudra Fiery Tier Completion.
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fiery_Crimson_Chestplate,neu
+FIERY_FERVOR_CHESTPLATE,FIERY_FERVOR_CHESTPLATE,Fiery Fervor Chestplate,item,Furniture & Blocks,"kuudra,mining",1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Health: +530
+Defense: +280
+True Defense: +10
+Intelligence: +10
+Gemstones: [⚔] [⚔]
+Tiered Bonus: Fervor (0/4)
+Every 1.5s, attacking a mob grants 1 stack of
+҉ Fervor. Lose 1 stack after 4s of not gaining
+a stack.
+Ability: Ground Pound SNEAK
+At 10 stacks, sneak to reset your stacks and
+perform 2 Ground Pounds dealing damage to
+mobs within 9 blocks. (Damage scales with your
+EHP, max 25M).
+Full Set Bonus: Intimidate (0/4)
+Attacking a mob has a 50% chance to direct
+aggro from 3 mobs to you.
+This item can be reforged!
+❣ Requires Combat Skill 37.
+❣ Requires Kuudra Fiery Tier Completion.
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fiery_Fervor_Chestplate,neu
+FIERY_HOLLOW_CHESTPLATE,FIERY_HOLLOW_CHESTPLATE,Fiery Hollow Chestplate,item,Furniture & Blocks,"kuudra,mining",1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Health: +488
+Defense: +137
+Intelligence: +170
+Mending: +10
+Speed: +10
+Gemstones: [⚔] [⚔]
+Tiered Bonus: Spirit (0/4)
+Every 3s, up to 5 nearby player's attacks
+grant 1 stack of ⚶ Spirit. (Max 30 Stacks)
+Lose 1 after 4s of not gaining a stack.
+Stacks can be used with a Hollow Wand to cast
+spells.
+This item can be reforged!
+❣ Requires Combat Skill 37.
+❣ Requires Kuudra Fiery Tier Completion.
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fiery_Hollow_Chestplate,neu
+FIERY_TERROR_CHESTPLATE,FIERY_TERROR_CHESTPLATE,Fiery Terror Chestplate,item,Furniture & Blocks,"kuudra,mining",1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Health: +460
+Defense: +130
+Crit Damage: +100%
+Intelligence: +10
+Speed: +24
+Gemstones: [⚔] [⚔]
+Tiered Bonus: Hydra Strike (0/4)
+Every 0.2s, arrow attacks grant 1
+stack of ⁑ Hydra Strike. Lose 1 stack
+after 4s of not gaining a stack.
+Each stack grants +4.2% Damage and +2.5%
+Arrow Speed.
+At 10 stacks shoot +2 arrows that deal 50%
+Arrow Damage.
+This item can be reforged!
+❣ Requires Combat Skill 37.
+❣ Requires Kuudra Fiery Tier Completion.
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fiery_Terror_Chestplate,neu
+FIG_CHESTPLATE,FIG_CHESTPLATE,Figmail,item,Furniture & Blocks,"foraging,mining",1,RARE,minecraft:leather_chestplate,,NONE,"Health: +160
+Defense: +45
+Sweep: +10
+Foraging Fortune: +30
+Gemstones: []
+This item can be reforged!
+❣ Requires Foraging Skill 15.
+RARE CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Figmail,neu
+FINAL_DESTINATION_CHESTPLATE,FINAL_DESTINATION_CHESTPLATE,Final Destination Chestplate,item,Furniture & Blocks,slayer,1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Health: +200
+Defense: +100
+Intelligence: +100
+Full Set Bonus: Vivacious Darkness (0/4)
+Costs 2⸎ Soulflow per 5s in combat
+while sneaking:
+⁍ +30 Strength
+⁍ +20 Attack Speed
+⁍ +10 Speed
+⁍ Multiply  Intelligence by 1.25x
+⁍ +200 Ferocity against Endermen
+⁍ +100% damage against Endermen
+Piece Bonus: Enderman Bulwark
+Kill Endermen to accumulate defense
+against them.
+Piece Bonus: +0
+Next Upgrade: +20 (0/100)
+This item can be reforged!
+☠ Requires Enderman Slayer 3.
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Final_Destination_Chestplate,neu
+FIRE_FREEZE_STAFF,FIRE_FREEZE_STAFF,Fire Freeze Staff,item,Furniture & Blocks,mining,1,EPIC,minecraft:yellow_flower,,NONE,"Damage: +50
+Strength: +20
+Gemstones: []
+Ability: Fire Freeze  RIGHT CLICK
+Creates a circle with a radius of 5 blocks.
+After 5s, all mobs inside are frozen for 10s.
+Mana Cost: 500
+Cooldown: 10s
+This item can be reforged!
+❣ Requires Combat Skill 22.
+EPIC SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fire_Freeze_Staff,neu
+FLAME_BREAKER_CHESTPLATE,FLAME_BREAKER_CHESTPLATE,Flamebreaker Chestplate,item,Furniture & Blocks,mining,1,EPIC,minecraft:chainmail_chestplate,,NONE,"Health: +70
+Defense: +70
+Mining Speed: +25
+Mining Fortune: +15
+Heat Resistance: +5
+Gemstones: [] [] []
+This item can be reforged!
+❣ Requires Hard Stone Collection V.
+EPIC CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Flamebreaker_Chestplate,neu
+FLAMING_CHESTPLATE,FLAMING_CHESTPLATE,Flaming Chestplate,item,Furniture & Blocks,"fishing,mining",1,RARE,minecraft:leather_chestplate,,NONE,"Health: +225
+Defense: +200
+Strength: +25
+Sea Creature Chance: +3%
+Gemstones: [⚔] []
+Damage taken from  Magmatic mobs
+is reduced by 5% and damage dealt
+is increased by 1.1x.
+This item can be reforged!
+❣ Requires Fishing Skill 33.
+RARE CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Flaming_Chestplate,neu
+FLORAL_LAMPPOST,FLORAL_LAMPPOST,Floral Lamppost,item,Furniture & Blocks,,1,EPIC,minecraft:skull,,NONE,"Furniture
+Easter Cosmetic
+This exclusive Easter cosmetic can
+be placed on your island or traded.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Floral_Lamppost,neu
+FLOWER_BED,FLOWER_BED,Flower Bed,item,Furniture & Blocks,,1,RARE,minecraft:skull,,NONE,"Furniture
+Easter Cosmetic
+This exclusive Easter cosmetic can
+be placed on your island or traded.
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Flower_Bed,neu
+FLOWER_MAELSTROM,FLOWER_MAELSTROM,§cFlower Maelstrom,item,Furniture & Blocks,,1,EPIC,minecraft:skull,,NONE,"Quest Item
+Bring it to Juliette in The Park.
+A handcrafted bouquet made with
+love and some of the finest flowers
+around.
+* Co-op Soulbound *
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/%C2%A7cFlower_Maelstrom,neu
+FLOWER_OF_TRUTH,FLOWER_OF_TRUTH,Flower of Truth,item,Furniture & Blocks,"dungeon,mining",1,LEGENDARY,minecraft:paper,,NONE,"Gear Score: 460
+Damage: +160
+Strength: +300
+Gemstones: []
+Ability: Heat-Seeking Rose  RIGHT CLICK
+Shoots a rose that ricochets between enemies,
+damaging up to 3 of your foes! Damage
+multiplies as more enemies are hit.
+Health Cost: 100
+Cooldown: 1s
+This item can be reforged!
+❣ Requires The Catacombs Floor VI Completion.
+LEGENDARY DUNGEON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Flower_of_Truth,neu
+FLOWER_POT_ITEM,FLOWER_POT_ITEM,Flower Pot,item,Furniture & Blocks,,1,,minecraft:flower_pot,,NONE,COMMON,,TODO,,neu
+FANCY_FLOWER_POT,FANCY_FLOWER_POT,Flower Pot,item,Furniture & Blocks,farming,1,,minecraft:skull,,NONE,"Furniture
+This cosmetic flower pot looks great
+in a garden.
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Flower_Pot,neu
+FLOWERING_BOUQUET,FLOWERING_BOUQUET,Flowering Bouquet,item,Furniture & Blocks,"farming,mining",1,RARE,minecraft:paper,,NONE,"Reforge Stone
+Combinable in Anvil
+Applies the Blooming reforge when
+combined with Equipment.
+Grants the following stats that scale
+with the item's rarity:
+ Farming Fortune
+ Speed
+Right-click to view rarity scaling!
+❣ Requires Mining Skill 13.
+RARE REFORGE STONE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Flowering_Bouquet,neu
+FROZEN_BLAZE_CHESTPLATE,FROZEN_BLAZE_CHESTPLATE,Frozen Blaze Chestplate,item,Furniture & Blocks,"fishing,mining",1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Defense: +180
+Strength: +40
+Speed: +2
+Gemstones: [] [⚔]
+Full Set Bonus: Frozen Blazing Aura (0/4)
+Damages mobs in a 5 block range for
+300 base damage + 3% of their max
+ Health every second and applies
+Slowness I for 4 seconds.
+Max 500 damage/s
+Blaze Rod Collection: 0
++100 per 5,000 rods
+This item can be reforged!
+❣ Requires Combat Skill 22.
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Frozen_Blaze_Chestplate,neu
+FUNGAL_TIP_JAR,FUNGAL_TIP_JAR,Fungal Tip Jar,item,Furniture & Blocks,,1,RARE,minecraft:flower_pot,,NONE,"Give this item to Sam to permanently
+unlock a tip jar that Visitors can tip
+Copper in.
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fungal_Tip_Jar,neu
+GANACHE_CHOCOLATE_SLAB,GANACHE_CHOCOLATE_SLAB,Ganache Chocolate Slab,item,Furniture & Blocks,,1,EPIC,minecraft:skull,,NONE,"Accessory Power: +12
+Grants +8% chance to find a
+Chocolate Rabbit that you haven't
+found yet and grants +40 Chocolate
+per second.
+A Factory masterpiece - its divine
+taste transcends reality, offering a
+heavenly escape.
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ganache_Chocolate_Slab,neu
+GINGERBREAD_BED,GINGERBREAD_BED,Gingerbread Bed,item,Furniture & Blocks,,1,EPIC,minecraft:skull,,NONE,"Furniture
+Holiday Cosmetic
+This exclusive Holiday cosmetic can
+be placed on your island or traded.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Gingerbread_Bed,neu
+GLACITE_CHESTPLATE,GLACITE_CHESTPLATE,Glacite Chestplate,item,Furniture & Blocks,mining,1,EPIC,minecraft:leather_chestplate,,NONE,"Defense: +150
+True Defense: +10
+Mining Speed: +10
+Mining Fortune: +5
+Speed: +15
+Gemstones: [] []
+Full Set Bonus: Expert Miner (0/4)
+Grants +2 Mining Speed per Mining
+Skill level unlocked.
+This item can be reforged!
+EPIC CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Glacite_Chestplate,neu
+GLACITE_LANTERN,GLACITE_LANTERN,Glacite Lantern,item,Furniture & Blocks,mining,1,EPIC,minecraft:skull,,NONE,"Mining Deployable
+Ability: Deploy  RIGHT CLICK
+Place an orb for 5m buffing up to 5
+players within 30 blocks.
+Affects all players inside a Glacite
+Mineshaft, regardless of distance.
+Mana Cost: 50% of max
+Orb Buff: Glacite Lantern
+• Grants +80 Mining Speed.
+• Grants +20 Mining Fortune.
+• Grants +10 Heat Resistance.
+• Grants +5 Cold Resistance.
+Only one deployable buff applies.
+❣ Requires Heart of the Mountain Tier 8.
+EPIC DEPLOYABLE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Glacite_Lantern,neu
+GLACITE_CHISEL,GLACITE_CHISEL,Glacite-Plated Chisel,item,Furniture & Blocks,mining,1,EPIC,minecraft:armor_stand,,NONE,"Gemstones: [❥] [❥]
+Can be placed in the Fossil
+Excavator alongside a Suspicious
+Scrap to begin the excavation
+process!
+Charges: 20
+❣ Requires Heart of the Mountain Tier 9.
+EPIC CHISEL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Glacite-Plated_Chisel,neu
+GLASS,GLASS,Glass,item,Furniture & Blocks,,1,,minecraft:glass,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Glass,neu
+GLASS_BOTTLE,GLASS_BOTTLE,Glass Bottle,item,Furniture & Blocks,,1,,minecraft:glass_bottle,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Glass_Bottle,neu
+THIN_GLASS,THIN_GLASS,Glass Pane,item,Furniture & Blocks,,1,,minecraft:glass_pane,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Glass_Pane,neu
+GLASSCORN,GLASSCORN,Glasscorn,item,Furniture & Blocks,farming,1,LEGENDARY,minecraft:skull,,NONE,"This delicate, crystal-like corn
+needs to be handled with care. If not
+harvested at the right time, it will
+shatter into a million pieces.
+Complete Visitor Beth's quest to
+Analyze this crop!
+LEGENDARY MUTATION",,TODO,https://hypixelskyblock.minecraft.wiki/w/Glasscorn,neu
+GLOSSY_MINERAL_CHESTPLATE,GLOSSY_MINERAL_CHESTPLATE,Glossy Mineral Chestplate,item,Furniture & Blocks,mining,1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Defense: +150
+Block Fortune: +50
+Speed: +25
+Tiered Bonus: Glossy Mineralworks (0/4)
+Grants +0 Mining Spread on Ores
+and Blocks.
+This item can be reforged!
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Glossy_Mineral_Chestplate,neu
+GOBLIN_CHESTPLATE,GOBLIN_CHESTPLATE,Goblin Chestplate,item,Furniture & Blocks,mining,1,RARE,minecraft:leather_chestplate,,NONE,"Health: +140
+Intelligence: -1
+Mining Speed: +10
+Mining Fortune: +4
+Gemstones: [] []
+Full Set Bonus: Smart Miner (0/4)
+Converts your Intelligence into
+Mining Speed. +1 Mining Speed for
+every 15 Intelligence removed.
+This item can be reforged!
+RARE CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Goblin_Chestplate,neu
+GOLD_CHEST,GOLD_CHEST,Gold Chest+,item,Furniture & Blocks,mining,1,RARE,minecraft:skull,,NONE,"Furniture
+Storage
+You can store three pages of items
+in this chest!
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Gold_Chest+,neu
+GOLD_HUNTER_CHESTPLATE,GOLD_HUNTER_CHESTPLATE,Gold Hunter Chestplate,item,Furniture & Blocks,"fishing,mining",1,EPIC,minecraft:golden_chestplate,,NONE,"Health: +150
+Gemstones: [] []
+Tiered Bonus: Peace Treaty (0/2)
+Gain immunity to Sea Creatures but
+they are immune to you and you can
+no longer catch them.
+Tiered Bonus: Odger's Blessing (0/4)
+Grants +0 Trophy Chance.
+Full Set Bonus: Star Fisher (0/4)
+Grants +0.7 Fishing Speed per ✪
+Upgrade Star on your armor.
+This item can be reforged!
+❣ Requires Expert Trophy Fisher.
+* Soulbound *
+EPIC CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Gold_Hunter_Chestplate,neu
+GOLD_CHESTPLATE,GOLD_CHESTPLATE,Golden Chestplate,item,Furniture & Blocks,,1,,minecraft:golden_chestplate,,NONE,"Defense: +25
+This item can be reforged!
+COMMON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Golden_Chestplate,neu
+TANK_WITHER_CHESTPLATE,TANK_WITHER_CHESTPLATE,Goldor's Chestplate,item,Furniture & Blocks,"dungeon,mining,minion",1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Gear Score: 895
+Health: +310
+Defense: +275
+Intelligence: +20
+Gemstones: [☤] [⚔]
+Reduces the damage you take from
+withers by 10%.
+Full Set Bonus: Witherborn (0/4)
+Spawns a wither minion every 30
+seconds up to a maximum 1 wither.
+Your withers will travel to and
+explode on nearby enemies.
+This item can be reforged!
+❣ Requires The Catacombs Floor VII Completion.
+LEGENDARY DUNGEON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Goldor%27s_Chestplate,neu
+GOLEM_ARMOR_CHESTPLATE,GOLEM_ARMOR_CHESTPLATE,Golem Chestplate,item,Furniture & Blocks,,1,RARE,minecraft:iron_chestplate,,NONE,"Health: +65
+Defense: +90
+Full Set Bonus: Absorption (0/4)
+Grants the wearer Absorption 3 for
+20 seconds when they kill an enemy.
+This item can be reforged!
+RARE CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Golem_Chestplate,neu
+CARPET-7,CARPET-7,Gray Carpet,item,Furniture & Blocks,pet,1,,minecraft:carpet,,NONE,COMMON,,TODO,,neu
+LAMP_GRAY,LAMP_GRAY,Gray Lamp,item,Furniture & Blocks,,1,,minecraft:skull,,NONE,"Decorate your island with this
+eco-friendly lamp!
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Gray_Lamp,neu
+STAINED_GLASS-7,STAINED_GLASS-7,Gray Stained Glass,item,Furniture & Blocks,,1,,minecraft:stained_glass,,NONE,COMMON,,TODO,,neu
+STAINED_GLASS_PANE-7,STAINED_GLASS_PANE-7,Gray Stained Glass Pane,item,Furniture & Blocks,,1,,minecraft:stained_glass_pane,,NONE,COMMON,,TODO,,neu
+WOOL-7,WOOL-7,Gray Wool,item,Furniture & Blocks,,1,,minecraft:wool,,NONE,COMMON,,TODO,,neu
+GREAT_SPOOK_CHESTPLATE,GREAT_SPOOK_CHESTPLATE,Great Spook Chestplate,item,Furniture & Blocks,event,1,EPIC,minecraft:leather_chestplate,,NONE,"Fear: +5
+Full Set Bonus: Spooky (0/4)
+Lets you spook other players while
+worn by punching them with the Great
+Spook Staff.
+Full Set Bonus: Fearsome (0/4)
+Monsters at or below your total
+Fear level will run away from you.
+Obtained during the Alchemist
+experiments!
+This item can be reforged!
+EPIC CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Great_Spook_Chestplate,neu
+CARPET-13,CARPET-13,Green Carpet,item,Furniture & Blocks,pet,1,,minecraft:carpet,,NONE,COMMON,,TODO,,neu
+LAMP_GREEN,LAMP_GREEN,Green Lamp,item,Furniture & Blocks,,1,,minecraft:skull,,NONE,"Decorate your island with this
+eco-friendly lamp!
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Green_Lamp,neu
+STAINED_GLASS-13,STAINED_GLASS-13,Green Stained Glass,item,Furniture & Blocks,,1,,minecraft:stained_glass,,NONE,COMMON,,TODO,,neu
+STAINED_GLASS_PANE-13,STAINED_GLASS_PANE-13,Green Stained Glass Pane,item,Furniture & Blocks,,1,,minecraft:stained_glass_pane,,NONE,COMMON,,TODO,,neu
+WOOL-13,WOOL-13,Green Wool,item,Furniture & Blocks,,1,,minecraft:wool,,NONE,COMMON,,TODO,,neu
+GUARDIAN_CHESTPLATE,GUARDIAN_CHESTPLATE,Guardian Chestplate,item,Furniture & Blocks,,1,RARE,minecraft:leather_chestplate,,NONE,"Health: +20
+Defense: +50
+Ability: Block Damage
+If you are at full  Health, the first damage
+you take will be nullified.
+Cooldown: 60s
+This item can be reforged!
+RARE CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Guardian_Chestplate,neu
+GUARDIAN_LUCKY_BLOCK,GUARDIAN_LUCKY_BLOCK,Guardian Lucky Block,item,Furniture & Blocks,"pet,rift",1,MYTHIC,minecraft:skull,,NONE,"Use at Kat to upgrade Guardian Pets
+to Mythic rarity.
+X Rift-Exportable X
+Loses motes value when crossing
+dimensions.
+MYTHIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Guardian_Lucky_Block,neu
+HAMSTER_WHEEL,HAMSTER_WHEEL,Hamster Wheel,item,Furniture & Blocks,minion,1,RARE,minecraft:trapdoor,,NONE,"Minion Fuel
+Increases the speed of
+your minion by 50% for 24
+hours!
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hamster_Wheel,neu
+HARD_GLASS,HARD_GLASS,Hard Glass,item,Furniture & Blocks,,1,,minecraft:stained_glass,,NONE,"Special hardened glass which
+doesn't break to explosions.
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hard_Glass,neu
+HARDENED_DIAMOND_CHESTPLATE,HARDENED_DIAMOND_CHESTPLATE,Hardened Diamond Chestplate,item,Furniture & Blocks,,1,RARE,minecraft:diamond_chestplate,,NONE,"Defense: +120
+This item can be reforged!
+RARE CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hardened_Diamond_Chestplate,neu
+HASTE_BLOCK,HASTE_BLOCK,Haste Block,item,Furniture & Blocks,,1,UNCOMMON,minecraft:end_stone,,NONE,"Gives +100  Speed when standing
+on top of this block.
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Haste_Block,neu
+HAY_BED,HAY_BED,Hay Bed,item,Furniture & Blocks,,1,,minecraft:skull,,NONE,"Furniture
+Use to set your spawn location!
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hay_Bed,neu
+FARM_ARMOR_CHESTPLATE,FARM_ARMOR_CHESTPLATE,Haymaker Chestplate,item,Furniture & Blocks,farming,1,COMMON,minecraft:leather_chestplate,,NONE,"Defense: +15
+Farming Fortune: +10
+This item can be reforged!
+❣ Requires Farming Skill 10.
+COMMON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Haymaker_Chestplate,neu
+HEAT_CHESTPLATE,HEAT_CHESTPLATE,Heat Chestplate,item,Furniture & Blocks,mining,1,RARE,minecraft:leather_chestplate,,NONE,"Health: +20
+Defense: +50
+Strength: +15
+Mining Speed: +15
+Mining Fortune: +10
+Heat Resistance: +20
+Gemstones: []
+Ability: Pressurized Coating
+Triple this piece's  Defense and 
+Strength while on Mining Islands.
+Full Set Bonus: Heat Shield (0/4)
+You are immune to  Heat.
+This item can be reforged!
+❣ Requires Hard Stone Collection II.
+RARE CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Heat_Chestplate,neu
+HEAVY_CHESTPLATE,HEAVY_CHESTPLATE,Heavy Chestplate,item,Furniture & Blocks,"dungeon,mining",1,RARE,minecraft:leather_chestplate,,NONE,"Gear Score: 234
+Defense: +112
+Speed: -5
+Full Set Bonus: Vindicate (0/4)
+Grants +1 walk speed for every 50
+defense that you have.
+This item can be reforged!
+❣ Requires Catacombs Skill 2.
+RARE DUNGEON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Heavy_Chestplate,neu
+IRON_PLATE,IRON_PLATE,Heavy Weighted Pressure Plate,item,Furniture & Blocks,,1,,minecraft:heavy_weighted_pressure_plate,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Heavy_Weighted_Pressure_Plate,neu
+HELIANTHUS_CHESTPLATE,HELIANTHUS_CHESTPLATE,Helianthus Chestplate,item,Furniture & Blocks,"farming,mining",1,LEGENDARY,minecraft:iron_chestplate,,NONE,"Health: +205
+Defense: +50
+Bonus Pest Chance: +20%
+Farming Fortune: +40
+Speed: +7
+Gemstones: [] []
+Tiered Bonus: Feast (0/4)
+Combines the Tiered Bonuses of
+wearing 0 pieces of the Tater Armor,
+Cropie Armor, Squash Armor, and
+Fermento Armor. Grants 0 Farming
+Fortune.
+This item can be reforged!
+❣ Requires Farming Skill 50.
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Helianthus_Chestplate,neu
+HELIX_ARMOR_CHESTPLATE,HELIX_ARMOR_CHESTPLATE,Helix Chestplate,item,Furniture & Blocks,"foraging,mining",1,EPIC,minecraft:leather_chestplate,,NONE,"Health: +190
+Defense: +55
+Sweep: +20
+Foraging Fortune: +45
+Gemstones: [] []
+This item can be reforged!
+❣ Requires Foraging Skill 25.
+EPIC CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Helix_Chestplate,neu
+HEPHAESTUS_ANVIL,HEPHAESTUS_ANVIL,Hephaestus Anvil,item,Furniture & Blocks,"foraging,pet",1,EPIC,minecraft:skull,,NONE,"Used in crafting to upgrade pet
+items dropped from  Mythological
+mobs.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hephaestus_Anvil,neu
+HOLLOW_CHESTPLATE,HOLLOW_CHESTPLATE,Hollow Chestplate,item,Furniture & Blocks,"kuudra,mining",1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Health: +250
+Defense: +70
+Intelligence: +85
+Mending: +5
+Speed: +5
+Gemstones: [⚔] [⚔]
+Tiered Bonus: Spirit (0/4)
+Every 3s, up to 5 nearby player's attacks
+grant 1 stack of ⚶ Spirit. (Max 10 Stacks)
+Lose 1 after 4s of not gaining a stack.
+Stacks can be used with a Hollow Wand to cast
+spells.
+This item can be reforged!
+❣ Requires Combat Skill 22.
+❣ Requires Kuudra Basic Tier Completion.
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hollow_Chestplate,neu
+HOLY_DRAGON_CHESTPLATE,HOLY_DRAGON_CHESTPLATE,Holy Dragon Chestplate,item,Furniture & Blocks,mining,1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Health: +180
+Defense: +160
+Mending: +10
+Gemstones: []
+Full Set Bonus: Holy Blood (0/4)
+Grants +75 Health Regen to you
+and all players within 10 blocks.
+Effect only applies once!
+This item can be reforged!
+❣ Requires Combat Skill 16.
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Holy_Dragon_Chestplate,neu
+HOT_AURORA_CHESTPLATE,HOT_AURORA_CHESTPLATE,Hot Aurora Chestplate,item,Furniture & Blocks,"kuudra,mining",1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Health: +290
+Defense: +82
+Intelligence: +221
+Gemstones: [⚔] [⚔]
+Tiered Bonus: Arcane Energy (0/4)
+Every 1s, dealing Magic Damage from an
+ability grants 1 stack of Ѫ Arcane Energy.
+Lose 1 stack after 4s of not gaining a stack.
+Ability: Homing Missiles SNEAK
+At 10 stacks, sneak to reset your
+stacks and shoot 4 homing missiles
+dealing 5,000 Damage each.
+This item can be reforged!
+❣ Requires Combat Skill 27.
+❣ Requires Kuudra Hot Tier Completion.
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hot_Aurora_Chestplate,neu
+HOT_CRIMSON_CHESTPLATE,HOT_CRIMSON_CHESTPLATE,Hot Crimson Chestplate,item,Furniture & Blocks,"kuudra,mining",1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Health: +290
+Defense: +82
+Strength: +38
+Crit Damage: +25%
+Intelligence: +6
+Gemstones: [⚔] [⚔]
+Tiered Bonus: Dominus (0/4)
+Every 1.5s, melee attacks grant 1 stack of
+ᝐ Dominus. Lose 1 stack after 4s of not
+gaining a stack.
+Each stack grants +0.1 Swing Range.
+At 10 stacks swipe in a random direction
+dealing 0.62x Swipe Damage to mobs in its
+path.
+This item can be reforged!
+❣ Requires Combat Skill 27.
+❣ Requires Kuudra Hot Tier Completion.
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hot_Crimson_Chestplate,neu
+HOT_FERVOR_CHESTPLATE,HOT_FERVOR_CHESTPLATE,Hot Fervor Chestplate,item,Furniture & Blocks,"kuudra,mining",1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Health: +334
+Defense: +176
+True Defense: +6
+Intelligence: +6
+Gemstones: [⚔] [⚔]
+Tiered Bonus: Fervor (0/4)
+Every 1.5s, attacking a mob grants 1 stack of
+҉ Fervor. Lose 1 stack after 4s of not gaining
+a stack.
+Ability: Ground Pound SNEAK
+At 10 stacks, sneak to reset your stacks and
+perform a Ground Pound dealing damage to
+mobs within 7 blocks. (Damage scales with your
+EHP, max 25M).
+Full Set Bonus: Intimidate (0/4)
+Attacking a mob has a 50% chance to direct
+aggro from 3 mobs to you.
+This item can be reforged!
+❣ Requires Combat Skill 27.
+❣ Requires Kuudra Hot Tier Completion.
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hot_Fervor_Chestplate,neu
+HOT_HOLLOW_CHESTPLATE,HOT_HOLLOW_CHESTPLATE,Hot Hollow Chestplate,item,Furniture & Blocks,"kuudra,mining",1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Health: +313
+Defense: +88
+Intelligence: +107
+Mending: +6
+Speed: +6
+Gemstones: [⚔] [⚔]
+Tiered Bonus: Spirit (0/4)
+Every 3s, up to 5 nearby player's attacks
+grant 1 stack of ⚶ Spirit. (Max 15 Stacks)
+Lose 1 after 4s of not gaining a stack.
+Stacks can be used with a Hollow Wand to cast
+spells.
+This item can be reforged!
+❣ Requires Combat Skill 27.
+❣ Requires Kuudra Hot Tier Completion.
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hot_Hollow_Chestplate,neu
+HOT_TERROR_CHESTPLATE,HOT_TERROR_CHESTPLATE,Hot Terror Chestplate,item,Furniture & Blocks,"kuudra,mining",1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Health: +290
+Defense: +82
+Crit Damage: +63%
+Intelligence: +6
+Speed: +15
+Gemstones: [⚔] [⚔]
+Tiered Bonus: Hydra Strike (0/4)
+Every 0.2s, arrow attacks grant 1
+stack of ⁑ Hydra Strike. Lose 1 stack
+after 4s of not gaining a stack.
+Each stack grants +2.8% Damage and +1.5%
+Arrow Speed.
+At 10 stacks shoot +2 arrows that deal 30%
+Arrow Damage.
+This item can be reforged!
+❣ Requires Combat Skill 27.
+❣ Requires Kuudra Hot Tier Completion.
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hot_Terror_Chestplate,neu
+ICE_CHAIR,ICE_CHAIR,Ice Chair,item,Furniture & Blocks,,1,RARE,minecraft:skull,,NONE,"Furniture
+Holiday Cosmetic
+This exclusive Holiday cosmetic can
+be placed on your island or traded.
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ice_Chair,neu
+ICE_DINNER_TABLE,ICE_DINNER_TABLE,Ice Dinner Table,item,Furniture & Blocks,,1,EPIC,minecraft:skull,,NONE,"Furniture
+Holiday Cosmetic
+This exclusive Holiday cosmetic can
+be placed on your island or traded.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ice_Dinner_Table,neu
+ICE_SOFA,ICE_SOFA,Ice Sofa,item,Furniture & Blocks,,1,RARE,minecraft:skull,,NONE,"Furniture
+Holiday Cosmetic
+This exclusive Holiday cosmetic can
+be placed on your island or traded.
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ice_Sofa,neu
+ILLUSION_GLASS,ILLUSION_GLASS,Illusion Glass,item,Furniture & Blocks,,1,,minecraft:skull,,NONE,"Furniture
+Halloween Cosmetic
+Mysterious Powers
+This exclusive Halloween cosmetic
+can be placed on your island or
+traded.
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Illusion_Glass,neu
+INFERNAL_AURORA_CHESTPLATE,INFERNAL_AURORA_CHESTPLATE,Infernal Aurora Chestplate,item,Furniture & Blocks,"kuudra,mining",1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Health: +580
+Defense: +164
+Intelligence: +441
+Gemstones: [⚔] [⚔]
+Tiered Bonus: Arcane Energy (0/4)
+Every 1s, dealing Magic Damage from an
+ability grants 1 stack of Ѫ Arcane Energy.
+Lose 1 stack after 4s of not gaining a stack.
+Ability: Homing Missiles SNEAK
+At 10 stacks, sneak to reset your
+stacks and shoot 5 homing missiles
+dealing 5,000 Damage each.
+This item can be reforged!
+❣ Requires Combat Skill 42.
+❣ Requires Kuudra Infernal Tier Completion.
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Infernal_Aurora_Chestplate,neu
+INFERNAL_CRIMSON_CHESTPLATE,INFERNAL_CRIMSON_CHESTPLATE,Infernal Crimson Chestplate,item,Furniture & Blocks,"kuudra,mining",1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Health: +580
+Defense: +164
+Strength: +76
+Crit Damage: +50%
+Intelligence: +13
+Gemstones: [⚔] [⚔]
+Tiered Bonus: Dominus (0/4)
+Every 1.5s, melee attacks grant 1 stack of
+ᝐ Dominus. Lose 1 stack after 4s of not
+gaining a stack.
+Each stack grants +0.1 Swing Range,
++2 Ferocity and +10% Damage.
+At 10 stacks swipe in a random direction
+dealing 1x Swipe Damage to mobs in its path.
+This item can be reforged!
+❣ Requires Combat Skill 42.
+❣ Requires Kuudra Infernal Tier Completion.
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Infernal_Crimson_Chestplate,neu
+INFERNAL_FERVOR_CHESTPLATE,INFERNAL_FERVOR_CHESTPLATE,Infernal Fervor Chestplate,item,Furniture & Blocks,"kuudra,mining",1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Health: +668
+Defense: +353
+True Defense: +12
+Intelligence: +13
+Gemstones: [⚔] [⚔]
+Tiered Bonus: Fervor (0/4)
+Every 1.5s, attacking a mob grants 1 stack of
+҉ Fervor. Lose 1 stack after 4s of not gaining
+a stack.
+Ability: Ground Pound SNEAK
+At 10 stacks, sneak to reset your stacks and
+perform 2 Ground Pounds dealing damage to
+mobs within 10 blocks. (Damage scales with
+your EHP).
+Full Set Bonus: Intimidate (0/4)
+Attacking a mob has a 50% chance to direct
+aggro from 3 mobs to you.
+This item can be reforged!
+❣ Requires Combat Skill 42.
+❣ Requires Kuudra Infernal Tier Completion.
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Infernal_Fervor_Chestplate,neu
+INFERNAL_HOLLOW_CHESTPLATE,INFERNAL_HOLLOW_CHESTPLATE,Infernal Hollow Chestplate,item,Furniture & Blocks,"kuudra,mining",1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Health: +610
+Defense: +171
+Intelligence: +214
+Mending: +12
+Speed: +13
+Gemstones: [⚔] [⚔]
+Tiered Bonus: Spirit (0/4)
+Every 3s, up to 5 nearby player's attacks
+grant 1 stack of ⚶ Spirit. (Max 40 Stacks)
+Lose 1 after 4s of not gaining a stack.
+Stacks can be used with a Hollow Wand to cast
+spells.
+This item can be reforged!
+❣ Requires Combat Skill 42.
+❣ Requires Kuudra Infernal Tier Completion.
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Infernal_Hollow_Chestplate,neu
+INFERNAL_TERROR_CHESTPLATE,INFERNAL_TERROR_CHESTPLATE,Infernal Terror Chestplate,item,Furniture & Blocks,"kuudra,mining",1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Health: +580
+Defense: +164
+Crit Damage: +126%
+Intelligence: +13
+Speed: +30
+Gemstones: [⚔] [⚔]
+Tiered Bonus: Hydra Strike (0/4)
+Every 0.2s, arrow attacks grant 1
+stack of ⁑ Hydra Strike. Lose 1 stack
+after 4s of not gaining a stack.
+Each stack grants +5% Damage and +3%
+Arrow Speed.
+At 10 stacks shoot +2 arrows that deal 60%
+Arrow Damage.
+This item can be reforged!
+❣ Requires Combat Skill 42.
+❣ Requires Kuudra Infernal Tier Completion.
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Infernal_Terror_Chestplate,neu
+INFERNO_FUEL_BLOCK,INFERNO_FUEL_BLOCK,Inferno Fuel Block,item,Furniture & Blocks,minion,1,RARE,minecraft:skull,,NONE,"Reacts with gabagool in the crafting
+of Inferno minion fuels.
+Right-click to view recipes!
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Inferno_Fuel_Block,neu
+IRON_CHEST,IRON_CHEST,Iron Chest+,item,Furniture & Blocks,mining,1,RARE,minecraft:skull,,NONE,"Furniture
+Storage
+You can store three pages of items
+in this chest!
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Iron_Chest+,neu
+IRON_CHESTPLATE,IRON_CHESTPLATE,Iron Chestplate,item,Furniture & Blocks,,1,,minecraft:iron_chestplate,,NONE,"Defense: +30
+This item can be reforged!
+COMMON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Iron_Chestplate,neu
+IRON_DOOR,IRON_DOOR,Iron Door,item,Furniture & Blocks,,1,,minecraft:iron_door,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Iron_Door,neu
+IRON_TRAPDOOR,IRON_TRAPDOOR,Iron Trapdoor,item,Furniture & Blocks,,1,,minecraft:iron_trapdoor,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Iron_Trapdoor,neu
+JACK_O_LANTERN,JACK_O_LANTERN,Jack o' Lantern,item,Furniture & Blocks,,1,,minecraft:lit_pumpkin,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Jack_o%27_Lantern,neu
+JUNGLE_BED,JUNGLE_BED,Jungle Bed,item,Furniture & Blocks,,1,EPIC,minecraft:skull,,NONE,"Furniture
+Summer Cosmetic
+Spawnpoint
+This exclusive Summer cosmetic can
+be placed on your island or traded.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Jungle_Bed,neu
+JUNGLE_CHAIR,JUNGLE_CHAIR,Jungle Chair,item,Furniture & Blocks,,1,EPIC,minecraft:skull,,NONE,"Furniture
+Summer Cosmetic
+This exclusive Summer cosmetic can
+be placed on your island or traded.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Jungle_Chair,neu
+JUNGLE_DOOR_ITEM,JUNGLE_DOOR_ITEM,Jungle Door,item,Furniture & Blocks,,1,,minecraft:jungle_door,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Jungle_Door,neu
+JUNGLE_DRESSER,JUNGLE_DRESSER,Jungle Dresser,item,Furniture & Blocks,,1,EPIC,minecraft:skull,,NONE,"Furniture
+Summer Cosmetic
+This exclusive Summer cosmetic can
+be placed on your island or traded.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Jungle_Dresser,neu
+JUNGLE_FENCE,JUNGLE_FENCE,Jungle Fence,item,Furniture & Blocks,,1,,minecraft:jungle_fence,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Jungle_Fence,neu
+JUNGLE_FENCE_GATE,JUNGLE_FENCE_GATE,Jungle Fence Gate,item,Furniture & Blocks,,1,,minecraft:jungle_fence_gate,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Jungle_Fence_Gate,neu
+WOOD-3,WOOD-3,Jungle Planks,item,Furniture & Blocks,foraging,1,,minecraft:planks,,NONE,COMMON,,TODO,,neu
+SAPLING-3,SAPLING-3,Jungle Sapling,item,Furniture & Blocks,,1,,minecraft:sapling,,NONE,COMMON,,TODO,,neu
+WOOD_STEP-3,WOOD_STEP-3,Jungle Slab,item,Furniture & Blocks,foraging,1,,minecraft:wooden_slab,,NONE,COMMON,,TODO,,neu
+JUNGLE_WOOD_STAIRS,JUNGLE_WOOD_STAIRS,Jungle Stairs,item,Furniture & Blocks,foraging,1,,minecraft:jungle_stairs,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Jungle_Stairs,neu
+JUNGLE_TABLE,JUNGLE_TABLE,Jungle Table,item,Furniture & Blocks,,1,EPIC,minecraft:skull,,NONE,"Furniture
+Summer Cosmetic
+This exclusive Summer cosmetic can
+be placed on your island or traded.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Jungle_Table,neu
+KAT_FLOWER,KAT_FLOWER,Kat Flower,item,Furniture & Blocks,pet,1,SPECIAL,minecraft:red_flower,,NONE,"Give this to Kat the Pet Sitter in
+order to skip 1 day of wait time while
+upgrading your pet!
+Right-click on Kat to use!
+SPECIAL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Kat_Flower,neu
+KELLY_TSHIRT,KELLY_TSHIRT,Kelly's T-Shirt,item,Furniture & Blocks,foraging,1,COMMON,minecraft:leather_chestplate,,NONE,"Health: +100
+Defense: +30
+Foraging Fortune: +6
+This item can be reforged!
+* Soulbound *
+COMMON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Kelly%27s_T-Shirt,neu
+MIRRORED_WOOD,MIRRORED_WOOD,knalP dooW kaO,item,Furniture & Blocks,"foraging,mining",1,,minecraft:planks,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/knalP_dooW_kaO,neu
+KUUDRA_FOLLOWER_CHESTPLATE,KUUDRA_FOLLOWER_CHESTPLATE,Kuudra Follower Chestplate,item,Furniture & Blocks,kuudra,1,,minecraft:leather_chestplate,,NONE,"Full Set Bonus: Follower
+Shows that you are a true
+follower of Kuudra.
+Hunter: [ADMIN] Dueces
+Edition #1
+September 12th, 2022
+This item can be reforged!
+* Soulbound *
+SPECIAL CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Kuudra_Follower_Chestplate,neu
+ENCHANTED_JACK_O_LANTERN,ENCHANTED_JACK_O_LANTERN,Lantern Helmet,item,Furniture & Blocks,"farming,foraging,mining",1,UNCOMMON,minecraft:skull,,NONE,"Health: +20
+Defense: +10
+Gemstones: [] []
+For every Farming Level, this Helmet gains:
++2  Defense
++4  Health
++1  Farming Fortune (Holding an Axe)
+This item can be reforged!
+❣ Requires Farming Skill 15.
+UNCOMMON HELMET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Lantern_Helmet,neu
+LANTERN_OF_THE_DEAD,LANTERN_OF_THE_DEAD,Lantern of the Dead,item,Furniture & Blocks,"event,mining",1,SPECIAL,minecraft:redstone_lamp,,NONE,"Obtained during the 1st Carnival for
+achieving a high score in Zombie
+Shootout!
+Player: Eisengolem
+Position: #10
+Score: 5,175
+* Co-op Soulbound *
+SPECIAL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Lantern_of_the_Dead,neu
+LAPIS_ARMOR_CHESTPLATE,LAPIS_ARMOR_CHESTPLATE,Lapis Chestplate,item,Furniture & Blocks,mining,1,UNCOMMON,minecraft:leather_chestplate,,NONE,"Defense: +40
+Mining Speed: +20
+Mining Fortune: +2
+Piece Bonus: Magnetic
+Earn +50% more Exp when mining.
+This item can be reforged!
+❣ Requires Mining Skill 5.
+UNCOMMON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Lapis_Chestplate,neu
+LAPIS_ARMOR_HELMET,LAPIS_ARMOR_HELMET,Lapis Helmet,item,Furniture & Blocks,mining,1,UNCOMMON,minecraft:sea_lantern,,NONE,"Defense: +25
+Mining Speed: +20
+Mining Fortune: +2
+Piece Bonus: Magnetic
+Earn +50% more Exp when mining.
+This item can be reforged!
+❣ Requires Mining Skill 5.
+UNCOMMON HELMET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Lapis_Helmet,neu
+LAPIS_CHEST,LAPIS_CHEST,Lapis Chest+,item,Furniture & Blocks,mining,1,RARE,minecraft:skull,,NONE,"Furniture
+Storage
+You can store three pages of items
+in this chest!
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Lapis_Chest+,neu
+SKYBLOCK_CORPSE_LAPIS,SKYBLOCK_CORPSE_LAPIS,Lapis Corpse,item,Furniture & Blocks,mining,1,,minecraft:sea_lantern,,NONE,"Corpses can be found and looted
+deep within the Glacite Mineshafts.
+a SPECIAL a",,TODO,https://hypixelskyblock.minecraft.wiki/w/Lapis_Corpse,neu
+LAPIS_BLOCK,LAPIS_BLOCK,Block of Lapis Lazuli,item,Furniture & Blocks,mining,1,,minecraft:lapis_block,,NONE,COMMON ORE,,TODO,https://hypixelskyblock.minecraft.wiki/w/Block_of_Lapis_Lazuli,neu
+ATTRIBUTE_SHARD_EXPERIENCE;1,ATTRIBUTE_SHARD_EXPERIENCE,Lapis Zombie Shard,item,Furniture & Blocks,mining,1,,minecraft:sea_lantern,,NONE,"Experience I
+Grants +10% more experience orbs
+from killing mobs.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON COMBAT SHARD (ID C9)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Lapis_Zombie_Shard,neu
+LARGE_BED,LARGE_BED,Large Bed,item,Furniture & Blocks,,1,,minecraft:skull,,NONE,"Furniture
+Use to set your spawn location!
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Large_Bed,neu
+LEAFLET_CHESTPLATE,LEAFLET_CHESTPLATE,Leaflet Tunic,item,Furniture & Blocks,foraging,1,,minecraft:leather_chestplate,,NONE,"Health: +80
+Foraging Fortune: +3
+This item can be reforged!
+COMMON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Leaflet_Tunic,neu
+LEATHER_CHESTPLATE,LEATHER_CHESTPLATE,Leather Chestplate,item,Furniture & Blocks,,1,,minecraft:leather_chestplate,,NONE,"Defense: +15
+This item can be reforged!
+COMMON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Leather_Chestplate,neu
+LIFEGUARD_CHAIR,LIFEGUARD_CHAIR,Lifeguard Chair,item,Furniture & Blocks,,1,EPIC,minecraft:skull,,NONE,"Furniture
+Summer Cosmetic
+This exclusive Summer cosmetic can
+be placed on your island or traded.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Lifeguard_Chair,neu
+CARPET-3,CARPET-3,Light Blue Carpet,item,Furniture & Blocks,pet,1,,minecraft:carpet,,NONE,COMMON,,TODO,,neu
+LAMP_LIGHT_BLUE,LAMP_LIGHT_BLUE,Light Blue Lamp,item,Furniture & Blocks,,1,,minecraft:skull,,NONE,"Decorate your island with this
+eco-friendly lamp!
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Light_Blue_Lamp,neu
+STAINED_GLASS-3,STAINED_GLASS-3,Light Blue Stained Glass,item,Furniture & Blocks,,1,,minecraft:stained_glass,,NONE,COMMON,,TODO,,neu
+STAINED_GLASS_PANE-3,STAINED_GLASS_PANE-3,Light Blue Stained Glass Pane,item,Furniture & Blocks,,1,,minecraft:stained_glass_pane,,NONE,COMMON,,TODO,,neu
+WOOL-3,WOOL-3,Light Blue Wool,item,Furniture & Blocks,,1,,minecraft:wool,,NONE,COMMON,,TODO,,neu
+CARPET-8,CARPET-8,Light Gray Carpet,item,Furniture & Blocks,pet,1,,minecraft:carpet,,NONE,COMMON,,TODO,,neu
+LAMP_LIGHT_GRAY,LAMP_LIGHT_GRAY,Light Gray Lamp,item,Furniture & Blocks,,1,,minecraft:skull,,NONE,"Decorate your island with this
+eco-friendly lamp!
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Light_Gray_Lamp,neu
+STAINED_GLASS-8,STAINED_GLASS-8,Light Gray Stained Glass,item,Furniture & Blocks,,1,,minecraft:stained_glass,,NONE,COMMON,,TODO,,neu
+STAINED_GLASS_PANE-8,STAINED_GLASS_PANE-8,Light Gray Stained Glass Pane,item,Furniture & Blocks,,1,,minecraft:stained_glass_pane,,NONE,COMMON,,TODO,,neu
+WOOL-8,WOOL-8,Light Gray Wool,item,Furniture & Blocks,,1,,minecraft:wool,,NONE,COMMON,,TODO,,neu
+GOLD_PLATE,GOLD_PLATE,Light Weighted Pressure Plate,item,Furniture & Blocks,,1,,minecraft:light_weighted_pressure_plate,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Light_Weighted_Pressure_Plate,neu
+LAMP_LILAC,LAMP_LILAC,Lilac Lamp,item,Furniture & Blocks,,1,,minecraft:skull,,NONE,"Decorate your island with this
+eco-friendly lamp!
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Lilac_Lamp,neu
+CARPET-5,CARPET-5,Lime Carpet,item,Furniture & Blocks,pet,1,,minecraft:carpet,,NONE,COMMON,,TODO,,neu
+LAMP_LIME,LAMP_LIME,Lime Lamp,item,Furniture & Blocks,,1,,minecraft:skull,,NONE,"Decorate your island with this
+eco-friendly lamp!
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Lime_Lamp,neu
+STAINED_GLASS-5,STAINED_GLASS-5,Lime Stained Glass,item,Furniture & Blocks,,1,,minecraft:stained_glass,,NONE,COMMON,,TODO,,neu
+STAINED_GLASS_PANE-5,STAINED_GLASS_PANE-5,Lime Stained Glass Pane,item,Furniture & Blocks,,1,,minecraft:stained_glass_pane,,NONE,COMMON,,TODO,,neu
+WOOL-5,WOOL-5,Lime Wool,item,Furniture & Blocks,,1,,minecraft:wool,,NONE,COMMON,,TODO,,neu
+CHICK_BED,CHICK_BED,Little Chick Bed,item,Furniture & Blocks,,1,EPIC,minecraft:skull,,NONE,"Furniture
+Easter Cosmetic
+Spawnpoint
+This exclusive Easter cosmetic can
+be placed on your island or traded.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Little_Chick_Bed,neu
+CHICK_DRESSER,CHICK_DRESSER,Little Chick Dresser,item,Furniture & Blocks,,1,EPIC,minecraft:skull,,NONE,"Furniture
+Easter Cosmetic
+This exclusive Easter cosmetic can
+be placed on your island or traded.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Little_Chick_Dresser,neu
+CHICK_TEA_TABLE,CHICK_TEA_TABLE,Little Chick Tea Table,item,Furniture & Blocks,,1,EPIC,minecraft:skull,,NONE,"Furniture
+Easter Cosmetic
+This exclusive Easter cosmetic can
+be placed on your island or traded.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Little_Chick_Tea_Table,neu
+LIVELY_SEPULTURE_CHESTPLATE,LIVELY_SEPULTURE_CHESTPLATE,Lively Sepulture Chestplate,item,Furniture & Blocks,"rift,slayer",1,LEGENDARY,minecraft:chainmail_chestplate,,NONE,"Rift Time: +65s
+Hearts: +1
+Intelligence: +30
+Mana Regen: +25%
+☠ Requires Vampire Slayer 5.
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Lively_Sepulture_Chestplate,neu
+LIVING_METAL,LIVING_METAL,Living Metal,item,Furniture & Blocks,,1,RARE,minecraft:stained_glass,,NONE,"It snakes around your blocky hand
+as you hold it.
+Right-click to view recipes!
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Living_Metal,neu
+LIVING_METAL_ANVIL,LIVING_METAL_ANVIL,Living Metal Anchor,item,Furniture & Blocks,,1,RARE,minecraft:anvil,,NONE,"This anchor has a life.
+It likes music!
+Its favorite genre?
+Heavy metal.
+Reed needs this item.
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Living_Metal_Anchor,neu
+LM_EGG_CHEST,LM_EGG_CHEST,Living Metal Chestspawn,item,Furniture & Blocks,,1,RARE,minecraft:polar_bear_spawn_egg,,NONE,"Ability: Spawn  RIGHT CLICK
+Spawns a living metal autoarmor which can be
+assimilated into your own armor.
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Living_Metal_Chestspawn,neu
+CARPET-2,CARPET-2,Magenta Carpet,item,Furniture & Blocks,pet,1,,minecraft:carpet,,NONE,COMMON,,TODO,,neu
+LAMP_MAGENTA,LAMP_MAGENTA,Magenta Lamp,item,Furniture & Blocks,,1,,minecraft:skull,,NONE,"Decorate your island with this
+eco-friendly lamp!
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Magenta_Lamp,neu
+STAINED_GLASS-2,STAINED_GLASS-2,Magenta Stained Glass,item,Furniture & Blocks,,1,,minecraft:stained_glass,,NONE,COMMON,,TODO,,neu
+STAINED_GLASS_PANE-2,STAINED_GLASS_PANE-2,Magenta Stained Glass Pane,item,Furniture & Blocks,,1,,minecraft:stained_glass_pane,,NONE,COMMON,,TODO,,neu
+WOOL-2,WOOL-2,Magenta Wool,item,Furniture & Blocks,,1,,minecraft:wool,,NONE,COMMON,,TODO,,neu
+MAGMA_LORD_CHESTPLATE,MAGMA_LORD_CHESTPLATE,Magma Lord Chestplate,item,Furniture & Blocks,"fishing,mining",1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Health: +275
+Defense: +225
+Strength: +10
+Crit Damage: +35%
+Sea Creature Chance: +4.5%
+Gemstones: [⚔] [⚔] [] []
+Tiered Bonus: Fireproof (0/2)
+Provides immunity to Crimson Isle
+Lava.
+Tiered Bonus: Lord's Blessing (0/5)
+Grants +1 Sea Creature Chance.
+Grants +20 Magic Find on 
+Magmatic mobs.
+Damage taken from  Magmatic mobs
+is reduced by 15% and damage dealt
+is increased by 1.3x.
+This item can be reforged!
+❣ Requires Fishing Skill 45.
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Magma_Lord_Chestplate,neu
+MASTIFF_CHESTPLATE,MASTIFF_CHESTPLATE,Mastiff Chestplate,item,Furniture & Blocks,"mining,slayer",1,EPIC,minecraft:golden_chestplate,,NONE,"Health: +500
+Crit Damage: +15%
+Gemstones: [] [] [] [] []
+Full Set Bonus: Absolute Unit (0/4)
+- Receive -20% damage from  Animal mobs.
+- Gain +1%❤ Health per 25 Crit Damage. (Max
+40% HP).
+- Gain +1 Crit Damage per 2 Defense.
+- Heal 150❤ when hit, consuming 5 Vitality.
+(1s cooldown).
+- Your  Defense is capped at 300.
+This item can be reforged!
+☠ Requires Wolf Slayer 4.
+EPIC CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Mastiff_Chestplate,neu
+SPEED_WITHER_CHESTPLATE,SPEED_WITHER_CHESTPLATE,Maxor's Chestplate,item,Furniture & Blocks,"dungeon,mining,minion",1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Gear Score: 566
+Health: +260
+Defense: +120
+Crit Damage: +45%
+Intelligence: +10
+Speed: +30
+Gemstones: [⚔] [⚔]
+Reduces the damage you take from
+withers by 10% and increases your
+arrow damage by 5%.
+Full Set Bonus: Witherborn (0/4)
+Spawns a wither minion every 30
+seconds up to a maximum 1 wither.
+Your withers will travel to and
+explode on nearby enemies.
+This item can be reforged!
+❣ Requires The Catacombs Floor VII Completion.
+LEGENDARY DUNGEON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Maxor%27s_Chestplate,neu
+MERCENARY_CHESTPLATE,MERCENARY_CHESTPLATE,Mercenary Chestplate,item,Furniture & Blocks,,1,RARE,minecraft:iron_chestplate,,NONE,"Health: +70
+Defense: +70
+Strength: +10
+Full Set Bonus: Death Tax (0/4)
+Earn +5 coins and heal 20❤ each kill.
+Only against level 10+ mobs!
+This item can be reforged!
+❣ Requires Combat Skill 8.
+RARE CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Mercenary_Chestplate,neu
+METAL_CHESTPLATE,METAL_CHESTPLATE,Metal Chestplate,item,Furniture & Blocks,"dungeon,mining",1,EPIC,minecraft:leather_chestplate,,NONE,"Gear Score: 480
+Defense: +230
+While in Dungeons, players within 10
+blocks of you take 8% less damage.
+This range is extended to 30 blocks
+while playing as a Tank.
+This item can be reforged!
+❣ Requires The Catacombs Floor III Completion.
+EPIC DUNGEON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Metal_Chestplate,neu
+MIMIC_CHEST,MIMIC_CHEST,Mimic Chest,item,Furniture & Blocks,,1,EPIC,minecraft:skull,,NONE,"Furniture
+Halloween Cosmetic
+This exclusive Halloween cosmetic
+can be placed on your island or
+traded.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Mimic_Chest,neu
+STORAGE_MINECART,STORAGE_MINECART,Minecart with Chest,item,Furniture & Blocks,,1,,minecraft:chest_minecart,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Minecart_with_Chest,neu
+COMMAND_MINECART,COMMAND_MINECART,Minecart with Command Block,item,Furniture & Blocks,,1,,minecraft:command_block_minecart,,NONE,COMMON,,TODO,,neu
+TANK_MINER_CHESTPLATE,TANK_MINER_CHESTPLATE,Miner Chestplate,item,Furniture & Blocks,mining,1,RARE,minecraft:diamond_chestplate,,NONE,"Defense: +15
+Mining Speed: +10
+Ability: Depth Coating
+Doubles this piece's  Defense while
+on Mining Islands.
+This item can be reforged!
+RARE CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Miner_Chestplate,neu
+MINERAL_CHESTPLATE,MINERAL_CHESTPLATE,Mineral Chestplate,item,Furniture & Blocks,mining,1,EPIC,minecraft:leather_chestplate,,NONE,"Defense: +125
+Block Fortune: +25
+Speed: +15
+Tiered Bonus: Mineralworks (0/4)
+Grants +0 Mining Spread on Ores
+and Blocks.
+This item can be reforged!
+EPIC CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Mineral_Chestplate,neu
+MITHRIL_COAT,MITHRIL_COAT,Mithril Coat,item,Furniture & Blocks,mining,1,EPIC,minecraft:chainmail_chestplate,,NONE,"Defense: +125
+Speed: +15
+Ability: Mithril's Protection
+Any damage taken is max 40% of the wearer's
+❤ Health. Gain Regeneration when this ability
+activates.
+This item can be reforged!
+EPIC CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Mithril_Coat,neu
+MITHRIL_LANTERN,MITHRIL_LANTERN,Mithril Lantern,item,Furniture & Blocks,mining,1,UNCOMMON,minecraft:skull,,NONE,"Mining Deployable
+Ability: Deploy  RIGHT CLICK
+Place an orb for 5m buffing up to 5
+players within 30 blocks.
+Mana Cost: 50% of max
+Orb Buff: Mithril Lantern
+• Grants +40 Mining Speed.
+• Grants +10 Mining Fortune.
+Only one deployable buff applies.
+❣ Requires Heart of the Mountain Tier 2.
+UNCOMMON DEPLOYABLE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Mithril_Lantern,neu
+MOONFLOWER,MOONFLOWER,Moonflower,item,Furniture & Blocks,,1,COMMON,minecraft:red_flower,,NONE,"Collection Item
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Moonflower,neu
+SMOOTH_BRICK-1,SMOOTH_BRICK-1,Mossy Stone Bricks,item,Furniture & Blocks,,1,,minecraft:stonebrick,,NONE,COMMON,,TODO,,neu
+RIFT_TROPHY_MIRRORED,RIFT_TROPHY_MIRRORED,mrahcemiT esrevrorriM,item,Furniture & Blocks,"mining,rift",1,,minecraft:glass,,NONE,"Place this timecharm in the Rift
+Gallery to secure it forever!
+* Soulbound *
+SPECIAL RIFT TIMECHARM",,TODO,,neu
+MUSHROOM_CHESTPLATE,MUSHROOM_CHESTPLATE,Mushroom Chestplate,item,Furniture & Blocks,farming,1,,minecraft:leather_chestplate,,NONE,"Health: +10
+Defense: +10
+Full Set Bonus: Night Affinity (0/4)
+Grants the wearer permanent Night
+Vision while worn.
+This item can be reforged!
+❣ Requires Farming Skill 7.
+COMMON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Mushroom_Chestplate,neu
+MYTHOS_CHESTPLATE,MYTHOS_CHESTPLATE,Mythos Chestplate,item,Furniture & Blocks,"foraging,mining",1,LEGENDARY,minecraft:golden_chestplate,,NONE,"Health: +160
+Defense: +80
+Strength: +50
+Gemstones: [⚔]
+Ability: Mythos' Might
+Grants 2x this armor's stats while in
+The Hub during Diana's Mythological
+Ritual.
+Tiered Bonus: Unearthed (0/8)
+Reduces damage taken from 
+Mythological mobs by 0%.
+Tiered Bonus: Familiarity (0/4)
+Grants +0 Magic Find on 
+Mythological mobs.
+This item can be reforged!
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Mythos_Chestplate,neu
+NECROMANCER_LORD_CHESTPLATE,NECROMANCER_LORD_CHESTPLATE,Necromancer Lord Chestplate,item,Furniture & Blocks,"dungeon,mining",1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Gear Score: 830
+Health: +300
+Defense: +250
+Intelligence: +10
+Gemstones: [⚔]
+Full Set Bonus: Soul Whisper (0/4)
+Increase the damage of your
+necromancer summoned mobs by 20%.
+Allows the wearer to store and
+summon an additional 1 souls in their
+necromancer weapon.
+This item can be reforged!
+❣ Requires The Catacombs Floor VI Completion.
+LEGENDARY DUNGEON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Necromancer_Lord_Chestplate,neu
+POWER_WITHER_CHESTPLATE,POWER_WITHER_CHESTPLATE,Necron's Chestplate,item,Furniture & Blocks,"dungeon,mining,minion",1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Gear Score: 634
+Health: +260
+Defense: +140
+Strength: +40
+Crit Damage: +30%
+Intelligence: +10
+Gemstones: [] [⚔]
+Reduces the damage you take from
+withers by 10%.
+Full Set Bonus: Witherborn (0/4)
+Spawns a wither minion every 30
+seconds up to a maximum 1 wither.
+Your withers will travel to and
+explode on nearby enemies.
+This item can be reforged!
+❣ Requires The Catacombs Floor VII Completion.
+LEGENDARY DUNGEON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Necron%27s_Chestplate,neu
+NETHER_BRICK_ITEM,NETHER_BRICK_ITEM,Nether Brick,item,Furniture & Blocks,,1,,minecraft:netherbrick,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Nether_Brick,neu
+NETHER_FENCE,NETHER_FENCE,Nether Brick Fence,item,Furniture & Blocks,,1,,minecraft:nether_brick_fence,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Nether_Brick_Fence,neu
+STEP-6,STEP-6,Nether Brick Slab,item,Furniture & Blocks,,1,,minecraft:stone_slab,,NONE,COMMON,,TODO,,neu
+NETHER_BRICK_STAIRS,NETHER_BRICK_STAIRS,Nether Brick Stairs,item,Furniture & Blocks,,1,,minecraft:nether_brick_stairs,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Nether_Brick_Stairs,neu
+NETHER_BRICK,NETHER_BRICK,Nether Bricks,item,Furniture & Blocks,,1,,minecraft:nether_brick,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Nether_Bricks,neu
+QUARTZ,QUARTZ,Nether Quartz,item,Furniture & Blocks,mining,1,,minecraft:quartz,,NONE,"Collection Item
+COMMON ORE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Nether_Quartz,neu
+QUARTZ_ORE,QUARTZ_ORE,Nether Quartz Ore,item,Furniture & Blocks,mining,1,UNCOMMON,minecraft:quartz_ore,,NONE,UNCOMMON ORE,,TODO,https://hypixelskyblock.minecraft.wiki/w/Nether_Quartz_Ore,neu
+NUTCRACKER_CHESTPLATE,NUTCRACKER_CHESTPLATE,Nutcracker Chestplate,item,Furniture & Blocks,"event,fishing,mining",1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Health: +115
+Defense: +45
+Sea Creature Chance: +1.5%
+Gemstones: [⚔] [⚔] []
+Full Set Bonus: Cold Thumb (0/4)
+Allows the wearer to shoot unlimited
+snowballs when using Frosty the
+Snow Cannon.
+Full Set Bonus: Battalion (0/4)
+Grants +1 Magic Find and +50
+Defense to everyone within 30
+blocks. Stacks up to 5 times.
+Each piece grants a 7.5% bonus gift
+chance for every present you earn
+from the Gift Attack minigame!
+All stats of this armor piece are
+doubled while on Jerry's Workshop!
+This item can be reforged!
+❣ Requires Fishing Skill 28.
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Nutcracker_Chestplate,neu
+WOOD_DOOR,WOOD_DOOR,Oak Door,item,Furniture & Blocks,foraging,1,,minecraft:wooden_door,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Oak_Door,neu
+FENCE,FENCE,Oak Fence,item,Furniture & Blocks,,1,,minecraft:fence,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Oak_Fence,neu
+FENCE_GATE,FENCE_GATE,Oak Fence Gate,item,Furniture & Blocks,,1,,minecraft:fence_gate,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Oak_Fence_Gate,neu
+WOOD,WOOD,Oak Planks,item,Furniture & Blocks,foraging,1,,minecraft:planks,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Oak_Planks,neu
+SAPLING,SAPLING,Oak Sapling,item,Furniture & Blocks,,1,,minecraft:sapling,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Oak_Sapling,neu
+SIGN,SIGN,Oak Sign,item,Furniture & Blocks,,1,,minecraft:sign,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Oak_Sign,neu
+WOOD_STEP,WOOD_STEP,Oak Slab,item,Furniture & Blocks,foraging,1,,minecraft:wooden_slab,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Oak_Slab,neu
+WOOD_STAIRS,WOOD_STAIRS,Oak Stairs,item,Furniture & Blocks,foraging,1,,minecraft:oak_stairs,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Oak_Stairs,neu
+OBSIDIAN_CHESTPLATE,OBSIDIAN_CHESTPLATE,Obsidian Chestplate,item,Furniture & Blocks,dungeon,1,EPIC,minecraft:leather_chestplate,,NONE,"Defense: +250
+While worn, gain +1  Speed for
+every 20 pieces of Obsidian in your
+inventory!
+Bonus Speed: 0
+Immune to Wither effect.
+This item can be reforged!
+❣ Requires Combat Skill 14.
+EPIC CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Obsidian_Chestplate,neu
+OBSIDIAN_TABLET,OBSIDIAN_TABLET,Obsidian Tablet,item,Furniture & Blocks,,1,RARE,minecraft:paper,,NONE,"Combine x9 of this item at the
+Thaumaturgist in the Hub to unlock the
+Mythical power.
+At 250 Accessory Power:
++55.08 Health
++39.34 Defense
++39.34 Strength
++15.74 Crit Chance
++39.34 Crit Damage
++59.01 Intelligence
++9.26 Speed
+Unique Power Bonus:
++150 Health
++40 Strength
+❣ Requires Combat Skill 20.
+RARE POWER STONE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Obsidian_Tablet,neu
+OIL_BARREL,OIL_BARREL,Oil Barrel,item,Furniture & Blocks,,1,UNCOMMON,minecraft:paper,,NONE,"Machine Fuel
+Adds +10,000 Fuel to a refuelable
+machine.
+100% unrenewable energy!
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Oil_Barrel,neu
+OLD_DRAGON_CHESTPLATE,OLD_DRAGON_CHESTPLATE,Old Dragon Chestplate,item,Furniture & Blocks,mining,1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Health: +150
+Defense: +160
+Gemstones: [☤]
+Full Set Bonus: Old Blood (0/4)
+Increases the strength of Growth,
+Protection, Feather Falling, Sugar
+Rush, and True Protection while worn.
+This item can be reforged!
+❣ Requires Combat Skill 16.
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Old_Dragon_Chestplate,neu
+CARPET-1,CARPET-1,Orange Carpet,item,Furniture & Blocks,pet,1,,minecraft:carpet,,NONE,COMMON,,TODO,,neu
+ORANGE_CHESTPLATE,ORANGE_CHESTPLATE,Orange Chestplate,item,Furniture & Blocks,rift,1,EPIC,minecraft:leather_chestplate,,NONE,"Rift Time: +45s
+Intelligence: +5
+Mana Regen: +10%
+EPIC CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Orange_Chestplate,neu
+LAMP_ORANGE,LAMP_ORANGE,Orange Lamp,item,Furniture & Blocks,,1,,minecraft:skull,,NONE,"Decorate your island with this
+eco-friendly lamp!
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Orange_Lamp,neu
+STAINED_GLASS-1,STAINED_GLASS-1,Orange Stained Glass,item,Furniture & Blocks,,1,,minecraft:stained_glass,,NONE,COMMON,,TODO,,neu
+STAINED_GLASS_PANE-1,STAINED_GLASS_PANE-1,Orange Stained Glass Pane,item,Furniture & Blocks,,1,,minecraft:stained_glass_pane,,NONE,COMMON,,TODO,,neu
+RED_ROSE-5,RED_ROSE-5,Orange Tulip,item,Furniture & Blocks,,1,,minecraft:red_flower,,NONE,COMMON,,TODO,,neu
+WOOL-1,WOOL-1,Orange Wool,item,Furniture & Blocks,,1,,minecraft:wool,,NONE,COMMON,,TODO,,neu
+RED_ROSE-8,RED_ROSE-8,Oxeye Daisy,item,Furniture & Blocks,,1,,minecraft:red_flower,,NONE,COMMON,,TODO,,neu
+PAINTING,PAINTING,Painting,item,Furniture & Blocks,,1,,minecraft:painting,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Painting,neu
+PARKOUR_POINT,PARKOUR_POINT,Parkour Checkpoint,item,Furniture & Blocks,,1,,minecraft:heavy_weighted_pressure_plate,,NONE,"Create checkpoints for parkour
+courses on your private island!
+❣ Requires Social Skill 1.
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Parkour_Checkpoint,neu
+PARKOUR_CONTROLLER,PARKOUR_CONTROLLER,Parkour Start/End,item,Furniture & Blocks,,1,,minecraft:light_weighted_pressure_plate,,NONE,"Create the start/end of parkour
+courses on your private island!
+❣ Requires Social Skill 1.
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Parkour_Start/End,neu
+PATIO_SIDE_TABLE,PATIO_SIDE_TABLE,Patio Side Table,item,Furniture & Blocks,,1,EPIC,minecraft:skull,,NONE,"Furniture
+Summer Cosmetic
+This exclusive Summer cosmetic can
+be placed on your island or traded.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Patio_Side_Table,neu
+PATIO_SOFA,PATIO_SOFA,Patio Sofa,item,Furniture & Blocks,,1,EPIC,minecraft:skull,,NONE,"Furniture
+Summer Cosmetic
+This exclusive Summer cosmetic can
+be placed on your island or traded.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Patio_Sofa,neu
+PERFECT_CHESTPLATE_1,PERFECT_CHESTPLATE_1,Perfect Chestplate - Tier I,item,Furniture & Blocks,mining,1,RARE,minecraft:diamond_chestplate,,NONE,"Defense: +160
+Gemstones: [] [] []
+Right-click to view recipes!
+This item can be reforged!
+RARE CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Perfect_Armor,neu
+PERFECT_CHESTPLATE_2,PERFECT_CHESTPLATE_2,Perfect Chestplate - Tier II,item,Furniture & Blocks,mining,1,RARE,minecraft:diamond_chestplate,,NONE,"Defense: +180
+Gemstones: [] [] []
+Right-click to view recipes!
+This item can be reforged!
+RARE CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Perfect_Armor#Tier_II,neu
+PERFECT_CHESTPLATE_3,PERFECT_CHESTPLATE_3,Perfect Chestplate - Tier III,item,Furniture & Blocks,mining,1,RARE,minecraft:diamond_chestplate,,NONE,"Defense: +200
+Gemstones: [] [] []
+Right-click to view recipes!
+This item can be reforged!
+RARE CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Perfect_Armor#Tier_III,neu
+PERFECT_CHESTPLATE_4,PERFECT_CHESTPLATE_4,Perfect Chestplate - Tier IV,item,Furniture & Blocks,mining,1,EPIC,minecraft:diamond_chestplate,,NONE,"Defense: +220
+Gemstones: [] [] []
+Right-click to view recipes!
+This item can be reforged!
+EPIC CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Perfect_Armor#Tier_IV,neu
+PERFECT_CHESTPLATE_9,PERFECT_CHESTPLATE_9,Perfect Chestplate - Tier IX,item,Furniture & Blocks,mining,1,LEGENDARY,minecraft:diamond_chestplate,,NONE,"Defense: +320
+Gemstones: [] [] []
+Right-click to view recipes!
+This item can be reforged!
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Perfect_Armor#Tier_IX,neu
+PERFECT_CHESTPLATE_5,PERFECT_CHESTPLATE_5,Perfect Chestplate - Tier V,item,Furniture & Blocks,mining,1,EPIC,minecraft:diamond_chestplate,,NONE,"Defense: +240
+Gemstones: [] [] []
+Right-click to view recipes!
+This item can be reforged!
+EPIC CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Perfect_Armor,neu
+PERFECT_CHESTPLATE_6,PERFECT_CHESTPLATE_6,Perfect Chestplate - Tier VI,item,Furniture & Blocks,mining,1,EPIC,minecraft:diamond_chestplate,,NONE,"Defense: +260
+Gemstones: [] [] []
+Right-click to view recipes!
+This item can be reforged!
+EPIC CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Perfect_Armor#Tier_VI,neu
+PERFECT_CHESTPLATE_7,PERFECT_CHESTPLATE_7,Perfect Chestplate - Tier VII,item,Furniture & Blocks,mining,1,EPIC,minecraft:diamond_chestplate,,NONE,"Defense: +280
+Gemstones: [] [] []
+Right-click to view recipes!
+This item can be reforged!
+EPIC CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Perfect_Armor#Tier_VII,neu
+PERFECT_CHESTPLATE_8,PERFECT_CHESTPLATE_8,Perfect Chestplate - Tier VIII,item,Furniture & Blocks,mining,1,LEGENDARY,minecraft:diamond_chestplate,,NONE,"Defense: +300
+Gemstones: [] [] []
+Right-click to view recipes!
+This item can be reforged!
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Perfect_Armor#Tier_VIII,neu
+PERFECT_CHESTPLATE_10,PERFECT_CHESTPLATE_10,Perfect Chestplate - Tier X,item,Furniture & Blocks,mining,1,LEGENDARY,minecraft:diamond_chestplate,,NONE,"Defense: +340
+Gemstones: [] [] []
+Right-click to view recipes!
+This item can be reforged!
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Perfect_Armor,neu
+PERFECT_CHESTPLATE_11,PERFECT_CHESTPLATE_11,Perfect Chestplate - Tier XI,item,Furniture & Blocks,mining,1,LEGENDARY,minecraft:diamond_chestplate,,NONE,"Defense: +360
+Gemstones: [] [] []
+Right-click to view recipes!
+This item can be reforged!
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Perfect_Armor#Tier_XI,neu
+PERFECT_CHESTPLATE_12,PERFECT_CHESTPLATE_12,Perfect Chestplate - Tier XII,item,Furniture & Blocks,mining,1,LEGENDARY,minecraft:diamond_chestplate,,NONE,"Defense: +380
+Gemstones: [] [] []
+Right-click to view recipes!
+This item can be reforged!
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Perfect_Armor#Tier_XII,neu
+PERFECT_CHESTPLATE_13,PERFECT_CHESTPLATE_13,Perfect Chestplate - Tier XIII,item,Furniture & Blocks,mining,1,LEGENDARY,minecraft:diamond_chestplate,,NONE,"Defense: +400
+Gemstones: [] [] []
+This item can be reforged!
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Perfect_Armor#Tier_XIII,neu
+PERFECT_CHISEL,PERFECT_CHISEL,Perfect Chisel,item,Furniture & Blocks,mining,1,LEGENDARY,minecraft:armor_stand,,NONE,"Gemstones: [❥] [❥] [❥]
+Can be placed in the Fossil
+Excavator alongside a Suspicious
+Scrap to begin the excavation
+process!
+Charges: 22
+❣ Requires Heart of the Mountain Tier 10.
+LEGENDARY CHISEL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Perfect_Chisel,neu
+QUARTZ_BLOCK-2,QUARTZ_BLOCK-2,Pillar Quartz Block,item,Furniture & Blocks,,1,,minecraft:quartz_block,,NONE,COMMON,,TODO,,neu
+CARPET-6,CARPET-6,Pink Carpet,item,Furniture & Blocks,pet,1,,minecraft:carpet,,NONE,COMMON,,TODO,,neu
+LAMP_PINK,LAMP_PINK,Pink Lamp,item,Furniture & Blocks,,1,,minecraft:skull,,NONE,"Decorate your island with this
+eco-friendly lamp!
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pink_Lamp,neu
+STAINED_GLASS-6,STAINED_GLASS-6,Pink Stained Glass,item,Furniture & Blocks,,1,,minecraft:stained_glass,,NONE,COMMON,,TODO,,neu
+STAINED_GLASS_PANE-6,STAINED_GLASS_PANE-6,Pink Stained Glass Pane,item,Furniture & Blocks,,1,,minecraft:stained_glass_pane,,NONE,COMMON,,TODO,,neu
+RED_ROSE-7,RED_ROSE-7,Pink Tulip,item,Furniture & Blocks,,1,,minecraft:red_flower,,NONE,COMMON,,TODO,,neu
+WOOL-6,WOOL-6,Pink Wool,item,Furniture & Blocks,,1,,minecraft:wool,,NONE,COMMON,,TODO,,neu
+RED_ROSE,RED_ROSE,Poppy,item,Furniture & Blocks,,1,,minecraft:red_flower,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Poppy,neu
+POWERED_RAIL,POWERED_RAIL,Powered Rail,item,Furniture & Blocks,,1,,minecraft:golden_rail,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Powered_Rail,neu
+PRIMORDIAL_CHESTPLATE,PRIMORDIAL_CHESTPLATE,Primordial Chestplate,item,Furniture & Blocks,"mining,slayer",1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Health: +150
+Defense: +115
+Crit Damage: +10%
+Intelligence: +110
+Gemstones: [⚔]
+Tiered Bonus: Octodexterity (0/4)
+Every 3rd strike, deal +50% 
+Damage and apply Venom reducing
+healing by 10% for 4 seconds.
+Piece Bonus: Spider Bulwark
+Kill Spiders to accumulate defense
+against them.
+Piece Bonus: +0
+Next Upgrade: +20 (0/50)
+This item is Arachnal !
+Extra Bonus: Anti-Toxin
+Tarantula Broodfather's  Vitality
+reduction is 50% less effective
+against you.
+This item can be reforged!
+☠ Requires Spider Slayer 7.
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Primordial_Chestplate,neu
+PRISMARINE-1,PRISMARINE-1,Prismarine Bricks,item,Furniture & Blocks,,1,,minecraft:prismarine,,NONE,UNCOMMON,,TODO,,neu
+MINER_OUTFIT_CHESTPLATE,MINER_OUTFIT_CHESTPLATE,Prospector Chestplate,item,Furniture & Blocks,mining,1,COMMON,minecraft:leather_chestplate,,NONE,"Defense: +40
+Mining Speed: +15
+Full Set Bonus: Beginner's Boost (0/4)
+Grants +40 Mining Speed.
+This item can be reforged!
+UNCOMMON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Prospector_Chestplate,neu
+PROTECTOR_DRAGON_CHESTPLATE,PROTECTOR_DRAGON_CHESTPLATE,Protector Dragon Chestplate,item,Furniture & Blocks,mining,1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Health: +120
+Defense: +185
+Gemstones: []
+Full Set Bonus: Protective Blood (0/4)
+Increases the defense of each
+armor piece by +1%  Defense for
+each missing percent of HP.
+This item can be reforged!
+❣ Requires Combat Skill 16.
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Protector_Dragon_Chestplate,neu
+PUMPKIN_BED,PUMPKIN_BED,Pumpkin Bed,item,Furniture & Blocks,,1,EPIC,minecraft:skull,,NONE,"Furniture
+Halloween Cosmetic
+This exclusive Halloween cosmetic
+can be placed on your island or
+traded.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pumpkin_Bed,neu
+PUMPKIN_COUCH,PUMPKIN_COUCH,Pumpkin Couch,item,Furniture & Blocks,,1,EPIC,minecraft:skull,,NONE,"Furniture
+Halloween Cosmetic
+This exclusive Halloween cosmetic
+can be placed on your island or
+traded.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pumpkin_Couch,neu
+PUMPKIN_CRAFTING_TABLE,PUMPKIN_CRAFTING_TABLE,Pumpkin Crafting Table,item,Furniture & Blocks,,1,EPIC,minecraft:skull,,NONE,"Furniture
+Halloween Cosmetic
+This exclusive Halloween cosmetic
+can be placed on your island or
+traded.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pumpkin_Crafting_Table,neu
+PUMPKIN_DRESSER,PUMPKIN_DRESSER,Pumpkin Dresser,item,Furniture & Blocks,,1,EPIC,minecraft:skull,,NONE,"Furniture
+Halloween Cosmetic
+This exclusive Halloween cosmetic
+can be placed on your island or
+traded.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pumpkin_Dresser,neu
+PUMPKIN_TV,PUMPKIN_TV,Pumpkin TV,item,Furniture & Blocks,,1,EPIC,minecraft:skull,,NONE,"Furniture
+Halloween Cosmetic
+This exclusive Halloween cosmetic
+can be placed on your island or
+traded.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pumpkin_TV,neu
+SKELETON_SOLDIER_CHESTPLATE,SKELETON_SOLDIER_CHESTPLATE,Skeleton Soldier Chestplate,item,Furniture & Blocks,"dungeon,mining",1,EPIC,minecraft:leather_chestplate,,NONE,"Gear Score: 138
+Health: +26
+Defense: +42
+Crit Chance: +2%
+Crit Damage: +17%
+Increase the damage you deal with
+arrows by 5%.
+Full Set Bonus: Skeleton Soldier (0/4)
+Increase the damage you deal with
+arrows by an extra 25%.
+This item is Undead !
+❣ Requires Catacombs Skill 9.
+EPIC DUNGEON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Skeleton_Soldier_Chestplate,neu
+CARPET-10,CARPET-10,Purple Carpet,item,Furniture & Blocks,pet,1,,minecraft:carpet,,NONE,COMMON,,TODO,,neu
+LAMP_PURPLE,LAMP_PURPLE,Purple Lamp,item,Furniture & Blocks,,1,,minecraft:skull,,NONE,"Decorate your island with this
+eco-friendly lamp!
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Purple_Lamp,neu
+STAINED_GLASS-10,STAINED_GLASS-10,Purple Stained Glass,item,Furniture & Blocks,,1,,minecraft:stained_glass,,NONE,COMMON,,TODO,,neu
+STAINED_GLASS_PANE-10,STAINED_GLASS_PANE-10,Purple Stained Glass Pane,item,Furniture & Blocks,,1,,minecraft:stained_glass_pane,,NONE,COMMON,,TODO,,neu
+WOOL-10,WOOL-10,Purple Wool,item,Furniture & Blocks,,1,,minecraft:wool,,NONE,COMMON,,TODO,,neu
+STEP-7,STEP-7,Quartz Slab,item,Furniture & Blocks,,1,,minecraft:stone_slab,,NONE,COMMON,,TODO,,neu
+QUARTZ_STAIRS,QUARTZ_STAIRS,Quartz Stairs,item,Furniture & Blocks,,1,,minecraft:quartz_stairs,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Quartz_Stairs,neu
+ATTRIBUTE_SHARD_QUARTZ_SPEED;1,ATTRIBUTE_SHARD_QUARTZ_SPEED,Quartzfang Shard,item,Furniture & Blocks,mining,1,,minecraft:skull,,NONE,"Quartz Speed I
+Grants +10  Mining Speed while any
+Weather is active.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE COMBAT SHARD (ID R33)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Quartzfang_Shard,neu
+RABBIT_CHESTPLATE,RABBIT_CHESTPLATE,Rabbit Chestplate,item,Furniture & Blocks,,1,,minecraft:leather_chestplate,,NONE,"Defense: +40
+Speed: +5
+Full Set Bonus: Springsneak SNEAK
+While sneaking, you have permanent
+Jump Boost II.
+This item can be reforged!
+COMMON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rabbit_Chestplate,neu
+RAILS,RAILS,Rail,item,Furniture & Blocks,,1,,minecraft:rail,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Rail,neu
+LAMP_RAINBOW,LAMP_RAINBOW,Rainbow Lamp,item,Furniture & Blocks,,1,,minecraft:skull,,NONE,"Decorate your island with this
+eco-friendly lamp!
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rainbow_Lamp,neu
+RAMPART_CHESTPLATE,RAMPART_CHESTPLATE,Rampart Chestplate,item,Furniture & Blocks,,1,RARE,minecraft:leather_chestplate,,NONE,"Health: +225
+Defense: +60
+Strength: +20
+Crit Damage: +15%
+Intelligence: +5
+Grants +50 Health, +20 Strength,
+and +15 Crit Damage while on the
+Crimson Isle.
+This item can be reforged!
+❣ Requires Combat Skill 22.
+RARE CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rampart_Chestplate,neu
+REANIMATED_PAINTING,REANIMATED_PAINTING,Reanimated Painting,item,Furniture & Blocks,,1,EPIC,minecraft:skull,,NONE,"Furniture
+Halloween Cosmetic
+This exclusive Halloween cosmetic
+can be placed on your island or
+traded.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Reanimated_Painting,neu
+REAPER_CHESTPLATE,REAPER_CHESTPLATE,Reaper Chestplate,item,Furniture & Blocks,"mining,slayer",1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Health: +180
+Defense: +70
+Strength: +25
+Intelligence: +250
+Gemstones: [⚔]
+Full Set Bonus: Enrage SNEAK
+Enrage for 6s gaining 100 Speed, 100
+Damage, and 100 Strength.
+Cooldown: 25s
+Full Set Bonus: Trolling The Reaper (0/3)
+Healing Wands heal +50%.
+Gain +100 against  Undead mobs.
+Deal +100% damage to  Undead mobs but
+1% to all other mobs.
+Piece Bonus: Zombie Bulwark
+Kill Zombies to accumulate defense
+against them.
+Piece Bonus: +0
+Next Upgrade: +20 (0/50)
+This item is Undead !
+This item can be reforged!
+☠ Requires Zombie Slayer 7.
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Reaper_Chestplate,neu
+CARPET-14,CARPET-14,Red Carpet,item,Furniture & Blocks,pet,1,,minecraft:carpet,,NONE,COMMON,,TODO,,neu
+RED_SANDSTONE-1,RED_SANDSTONE-1,Red Chiseled Sandstone,item,Furniture & Blocks,,1,,minecraft:red_sandstone,,NONE,COMMON,,TODO,,neu
+LAMP_RED,LAMP_RED,Red Lamp,item,Furniture & Blocks,,1,,minecraft:skull,,NONE,"Decorate your island with this
+eco-friendly lamp!
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Red_Lamp,neu
+HUGE_MUSHROOM_2,HUGE_MUSHROOM_2,Red Mushroom Block,item,Furniture & Blocks,,1,,minecraft:red_mushroom_block,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Red_Mushroom_Block,neu
+RED_SANDSTONE,RED_SANDSTONE,Red Sandstone,item,Furniture & Blocks,,1,,minecraft:red_sandstone,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Red_Sandstone,neu
+STONE_SLAB2,STONE_SLAB2,Red Sandstone Slab,item,Furniture & Blocks,,1,,minecraft:stone_slab2,,NONE,COMMON,,TODO,,neu
+RED_SANDSTONE_STAIRS,RED_SANDSTONE_STAIRS,Red Sandstone Stairs,item,Furniture & Blocks,,1,,minecraft:red_sandstone_stairs,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Red_Sandstone_Stairs,neu
+RED_SANDSTONE-2,RED_SANDSTONE-2,Red Smooth Sandstone,item,Furniture & Blocks,,1,,minecraft:red_sandstone,,NONE,COMMON,,TODO,,neu
+STAINED_GLASS-14,STAINED_GLASS-14,Red Stained Glass,item,Furniture & Blocks,,1,,minecraft:stained_glass,,NONE,COMMON,,TODO,,neu
+STAINED_GLASS_PANE-14,STAINED_GLASS_PANE-14,Red Stained Glass Pane,item,Furniture & Blocks,,1,,minecraft:stained_glass_pane,,NONE,COMMON,,TODO,,neu
+RED_SWEATER,RED_SWEATER,Red Sweater,item,Furniture & Blocks,,1,RARE,minecraft:leather_chestplate,,NONE,"Trophy Chance: +4%
+Seems to attract Bullfrogs due to its
+red hue.
+This item can be reforged!
+RARE CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Red_Sweater,neu
+RED_ROSE-4,RED_ROSE-4,Red Tulip,item,Furniture & Blocks,,1,,minecraft:red_flower,,NONE,COMMON,,TODO,,neu
+WOOL-14,WOOL-14,Red Wool,item,Furniture & Blocks,,1,,minecraft:wool,,NONE,COMMON,,TODO,,neu
+REDSTONE_CHEST,REDSTONE_CHEST,Redstone Chest+,item,Furniture & Blocks,mining,1,RARE,minecraft:skull,,NONE,"Furniture
+Storage
+You can store three pages of items
+in this chest!
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Redstone_Chest+,neu
+REDSTONE_LAMP_OFF,REDSTONE_LAMP_OFF,Redstone Lamp,item,Furniture & Blocks,,1,,minecraft:redstone_lamp,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Redstone_Lamp,neu
+REFORGE_ANVIL,REFORGE_ANVIL,Reforge Anvil,item,Furniture & Blocks,,1,EPIC,minecraft:anvil,,NONE,"Legacy Item
+This item has had its functionality
+merged with Anvils. Apply Reforge
+Stones and other items with an Anvil!
+Can be sold in Shops for 2,000,000
+Coins!
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Reforge_Anvil,neu
+REINFORCED_CHISEL,REINFORCED_CHISEL,Reinforced Chisel,item,Furniture & Blocks,mining,1,RARE,minecraft:armor_stand,,NONE,"Gemstones: [❥]
+Can be placed in the Fossil
+Excavator alongside a Suspicious
+Scrap to begin the excavation
+process!
+Charges: 18
+❣ Requires Heart of the Mountain Tier 8.
+RARE CHISEL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Reinforced_Chisel,neu
+REKINDLED_EMBER_CHESTPLATE,REKINDLED_EMBER_CHESTPLATE,Rekindled Ember Chestplate,item,Furniture & Blocks,mining,1,EPIC,minecraft:chainmail_chestplate,,NONE,"Health: +250
+Defense: +70
+Strength: +30
+Crit Damage: +20%
+Intelligence: +5
+Gemstones: [⚔]
+Tiered Bonus: Rekindle (0/4)
+Increase all of your outgoing
+burning damage by 200%. For each
+second you are on fire additionally
+increase all burning damage by 1.2%
+up to 50%. When wearing 2 or more
+armor pieces of this set, melee
+attacks from ignited mobs will set you
+on fire!
+This item can be reforged!
+❣ Requires Combat Skill 22.
+EPIC CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rekindled_Ember_Chestplate,neu
+REVENANT_CHESTPLATE,REVENANT_CHESTPLATE,Revenant Chestplate,item,Furniture & Blocks,slayer,1,EPIC,minecraft:diamond_chestplate,,NONE,"Health: +180
+Defense: +70
+Full Set Bonus: Trolling The Reaper (0/3)
+Healing Wands heal +50%.
+Gain +100 against  Undead mobs.
+Piece Bonus: Zombie Bulwark
+Kill Zombies to accumulate defense
+against them.
+Piece Bonus: +0
+Next Upgrade: +20 (0/50)
+This item is Undead !
+This item can be reforged!
+☠ Requires Zombie Slayer 4.
+EPIC CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Revenant_Chestplate,neu
+ROCKING_CHAIR,ROCKING_CHAIR,Rocking Chair,item,Furniture & Blocks,,1,EPIC,minecraft:skull,,NONE,"Furniture
+Holiday Cosmetic
+This exclusive Holiday cosmetic can
+be placed on your island or traded.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rocking_Chair,neu
+ROSETTA_CHESTPLATE,ROSETTA_CHESTPLATE,Rosetta's Chestplate,item,Furniture & Blocks,,1,UNCOMMON,minecraft:diamond_chestplate,,NONE,"Health: +15
+Defense: +40
+Growth I
+Grants +15  Health.
+This item can be reforged!
+UNCOMMON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rosetta%27s_Chestplate,neu
+ROTTEN_CHESTPLATE,ROTTEN_CHESTPLATE,Rotten Chestplate,item,Furniture & Blocks,"dungeon,mining",1,RARE,minecraft:leather_chestplate,,NONE,"Gear Score: 150
+Health: +125
+Strength: +20
+This rotten piece of armor grants
+15% knockback resistance to arrows
+per piece worn.
+Full Set Bonus: Sieve Body (0/4)
+Gain an additional 20% knockback
+resistance to arrows.
+This item is Undead !
+This item can be reforged!
+❣ Requires Catacombs Skill 1.
+RARE DUNGEON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rotten_Chestplate,neu
+SALEM_LARGE_SOFA,SALEM_LARGE_SOFA,Salem Large Sofa,item,Furniture & Blocks,,1,EPIC,minecraft:skull,,NONE,"Furniture
+Halloween Cosmetic
+This exclusive Halloween cosmetic
+can be placed on your island or
+traded.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Salem_Large_Sofa,neu
+SALEM_SMALL_SOFA,SALEM_SMALL_SOFA,Salem Small Sofa,item,Furniture & Blocks,,1,EPIC,minecraft:skull,,NONE,"Furniture
+Halloween Cosmetic
+This exclusive Halloween cosmetic
+can be placed on your island or
+traded.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Salem_Small_Sofa,neu
+SALMON_CHESTPLATE_NEW,SALMON_CHESTPLATE_NEW,Salmon Chestplate,item,Furniture & Blocks,"fishing,mining",1,RARE,minecraft:leather_chestplate,,NONE,"Health: +130
+Defense: +55
+Sea Creature Chance: +1.5%
+Gemstones: []
+Ability: Water Burst  SNEAK
+When wearing the full set, grants the
+wearer with the ability to burst
+forward when sneaking in water.
+Mana Cost: 20
+This item can be reforged!
+❣ Requires Fishing Skill 13.
+RARE CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Salmon_Chestplate,neu
+SALMON_CHESTPLATE,SALMON_CHESTPLATE,Salmon Chestplate,item,Furniture & Blocks,fishing,1,EPIC,minecraft:leather_chestplate,,NONE,"Health: +130
+Defense: +55
+Sea Creature Chance: +1.5%
+Ability: Water Burst  SNEAK
+When wearing the full set, grants the
+wearer with the ability to burst
+forward when sneaking in water.
+Mana Cost: 20
+This item can be reforged!
+❣ Requires Fishing Skill 13.
+EPIC CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Salmon_Chestplate,neu
+SANDSTONE,SANDSTONE,Sandstone,item,Furniture & Blocks,,1,,minecraft:sandstone,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Sandstone,neu
+STEP-1,STEP-1,Sandstone Slab,item,Furniture & Blocks,,1,,minecraft:stone_slab,,NONE,COMMON,,TODO,,neu
+SANDSTONE_STAIRS,SANDSTONE_STAIRS,Sandstone Stairs,item,Furniture & Blocks,,1,,minecraft:sandstone_stairs,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Sandstone_Stairs,neu
+SCARF_FRAGMENT,SCARF_FRAGMENT,Scarf Fragment,item,Furniture & Blocks,dungeon,1,RARE,minecraft:red_flower,,NONE,"Right-click to view recipes!
+RARE DUNGEON ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Scarf_Fragment,neu
+SEA_LANTERN,SEA_LANTERN,Sea Lantern,item,Furniture & Blocks,,1,,minecraft:sea_lantern,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Sea_Lantern,neu
+SECRET_RAILROAD_PASS,SECRET_RAILROAD_PASS,Secret Railroad Pass,item,Furniture & Blocks,,1,SPECIAL,minecraft:paper,,NONE,"Quest Item
+Show this pass to the Ticket Master.
+* Soulbound *
+SPECIAL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Secret_Railroad_Pass,neu
+SHADOW_ASSASSIN_CHESTPLATE,SHADOW_ASSASSIN_CHESTPLATE,Shadow Assassin Chestplate,item,Furniture & Blocks,"dungeon,mining",1,EPIC,minecraft:leather_chestplate,,NONE,"Gear Score: 530
+Health: +240
+Defense: +110
+Strength: +25
+Crit Damage: +25%
+Speed: +7
+Gemstones: []
+Piece Bonus: Sinew
+On teleport, gain +10 Strength for
+10 seconds.
+Cooldown: 3s
+Full Set Bonus: Shadow Assassin (0/4)
+Grants +1 Strength for every mob
+you kill in The Catacombs.
+(Strength resets after each run)
+This item can be reforged!
+❣ Requires The Catacombs Floor V Completion.
+EPIC DUNGEON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Shadow_Assassin_Chestplate,neu
+SHARK_SCALE_CHESTPLATE,SHARK_SCALE_CHESTPLATE,Shark Scale Chestplate,item,Furniture & Blocks,"event,fishing,mining",1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Health: +200
+Defense: +175
+Sea Creature Chance: +2.5%
+Gemstones: [⚔] [⚔] []
+Full Set Bonus: Absorb (0/4)
+Doubles your  Defense while in
+water.
+Tiered Bonus: Festival Fisher (0/4)
+Grants a +0% chance to catch
+Sharks during the Fishing Festival.
+This item can be reforged!
+❣ Requires Fishing Skill 24.
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Shark_Scale_Chestplate,neu
+SHIMMERING_LIGHT_TUNIC,SHIMMERING_LIGHT_TUNIC,Shimmering Light Tunic,item,Furniture & Blocks,mining,1,RARE,minecraft:leather_chestplate,,NONE,"Health: +130
+Defense: +120
+Intelligence: +120
+Gemstones: [⚔]
+Tiered Bonus: Shimmer (0/4)
+Increases all Experience Orbs
+gained from monsters and ores by
+200%.
+This item can be reforged!
+❣ Requires Combat Skill 22.
+RARE CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Shimmering_Light_Tunic,neu
+SHIMMERING_WOOL,SHIMMERING_WOOL,Shimmering Wool,item,Furniture & Blocks,mining,1,LEGENDARY,minecraft:wool,,NONE,"A splendid wool found nowhere else;
+it caresses your fingers and
+exudes a unique warmth the likes of
+which you have never experienced
+before, and likely never will again.
+Right-click to view recipes!
+LEGENDARY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Shimmering_Wool,neu
+SHOWCASE_BLOCK,SHOWCASE_BLOCK,Showcase Block,item,Furniture & Blocks,,1,UNCOMMON,minecraft:glass,,NONE,"Show off an item in this fancy glass
+display box! RIGHT CLICK to put in
+or swap an item.
+❣ Requires Social Skill 10.
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Showcase_Block,neu
+SIGNAL_ENHANCER,SIGNAL_ENHANCER,Signal Enhancer,item,Furniture & Blocks,"foraging,mining",1,LEGENDARY,minecraft:paper,,NONE,"A marvelous piece of technology,
+rumored to enhance the capabilities
+of a beacon.
+LEGENDARY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Signal_Enhancer,neu
+SILENCE_BLOCK,SILENCE_BLOCK,Silence Block,item,Furniture & Blocks,event,1,UNCOMMON,minecraft:noteblock,,NONE,"Prevents all mobs from making noise
+on your private island.
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Silence_Block,neu
+SILVER_HUNTER_CHESTPLATE,SILVER_HUNTER_CHESTPLATE,Silver Hunter Chestplate,item,Furniture & Blocks,"fishing,mining",1,RARE,minecraft:iron_chestplate,,NONE,"Health: +125
+Gemstones: []
+Tiered Bonus: Peace Treaty (0/2)
+Gain immunity to Sea Creatures but
+they are immune to you and you can
+no longer catch them.
+Tiered Bonus: Odger's Blessing (0/4)
+Grants +0 Trophy Chance.
+Full Set Bonus: Star Fisher (0/4)
+Grants +0.4 Fishing Speed per ✪
+Upgrade Star on your armor.
+This item can be reforged!
+❣ Requires Adept Trophy Fisher.
+* Soulbound *
+RARE CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Silver_Hunter_Chestplate,neu
+SKELETON_CHAIR,SKELETON_CHAIR,Skeleton Chair,item,Furniture & Blocks,,1,EPIC,minecraft:skull,,NONE,"Furniture
+Halloween Cosmetic
+This exclusive Halloween cosmetic
+can be placed on your island or
+traded.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Skeleton_Chair,neu
+SKELETON_GRUNT_CHESTPLATE,SKELETON_GRUNT_CHESTPLATE,Skeleton Grunt Chestplate,item,Furniture & Blocks,"dungeon,mining",1,RARE,minecraft:leather_chestplate,,NONE,"Gear Score: 126
+Health: +33
+Defense: +38
+Crit Damage: +15%
+Increase the damage you deal with
+arrows by 5%.
+This item is Undead !
+This item can be reforged!
+❣ Requires Catacombs Skill 1.
+EPIC DUNGEON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Skeleton_Grunt_Chestplate,neu
+SKELETON_LORD_CHESTPLATE,SKELETON_LORD_CHESTPLATE,Skeleton Lord Chestplate,item,Furniture & Blocks,"dungeon,mining",1,EPIC,minecraft:leather_chestplate,,NONE,"Gear Score: 172
+Health: +26
+Defense: +52
+Crit Chance: +1%
+Crit Damage: +19%
+Full Set Bonus: Dungeon Lord (0/4)
+Gains +5 Strength and +10 Crit
+Damage every minute spent in the
+Dungeon.
+This item is Undead !
+This item can be reforged!
+❣ Requires Catacombs Skill 25.
+EPIC DUNGEON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Skeleton_Lord_Chestplate,neu
+SKELETON_MASTER_CHESTPLATE,SKELETON_MASTER_CHESTPLATE,Skeleton Master Chestplate,item,Furniture & Blocks,"dungeon,mining",1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Gear Score: 142
+Health: +26
+Defense: +42
+Crit Chance: +2%
+Crit Damage: +22%
+Increase the damage you deal with
+arrows by 5%.
+Your bows don't consume arrows.
+Full Set Bonus: Skeleton Master (0/4)
+Increase the damage you deal with
+arrows by 25%.
+This item is Undead !
+This item can be reforged!
+❣ Requires Catacombs Skill 12.
+EPIC DUNGEON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Skeleton_Master_Chestplate,neu
+SKELETOR_CHESTPLATE,SKELETOR_CHESTPLATE,Skeletor Chestplate,item,Furniture & Blocks,"dungeon,mining",1,LEGENDARY,minecraft:chainmail_chestplate,,NONE,"Gear Score: 135
+Health: +25
+Defense: +40
+Crit Chance: +2%
+Crit Damage: +20%
+Full Set Bonus: Skeletor (0/4)
+Grants +1 Strength and +1 Crit
+Damage for every 10 Skeletor kills
+Skeletor Kills: 0
+Bonus Strength: 0
+Bonus Critical Damage: 0
+Each piece grants a 1 second
+cooldown reduction on bone plating!
+This item is Undead !
+This item can be reforged!
+❣ Requires Catacombs Skill 15.
+EPIC DUNGEON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Skeletor_Chestplate,neu
+SKULL_CHEST,SKULL_CHEST,Skull Chest++,item,Furniture & Blocks,mining,1,RARE,minecraft:skull,,NONE,"Furniture
+Storage
+You can store six pages of items in
+this chest!
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Skull_Chest++,neu
+RIFT_TROPHY_CITIZEN,RIFT_TROPHY_CITIZEN,SkyBlock Citizen Timecharm,item,Furniture & Blocks,"mining,rift",1,,minecraft:jukebox,,NONE,"Place this timecharm in the Rift
+Gallery to secure it forever!
+* Soulbound *
+SPECIAL RIFT TIMECHARM",,TODO,https://hypixelskyblock.minecraft.wiki/w/SkyBlock_Citizen_Timecharm,neu
+SKYBLOCK_MENU,SKYBLOCK_MENU,SkyBlock Menu,item,Furniture & Blocks,mining,1,,minecraft:nether_star,,NONE,"View all of your SkyBlock progress,
+including your Skills, Collections,
+Recipes, and more!
+Click to open!",,TODO,https://hypixelskyblock.minecraft.wiki/w/SkyBlock_Menu,neu
+SLIME_BLOCK,SLIME_BLOCK,Slime Block,item,Furniture & Blocks,,1,,minecraft:slime,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Slime_Block,neu
+SANDSTONE-2,SANDSTONE-2,Smooth Sandstone,item,Furniture & Blocks,,1,,minecraft:sandstone,,NONE,COMMON,,TODO,,neu
+SNORKELING_CHESTPLATE,SNORKELING_CHESTPLATE,Snorkeling Vest,item,Furniture & Blocks,foraging,1,UNCOMMON,minecraft:leather_chestplate,,NONE,"Health: +100
+Defense: +100
+Pressure Resistance: +10
+Tiered Bonus: Long Tuba (0/4)
+Grants +2 Respiration.
+This item can be reforged!
+❣ Requires Foraging Skill 16.
+UNCOMMON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Snorkeling_Vest,neu
+SNOW_BLOCK,SNOW_BLOCK,Snow Block,item,Furniture & Blocks,,1,,minecraft:snow,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Snow_Block,neu
+SNOW_SUIT_CHESTPLATE,SNOW_SUIT_CHESTPLATE,Snow Suit Chestplate,item,Furniture & Blocks,event,1,EPIC,minecraft:leather_chestplate,,NONE,"Health: +100
+Defense: +40
+Full Set Bonus: Cold Thumb (0/8)
+Allows the wearer to shoot unlimited
+snowballs when using Frosty the
+Snow Cannon.
+Each piece grants a 5% bonus gift
+chance for every present you earn
+from the Gift Attack minigame!
+All stats of this armor piece are
+doubled while on Jerry's Workshop!
+This item can be reforged!
+EPIC CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Snow_Suit_Chestplate,neu
+SORROW_CHESTPLATE,SORROW_CHESTPLATE,Sorrow Chestplate,item,Furniture & Blocks,mining,1,LEGENDARY,minecraft:chainmail_chestplate,,NONE,"True Defense: +80
+Mining Speed: +50
+Mining Fortune: +20
+Magic Find: +5
+Gemstones: [] [] [❂]
+2-Piece Set Bonus: Mist Aura
+Hides the wearer in a guise of mist,
+multiplying damage from ghosts by
+0.6x.
+This item can be reforged!
+❣ Requires Heart of the Mountain Tier 5.
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Sorrow_Chestplate,neu
+SOUL_ESOWARD,SOUL_ESOWARD,Soul Esoward,item,Furniture & Blocks,,1,RARE,minecraft:sapling,,NONE,"Ability: Soulward  RIGHT CLICK
+Become invulnerable for 5s, but can't deal
+damage.
+Halves your damage for 2s afterwards.
+Soulflow Cost: 10
+Mana Cost: 350
+Cooldown: 20s
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Soul_Esoward,neu
+DCTR_SPACE_HELM,DCTR_SPACE_HELM,Space Helmet,item,Furniture & Blocks,,1,SPECIAL,minecraft:stained_glass,,NONE,"A rare space helmet forged from
+shards of moon glass.
+To: [ADMIN] Dctr
+From: [ADMIN] Dctr
+Edition #1
+December 2020
+This item can be reforged!
+SPECIAL HELMET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Space_Helmet,neu
+SPEEDSTER_CHESTPLATE,SPEEDSTER_CHESTPLATE,Speedster Chestplate,item,Furniture & Blocks,,1,UNCOMMON,minecraft:leather_chestplate,,NONE,"Defense: +70
+Speed: +15
+Full Set Bonus: Bonus Speed (0/4)
+Increases  Speed by +20.
+This item can be reforged!
+UNCOMMON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Speedster_Chestplate,neu
+SPONGE_CHESTPLATE,SPONGE_CHESTPLATE,Sponge Chestplate,item,Furniture & Blocks,"fishing,mining",1,EPIC,minecraft:leather_chestplate,,NONE,"Defense: +150
+Sea Creature Chance: +2%
+Gemstones: []
+Full Set Bonus: Absorb (0/4)
+Doubles your  Defense while in
+water.
+This item can be reforged!
+❣ Requires Fishing Skill 17.
+EPIC CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Sponge_Chestplate,neu
+SPOOKY_CHESTPLATE,SPOOKY_CHESTPLATE,Spooky Chestplate,item,Furniture & Blocks,event,1,EPIC,minecraft:leather_chestplate,,NONE,"Defense: +50
+Each armor piece grants +5% chance
+to get Candy from mobs during the
+Spooky Festival.
+Full Set Bonus: Candy Man (0/4)
+Grants a +5% chance to find rare
+Candy.
+This item can be reforged!
+EPIC CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Spooky_Chestplate,neu
+PUMPKIN_CHESTPLATE,PUMPKIN_CHESTPLATE,Sprout Chestplate,item,Furniture & Blocks,farming,1,UNCOMMON,minecraft:leather_chestplate,,NONE,"Defense: +20
+Farming Fortune: +15
+This item can be reforged!
+❣ Requires Farming Skill 15.
+UNCOMMON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Sprout_Chestplate,neu
+SPRUCE_DOOR_ITEM,SPRUCE_DOOR_ITEM,Spruce Door,item,Furniture & Blocks,,1,,minecraft:spruce_door,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Spruce_Door,neu
+SPRUCE_FENCE,SPRUCE_FENCE,Spruce Fence,item,Furniture & Blocks,,1,,minecraft:spruce_fence,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Spruce_Fence,neu
+SPRUCE_FENCE_GATE,SPRUCE_FENCE_GATE,Spruce Fence Gate,item,Furniture & Blocks,,1,,minecraft:spruce_fence_gate,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Spruce_Fence_Gate,neu
+WOOD-1,WOOD-1,Spruce Planks,item,Furniture & Blocks,foraging,1,,minecraft:planks,,NONE,COMMON,,TODO,,neu
+SAPLING-1,SAPLING-1,Spruce Sapling,item,Furniture & Blocks,,1,,minecraft:sapling,,NONE,COMMON,,TODO,,neu
+WOOD_STEP-1,WOOD_STEP-1,Spruce Slab,item,Furniture & Blocks,foraging,1,,minecraft:wooden_slab,,NONE,COMMON,,TODO,,neu
+SPRUCE_WOOD_STAIRS,SPRUCE_WOOD_STAIRS,Spruce Stairs,item,Furniture & Blocks,foraging,1,,minecraft:spruce_stairs,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Spruce_Stairs,neu
+SQUASH_CHESTPLATE,SQUASH_CHESTPLATE,Squash Chestplate,item,Furniture & Blocks,"farming,mining",1,RARE,minecraft:leather_chestplate,,NONE,"Health: +180
+Defense: +35
+Bonus Pest Chance: +15%
+Farming Fortune: +30
+Speed: +5
+Gemstones: []
+Tiered Bonus: Mento Fermento (0/4)
+Farming Sugar Cane, Cacti,
+Mushrooms, and Nether Warts has a
+0.005% chance of dropping a
+Fermento. Inside the Greenhouse
+gives a 2.0% chance to drop one
+from any crop grown inside. Grants
+0 Farming Fortune.
+This item can be reforged!
+❣ Requires Farming Skill 35.
+RARE CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Squash_Chestplate,neu
+SQUIRE_CHESTPLATE,SQUIRE_CHESTPLATE,Squire Chestplate,item,Furniture & Blocks,,1,UNCOMMON,minecraft:iron_chestplate,,NONE,"Health: +40
+Defense: +40
+Strength: +5
+This item can be reforged!
+❣ Requires Combat Skill 4.
+UNCOMMON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Squire_Chestplate,neu
+STAFF_OF_THE_RISING_MOON,STAFF_OF_THE_RISING_MOON,Staff of the Rising Moon,item,Furniture & Blocks,,1,EPIC,minecraft:red_flower,,NONE,"Ability: Ray of Hope  RIGHT CLICK
+Launches an explosive moon towards the
+target location, dealing 1 Heart of damage
+to Wizardman when hit.
+Mana Cost: 1
+EPIC WAND",,TODO,https://hypixelskyblock.minecraft.wiki/w/Staff_of_the_Rising_Moon,neu
+STARLIGHT_CHESTPLATE,STARLIGHT_CHESTPLATE,Starlight Chestplate,item,Furniture & Blocks,,1,RARE,minecraft:leather_chestplate,,NONE,"Health: +40
+Defense: +40
+Intelligence: +90
+Full Set Bonus: Starpower (0/4)
+Increases the duration of Starfall
+by 2x and its range by +1.
+This item can be reforged!
+❣ Requires Combat Skill 8.
+RARE CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Starlight_Chestplate,neu
+STEEL_CHESTPLATE,STEEL_CHESTPLATE,Steel Chestplate,item,Furniture & Blocks,"dungeon,mining",1,EPIC,minecraft:leather_chestplate,,NONE,"Gear Score: 680
+Defense: +330
+While in Dungeons, players within 10
+blocks of you take 10% less damage.
+This range is extended to 30 blocks
+while playing as a Tank.
+This item can be reforged!
+❣ Requires The Catacombs Floor VI Completion.
+EPIC DUNGEON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Steel_Chestplate,neu
+STEP-5,STEP-5,Stone Brick Slab,item,Furniture & Blocks,,1,,minecraft:stone_slab,,NONE,COMMON,,TODO,,neu
+SMOOTH_STAIRS,SMOOTH_STAIRS,Stone Brick Stairs,item,Furniture & Blocks,,1,,minecraft:stone_brick_stairs,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Stone_Brick_Stairs,neu
+SMOOTH_BRICK,SMOOTH_BRICK,Stone Bricks,item,Furniture & Blocks,,1,,minecraft:stonebrick,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Stone_Bricks,neu
+STONE_BUTTON,STONE_BUTTON,Stone Button,item,Furniture & Blocks,,1,,minecraft:stone_button,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Stone_Button,neu
+STONE_CHESTPLATE,STONE_CHESTPLATE,Stone Chestplate,item,Furniture & Blocks,"dungeon,mining",1,RARE,minecraft:leather_chestplate,,NONE,"Gear Score: 260
+Defense: +130
+While in Dungeons, players within 10
+blocks of you take 5% less damage.
+This range is extended to 30 blocks
+while playing as a Tank.
+This item can be reforged!
+RARE DUNGEON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Stone_Chestplate,neu
+STONE_PLATE,STONE_PLATE,Stone Pressure Plate,item,Furniture & Blocks,,1,,minecraft:stone_pressure_plate,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Stone_Pressure_Plate,neu
+STEP,STEP,Stone Slab,item,Furniture & Blocks,,1,,minecraft:stone_slab,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Stone_Slab,neu
+WISE_WITHER_CHESTPLATE,WISE_WITHER_CHESTPLATE,Storm's Chestplate,item,Furniture & Blocks,"dungeon,mining,minion",1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Gear Score: 650
+Health: +260
+Defense: +120
+Intelligence: +250
+Gemstones: [] [⚔]
+Reduces the damage you take from
+withers by 10%.
+Full Set Bonus: Witherborn (0/4)
+Spawns a wither minion every 30
+seconds up to a maximum 1 wither.
+Your withers will travel to and
+explode on nearby enemies.
+This item can be reforged!
+❣ Requires The Catacombs Floor VII Completion.
+LEGENDARY DUNGEON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Storm%27s_Chestplate,neu
+STRONG_DRAGON_CHESTPLATE,STRONG_DRAGON_CHESTPLATE,Strong Dragon Chestplate,item,Furniture & Blocks,mining,1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Health: +120
+Defense: +160
+Strength: +25
+Gemstones: []
+Full Set Bonus: Strong Blood (0/4)
+Improves Aspect of the End
+⋗ +75 Damage
+Instant Transmission:
+⋗ +2 teleport range
+⋗ +3 seconds
+⋗ +5 Strength on cast
+This item can be reforged!
+❣ Requires Combat Skill 16.
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Strong_Dragon_Chestplate,neu
+SUPER_HEAVY_CHESTPLATE,SUPER_HEAVY_CHESTPLATE,Super Heavy Chestplate,item,Furniture & Blocks,"dungeon,mining",1,EPIC,minecraft:leather_chestplate,,NONE,"Gear Score: 234
+Defense: +112
+Speed: -10
+Each piece of this armor reduces
+the cooldown of Seismic Wave by 1s.
+Full Set Bonus: Vindicate (0/4)
+Grants +1 walk speed for every 50
+defense that you have.
+This item can be reforged!
+❣ Requires Catacombs Skill 15.
+EPIC DUNGEON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Super_Heavy_Chestplate,neu
+SUPERIOR_DRAGON_CHESTPLATE,SUPERIOR_DRAGON_CHESTPLATE,Superior Dragon Chestplate,item,Furniture & Blocks,mining,1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Health: +150
+Defense: +190
+Strength: +10
+Crit Chance: +2%
+Crit Damage: +10%
+Intelligence: +25
+Speed: +3
+Gemstones: [⚔]
+Full Set Bonus: Superior Blood (0/4)
+Increases all Combat stats and 
+Magic Find by 5% and Aspect of the
+Dragons ability deals 50% more
+damage.
+This item can be reforged!
+❣ Requires Combat Skill 20.
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Superior_Dragon_Chestplate,neu
+TARANTULA_CHESTPLATE,TARANTULA_CHESTPLATE,Tarantula Chestplate,item,Furniture & Blocks,slayer,1,EPIC,minecraft:leather_chestplate,,NONE,"Health: +120
+Defense: +100
+Intelligence: +100
+Full Set Bonus: Octodexterity (0/4)
+Every 4th strike, deal +100% 
+Damage and apply Venom reducing
+healing by 40% for 4 seconds.
+Piece Bonus: Spider Bulwark
+Kill Spiders to accumulate defense
+against them.
+Piece Bonus: +0
+Next Upgrade: +20 (0/50)
+This item is Arachnal !
+Extra Bonus: Anti-Toxin
+Tarantula Broodfather's  Vitality
+reduction is 25% less effective
+against you.
+This item can be reforged!
+☠ Requires Spider Slayer 4.
+EPIC CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Tarantula_Chestplate,neu
+MELON_CHESTPLATE,MELON_CHESTPLATE,Tater Chestplate,item,Furniture & Blocks,farming,1,UNCOMMON,minecraft:leather_chestplate,,NONE,"Health: +150
+Defense: +25
+Bonus Pest Chance: +10%
+Farming Fortune: +20
+Speed: +3
+Tiered Bonus: Cropier Crops (0/4)
+Farming Wheat, Carrots, and Potatoes
+has a 0.03% chance of dropping a
+Cropie. Inside the Greenhouse gives
+a 12.0% chance to drop one from
+any crop grown inside. Grants 0
+Farming Fortune.
+This item can be reforged!
+❣ Requires Farming Skill 20.
+UNCOMMON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Tater_Chestplate,neu
+TERROR_CHESTPLATE,TERROR_CHESTPLATE,Terror Chestplate,item,Furniture & Blocks,"kuudra,mining",1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Health: +230
+Defense: +65
+Crit Damage: +50%
+Intelligence: +5
+Speed: +12
+Gemstones: [⚔] [⚔]
+Tiered Bonus: Hydra Strike (0/4)
+Every 0.2s, arrow attacks grant 1
+stack of ⁑ Hydra Strike. Lose 1 stack
+after 4s of not gaining a stack.
+Each stack grants +2% Damage and +1%
+Arrow Speed.
+At 10 stacks shoot +2 arrows that deal 20%
+Arrow Damage.
+This item can be reforged!
+❣ Requires Combat Skill 22.
+❣ Requires Kuudra Basic Tier Completion.
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Terror_Chestplate,neu
+ALCHEMISTS_STAFF,ALCHEMISTS_STAFF,The Alchemist's Staff,item,Furniture & Blocks,,1,RARE,minecraft:red_flower,,NONE,"Damage: +50
+Strength: +20
+Intelligence: +20
+Ability: Coin Conversion  RIGHT CLICK
+Spend coins to cast a projectile which deals
+10,000 damage on hit and knocks enemies
+back.
+Coin Cost: 100,000
+❣ Requires Combat Skill 22.
+* Soulbound *
+RARE WAND",,TODO,https://hypixelskyblock.minecraft.wiki/w/The_Alchemist%27s_Staff,neu
+THERMODYNAMIC_CHESTPLATE,THERMODYNAMIC_CHESTPLATE,Thermodynamic Chestplate,item,Furniture & Blocks,,1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Defense: +240
+Attack Speed: +5%
+Speed: +25
+Full Set Bonus: Newton's Demise (0/4)
+Grants +50 Attack Speed Cap.
+This item can be reforged!
+❣ Requires Combat Skill 30.
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Thermodynamic_Chestplate,neu
+THUNDER_CHESTPLATE,THUNDER_CHESTPLATE,Thunder Chestplate,item,Furniture & Blocks,"fishing,mining",1,EPIC,minecraft:leather_chestplate,,NONE,"Health: +250
+Defense: +225
+Strength: +25
+Sea Creature Chance: +4%
+Gemstones: [⚔] [⚔] []
+Tiered Bonus: Static Charge (0/5)
+Gains 1 static charge every 30
+seconds.
+Hitting a target will cause a
+discharge, adding 15% damage to that
+hit for each charge collected.
+Maximum Charge Capacity: 2
+Damage taken from  Magmatic mobs
+is reduced by 10% and damage dealt
+is increased by 1.2x.
+This item can be reforged!
+❣ Requires Fishing Skill 36.
+EPIC CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Thunder_Chestplate,neu
+TITANIUM_LANTERN,TITANIUM_LANTERN,Titanium Lantern,item,Furniture & Blocks,mining,1,RARE,minecraft:skull,,NONE,"Mining Deployable
+Ability: Deploy  RIGHT CLICK
+Place an orb for 5m buffing up to 5
+players within 30 blocks.
+Mana Cost: 50% of max
+Orb Buff: Titanium Lantern
+• Grants +60 Mining Speed.
+• Grants +15 Mining Fortune.
+• Grants +5 Heat Resistance.
+Only one deployable buff applies.
+❣ Requires Heart of the Mountain Tier 5.
+RARE DEPLOYABLE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Titanium_Lantern,neu
+TRAPPED_CHEST,TRAPPED_CHEST,Trapped Chest,item,Furniture & Blocks,,1,,minecraft:trapped_chest,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Trapped_Chest,neu
+BEDWARS_WOOL,BEDWARS_WOOL,Tree-like Wool,item,Furniture & Blocks,foraging,1,COMMON,minecraft:wool,,NONE,"Good for bridging.
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Tree-like_Wool,neu
+TUNING_FORK,TUNING_FORK,Tuning Fork,item,Furniture & Blocks,,1,RARE,minecraft:birch_fence,,NONE,"Left-Click: Pick tune!
+Right-Click Note Block: Tune it!
+Tuning: C#
+Earned from perfecting Pachelbel on
+the personal harp.
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Tuning_Fork,neu
+UNSTABLE_DRAGON_CHESTPLATE,UNSTABLE_DRAGON_CHESTPLATE,Unstable Dragon Chestplate,item,Furniture & Blocks,mining,1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Health: +120
+Defense: +160
+Crit Chance: +5%
+Crit Damage: +15%
+Gemstones: [⚔]
+Full Set Bonus: Unstable Blood (0/4)
+Sometimes strikes nearby mobs with
+lightning. It's unstable!
+This item can be reforged!
+❣ Requires Combat Skill 16.
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Unstable_Dragon_Chestplate,neu
+VAMPIRE_BED,VAMPIRE_BED,Vampire Bed,item,Furniture & Blocks,,1,EPIC,minecraft:skull,,NONE,"Furniture
+Halloween Cosmetic
+This exclusive Halloween cosmetic
+can be placed on your island or
+traded.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Vampire_Bed,neu
+VAMPIRE_SOFA,VAMPIRE_SOFA,Vampire Sofa,item,Furniture & Blocks,,1,EPIC,minecraft:skull,,NONE,"Furniture
+Halloween Cosmetic
+This exclusive Halloween cosmetic
+can be placed on your island or
+traded.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Vampire_Sofa,neu
+VAMPIRE_TABLE,VAMPIRE_TABLE,Vampire Table,item,Furniture & Blocks,,1,EPIC,minecraft:skull,,NONE,"Furniture
+Halloween Cosmetic
+This exclusive Halloween cosmetic
+can be placed on your island or
+traded.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Vampire_Table,neu
+S_LOGO_CHESTPLATE,S_LOGO_CHESTPLATE,W Logo,item,Furniture & Blocks,foraging,1,MYTHIC,minecraft:leather_chestplate,,NONE,"Intelligence: +32
+This item can be reforged!
+MYTHIC CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/W_Logo,neu
+WEREWOLF_CHESTPLATE,WEREWOLF_CHESTPLATE,Werewolf Chestplate,item,Furniture & Blocks,,1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Defense: +240
+Ferocity: +10
+Intelligence: +50
+Full Set Bonus: Regenerative Howl (0/4)
+Upon activating  Ferocity gain 50
+Defense for 5s (up to 10 stacks).
+This item can be reforged!
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Werewolf_Chestplate,neu
+LAMP_WHITE,LAMP_WHITE,White Lamp,item,Furniture & Blocks,,1,,minecraft:skull,,NONE,"Decorate your island with this
+eco-friendly lamp!
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/White_Lamp,neu
+STAINED_GLASS,STAINED_GLASS,White Stained Glass,item,Furniture & Blocks,,1,,minecraft:stained_glass,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/White_Stained_Glass,neu
+STAINED_GLASS_PANE,STAINED_GLASS_PANE,White Stained Glass Pane,item,Furniture & Blocks,,1,,minecraft:stained_glass_pane,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/White_Stained_Glass_Pane,neu
+RED_ROSE-6,RED_ROSE-6,White Tulip,item,Furniture & Blocks,,1,,minecraft:red_flower,,NONE,COMMON,,TODO,,neu
+WOOL,WOOL,White Wool,item,Furniture & Blocks,,1,,minecraft:wool,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/White_Wool,neu
+WISE_DRAGON_CHESTPLATE,WISE_DRAGON_CHESTPLATE,Wise Dragon Chestplate,item,Furniture & Blocks,mining,1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Health: +120
+Defense: +160
+Intelligence: +75
+Gemstones: []
+Full Set Bonus: Wise Blood (0/4)
+Abilities have 2/3 of the mana cost.
+This item can be reforged!
+❣ Requires Combat Skill 16.
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Wise_Dragon_Chestplate,neu
+WITHER_CHESTPLATE,WITHER_CHESTPLATE,Wither Chestplate,item,Furniture & Blocks,"dungeon,mining,minion",1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Gear Score: 830
+Health: +300
+Defense: +250
+Intelligence: +10
+Reduces the damage you take from
+withers by 10%.
+Full Set Bonus: Witherborn (0/4)
+Spawns a wither minion every 30
+seconds up to a maximum 1 wither.
+Your withers will travel to and
+explode on nearby enemies.
+This item can be reforged!
+❣ Requires The Catacombs Floor VII Completion.
+LEGENDARY DUNGEON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Wither_Chestplate,neu
+WOOD_CHEST,WOOD_CHEST,Wood Chest+,item,Furniture & Blocks,"foraging,mining",1,UNCOMMON,minecraft:skull,,NONE,"Furniture
+Storage
+You can store three pages of items
+in this chest!
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Wood_Chest+,neu
+WOOD_BUTTON,WOOD_BUTTON,Wooden Button,item,Furniture & Blocks,foraging,1,,minecraft:wooden_button,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Wooden_Button,neu
+WOOD_PLATE,WOOD_PLATE,Wooden Pressure Plate,item,Furniture & Blocks,foraging,1,,minecraft:wooden_pressure_plate,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Wooden_Pressure_Plate,neu
+TRAP_DOOR,TRAP_DOOR,Wooden Trapdoor,item,Furniture & Blocks,foraging,1,,minecraft:trapdoor,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Wooden_Trapdoor,neu
+WYLD_CHESTPLATE,WYLD_CHESTPLATE,Wyld Chain Top,item,Furniture & Blocks,rift,1,UNCOMMON,minecraft:chainmail_chestplate,,NONE,"Rift Time: +15s
+UNCOMMON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Wyld_Chain_Top,neu
+CARPET-4,CARPET-4,Yellow Carpet,item,Furniture & Blocks,pet,1,,minecraft:carpet,,NONE,COMMON,,TODO,,neu
+LAMP_YELLOW,LAMP_YELLOW,Yellow Lamp,item,Furniture & Blocks,,1,,minecraft:skull,,NONE,"Decorate your island with this
+eco-friendly lamp!
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Yellow_Lamp,neu
+STAINED_GLASS-4,STAINED_GLASS-4,Yellow Stained Glass,item,Furniture & Blocks,,1,,minecraft:stained_glass,,NONE,COMMON,,TODO,,neu
+STAINED_GLASS_PANE-4,STAINED_GLASS_PANE-4,Yellow Stained Glass Pane,item,Furniture & Blocks,,1,,minecraft:stained_glass_pane,,NONE,COMMON,,TODO,,neu
+WOOL-4,WOOL-4,Yellow Wool,item,Furniture & Blocks,,1,,minecraft:wool,,NONE,COMMON,,TODO,,neu
+ARMOR_OF_YOG_CHESTPLATE,ARMOR_OF_YOG_CHESTPLATE,Yog Chestplate,item,Furniture & Blocks,mining,1,EPIC,minecraft:leather_chestplate,,NONE,"Health: +50
+Defense: +15
+Mining Speed: +25
+Mining Fortune: +20
+Heat Resistance: +10
+Gemstones: [❂] [] []
+Full Set Bonus: Absorb (0/4)
+Every 5 Yogs killed grants the
+wearer +1 Mining Speed. (Max 500).
+Yogs Killed: 0
+Mining Speed: 0
+This item can be reforged!
+❣ Requires Hard Stone Collection V.
+EPIC CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Yog_Chestplate,neu
+YOUNG_DRAGON_CHESTPLATE,YOUNG_DRAGON_CHESTPLATE,Young Dragon Chestplate,item,Furniture & Blocks,mining,1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Health: +120
+Defense: +160
+Speed: +20
+Gemstones: [⚔]
+Full Set Bonus: Young Blood (0/4)
+Gain +70 Walk Speed while you are
+above 50% HP.
++100 Walk Speed Cap
+This item can be reforged!
+❣ Requires Combat Skill 16.
+LEGENDARY CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Young_Dragon_Chestplate,neu
+ZOG_ANVIL,ZOG_ANVIL,Zog Anvil,item,Furniture & Blocks,pet,1,RARE,minecraft:skull,,NONE,"Used in crafting to upgrade pet
+items purchased from Zog.
+Can also be used to craft the
+Hephaestus Anvil.
+Right-click to view recipes!
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Zog_Anvil,neu
+ZOMBIE_CHESTPLATE,ZOMBIE_CHESTPLATE,Zombie Chestplate,item,Furniture & Blocks,,1,EPIC,minecraft:diamond_chestplate,,NONE,"Health: +200
+Defense: +40
+Full Set Bonus: Projectile Absorption (0/3)
+Heals the wearer for 10 per second
+for 5 seconds when hit by a
+projectile.
+This item can be reforged!
+EPIC CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Zombie_Chestplate,neu
+ZOMBIE_COMMANDER_CHESTPLATE,ZOMBIE_COMMANDER_CHESTPLATE,Zombie Commander Chestplate,item,Furniture & Blocks,"dungeon,mining",1,EPIC,minecraft:leather_chestplate,,NONE,"Gear Score: 179
+Health: +59
+Defense: +35
+Strength: +8
+Intelligence: +4
+Full Set Bonus: Training (0/4)
+Every 50 Zombies killed gives the
+wearer +5  Health while wearing
+the set. Max 500.
+Zombies Killed: 0
+Bonus HP: 0
+This item is Undead !
+This item can be reforged!
+❣ Requires Catacombs Skill 18.
+EPIC DUNGEON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Zombie_Commander_Chestplate,neu
+ZOMBIE_KNIGHT_CHESTPLATE,ZOMBIE_KNIGHT_CHESTPLATE,Zombie Knight Chestplate,item,Furniture & Blocks,"dungeon,mining",1,EPIC,minecraft:golden_chestplate,,NONE,"Gear Score: 222
+Defense: +96
+Strength: +20
+Speed: +5
+Full Set Bonus: Zombie Knight (0/4)
+Gains +50 Defense when used with
+the Zombie Knight Sword
+This item is Undead !
+This item can be reforged!
+❣ Requires Catacombs Skill 14.
+EPIC DUNGEON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Zombie_Knight_Chestplate,neu
+ZOMBIE_LORD_CHESTPLATE,ZOMBIE_LORD_CHESTPLATE,Zombie Lord Chestplate,item,Furniture & Blocks,"dungeon,mining",1,EPIC,minecraft:leather_chestplate,,NONE,"Gear Score: 199
+Health: +85
+Defense: +39
+Strength: +7
+Intelligence: +7
+Full Set Bonus: Dungeon Lord (0/4)
+Gains +10 Strength and +10
+Defense every minute spent in the
+Dungeon.
+This item is Undead !
+This item can be reforged!
+❣ Requires Catacombs Skill 25.
+EPIC DUNGEON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Zombie_Lord_Chestplate,neu
+ZOMBIE_SOLDIER_CHESTPLATE,ZOMBIE_SOLDIER_CHESTPLATE,Zombie Soldier Chestplate,item,Furniture & Blocks,"dungeon,mining",1,EPIC,minecraft:leather_chestplate,,NONE,"Gear Score: 210
+Health: +43
+Defense: +81
+Full Set Bonus: Shoal (0/4)
+Gain +30 Defense for each Zombie
+Soldier Set within 30 blocks.
+This item is Undead !
+This item can be reforged!
+❣ Requires Catacombs Skill 9.
+EPIC DUNGEON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Zombie_Soldier_Chestplate,neu
+FLOWER_CARPET_RUNE;3,FLOWER_CARPET_RUNE,◆ Flowery Carpet Rune III,item,Furniture & Blocks,pet,1,,minecraft:skull,,NONE,"Requires level 0
+Boots
+A small piece of nature. Obtained
+from the Taylor Spring Bundle.
+Apply this rune to boots at the Runic
+Pedestal!
+LEGENDARY COSMETIC",,TODO,,neu
+GOLDEN_CARPET_RUNE;3,GOLDEN_CARPET_RUNE,◆ Golden Carpet Rune III,item,Furniture & Blocks,pet,1,,minecraft:skull,,NONE,"Requires level 0
+Boots
+A small piece of royalty. Obtained
+from Fire Sales.
+Apply this rune to boots at the Runic
+Pedestal!
+LEGENDARY COSMETIC",,TODO,,neu
+RAINBOW_CARPET_RUNE;3,RAINBOW_CARPET_RUNE,◆ Rainbow Carpet Rune III,item,Furniture & Blocks,pet,1,,minecraft:skull,,NONE,"Requires level 0
+Boots
+A small piece of a prism. Obtained
+from Fire Sales.
+Apply this rune to boots at the Runic
+Pedestal!
+LEGENDARY COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rainbow_Carpet_Rune,neu
+STARRED_ADAPTIVE_CHESTPLATE,STARRED_ADAPTIVE_CHESTPLATE, Adaptive Chestplate,item,Furniture & Blocks,"dungeon,mining",1,EPIC,minecraft:leather_chestplate,,NONE,"Gear Score: 443
+Health: +180
+Defense: +95
+Strength: +15
+Intelligence: +15
+Gemstones: [⚔]
+Full Set Bonus: Efficient training (0/4)
+Every 5 Catacombs levels, this armor piece
+gains +2% stats.
+Grants additional bonuses based on your
+selected dungeon class!
+Berserk: +20 Strength
+Healer: +5 Mending, +40 Health
+Mage: +50 Intelligence
+Tank: +30 Defense and reduces damage
+taken by 5% for each piece you have equipped
+if you are hit by the same monster within 10
+seconds.
+Archer: +5 Crit Chance, +15 Crit Damage
+This item can be reforged!
+❣ Requires The Catacombs Floor III Completion.
+EPIC DUNGEON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Adaptive_Chestplate,neu
+STARRED_SHADOW_ASSASSIN_CHESTPLATE,STARRED_SHADOW_ASSASSIN_CHESTPLATE, Shadow Assassin Chestplate,item,Furniture & Blocks,"dungeon,mining",1,LEGENDARY,minecraft:leather_chestplate,,NONE,"Gear Score: 545
+Health: +250
+Defense: +110
+Strength: +30
+Crit Damage: +25%
+Speed: +8
+Gemstones: [] [⚔]
+Piece Bonus: Sinew
+On teleport, gain +10 Strength for
+10 seconds.
+Cooldown: 3s
+Full Set Bonus: Shadow Assassin (0/4)
+Grants +1 Strength for every mob
+you kill in The Catacombs.
+(Strength resets after each run)
+This item can be reforged!
+❣ Requires The Catacombs Floor V Completion.
+LEGENDARY DUNGEON CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Shadow_Assassin_Chestplate,neu
+PENGUIN_COFFEE_TABLE,PENGUIN_COFFEE_TABLE,Penguin Coffee Table,item,Furniture & Blocks,new_2026_12_08,1,EPIC,minecraft:skull_item,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Penguin_Coffee_Table,api
+PENGUIN_CHAIR,PENGUIN_CHAIR,Penguin Chair,item,Furniture & Blocks,new_2026_12_08,1,EPIC,minecraft:skull_item,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Penguin_Chair,api
+PENGUIN_BED,PENGUIN_BED,Penguin Bed,item,Furniture & Blocks,new_2026_12_08,1,EPIC,minecraft:skull_item,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Penguin_Bed,api
+SNOWMAN,SNOWMAN,Derpy Snowman,item,Furniture & Blocks,new_2026_12_08,1,,minecraft:skull_item,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Derpy_Snowman,api
+PENGUIN_PLUSHIE,PENGUIN_PLUSHIE,Penguin Plushie,item,Furniture & Blocks,new_2026_12_08,1,EPIC,minecraft:skull_item,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Penguin_Plushie,api
+PENGUIN_DRESSER,PENGUIN_DRESSER,Penguin Dresser,item,Furniture & Blocks,new_2026_12_08,1,EPIC,minecraft:skull_item,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Penguin_Dresser,api

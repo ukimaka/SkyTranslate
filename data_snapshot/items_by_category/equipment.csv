@@ -1,0 +1,1454 @@
+id,base_id,name_en,kind,category,tags,variants,tier,itemid,ru_name,name_status,lore_en,ru_lore,lore_status,wiki_url,source
+ADAPTIVE_BELT,ADAPTIVE_BELT,Adaptive Belt,item,Equipment,dungeon,1,EPIC,minecraft:paper,,NONE,"Health: +10
+Defense: +5
+Strength: +5
+Grants additional bonuses based on your
+selected dungeon class!
+Berserk: +10 Strength
+Healer: +10 Health, +5 Mending
+Mage: +25 Intelligence
+Tank: +5 Health, +10 Defense
+Archer: +2 Crit Chance, +5 Crit Damage
+Right-click to equip!
+This item can be reforged!
+❣ Requires The Catacombs Floor II Completion.
+EPIC DUNGEON BELT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Adaptive_Belt,neu
+AMBER_NECKLACE,AMBER_NECKLACE,Amber Necklace,item,Equipment,mining,1,EPIC,minecraft:paper,,NONE,"Mining Speed: +30
+Mining Fortune: +10
+Grants +30 Mining Fortune while
+mining Amber.
+Full Set Bonus: Gemstone Gatherer (0/4)
+Grants +25 Mining Fortune while in
+the Crystal Hollows.
+Right-click to equip!
+This item can be reforged!
+❣ Requires Heart of the Mountain Tier 5.
+EPIC NECKLACE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Amber_Necklace,neu
+AMETHYST_GAUNTLET,AMETHYST_GAUNTLET,Amethyst Gauntlet,item,Equipment,mining,1,EPIC,minecraft:paper,,NONE,"Mining Speed: +30
+Mining Fortune: +10
+Grants +30 Mining Fortune while
+mining Amethyst.
+Full Set Bonus: Gemstone Gatherer (0/4)
+Grants +25 Mining Fortune while in
+the Crystal Hollows.
+Right-click to equip!
+This item can be reforged!
+❣ Requires Heart of the Mountain Tier 5.
+EPIC GLOVES",,TODO,https://hypixelskyblock.minecraft.wiki/w/Amethyst_Gauntlet,neu
+ANCIENT_CLOAK,ANCIENT_CLOAK,Ancient Cloak,item,Equipment,mining,1,EPIC,minecraft:paper,,NONE,"Health: +15
+Mining Fortune: +10
+Health-consuming abilities deal 10%
+more damage.
+Right-click to equip!
+This item can be reforged!
+❣ Requires Combat Skill 22.
+EPIC CLOAK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ancient_Cloak,neu
+ANGLER_BELT,ANGLER_BELT,Angler Belt,item,Equipment,fishing,1,COMMON,minecraft:paper,,NONE,"Fishing Speed: +1
+Sea Creature Chance: +0.5%
+Tiered Bonus: Depth Champion (0/8)
+Reduces the damage taken from Sea
+Creatures by 3%.
+Tiered Bonus: Deepness Within (0/4)
+Gain 6❤ per Fishing level.
+Fishing: Level 0
+Right-click to equip!
+This item can be reforged!
+COMMON BELT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Angler_Belt,neu
+ANGLER_BRACELET,ANGLER_BRACELET,Angler Bracelet,item,Equipment,fishing,1,COMMON,minecraft:paper,,NONE,"Fishing Speed: +1
+Sea Creature Chance: +0.5%
+Tiered Bonus: Depth Champion (0/8)
+Reduces the damage taken from Sea
+Creatures by 3%.
+Tiered Bonus: Deepness Within (0/4)
+Gain 6❤ per Fishing level.
+Fishing: Level 0
+Right-click to equip!
+This item can be reforged!
+COMMON BRACELET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Angler_Bracelet,neu
+ANGLER_CLOAK,ANGLER_CLOAK,Angler Cloak,item,Equipment,fishing,1,COMMON,minecraft:paper,,NONE,"Fishing Speed: +1
+Sea Creature Chance: +0.5%
+Tiered Bonus: Depth Champion (0/8)
+Reduces the damage taken from Sea
+Creatures by 3%.
+Tiered Bonus: Deepness Within (0/4)
+Gain 6❤ per Fishing level.
+Fishing: Level 0
+Right-click to equip!
+This item can be reforged!
+COMMON CLOAK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Angler_Cloak,neu
+ANGLER_NECKLACE,ANGLER_NECKLACE,Angler Necklace,item,Equipment,fishing,1,COMMON,minecraft:paper,,NONE,"Fishing Speed: +1
+Sea Creature Chance: +0.5%
+Tiered Bonus: Depth Champion (0/8)
+Reduces the damage taken from Sea
+Creatures by 3%.
+Tiered Bonus: Deepness Within (0/4)
+Gain 6❤ per Fishing level.
+Fishing: Level 0
+Right-click to equip!
+This item can be reforged!
+COMMON NECKLACE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Angler_Necklace,neu
+ANNIHILATION_CLOAK,ANNIHILATION_CLOAK,Annihilation Cloak,item,Equipment,"foraging,slayer",1,LEGENDARY,minecraft:paper,,NONE,"Health: +80
+Strength: +20
+Crit Damage: +20%
+Magic Find: +2
+Foraging Wisdom: +2
+Heal 25❤ every 1s while worn.
+Right-click to equip!
+This item can be reforged!
+☠ Requires Blaze Slayer 7.
+LEGENDARY CLOAK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Annihilation_Cloak,neu
+ARACHNE_BELT,ARACHNE_BELT,Arachne's Belt,item,Equipment,,1,RARE,minecraft:paper,,NONE,"Health: +10
+Defense: +5
+Tiered Bonus: Arachne's Faithful (0/8)
+Grants +5 Health and +5 Defense.
+This item is Arachnal !
+Right-click to equip!
+This item can be reforged!
+* Co-op Soulbound *
+RARE BELT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Arachne%27s_Belt,neu
+ARACHNE_CLOAK,ARACHNE_CLOAK,Arachne's Cloak,item,Equipment,,1,RARE,minecraft:paper,,NONE,"Health: +10
+Defense: +5
+Tiered Bonus: Arachne's Faithful (0/8)
+Grants +5 Health and +5 Defense.
+This item is Arachnal !
+Right-click to equip!
+This item can be reforged!
+* Co-op Soulbound *
+RARE CLOAK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Arachne%27s_Cloak,neu
+ARACHNE_GLOVES,ARACHNE_GLOVES,Arachne's Gloves,item,Equipment,,1,RARE,minecraft:paper,,NONE,"Health: +10
+Defense: +5
+Tiered Bonus: Arachne's Faithful (0/8)
+Grants +5 Health and +5 Defense.
+This item is Arachnal !
+Right-click to equip!
+This item can be reforged!
+* Co-op Soulbound *
+RARE GLOVES",,TODO,https://hypixelskyblock.minecraft.wiki/w/Arachne%27s_Gloves,neu
+ARACHNE_NECKLACE,ARACHNE_NECKLACE,Arachne's Necklace,item,Equipment,,1,RARE,minecraft:paper,,NONE,"Health: +10
+Defense: +5
+Tiered Bonus: Arachne's Faithful (0/8)
+Grants +5 Health and +5 Defense.
+This item is Arachnal !
+Right-click to equip!
+This item can be reforged!
+* Co-op Soulbound *
+RARE NECKLACE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Arachne%27s_Necklace,neu
+BACKWATER_BELT,BACKWATER_BELT,Backwater Belt,item,Equipment,fishing,1,UNCOMMON,minecraft:paper,,NONE,"Fishing Speed: +2
+Sea Creature Chance: +1%
+Treasure Chance: +0.1%
+Tiered Bonus: Swamp Soldier (0/8)
+Increases damage dealt to Sea
+Creatures by 5%.
+Right-click to equip!
+This item can be reforged!
+❣ Requires Fishing Skill 5.
+UNCOMMON BELT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Backwater_Belt,neu
+BACKWATER_CLOAK,BACKWATER_CLOAK,Backwater Cloak,item,Equipment,fishing,1,UNCOMMON,minecraft:paper,,NONE,"Fishing Speed: +2
+Sea Creature Chance: +1%
+Treasure Chance: +0.1%
+Tiered Bonus: Swamp Soldier (0/8)
+Increases damage dealt to Sea
+Creatures by 5%.
+Right-click to equip!
+This item can be reforged!
+❣ Requires Fishing Skill 5.
+UNCOMMON CLOAK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Backwater_Cloak,neu
+BACKWATER_GLOVES,BACKWATER_GLOVES,Backwater Gloves,item,Equipment,fishing,1,UNCOMMON,minecraft:paper,,NONE,"Fishing Speed: +2
+Sea Creature Chance: +1%
+Treasure Chance: +0.1%
+Tiered Bonus: Swamp Soldier (0/8)
+Increases damage dealt to Sea
+Creatures by 5%.
+Right-click to equip!
+This item can be reforged!
+❣ Requires Fishing Skill 5.
+UNCOMMON GLOVES",,TODO,https://hypixelskyblock.minecraft.wiki/w/Backwater_Gloves,neu
+BACKWATER_NECKLACE,BACKWATER_NECKLACE,Backwater Necklace,item,Equipment,fishing,1,UNCOMMON,minecraft:paper,,NONE,"Fishing Speed: +2
+Sea Creature Chance: +1%
+Treasure Chance: +0.1%
+Tiered Bonus: Swamp Soldier (0/8)
+Increases damage dealt to Sea
+Creatures by 5%.
+Right-click to equip!
+This item can be reforged!
+❣ Requires Fishing Skill 5.
+UNCOMMON NECKLACE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Backwater_Necklace,neu
+DOJO_BLACK_BELT,DOJO_BLACK_BELT,Black Belt,item,Equipment,,1,LEGENDARY,minecraft:paper,,NONE,"Health: +35
+Defense: +25
+Reduces damage taken by 6%.
+Right-click to equip!
+This item can be reforged!
+* Soulbound *
+LEGENDARY BELT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Black_Belt,neu
+BLAZE_BELT,BLAZE_BELT,Blaze Belt,item,Equipment,,1,RARE,minecraft:paper,,NONE,"Defense: +7
+Strength: +7
+Ability: Blazing Palisade
+Gain a 10% chance to reflect
+Fireballs.
+Right-click to equip!
+This item can be reforged!
+❣ Requires Combat Skill 22.
+RARE BELT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Blaze_Belt,neu
+BLOSSOM_BELT,BLOSSOM_BELT,Blossom Belt,item,Equipment,farming,1,EPIC,minecraft:paper,,NONE,"Health: +15
+Farming Fortune: +7
+Piece Bonus: Florist
+Complete Garden Visitor Offers to
+gain  Farming Fortune.
+Piece Bonus: +0
+Next Upgrade: +1.5 (0/1)
+Right-click to equip!
+This item can be reforged!
+❣ Requires Garden Level 7.
+❣ Requires Farming Skill 20.
+EPIC BELT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Blossom_Belt,neu
+BLOSSOM_BRACELET,BLOSSOM_BRACELET,Blossom Bracelet,item,Equipment,farming,1,EPIC,minecraft:paper,,NONE,"Health: +15
+Farming Fortune: +7
+Piece Bonus: Florist
+Complete Garden Visitor Offers to
+gain  Farming Fortune.
+Piece Bonus: +0
+Next Upgrade: +1.5 (0/1)
+Right-click to equip!
+This item can be reforged!
+❣ Requires Garden Level 6.
+❣ Requires Farming Skill 20.
+EPIC BRACELET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Blossom_Bracelet,neu
+BLOSSOM_CLOAK,BLOSSOM_CLOAK,Blossom Cloak,item,Equipment,farming,1,EPIC,minecraft:paper,,NONE,"Health: +15
+Farming Fortune: +7
+Piece Bonus: Florist
+Complete Garden Visitor Offers to
+gain  Farming Fortune.
+Piece Bonus: +0
+Next Upgrade: +1.5 (0/1)
+Right-click to equip!
+This item can be reforged!
+❣ Requires Garden Level 9.
+❣ Requires Farming Skill 20.
+EPIC CLOAK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Blossom_Cloak,neu
+BLOSSOM_NECKLACE,BLOSSOM_NECKLACE,Blossom Necklace,item,Equipment,farming,1,EPIC,minecraft:paper,,NONE,"Health: +15
+Farming Fortune: +7
+Piece Bonus: Florist
+Complete Garden Visitor Offers to
+gain  Farming Fortune.
+Piece Bonus: +0
+Next Upgrade: +1.5 (0/1)
+Right-click to equip!
+This item can be reforged!
+❣ Requires Garden Level 8.
+❣ Requires Farming Skill 20.
+EPIC NECKLACE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Blossom_Necklace,neu
+DOJO_BLUE_BELT,DOJO_BLUE_BELT,Blue Belt,item,Equipment,,1,RARE,minecraft:skull,,NONE,"Health: +25
+Defense: +15
+Reduces damage taken by 4%.
+Right-click to equip!
+This item can be reforged!
+* Soulbound *
+RARE BELT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Blue_Belt,neu
+BONE_NECKLACE,BONE_NECKLACE,Bone Necklace,item,Equipment,dungeon,1,EPIC,minecraft:paper,,NONE,"Defense: +35
+Crit Chance: +3%
+Ability: Gladiator's Will
+Gain +3 Defense for each enemy
+within 10 blocks up to +30 Defense.
+Range increases to 30 blocks and
+the cap increases to +60 Defense
+when you play as a Tank in dungeons.
+Increases the range of your
+Diversion passive by 15 blocks.
+Right-click to equip!
+This item can be reforged!
+❣ Requires The Catacombs Floor IV Completion.
+EPIC DUNGEON NECKLACE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bone_Necklace,neu
+DOJO_BROWN_BELT,DOJO_BROWN_BELT,Brown Belt,item,Equipment,,1,EPIC,minecraft:skull,,NONE,"Health: +30
+Defense: +20
+Reduces damage taken by 5%.
+Right-click to equip!
+This item can be reforged!
+* Soulbound *
+EPIC BELT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Brown_Belt,neu
+CHALLENGER_BELT,CHALLENGER_BELT,Challenger's Belt,item,Equipment,foraging,1,EPIC,minecraft:paper,,NONE,"Health: +20
+Defense: +10
+Strength: +5
+Ability: Mythos' Might
+Grants 2x this equipment's stats
+while in The Hub during Diana's
+Mythological Ritual.
+Tiered Bonus: Unearthed (0/8)
+Reduces damage taken from 
+Mythological mobs by 0%.
+Right-click to equip!
+This item can be reforged!
+EPIC BELT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Challenger%27s_Belt,neu
+CHALLENGER_BRACELET,CHALLENGER_BRACELET,Challenger's Bracelet,item,Equipment,foraging,1,EPIC,minecraft:paper,,NONE,"Health: +20
+Defense: +10
+Strength: +5
+Ability: Mythos' Might
+Grants 2x this equipment's stats
+while in The Hub during Diana's
+Mythological Ritual.
+Tiered Bonus: Unearthed (0/8)
+Reduces damage taken from 
+Mythological mobs by 0%.
+Right-click to equip!
+This item can be reforged!
+EPIC BRACELET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Challenger%27s_Bracelet,neu
+CHALLENGER_CLOAK,CHALLENGER_CLOAK,Challenger's Cloak,item,Equipment,foraging,1,EPIC,minecraft:paper,,NONE,"Health: +20
+Defense: +10
+Strength: +5
+Ability: Mythos' Might
+Grants 2x this equipment's stats
+while in The Hub during Diana's
+Mythological Ritual.
+Tiered Bonus: Unearthed (0/8)
+Reduces damage taken from 
+Mythological mobs by 0%.
+Right-click to equip!
+This item can be reforged!
+EPIC CLOAK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Challenger%27s_Cloak,neu
+CHALLENGER_NECKLACE,CHALLENGER_NECKLACE,Challenger's Necklace,item,Equipment,foraging,1,EPIC,minecraft:paper,,NONE,"Health: +20
+Defense: +10
+Strength: +5
+Ability: Mythos' Might
+Grants 2x this equipment's stats
+while in The Hub during Diana's
+Mythological Ritual.
+Tiered Bonus: Unearthed (0/8)
+Reduces damage taken from 
+Mythological mobs by 0%.
+Right-click to equip!
+This item can be reforged!
+EPIC NECKLACE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Challenger%27s_Necklace,neu
+CLAY_BRACELET,CLAY_BRACELET,Clay Bracelet,item,Equipment,fishing,1,RARE,minecraft:paper,,NONE,"Fishing Speed: +2
+Trophy Chance: +1%
+Right-click to equip!
+This item can be reforged!
+RARE BRACELET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Clay_Bracelet,neu
+DAVIDS_CLOAK,DAVIDS_CLOAK,David's Cloak,item,Equipment,mining,1,COMMON,minecraft:paper,,NONE,"Health: +50
+Magic Find: +2
+The more you Hunt, the stronger this
+cloak gets!
+Talk to David to view your progress!
+Right-click to equip!
+This item can be reforged!
+* Soulbound *
+COMMON CLOAK",,TODO,https://hypixelskyblock.minecraft.wiki/w/David%27s_Cloak,neu
+DELIRIUM_NECKLACE,DELIRIUM_NECKLACE,Delirium Necklace,item,Equipment,fishing,1,EPIC,minecraft:paper,,NONE,"Health: +1
+Defense: +1
+Strength: +1
+Crit Damage: +1%
+Ferocity: +1
+Intelligence: +1
+Sea Creature Chance: +1%
+Speed: +1
+Magic Find: +1
+Increase the fire damage you
+receive by 8% per +1 Strength.
+Right-click to equip!
+This item can be reforged!
+❣ Requires Combat Skill 22.
+EPIC NECKLACE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Delirium_Necklace,neu
+DEMONLORD_GAUNTLET,DEMONLORD_GAUNTLET,Demonslayer Gauntlet,item,Equipment,slayer,1,EPIC,minecraft:paper,,NONE,"Health: +40
+Defense: +20
+True Defense: +20
+Crit Damage: +25%
+Deal 1.15x damage against 
+Infernal Mobs.
+Right-click to equip!
+This item can be reforged!
+☠ Requires Blaze Slayer 4.
+EPIC GLOVES",,TODO,https://hypixelskyblock.minecraft.wiki/w/Demonslayer_Gauntlet,neu
+DESTRUCTION_CLOAK,DESTRUCTION_CLOAK,Destruction Cloak,item,Equipment,"foraging,slayer",1,EPIC,minecraft:paper,,NONE,"Health: +60
+Strength: +15
+Crit Damage: +15%
+Magic Find: +1
+Foraging Wisdom: +1
+Heal 15❤ every 1s while worn.
+Right-click to equip!
+This item can be reforged!
+☠ Requires Blaze Slayer 5.
+EPIC CLOAK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Destruction_Cloak,neu
+DISINFESTOR_GLOVES,DISINFESTOR_GLOVES,Disinfestor Gloves,item,Equipment,rift,1,RARE,minecraft:paper,,NONE,"Rift Time: +30s
+Right-click to equip!
+RARE GLOVES",,TODO,https://hypixelskyblock.minecraft.wiki/w/Disinfestor_Gloves,neu
+DRAGONFADE_CLOAK,DRAGONFADE_CLOAK,Dragonfade Cloak,item,Equipment,,1,EPIC,minecraft:paper,,NONE,"Health: +30
+Defense: +5
+Strength: +5
+All stats on this piece of equipment
+are multiplied by 3x while on The End!
+Multiplies damage dealt to Dragons
+by 1.01x.
+Right-click to equip!
+This item can be reforged!
+❣ Requires Combat Skill 15.
+EPIC CLOAK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Dragonfade_Cloak,neu
+DRAGONFUSE_GLOVE,DRAGONFUSE_GLOVE,Dragonfuse Glove,item,Equipment,,1,EPIC,minecraft:paper,,NONE,"Health: +30
+Defense: +5
+Crit Damage: +5%
+While equipped, upgrades the Aspect
+of the Dragons with:
++35 Damage
++50 Strength
+Very reduced ability knockback
+Right-click to equip!
+This item can be reforged!
+❣ Requires Combat Skill 15.
+EPIC GLOVES",,TODO,https://hypixelskyblock.minecraft.wiki/w/Dragonfuse_Glove,neu
+DULL_SHARK_TOOTH_NECKLACE,DULL_SHARK_TOOTH_NECKLACE,Shark Tooth Ring,item,Equipment,"event,fishing",1,UNCOMMON,minecraft:skull,,NONE,"Strength: +4
+Accessory Power: +5
+Grants +10% chance to get Shark
+Teeth during Fishing Festivals.
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Shark_Tooth_Ring,neu
+DWARVEN_HANDWARMERS,DWARVEN_HANDWARMERS,Dwarven Handwarmers,item,Equipment,mining,1,EPIC,minecraft:paper,,NONE,"Mining Speed: +45
+Mining Fortune: +30
+Cold Resistance: +5
+Right-click to equip!
+This item can be reforged!
+❣ Requires Heart of the Mountain Tier 8.
+EPIC GLOVES",,TODO,https://hypixelskyblock.minecraft.wiki/w/Dwarven_Handwarmers,neu
+ENDER_BELT,ENDER_BELT,Ender Belt,item,Equipment,,1,EPIC,minecraft:paper,,NONE,"Health: +15
+Defense: +10
+All stats on this piece of equipment
+are multiplied by 2x while on the End
+Island!
+Right-click to equip!
+This item can be reforged!
+❣ Requires Combat Skill 12.
+* Co-op Soulbound *
+EPIC BELT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ender_Belt,neu
+ENDER_CLOAK,ENDER_CLOAK,Ender Cloak,item,Equipment,,1,EPIC,minecraft:paper,,NONE,"Health: +15
+Defense: +10
+All stats on this piece of equipment
+are multiplied by 2x while on the End
+Island!
+Right-click to equip!
+This item can be reforged!
+❣ Requires Combat Skill 12.
+* Co-op Soulbound *
+EPIC CLOAK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ender_Cloak,neu
+ENDER_GAUNTLET,ENDER_GAUNTLET,Ender Gauntlet,item,Equipment,,1,EPIC,minecraft:paper,,NONE,"Health: +15
+Defense: +10
+All stats on this piece of equipment
+are multiplied by 2x while on the End
+Island!
+Right-click to equip!
+This item can be reforged!
+❣ Requires Combat Skill 12.
+* Co-op Soulbound *
+EPIC GLOVES",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ender_Gauntlet,neu
+ENDER_NECKLACE,ENDER_NECKLACE,Ender Necklace,item,Equipment,,1,EPIC,minecraft:paper,,NONE,"Health: +15
+Defense: +10
+All stats on this piece of equipment
+are multiplied by 2x while on the End
+Island!
+Right-click to equip!
+This item can be reforged!
+❣ Requires Combat Skill 12.
+* Co-op Soulbound *
+EPIC NECKLACE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ender_Necklace,neu
+ENIGMA_CLOAK,ENIGMA_CLOAK,Enigma Cloak,item,Equipment,"mining,rift",1,EPIC,minecraft:paper,,NONE,"Find Enigma Souls across the Rift
+Dimension.
+Each adds +20 Rift Time to this item.
+Every 4 Souls, go back to Enigma for
+more upgrades.
+You found: 0/42 Souls
+Right-click to equip!
+EPIC CLOAK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Enigma_Cloak,neu
+FINWAVE_BELT,FINWAVE_BELT,Finwave Belt,item,Equipment,fishing,1,EPIC,minecraft:paper,,NONE,"Health: +18
+Health Regen: +1
+Fishing Speed: +10
+Right-click to equip!
+This item can be reforged!
+EPIC BELT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Finwave_Belt,neu
+FINWAVE_CLOAK,FINWAVE_CLOAK,Finwave Cloak,item,Equipment,fishing,1,EPIC,minecraft:paper,,NONE,"Health: +15
+Health Regen: +1
+Fishing Speed: +10
+Right-click to equip!
+This item can be reforged!
+EPIC CLOAK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Finwave_Cloak,neu
+FINWAVE_GLOVES,FINWAVE_GLOVES,Finwave Gloves,item,Equipment,fishing,1,EPIC,minecraft:paper,,NONE,"Health: +12
+Health Regen: +1
+Fishing Speed: +10
+Right-click to equip!
+This item can be reforged!
+EPIC GLOVES",,TODO,https://hypixelskyblock.minecraft.wiki/w/Finwave_Gloves,neu
+FLAMING_FIST,FLAMING_FIST,Flaming Fist,item,Equipment,,1,EPIC,minecraft:paper,,NONE,"Health: +30
+Defense: +20
+Strength: +10
+Crit Damage: +10%
+Ferocity: +1
+When equipped, melee attacks fire
+three flaming fists dealing 10,000
+fire damage over time.
+Right-click to equip!
+This item can be reforged!
+❣ Requires Combat Skill 22.
+EPIC GLOVES",,TODO,https://hypixelskyblock.minecraft.wiki/w/Flaming_Fist,neu
+FROZEN_AMULET,FROZEN_AMULET,Frozen Amulet,item,Equipment,fishing,1,RARE,minecraft:paper,,NONE,"Fishing Speed: +3
+Sea Creature Chance: +1%
+Treasure Chance: +0.5%
+Right-click to equip!
+This item can be reforged!
+RARE NECKLACE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Frozen_Amulet,neu
+GAUNTLET_OF_CONTAGION,GAUNTLET_OF_CONTAGION,Gauntlet of Contagion,item,Equipment,,1,EPIC,minecraft:paper,,NONE,"Health: +20
+Defense: +10
+Strength: +15
+Ability: Contaminate
+Killing an enemy causes an explosion
+dealing 10% of their total  Health
+as damage to all enemies within 2
+blocks. Enemies in the blast radius
+will also be contaminated causing
+them to explode on death.
+Right-click to equip!
+This item can be reforged!
+❣ Requires Combat Skill 22.
+EPIC GLOVES",,TODO,https://hypixelskyblock.minecraft.wiki/w/Gauntlet_of_Contagion,neu
+GHAST_CLOAK,GHAST_CLOAK,Ghast Cloak,item,Equipment,mining,1,RARE,minecraft:paper,,NONE,"Health: +7
+Defense: +7
+Ability: Blazing Restoration
+Restores +5 Health every second
+while worn.
+Right-click to equip!
+This item can be reforged!
+❣ Requires Combat Skill 22.
+RARE CLOAK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ghast_Cloak,neu
+GILLSPLASH_BELT,GILLSPLASH_BELT,Gillsplash Belt,item,Equipment,fishing,1,LEGENDARY,minecraft:paper,,NONE,"Health: +30
+Health Regen: +2
+Fishing Speed: +14
+Right-click to equip!
+This item can be reforged!
+LEGENDARY BELT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Gillsplash_Belt,neu
+GILLSPLASH_CLOAK,GILLSPLASH_CLOAK,Gillsplash Cloak,item,Equipment,fishing,1,LEGENDARY,minecraft:paper,,NONE,"Health: +25
+Health Regen: +2
+Fishing Speed: +14
+Right-click to equip!
+This item can be reforged!
+LEGENDARY CLOAK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Gillsplash_Cloak,neu
+GILLSPLASH_GLOVES,GILLSPLASH_GLOVES,Gillsplash Gloves,item,Equipment,fishing,1,LEGENDARY,minecraft:paper,,NONE,"Health: +20
+Health Regen: +2
+Fishing Speed: +14
+Right-click to equip!
+This item can be reforged!
+LEGENDARY GLOVES",,TODO,https://hypixelskyblock.minecraft.wiki/w/Gillsplash_Gloves,neu
+GLOWSTONE_GAUNTLET,GLOWSTONE_GAUNTLET,Glowstone Gauntlet,item,Equipment,mining,1,RARE,minecraft:paper,,NONE,"Intelligence: +10
+Mining Fortune: +5
+Right-click to equip!
+This item can be reforged!
+❣ Requires Combat Skill 22.
+RARE GLOVES",,TODO,https://hypixelskyblock.minecraft.wiki/w/Glowstone_Gauntlet,neu
+GOLDEN_BELT,GOLDEN_BELT,Golden Belt,item,Equipment,rift,1,LEGENDARY,minecraft:paper,,NONE,"Rift Time: +100s
+Intelligence: +10
+Speed: +4
+Ability: Gravity Falls
+Increases your total  Rift Time by
+5% but it goes down 3% faster.
+Monster melee attacks reduce 1 less
+ Rift Time.
+Right-click to equip!
+LEGENDARY BELT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Golden_Belt,neu
+GOLDEN_FLEECE,GOLDEN_FLEECE,Golden Fleece,item,Equipment,foraging,1,LEGENDARY,minecraft:paper,,NONE,"True Defense: +10
+Strength: +20
+Crit Damage: +15%
+Grants +5 Magic Find on 
+Mythological mobs.
+Ability: Empyrean Intuition
+Grants +15 Tracking on Griffin
+Burrows.
+Right-click to equip!
+This item can be reforged!
+LEGENDARY CLOAK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Golden_Fleece,neu
+GREAT_SPOOK_BELT,GREAT_SPOOK_BELT,Great Spook Belt,item,Equipment,,1,EPIC,minecraft:paper,,NONE,"Fear: +5
+Obtained during the Alchemist
+experiments!
+Right-click to equip!
+This item can be reforged!
+EPIC BELT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Great_Spook_Belt,neu
+GREAT_SPOOK_CLOAK,GREAT_SPOOK_CLOAK,Great Spook Cloak,item,Equipment,,1,EPIC,minecraft:paper,,NONE,"Fear: +5
+Obtained during the Alchemist
+experiments!
+Right-click to equip!
+This item can be reforged!
+EPIC CLOAK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Great_Spook_Cloak,neu
+GREAT_SPOOK_GLOVES,GREAT_SPOOK_GLOVES,Great Spook Gloves,item,Equipment,,1,EPIC,minecraft:paper,,NONE,"Fear: +5
+Obtained during the Alchemist
+experiments!
+Right-click to equip!
+This item can be reforged!
+EPIC GLOVES",,TODO,https://hypixelskyblock.minecraft.wiki/w/Great_Spook_Gloves,neu
+GREAT_SPOOK_NECKLACE,GREAT_SPOOK_NECKLACE,Great Spook Necklace,item,Equipment,,1,EPIC,minecraft:paper,,NONE,"Fear: +5
+Obtained during the Alchemist
+experiments!
+Right-click to equip!
+This item can be reforged!
+EPIC NECKLACE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Great_Spook_Necklace,neu
+DOJO_GREEN_BELT,DOJO_GREEN_BELT,Green Belt,item,Equipment,,1,UNCOMMON,minecraft:skull,,NONE,"Health: +20
+Defense: +10
+Reduces damage taken by 3%.
+Right-click to equip!
+This item can be reforged!
+* Soulbound *
+UNCOMMON BELT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Green_Belt,neu
+HONED_SHARK_TOOTH_NECKLACE,HONED_SHARK_TOOTH_NECKLACE,Shark Tooth Artifact,item,Equipment,"event,fishing",1,RARE,minecraft:skull,,NONE,"Strength: +6
+Accessory Power: +8
+Grants +15% chance to get Shark
+Teeth during Fishing Festivals.
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Shark_Tooth_Artifact,neu
+HONEYCOMB_NECKLACE,HONEYCOMB_NECKLACE,Honeycomb Necklace,item,Equipment,foraging,1,EPIC,minecraft:paper,,NONE,"Sweep: +5
+Foraging Fortune: +25
+Right-click to equip!
+This item can be reforged!
+❣ Requires Foraging Skill 30.
+EPIC NECKLACE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Honeycomb_Necklace,neu
+ICHTHYIC_BELT,ICHTHYIC_BELT,Ichthyic Belt,item,Equipment,fishing,1,RARE,minecraft:paper,,NONE,"Health: +12
+Fishing Speed: +6
+Right-click to equip!
+This item can be reforged!
+RARE BELT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ichthyic_Belt,neu
+ICHTHYIC_CLOAK,ICHTHYIC_CLOAK,Ichthyic Cloak,item,Equipment,fishing,1,RARE,minecraft:paper,,NONE,"Health: +10
+Fishing Speed: +6
+Right-click to equip!
+This item can be reforged!
+RARE CLOAK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ichthyic_Cloak,neu
+ICHTHYIC_GLOVES,ICHTHYIC_GLOVES,Ichthyic Gloves,item,Equipment,fishing,1,RARE,minecraft:paper,,NONE,"Health: +8
+Fishing Speed: +6
+Right-click to equip!
+This item can be reforged!
+RARE GLOVES",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ichthyic_Gloves,neu
+IMPLOSION_BELT,IMPLOSION_BELT,Implosion Belt,item,Equipment,,1,EPIC,minecraft:paper,,NONE,"Defense: +70
+Ability: Consolidated
+Increases all explosion damage dealt by 25%.
+Right-click to equip!
+This item can be reforged!
+❣ Requires Combat Skill 22.
+EPIC BELT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Implosion_Belt,neu
+JADE_BELT,JADE_BELT,Jade Belt,item,Equipment,mining,1,EPIC,minecraft:paper,,NONE,"Mining Speed: +30
+Mining Fortune: +10
+Grants +30 Mining Fortune while
+mining Jade.
+Full Set Bonus: Gemstone Gatherer (0/4)
+Grants +25 Mining Fortune while in
+the Crystal Hollows.
+Right-click to equip!
+This item can be reforged!
+❣ Requires Heart of the Mountain Tier 5.
+EPIC BELT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Jade_Belt,neu
+LAVA_SHELL_NECKLACE,LAVA_SHELL_NECKLACE,Lava Shell Necklace,item,Equipment,,1,EPIC,minecraft:paper,,NONE,"Health: +100
+Defense: +30
+Intelligence: +50
+Sets your  Health Regen and 
+Mending to 0, and you can no longer
+receive healing!
+Right-click to equip!
+This item can be reforged!
+❣ Requires Combat Skill 22.
+EPIC NECKLACE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Lava_Shell_Necklace,neu
+LEECH_BELT,LEECH_BELT,Leech Belt,item,Equipment,rift,1,RARE,minecraft:paper,,NONE,"Rift Time: +80s
+Intelligence: +5
+Speed: +3
+Monster melee attacks reduce 1 less
+ Rift Time.
+Right-click to equip!
+RARE BELT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Leech_Belt,neu
+LUMINOUS_BRACELET,LUMINOUS_BRACELET,Luminous Bracelet,item,Equipment,fishing,1,UNCOMMON,minecraft:paper,,NONE,"Fishing Speed: +1
+Sea Creature Chance: +1%
+Earn +20 Coins and +10 Fishing XP
+when depositing Chum in someone
+ELSE's bucket.
+Right-click to equip!
+This item can be reforged!
+❣ Requires Fishing Skill 12.
+UNCOMMON BRACELET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Luminous_Bracelet,neu
+MAGMA_LORD_GAUNTLET,MAGMA_LORD_GAUNTLET,Magma Lord Necklace,item,Equipment,fishing,1,LEGENDARY,minecraft:paper,,NONE,"Health: +45
+Strength: +10
+Ferocity: +2
+Sea Creature Chance: +2.5%
+Tiered Bonus: Fireproof (0/2)
+Provides immunity to Crimson Isle
+Lava.
+Tiered Bonus: Lord's Blessing (0/5)
+Grants +1 Sea Creature Chance.
+Grants +20 Magic Find on 
+Magmatic mobs.
+Damage taken from  Magmatic mobs
+is reduced by 15% and damage dealt
+is increased by 1.3x.
+Right-click to equip!
+This item can be reforged!
+❣ Requires Fishing Skill 45.
+LEGENDARY NECKLACE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Magma_Lord_Necklace,neu
+MAGMA_NECKLACE,MAGMA_NECKLACE,Magma Necklace,item,Equipment,mining,1,RARE,minecraft:paper,,NONE,"Health: +15
+Ability: Cube Fanatic
+Gain 10% more Magma Cream when
+killing Magma Cubes.
+Right-click to equip!
+This item can be reforged!
+❣ Requires Combat Skill 22.
+RARE NECKLACE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Magma_Necklace,neu
+MANGROVE_GRIPPERS,MANGROVE_GRIPPERS,Mangrove Grippers,item,Equipment,foraging,1,RARE,minecraft:paper,,NONE,"Sweep: +1
+Foraging Fortune: +5
+Right-click to equip!
+This item can be reforged!
+❣ Requires Foraging Skill 12.
+RARE GLOVES",,TODO,https://hypixelskyblock.minecraft.wiki/w/Mangrove_Grippers,neu
+MANGROVE_LOCKET,MANGROVE_LOCKET,Mangrove Locket,item,Equipment,foraging,1,RARE,minecraft:paper,,NONE,"Sweep: +1
+Foraging Fortune: +5
+Right-click to equip!
+This item can be reforged!
+❣ Requires Foraging Skill 12.
+RARE NECKLACE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Mangrove_Locket,neu
+MANTICORE_CLAW,MANTICORE_CLAW,Manticore Claw,item,Equipment,"mining,pet",1,LEGENDARY,minecraft:paper,,NONE,"Strength: +20
+Crit Damage: +10%
+Attack Speed: +2.5%
+Ferocity: +4
+Ability: Chimeric Core
+Copies 10% of your active pet's
+Combat stats.
+Right-click to equip!
+This item can be reforged!
+LEGENDARY GLOVES",,TODO,https://hypixelskyblock.minecraft.wiki/w/Manticore_Claw,neu
+MITHRIL_BELT,MITHRIL_BELT,Mithril Belt,item,Equipment,mining,1,UNCOMMON,minecraft:paper,,NONE,"Mining Speed: +20
+Mining Fortune: +5
+Grants +5 Mining Fortune while
+mining Mithril.
+Full Set Bonus: Dwarf Wannabe (0/4)
+Grants +30 Mining Speed and +5
+Mining Fortune while in the Dwarven
+Mines.
+Right-click to equip!
+This item can be reforged!
+❣ Requires Heart of the Mountain Tier 2.
+UNCOMMON BELT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Mithril_Belt,neu
+MITHRIL_CLOAK,MITHRIL_CLOAK,Mithril Cloak,item,Equipment,mining,1,UNCOMMON,minecraft:paper,,NONE,"Mining Speed: +20
+Mining Fortune: +5
+Grants +5 Mining Fortune while
+mining Mithril.
+Full Set Bonus: Dwarf Wannabe (0/4)
+Grants +30 Mining Speed and +5
+Mining Fortune while in the Dwarven
+Mines.
+Right-click to equip!
+This item can be reforged!
+❣ Requires Heart of the Mountain Tier 2.
+UNCOMMON CLOAK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Mithril_Cloak,neu
+MITHRIL_GAUNTLET,MITHRIL_GAUNTLET,Mithril Gauntlet,item,Equipment,mining,1,UNCOMMON,minecraft:paper,,NONE,"Mining Speed: +20
+Mining Fortune: +5
+Grants +5 Mining Fortune while
+mining Mithril.
+Full Set Bonus: Dwarf Wannabe (0/4)
+Grants +30 Mining Speed and +5
+Mining Fortune while in the Dwarven
+Mines.
+Right-click to equip!
+This item can be reforged!
+❣ Requires Heart of the Mountain Tier 2.
+UNCOMMON GLOVES",,TODO,https://hypixelskyblock.minecraft.wiki/w/Mithril_Gauntlet,neu
+MITHRIL_NECKLACE,MITHRIL_NECKLACE,Mithril Necklace,item,Equipment,mining,1,UNCOMMON,minecraft:paper,,NONE,"Mining Speed: +20
+Mining Fortune: +5
+Grants +5 Mining Fortune while
+mining Mithril.
+Full Set Bonus: Dwarf Wannabe (0/4)
+Grants +30 Mining Speed and +5
+Mining Fortune while in the Dwarven
+Mines.
+Right-click to equip!
+This item can be reforged!
+❣ Requires Heart of the Mountain Tier 2.
+UNCOMMON NECKLACE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Mithril_Necklace,neu
+MOLTEN_BELT,MOLTEN_BELT,Molten Belt,item,Equipment,"kuudra,mining",1,EPIC,minecraft:paper,,NONE,"Health: +30
+Defense: +20
+Strength: +20
+Tiered Bonus: Molten Core (0/4)
+Gain 5% damage resistance while
+fighting Kuudra.
+Right-click to equip!
+This item can be reforged!
+❣ Requires Combat Skill 22.
+EPIC BELT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Molten_Belt,neu
+MOLTEN_BRACELET,MOLTEN_BRACELET,Molten Bracelet,item,Equipment,"kuudra,mining",1,EPIC,minecraft:paper,,NONE,"Health: +30
+Defense: +20
+Strength: +20
+Tiered Bonus: Molten Core (0/4)
+Gain 5% damage resistance while
+fighting Kuudra.
+Right-click to equip!
+This item can be reforged!
+❣ Requires Combat Skill 22.
+EPIC BRACELET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Molten_Bracelet,neu
+MOLTEN_CLOAK,MOLTEN_CLOAK,Molten Cloak,item,Equipment,"kuudra,mining",1,EPIC,minecraft:paper,,NONE,"Health: +30
+Defense: +20
+Strength: +20
+Tiered Bonus: Molten Core (0/4)
+Gain 5% damage resistance while
+fighting Kuudra.
+Right-click to equip!
+This item can be reforged!
+❣ Requires Combat Skill 22.
+EPIC CLOAK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Molten_Cloak,neu
+MOLTEN_NECKLACE,MOLTEN_NECKLACE,Molten Necklace,item,Equipment,"kuudra,mining",1,EPIC,minecraft:paper,,NONE,"Health: +30
+Defense: +20
+Strength: +20
+Tiered Bonus: Molten Core (0/4)
+Gain 5% damage resistance while
+fighting Kuudra.
+Right-click to equip!
+This item can be reforged!
+❣ Requires Combat Skill 22.
+EPIC NECKLACE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Molten_Necklace,neu
+MANGROVE_VINE,MANGROVE_VINE,Moonglade Belt,item,Equipment,"foraging,mining",1,RARE,minecraft:paper,,NONE,"Sweep: +1
+Foraging Fortune: +5
+Grants +5% more points towards
+Starlyn Contests.
+Right-click to equip!
+This item can be reforged!
+❣ Requires Foraging Skill 12.
+RARE BELT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Moonglade_Belt,neu
+MYTHOS_BELT,MYTHOS_BELT,Mythos Belt,item,Equipment,"foraging,mining",1,LEGENDARY,minecraft:paper,,NONE,"Health: +25
+Defense: +15
+Strength: +15
+Ability: Mythos' Might
+Grants 2x this equipment's stats
+while in The Hub during Diana's
+Mythological Ritual.
+Tiered Bonus: Unearthed (0/8)
+Reduces damage taken from 
+Mythological mobs by 0%.
+Tiered Bonus: Mythological Greed (0/4)
+Grants +0% more Coins from killing 
+Mythological mobs.
+Right-click to equip!
+This item can be reforged!
+LEGENDARY BELT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Mythos_Belt,neu
+MYTHOS_BRACELET,MYTHOS_BRACELET,Mythos Bracelet,item,Equipment,"foraging,mining",1,LEGENDARY,minecraft:paper,,NONE,"Health: +25
+Defense: +15
+Strength: +15
+Ability: Mythos' Might
+Grants 2x this equipment's stats
+while in The Hub during Diana's
+Mythological Ritual.
+Tiered Bonus: Unearthed (0/8)
+Reduces damage taken from 
+Mythological mobs by 0%.
+Tiered Bonus: Mythological Greed (0/4)
+Grants +0% more Coins from killing 
+Mythological mobs.
+Right-click to equip!
+This item can be reforged!
+LEGENDARY BRACELET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Mythos_Bracelet,neu
+MYTHOS_CLOAK,MYTHOS_CLOAK,Mythos Cloak,item,Equipment,"foraging,mining",1,LEGENDARY,minecraft:paper,,NONE,"Health: +25
+Defense: +15
+Strength: +15
+Ability: Mythos' Might
+Grants 2x this equipment's stats
+while in The Hub during Diana's
+Mythological Ritual.
+Tiered Bonus: Unearthed (0/8)
+Reduces damage taken from 
+Mythological mobs by 0%.
+Tiered Bonus: Mythological Greed (0/4)
+Grants +0% more Coins from killing 
+Mythological mobs.
+Right-click to equip!
+This item can be reforged!
+LEGENDARY CLOAK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Mythos_Cloak,neu
+MYTHOS_NECKLACE,MYTHOS_NECKLACE,Mythos Necklace,item,Equipment,"foraging,mining",1,LEGENDARY,minecraft:paper,,NONE,"Health: +25
+Defense: +15
+Strength: +15
+Ability: Mythos' Might
+Grants 2x this equipment's stats
+while in The Hub during Diana's
+Mythological Ritual.
+Tiered Bonus: Unearthed (0/8)
+Reduces damage taken from 
+Mythological mobs by 0%.
+Tiered Bonus: Mythological Greed (0/4)
+Grants +0% more Coins from killing 
+Mythological mobs.
+Right-click to equip!
+This item can be reforged!
+LEGENDARY NECKLACE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Mythos_Necklace,neu
+PARTY_BELT,PARTY_BELT,Party Belt,item,Equipment,"event,mining",1,UNCOMMON,minecraft:paper,,NONE,"Tiered Bonus: Carnival Craze (0/5)
+Gain +4% more Carnival Tokens.
+Right-click to equip!
+This item can be reforged!
+UNCOMMON BELT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Party_Belt,neu
+PARTY_CLOAK,PARTY_CLOAK,Party Cloak,item,Equipment,"event,mining",1,UNCOMMON,minecraft:paper,,NONE,"Tiered Bonus: Carnival Craze (0/5)
+Gain +4% more Carnival Tokens.
+Right-click to equip!
+This item can be reforged!
+UNCOMMON CLOAK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Party_Cloak,neu
+PARTY_GLOVES,PARTY_GLOVES,Party Gloves,item,Equipment,"event,mining",1,UNCOMMON,minecraft:paper,,NONE,"Tiered Bonus: Carnival Craze (0/5)
+Gain +4% more Carnival Tokens.
+Right-click to equip!
+This item can be reforged!
+UNCOMMON GLOVES",,TODO,https://hypixelskyblock.minecraft.wiki/w/Party_Gloves,neu
+PARTY_NECKLACE,PARTY_NECKLACE,Party Necklace,item,Equipment,"event,mining",1,UNCOMMON,minecraft:paper,,NONE,"Tiered Bonus: Carnival Craze (0/5)
+Gain +4% more Carnival Tokens.
+Right-click to equip!
+This item can be reforged!
+UNCOMMON NECKLACE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Party_Necklace,neu
+PELT_BELT,PELT_BELT,Pelt Belt,item,Equipment,farming,1,EPIC,minecraft:paper,,NONE,"Speed: +30
+Farming Wisdom: +1
+Gain +30 Speed while in the
+Mushroom Desert.
+Earn +1 pelt from tracker quests.
+Right-click to equip!
+This item can be reforged!
+EPIC BELT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pelt_Belt,neu
+DIVAN_PENDANT,DIVAN_PENDANT,Pendant of Divan,item,Equipment,mining,1,LEGENDARY,minecraft:paper,,NONE,"Mining Speed: +100
+Mining Fortune: +25
+Cold Resistance: +10
+Gemstones: [] []
+Tiered Bonus: Legacy (0/1)
+Grants +0.25 Pristine and +2.5
+Gemstone Spread while inside the
+Glacite Mineshafts.
+An item treasured by the greatest
+Dwarf who ever lived. Why would he
+leave it behind?
+Right-click to equip!
+This item can be reforged!
+❣ Requires Heart of the Mountain Tier 10.
+LEGENDARY NECKLACE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pendant_of_Divan,neu
+LOTUS_BELT,LOTUS_BELT,Peony Belt,item,Equipment,farming,1,RARE,minecraft:paper,,NONE,"Health: +10
+Farming Fortune: +5
+Piece Bonus: Salesperson
+Complete Garden Visitor Offers to
+gain  Farming Fortune.
+Piece Bonus: +0
+Next Upgrade: +1 (0/1)
+Right-click to equip!
+This item can be reforged!
+❣ Requires Garden Level 3.
+❣ Requires Farming Skill 10.
+RARE BELT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Peony_Belt,neu
+LOTUS_BRACELET,LOTUS_BRACELET,Peony Bracelet,item,Equipment,farming,1,RARE,minecraft:paper,,NONE,"Health: +10
+Farming Fortune: +5
+Piece Bonus: Salesperson
+Complete Garden Visitor Offers to
+gain  Farming Fortune.
+Piece Bonus: +0
+Next Upgrade: +1 (0/1)
+Right-click to equip!
+This item can be reforged!
+❣ Requires Garden Level 2.
+❣ Requires Farming Skill 10.
+RARE BRACELET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Peony_Bracelet,neu
+LOTUS_CLOAK,LOTUS_CLOAK,Peony Cloak,item,Equipment,farming,1,RARE,minecraft:paper,,NONE,"Health: +10
+Farming Fortune: +5
+Piece Bonus: Salesperson
+Complete Garden Visitor Offers to
+gain  Farming Fortune.
+Piece Bonus: +0
+Next Upgrade: +1 (0/1)
+Right-click to equip!
+This item can be reforged!
+❣ Requires Garden Level 5.
+❣ Requires Farming Skill 10.
+RARE CLOAK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Peony_Cloak,neu
+LOTUS_NECKLACE,LOTUS_NECKLACE,Peony Necklace,item,Equipment,farming,1,RARE,minecraft:paper,,NONE,"Health: +10
+Farming Fortune: +5
+Piece Bonus: Salesperson
+Complete Garden Visitor Offers to
+gain  Farming Fortune.
+Piece Bonus: +0
+Next Upgrade: +1 (0/1)
+Right-click to equip!
+This item can be reforged!
+❣ Requires Garden Level 4.
+❣ Requires Farming Skill 10.
+RARE NECKLACE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Peony_Necklace,neu
+PEST_VEST,PEST_VEST,Pest Vest,item,Equipment,farming,1,EPIC,minecraft:paper,,NONE,"Bonus Pest Chance: +10%
+Decreases the spawn cooldown of 
+Pests by 15%.
+Right-click to equip!
+This item can be reforged!
+EPIC CLOAK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pest_Vest,neu
+PESTHUNTERS_BELT,PESTHUNTERS_BELT,Pesthunter's Belt,item,Equipment,farming,1,RARE,minecraft:paper,,NONE,"Bonus Pest Chance: +5%
+Decreases the spawn cooldown of 
+Pests by 10%.
+Tiered Bonus: Eradicator (0/4)
+Grants +0 Farming Fortune when
+vacuuming up  Pests
+Right-click to equip!
+This item can be reforged!
+❣ Requires Garden Level 5.
+RARE BELT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pesthunter%27s_Belt,neu
+PESTHUNTERS_CLOAK,PESTHUNTERS_CLOAK,Pesthunter's Cloak,item,Equipment,farming,1,RARE,minecraft:paper,,NONE,"Bonus Pest Chance: +5%
+Decreases the spawn cooldown of 
+Pests by 10%.
+Tiered Bonus: Eradicator (0/4)
+Grants +0 Farming Fortune when
+vacuuming up  Pests
+Right-click to equip!
+This item can be reforged!
+❣ Requires Garden Level 5.
+RARE CLOAK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pesthunter%27s_Cloak,neu
+PESTHUNTERS_GLOVES,PESTHUNTERS_GLOVES,Pesthunter's Gloves,item,Equipment,farming,1,RARE,minecraft:paper,,NONE,"Bonus Pest Chance: +5%
+Decreases the spawn cooldown of 
+Pests by 10%.
+Tiered Bonus: Eradicator (0/4)
+Grants +0 Farming Fortune when
+vacuuming up  Pests
+Right-click to equip!
+This item can be reforged!
+❣ Requires Garden Level 5.
+RARE GLOVES",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pesthunter%27s_Gloves,neu
+PESTHUNTERS_NECKLACE,PESTHUNTERS_NECKLACE,Pesthunter's Necklace,item,Equipment,farming,1,RARE,minecraft:paper,,NONE,"Bonus Pest Chance: +5%
+Decreases the spawn cooldown of 
+Pests by 10%.
+Tiered Bonus: Eradicator (0/4)
+Grants +0 Farming Fortune when
+vacuuming up  Pests
+Right-click to equip!
+This item can be reforged!
+❣ Requires Garden Level 5.
+RARE NECKLACE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pesthunter%27s_Necklace,neu
+PRISMARINE_NECKLACE,PRISMARINE_NECKLACE,Prismarine Necklace,item,Equipment,fishing,1,RARE,minecraft:paper,,NONE,"Fishing Speed: +2
+Trophy Chance: +1%
+Right-click to equip!
+This item can be reforged!
+RARE NECKLACE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Prismarine_Necklace,neu
+RAGGEDY_SHARK_TOOTH_NECKLACE,RAGGEDY_SHARK_TOOTH_NECKLACE,Shark Tooth Talisman,item,Equipment,"event,fishing",1,,minecraft:skull,,NONE,"Strength: +2
+Accessory Power: +3
+Grants +5% chance to get Shark
+Teeth during Fishing Festivals.
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Shark_Tooth_Talisman,neu
+RAZOR_SHARP_SHARK_TOOTH_NECKLACE,RAZOR_SHARP_SHARK_TOOTH_NECKLACE,Shark Tooth Heirloom,item,Equipment,"event,fishing",1,LEGENDARY,minecraft:skull,,NONE,"Strength: +10
+Accessory Power: +16
+Grants +25% chance to get Shark
+Teeth during Fishing Festivals.
+Works while in Accessory Bag!
+LEGENDARY ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Shark_Tooth_Heirloom,neu
+RED_BELT,RED_BELT,Red Belt,item,Equipment,event,1,,minecraft:paper,,NONE,"Health: +0.1
+Defense: +0.1
+Reduces damage taken by 0%.
+Obtained from the A Honk and Seek
+Adventure event during April Fools.
+Right-click to equip!
+This item CANNOT be reforged!
+SPECIAL BELT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Red_Belt,neu
+SAFARI_BELT,SAFARI_BELT,Safari Belt,item,Equipment,mining,1,COMMON,minecraft:paper,,NONE,"The more Safari Milestones you have,
+the stronger this belt gets!
+Talk to Andrea to view your
+progress!
+Right-click to equip!
+This item can be reforged!
+* Soulbound *
+COMMON BELT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Safari_Belt,neu
+SAPPHIRE_CLOAK,SAPPHIRE_CLOAK,Sapphire Cloak,item,Equipment,mining,1,EPIC,minecraft:paper,,NONE,"Mining Speed: +30
+Mining Fortune: +10
+Grants +30 Mining Fortune while
+mining Sapphire.
+Full Set Bonus: Gemstone Gatherer (0/4)
+Grants +25 Mining Fortune while in
+the Crystal Hollows.
+Right-click to equip!
+This item can be reforged!
+❣ Requires Heart of the Mountain Tier 5.
+EPIC CLOAK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Sapphire_Cloak,neu
+SCOURGE_CLOAK,SCOURGE_CLOAK,Scourge Cloak,item,Equipment,,1,EPIC,minecraft:paper,,NONE,"Health: +25
+Crit Damage: +20%
+Fire damage taken is increased by
+10,000%. Increases your next hit by
+20% of the last fire damage you took.
+Right-click to equip!
+This item can be reforged!
+❣ Requires Combat Skill 22.
+EPIC CLOAK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Scourge_Cloak,neu
+SCOVILLE_BELT,SCOVILLE_BELT,Scoville Belt,item,Equipment,,1,RARE,minecraft:paper,,NONE,"Defense: +30
+Strength: +15
+Gain +50 Defense per ignited
+enemy within a 10 block radius up to
+a maximum of +1,000 Defense.
+Right-click to equip!
+This item can be reforged!
+❣ Requires Combat Skill 22.
+RARE BELT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Scoville_Belt,neu
+SHADOW_ASSASSIN_CLOAK,SHADOW_ASSASSIN_CLOAK,Shadow Assassin Cloak,item,Equipment,"dungeon,mining",1,EPIC,minecraft:paper,,NONE,"Strength: +20
+Speed: +3
+Piece Bonus: Bloodrush
+On teleport: Your next melee hit
+within 5s deals 10% more damage.
+Cooldown: 3s
+Right-click to equip!
+This item can be reforged!
+❣ Requires The Catacombs Floor V Completion.
+EPIC DUNGEON CLOAK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Shadow_Assassin_Cloak,neu
+SHARP_SHARK_TOOTH_NECKLACE,SHARP_SHARK_TOOTH_NECKLACE,Shark Tooth Relic,item,Equipment,"event,fishing",1,EPIC,minecraft:skull,,NONE,"Strength: +8
+Accessory Power: +12
+Grants +20% chance to get Shark
+Teeth during Fishing Festivals.
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Shark_Tooth_Relic,neu
+SHRIVELED_BRACELET,SHRIVELED_BRACELET,Shriveled Bracelet,item,Equipment,slayer,1,EPIC,minecraft:paper,,NONE,"Strength: +10
+Crit Damage: +15%
+Grants +5☯ Combat Wisdom and +10
+Magic Find on  Arthropod mobs.
+Right-click to equip!
+This item can be reforged!
+☠ Requires Spider Slayer 7.
+EPIC BRACELET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Shriveled_Bracelet,neu
+SILKRIDER_SAFETY_BELT,SILKRIDER_SAFETY_BELT,Silkrider Safety Belt,item,Equipment,rift,1,UNCOMMON,minecraft:paper,,NONE,"Rift Time: +60s
+Speed: +2
+Monster melee attacks reduce 1 less
+ Rift Time.
+Right-click to equip!
+UNCOMMON BELT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Silkrider_Safety_Belt,neu
+SNOW_BELT,SNOW_BELT,Snow Belt,item,Equipment,event,1,RARE,minecraft:paper,,NONE,"Health: +5
+Intelligence: +5
+Speed: +2
+Full Set Bonus: Cold Thumb (0/8)
+Allows the wearer to shoot unlimited
+snowballs when using Frosty the
+Snow Cannon.
+Each piece grants a 5% bonus gift
+chance for every present you earn
+from the Gift Attack minigame!
+All stats of this armor piece are
+doubled while on Jerry's Workshop!
+Right-click to equip!
+This item can be reforged!
+RARE BELT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Snow_Belt,neu
+SNOW_CLOAK,SNOW_CLOAK,Snow Cloak,item,Equipment,event,1,RARE,minecraft:paper,,NONE,"Health: +5
+Intelligence: +5
+Speed: +2
+Full Set Bonus: Cold Thumb (0/8)
+Allows the wearer to shoot unlimited
+snowballs when using Frosty the
+Snow Cannon.
+Each piece grants a 5% bonus gift
+chance for every present you earn
+from the Gift Attack minigame!
+All stats of this armor piece are
+doubled while on Jerry's Workshop!
+Right-click to equip!
+This item can be reforged!
+RARE CLOAK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Snow_Cloak,neu
+SNOW_GLOVES,SNOW_GLOVES,Snow Gloves,item,Equipment,event,1,RARE,minecraft:paper,,NONE,"Health: +5
+Intelligence: +5
+Speed: +2
+Full Set Bonus: Cold Thumb (0/8)
+Allows the wearer to shoot unlimited
+snowballs when using Frosty the
+Snow Cannon.
+Each piece grants a 5% bonus gift
+chance for every present you earn
+from the Gift Attack minigame!
+All stats of this armor piece are
+doubled while on Jerry's Workshop!
+Right-click to equip!
+This item can be reforged!
+RARE GLOVES",,TODO,https://hypixelskyblock.minecraft.wiki/w/Snow_Gloves,neu
+SNOW_NECKLACE,SNOW_NECKLACE,Snow Necklace,item,Equipment,event,1,RARE,minecraft:paper,,NONE,"Health: +5
+Intelligence: +5
+Speed: +2
+Full Set Bonus: Cold Thumb (0/8)
+Allows the wearer to shoot unlimited
+snowballs when using Frosty the
+Snow Cannon.
+Each piece grants a 5% bonus gift
+chance for every present you earn
+from the Gift Attack minigame!
+All stats of this armor piece are
+doubled while on Jerry's Workshop!
+Right-click to equip!
+This item can be reforged!
+RARE NECKLACE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Snow_Necklace,neu
+SOULWEAVER_GLOVES,SOULWEAVER_GLOVES,Soulweaver Gloves,item,Equipment,dungeon,1,EPIC,minecraft:paper,,NONE,"Strength: +10
+Crit Damage: +10%
+While in The Catacombs, summon a
+Haunted Skull that slowly revolves
+around you every 15 seconds or
+when you kill a mob with melee damage.
+When an enemy is hit by a Haunted
+Skull, they are stunned for 2
+seconds and deal 5% less damage.
+Right-click to equip!
+This item can be reforged!
+❣ Requires The Catacombs Floor VI Completion.
+EPIC DUNGEON GLOVES",,TODO,https://hypixelskyblock.minecraft.wiki/w/Soulweaver_Gloves,neu
+SPARKLING_AMULET,SPARKLING_AMULET,Sparkling Amulet,item,Equipment,,1,SPECIAL,minecraft:paper,,NONE,"Increases your chance of finding
+SPARKLING  Critters by 2x.
+Sparkling Amulet bonuses do not stack.
+SPECIAL NECKLACE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Sparkling_Amulet,neu
+SPONGE_BELT,SPONGE_BELT,Sponge Belt,item,Equipment,fishing,1,RARE,minecraft:paper,,NONE,"Fishing Speed: +2
+Trophy Chance: +1%
+Right-click to equip!
+This item can be reforged!
+RARE BELT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Sponge_Belt,neu
+SYNTHESIZER_V1,SYNTHESIZER_V1,Synthesizer v1,item,Equipment,,1,EPIC,minecraft:paper,,NONE,"Can synthesize X items increasing
+the stats of this necklace.
+Current Bonuses:
+0/30  Health
+Right-click to open!
+Right-click to equip!
+This item can be reforged!
+❣ Requires Combat Skill 22.
+EPIC NECKLACE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Synthesizer_v1,neu
+SYNTHESIZER_V2,SYNTHESIZER_V2,Synthesizer v2,item,Equipment,,1,EPIC,minecraft:paper,,NONE,"Can synthesize X and Y items
+increasing the stats of this
+necklace.
+Current Bonuses:
+0/30  Health
+0/30  Defense
+Right-click to open!
+Right-click to equip!
+This item can be reforged!
+❣ Requires Combat Skill 22.
+EPIC NECKLACE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Synthesizer_v2,neu
+SYNTHESIZER_V3,SYNTHESIZER_V3,Synthesizer v3,item,Equipment,,1,EPIC,minecraft:paper,,NONE,"Can synthesize X, Y, and Z items
+increasing the stats of this
+necklace.
+Current Bonuses:
+0/40  Health
+0/40  Defense
+0/60  Intelligence
+Right-click to open!
+Right-click to equip!
+This item can be reforged!
+❣ Requires Combat Skill 22.
+EPIC NECKLACE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Synthesizer_v3,neu
+TERA_SHELL_NECKLACE,TERA_SHELL_NECKLACE,Tera Shell Necklace,item,Equipment,"farming,fishing",1,EPIC,minecraft:paper,,NONE,"Health: +80
+Defense: +30
+Intelligence: +20
+You can no longer catch Trophies
+while wearing this Necklace.
+Telling Trophy Fish to pound sand
+somehow elicits their deepest,
+darkest fears.
+Right-click to equip!
+This item can be reforged!
+❣ Requires Combat Skill 22.
+EPIC NECKLACE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Tera_Shell_Necklace,neu
+THE_PRIMORDIAL,THE_PRIMORDIAL,The Primordial,item,Equipment,slayer,1,LEGENDARY,minecraft:paper,,NONE,"Strength: +15
+Crit Damage: +20%
+Ability: Forced Metamorphosis
+When killing a Slayer Boss or Slayer Miniboss,
+have a 10% chance to cocoon them!
+Cocooned enemies will quickly hatch, and can be
+killed again.
+An eye torn from the Primordial Brood sits dead
+center, patiently observing. Are you truly the
+one in control here?
+Right-click to equip!
+This item can be reforged!
+☠ Requires Spider Slayer 8.
+LEGENDARY BELT",,TODO,https://hypixelskyblock.minecraft.wiki/w/The_Primordial,neu
+THUNDERBOLT_NECKLACE,THUNDERBOLT_NECKLACE,Thunderbolt Necklace,item,Equipment,fishing,1,EPIC,minecraft:paper,,NONE,"Health: +40
+Defense: +30
+Sea Creature Chance: +1.5%
+Tiered Bonus: Static Charge (0/5)
+Gains 1 static charge every 30
+seconds.
+Hitting a target will cause a
+discharge, adding 15% damage to that
+hit for each charge collected.
+Maximum Charge Capacity: 2
+Damage taken from  Magmatic mobs
+is reduced by 5% and damage dealt
+is increased by 1.1x.
+Right-click to equip!
+This item can be reforged!
+❣ Requires Fishing Skill 36.
+EPIC NECKLACE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Thunderbolt_Necklace,neu
+TITANIUM_BELT,TITANIUM_BELT,Titanium Belt,item,Equipment,mining,1,RARE,minecraft:paper,,NONE,"Mining Speed: +30
+Mining Fortune: +10
+Grants +10 Mining Fortune while
+mining Mithril and Titanium.
+Full Set Bonus: True Dwarf (0/4)
+Grants +50 Mining Speed and +40
+Mining Fortune while in the Dwarven
+Mines.
+Right-click to equip!
+This item can be reforged!
+❣ Requires Heart of the Mountain Tier 3.
+RARE BELT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Titanium_Belt,neu
+TITANIUM_CLOAK,TITANIUM_CLOAK,Titanium Cloak,item,Equipment,mining,1,RARE,minecraft:paper,,NONE,"Mining Speed: +30
+Mining Fortune: +10
+Grants +10 Mining Fortune while
+mining Mithril and Titanium.
+Full Set Bonus: True Dwarf (0/4)
+Grants +50 Mining Speed and +40
+Mining Fortune while in the Dwarven
+Mines.
+Right-click to equip!
+This item can be reforged!
+❣ Requires Heart of the Mountain Tier 3.
+RARE CLOAK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Titanium_Cloak,neu
+TITANIUM_GAUNTLET,TITANIUM_GAUNTLET,Titanium Gauntlet,item,Equipment,mining,1,RARE,minecraft:paper,,NONE,"Mining Speed: +30
+Mining Fortune: +10
+Grants +10 Mining Fortune while
+mining Mithril and Titanium.
+Full Set Bonus: True Dwarf (0/4)
+Grants +50 Mining Speed and +40
+Mining Fortune while in the Dwarven
+Mines.
+Right-click to equip!
+This item can be reforged!
+❣ Requires Heart of the Mountain Tier 3.
+RARE GLOVES",,TODO,https://hypixelskyblock.minecraft.wiki/w/Titanium_Gauntlet,neu
+TITANIUM_NECKLACE,TITANIUM_NECKLACE,Titanium Necklace,item,Equipment,mining,1,RARE,minecraft:paper,,NONE,"Mining Speed: +30
+Mining Fortune: +10
+Grants +10 Mining Fortune while
+mining Mithril and Titanium.
+Full Set Bonus: True Dwarf (0/4)
+Grants +50 Mining Speed and +40
+Mining Fortune while in the Dwarven
+Mines.
+Right-click to equip!
+This item can be reforged!
+❣ Requires Heart of the Mountain Tier 3.
+RARE NECKLACE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Titanium_Necklace,neu
+TORRHUS_BELT,TORRHUS_BELT,Torrhus Belt,item,Equipment,"foraging,mining",1,EPIC,minecraft:paper,,NONE,"Sweep: +2
+Foraging Fortune: +10
+Grants +10% more points towards
+Starlyn Contests.
+Right-click to equip!
+This item can be reforged!
+❣ Requires Foraging Skill 24.
+EPIC BELT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Torrhus_Belt,neu
+CLOWNFISH_CLOAK,CLOWNFISH_CLOAK,Tropical Cloak,item,Equipment,fishing,1,RARE,minecraft:paper,,NONE,"Fishing Speed: +2
+Trophy Chance: +1%
+Right-click to equip!
+This item can be reforged!
+RARE CLOAK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Tropical_Cloak,neu
+VANQUISHED_BLAZE_BELT,VANQUISHED_BLAZE_BELT,Vanquished Blaze Belt,item,Equipment,,1,EPIC,minecraft:paper,,NONE,"Defense: +20
+Strength: +5
+Ability: Blazing Palisade
+Gain a 20% chance to reflect
+Fireballs.
+Piece Bonus: Blaze Consumer
+Kill Blazes to accumulate  Strength.
+Piece Bonus: +0
+Next Upgrade: +1 (0/1,000)
+Right-click to equip!
+This item can be reforged!
+❣ Requires Combat Skill 22.
+EPIC BELT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Vanquished_Blaze_Belt,neu
+VANQUISHED_GHAST_CLOAK,VANQUISHED_GHAST_CLOAK,Vanquished Ghast Cloak,item,Equipment,mining,1,EPIC,minecraft:paper,,NONE,"Health: +10
+Defense: +10
+Ability: Blazing Restoration
+Restores +15 Health every second
+while worn.
+Piece Bonus: Ghast Blaster
+Kill Ghasts to accumulate  Defense.
+Piece Bonus: +0
+Next Upgrade: +1 (0/1,000)
+Right-click to equip!
+This item can be reforged!
+❣ Requires Combat Skill 22.
+EPIC CLOAK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Vanquished_Ghast_Cloak,neu
+VANQUISHED_GLOWSTONE_GAUNTLET,VANQUISHED_GLOWSTONE_GAUNTLET,Vanquished Glowstone Gauntlet,item,Equipment,mining,1,EPIC,minecraft:paper,,NONE,"Intelligence: +15
+Mining Fortune: +7
+Piece Bonus: Glowing
+Mine Glowstone to accumulate 
+Intelligence.
+Piece Bonus: +0
+Next Upgrade: +1 (0/1,000)
+Right-click to equip!
+This item can be reforged!
+❣ Requires Combat Skill 22.
+EPIC GLOVES",,TODO,https://hypixelskyblock.minecraft.wiki/w/Vanquished_Glowstone_Gauntlet,neu
+VANQUISHED_MAGMA_NECKLACE,VANQUISHED_MAGMA_NECKLACE,Vanquished Magma Necklace,item,Equipment,mining,1,EPIC,minecraft:paper,,NONE,"Health: +20
+Ability: Cube Fanatic
+Gain 20% more Magma Cream when
+killing Magma Cubes.
+Piece Bonus: Magma Cube Absorber
+Kill Magma Cubes to accumulate 
+Crit Damage.
+Piece Bonus: +0
+Next Upgrade: +1 (0/1,000)
+Right-click to equip!
+This item can be reforged!
+❣ Requires Combat Skill 22.
+EPIC NECKLACE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Vanquished_Magma_Necklace,neu
+VEILSHROOM_BRACELET,VEILSHROOM_BRACELET,Veilshroom Bracelet,item,Equipment,foraging,1,EPIC,minecraft:paper,,NONE,"Sweep: +5
+Foraging Fortune: +25
+Right-click to equip!
+This item can be reforged!
+❣ Requires Foraging Skill 30.
+EPIC BRACELET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Veilshroom_Bracelet,neu
+VERMIN_BELT,VERMIN_BELT,Vermin Belt,item,Equipment,rift,1,EPIC,minecraft:paper,,NONE,"Rift Time: +100s
+Intelligence: +10
+Speed: +4
+Monster melee attacks reduce 1 less
+ Rift Time.
+Right-click to equip!
+EPIC BELT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Vermin_Belt,neu
+DOJO_WHITE_BELT,DOJO_WHITE_BELT,White Belt,item,Equipment,,1,COMMON,minecraft:skull,,NONE,"Health: +10
+Defense: +5
+Reduces damage taken by 0.5%.
+Right-click to equip!
+This item can be reforged!
+* Soulbound *
+COMMON BELT",,TODO,https://hypixelskyblock.minecraft.wiki/w/White_Belt,neu
+DOJO_YELLOW_BELT,DOJO_YELLOW_BELT,§eYellow Belt,item,Equipment,,1,UNCOMMON,minecraft:skull,,NONE,"Health: +15
+Defense: +5
+Reduces damage taken by 1%.
+Right-click to equip!
+This item can be reforged!
+* Soulbound *
+UNCOMMON BELT",,TODO,https://hypixelskyblock.minecraft.wiki/w/%C2%A7eYellow_Belt,neu
+ZORROS_CAPE,ZORROS_CAPE,Zorro's Cape,item,Equipment,farming,1,LEGENDARY,minecraft:paper,,NONE,"Strength: +10
+Ferocity: +2
+Farming Fortune: +10
+Farming Wisdom: +1
+The stats of this Cape double
+during Jacob's Farming Contest.
+Additionally, you have a 20% chance
+to obtain an extra medal from
+contests.
+Not all Rabbits wear capes.
+Right-click to equip!
+This item can be reforged!
+❣ Requires Zorro in Hoppity's Collection.
+LEGENDARY CLOAK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Zorro%27s_Cape,neu
+STARRED_ADAPTIVE_BELT,STARRED_ADAPTIVE_BELT, Adaptive Belt,item,Equipment,dungeon,1,EPIC,minecraft:paper,,NONE,"Health: +15
+Defense: +10
+Strength: +10
+Grants additional bonuses based on your
+selected dungeon class!
+Berserk: +10 Strength
+Healer: +10 Health, +5 Mending
+Mage: +25 Intelligence
+Tank: +5 Health, +10 Defense
+Archer: +2 Crit Chance, +5 Crit Damage
+Right-click to equip!
+This item can be reforged!
+❣ Requires The Catacombs Floor II Completion.
+EPIC DUNGEON BELT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Adaptive_Belt,neu
+STARRED_BONE_NECKLACE,STARRED_BONE_NECKLACE, Bone Necklace,item,Equipment,dungeon,1,EPIC,minecraft:paper,,NONE,"Defense: +45
+Crit Chance: +5%
+Ability: Gladiator's Will
+Gain +3 Defense for each enemy
+within 10 blocks up to +30 Defense.
+Range increases to 30 blocks and
+the cap increases to +60 Defense
+when you play as a Tank in dungeons.
+Increases the range of your
+Diversion passive by 15 blocks.
+Right-click to equip!
+This item can be reforged!
+❣ Requires The Catacombs Floor IV Completion.
+EPIC DUNGEON NECKLACE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bone_Necklace,neu
+STARRED_SHADOW_ASSASSIN_CLOAK,STARRED_SHADOW_ASSASSIN_CLOAK, Shadow Assassin Cloak,item,Equipment,"dungeon,mining",1,LEGENDARY,minecraft:paper,,NONE,"Strength: +25
+Speed: +5
+Piece Bonus: Bloodrush
+On teleport: Your next melee hit
+within 5s deals 10% more damage.
+Cooldown: 3s
+Right-click to equip!
+This item can be reforged!
+❣ Requires The Catacombs Floor V Completion.
+LEGENDARY DUNGEON CLOAK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Shadow_Assassin_Cloak,neu
+SPECKLED_BELT,SPECKLED_BELT,Speckled Belt,item,Equipment,new_2026_12_08,1,COMMON,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Speckled_Belt,api
+SPECKLED_NECKLACE,SPECKLED_NECKLACE,Speckled Necklace,item,Equipment,new_2026_12_08,1,COMMON,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Speckled_Necklace,api
+SPECKLED_GAUNTLET,SPECKLED_GAUNTLET,Speckled Gauntlet,item,Equipment,new_2026_12_08,1,COMMON,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Speckled_Gauntlet,api
+SPECKLED_CLOAK,SPECKLED_CLOAK,Speckled Cloak,item,Equipment,new_2026_12_08,1,COMMON,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Speckled_Cloak,api
+STARRED_ANNIHILATION_CLOAK,STARRED_ANNIHILATION_CLOAK,Annihilation Cloak,item,Equipment,"new_2026_12_08,starred",1,LEGENDARY,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Annihilation_Cloak,api
+STARRED_THE_PRIMORDIAL,STARRED_THE_PRIMORDIAL,The Primordial,item,Equipment,"new_2026_12_08,starred",1,LEGENDARY,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/The_Primordial,api
+VENGEFUL_MONARCH_GLOVES,VENGEFUL_MONARCH_GLOVES,Vengeful Monarch Necklace,item,Equipment,new_2026_12_08,1,LEGENDARY,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Vengeful_Monarch_Necklace,api
+BLOOD_INJECTOR,BLOOD_INJECTOR,Blood Injector,item,Equipment,new_2026_12_08,1,EPIC,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Blood_Injector,api
+STARRED_VENGEFUL_MONARCH_GLOVES,STARRED_VENGEFUL_MONARCH_GLOVES,Vengeful Monarch Necklace,item,Equipment,"new_2026_12_08,starred",1,LEGENDARY,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Vengeful_Monarch_Necklace,api

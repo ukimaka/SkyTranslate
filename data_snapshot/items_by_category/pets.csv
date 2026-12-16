@@ -1,0 +1,1565 @@
+id,base_id,name_en,kind,category,tags,variants,tier,itemid,ru_name,name_status,lore_en,ru_lore,lore_status,wiki_url,source
+FRACTURED_MONTEZUMA_SOUL;3,FRACTURED_MONTEZUMA_SOUL,[Lvl 100] Montezuma,pet,Pets,"pet,rift",2,,minecraft:skull,,NONE,"Fractured Soul Pet
+Found: 6/9 Soul Pieces
+Rift Time: +100s
+Mana Regen: +12%
+Nine Lives
+Gain +15 Rift Time per
+soul piece.
+Trickery
+Gain +2 Mana Regen per
+soul piece found.
+EPIC PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/%5Blvl_100%5D_Montezuma,neu
+AMMONITE;4,AMMONITE,[Lvl {LVL}] Ammonite,pet,Pets,"fishing,mining,pet",1,,minecraft:skull,,NONE,"Fishing Pet
+Sea Creature Chance: +{SEA_CREATURE_CHANCE}
+Heart of the Sea
+Grants +{0} Sea Creature Chance
+to your pet for each Heart of the
+Mountain level.
+Expert Cave Fisher
+Grants +{1} Double Hook Chance
+for each Heart of the Mountain level
+while in the Crystal Hollows.
+Gift of the Ammonite
+Each Mining and Fishing level grants
++{2} Fishing Speed, +{3} Speed
+and +{4} Defense.
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ammonite_Pet,neu
+ANKYLOSAURUS;4,ANKYLOSAURUS,[Lvl {LVL}] Ankylosaurus,pet,Pets,"mining,pet",1,,minecraft:skull,,NONE,"Combat Pet
+Health: +{HEALTH}
+Defense: +{DEFENSE}
+True Defense: +{TRUE_DEFENSE}
+Armored Tank
+Gain {0}% of your  Defense as 
+Strength. (Max +500)
+Unyielding
+Increase the effectiveness of Last
+Stand and Lifeline by {1}%.
+Clubbed Tail
+Every 5th hit deals {2}% of your
+final damage to enemies within 5
+blocks. Enemies hit deal 10% less
+damage for 10s.
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ankylosaurus_Pet,neu
+ARMADILLO;5,ARMADILLO,[Lvl {LVL}] Armadillo,pet,Pets,"mining,pet",6,,minecraft:skull,,NONE,"Mining Mount
+Defense: +{DEFENSE}
+Ridable
+Right-click your summoned pet to
+ride it! Moves faster based on your
+ Speed.
+Tunneller
+While in the Crystal Hollows, this Pet
+breaks all blocks in its path using
+your held item.
+Rolling Miner
+Every {0} seconds, the next
+Gemstone you mine gives 2x drops
+Long Claws
+Grants +{1} Mining Spread while
+mining Hard Stone.
+Well-Worked
+Consumes {2}% less energy when
+tunneling.
+Right-click to add this pet to your pet menu!
+MYTHIC PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Armadillo_Pet,neu
+BABY_YETI;5,BABY_YETI,[Lvl {LVL}] Baby Yeti,pet,Pets,"event,fishing,pet",6,,minecraft:skull,,NONE,"Fishing Pet
+Strength: +{STRENGTH}
+Fishing Speed: +{FISHING_SPEED}
+Sea Creature Chance: +{SEA_CREATURE_CHANCE}%
+Cold Resistance: +{COLD_RESISTANCE}
+Yeti Fury
+Buffs the Yeti Sword by {0} 
+Damage and  Intelligence and
+reduces its cooldown by {1}%.
+Cold Breeze
+Increases Combat Stats and Fishing
+Stats by {2}% while on Jerry's
+Workshop.
+Frosty Familiarity
+Grants +{3} Magic Find against
+Winter Sea Creatures.
+Family Gathering
+Grants 10 Tracking while on
+Jerry's Workshop.
+Right-click to add this pet to your pet menu!
+MYTHIC PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Baby_Yeti_Pet,neu
+BAL;4,BAL,[Lvl {LVL}] Bal,pet,Pets,"mining,pet",2,,minecraft:skull,,NONE,"Mining Pet
+Heat Resistance: +{HEAT_RESISTANCE}
+Mining Fortune: +{MINING_FORTUNE}
+Furnace
+Grants +{0} Pristine while in the
+Magma Fields.
+Dispersion
+While in the Crystal Hollows, killing
+mobs reduces your  Heat by {1}.
+Cannibal
+Increases damage dealt to Bal by {2}%.
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bal_Pet,neu
+BAT;5,BAT,[Lvl {LVL}] Bat,pet,Pets,"event,fishing,mining,pet",6,,minecraft:skull,,NONE,"Mining Pet
+Intelligence: +{INTELLIGENCE}
+Speed: +{SPEED}
+Sea Creature Chance: +{SEA_CREATURE_CHANCE}
+Candy Lover
+Increases drop chance of candies
+from mobs by {0}%.
+Nightmare
+During night, gain {1}  Intelligence,
+{2}  Speed, and Night Vision.
+Wings of Steel
+Deals +{3}% damage to Spooky
+enemies during the Spooky Festival.
+Sonar
+Grants a +{4}% chance to catch
+Spooky Sea Creatures during the
+Spooky Festival.
+Right-click to add this pet to your pet menu!
+MYTHIC PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bat_Pet,neu
+BEE;5,BEE,[Lvl {LVL}] Bee,pet,Pets,"farming,foraging,mining,pet",6,,minecraft:skull,,NONE,"Farming Pet
+Strength: +{STRENGTH}
+Intelligence: +{INTELLIGENCE}
+Speed: +{SPEED}
+Mining Fortune: +{MINING_FORTUNE}
+Foraging Fortune: +{FORAGING_FORTUNE}
+Farming Fortune: +{FARMING_FORTUNE}
+Hive
+For each player within 25 blocks:
++{0} Intelligence
++{1} Strength
++{2} Defense
+Max 15 players
+Busy Buzz Buzz
+Grants +{3} of each to your pet:
+ Farming Fortune
+ Foraging Fortune
+ Mining Fortune
+Honey Harvester
+You have a {4}% chance to find a
+Honey Jar when farming crops.
+Powered by Pollen
+Grants +{5} Sunflower, Moonflower,
+and Wild Rose Fortune while in The
+Garden.
+Right-click to add this pet to your pet menu!
+MYTHIC PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bee_Pet,neu
+BINGO;5,BINGO,[Lvl {LVL}] Bingo,pet,Pets,"event,mining,pet,slayer",6,,minecraft:skull,,NONE,"All Skills
+Health: +{HEALTH}
+Strength: +{STRENGTH}
+Speed: +{SPEED}
+Lucky Looting
+Gain {0}% more collection items from
+any source!
+Climber
+Gain {1}% more HOTM and HOTF XP.
+Fast Learner
+Gain {2}% more Skill Experience and
+Slayer Experience
+Chimera
+Increases the base stats of your
+active pet by {3}%.
+Scavenger
+Gain {4} more coins per monster
+level on kill
+Consumer
+Potion effects you obtain will have
+{5}% more time
+Power Of Completion
+Gain +2 Strength, +1
+Crit Chance, and +5
+Health per completed Personal
+Bingo Goal in the current Bingo
+Event
+This pet's perks are active even
+when the pet is not summoned!",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bingo_Pet,neu
+BLACK_CAT;5,BLACK_CAT,[Lvl {LVL}] Black Cat,pet,Pets,"mining,pet",2,,minecraft:skull,,NONE,"Combat Pet
+Intelligence: +{INTELLIGENCE}
+Speed: +{SPEED}
+Magic Find: +{MAGIC_FIND}
+Pet Luck: +{PET_LUCK}
+Hunter
+Increases your  Speed and speed
+cap by +{0}.
+Omen
+Grants +{1} Pet Luck.
+Supernatural
+Grants +{2} Magic Find.
+Looting
+Gain {3}% more collection items from
+monsters!
+Right-click to add this pet to your pet menu!
+MYTHIC PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Black_Cat_Pet,neu
+BLAZE;4,BLAZE,[Lvl {LVL}] Blaze,pet,Pets,pet,5,,minecraft:skull,,NONE,"Combat Pet
+Defense: +{DEFENSE}
+Intelligence: +{INTELLIGENCE}
+Nether Embodiment
+Increases Combat and Miscellaneous
+stats by {0}% while on the Crimson
+Isle.
+Bling Armor
+Upgrades Blaze Armor stats and
+ability by {1}%.
+Fusion-Style Potato
+Double effects of hot potato books
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Blaze_Pet,neu
+BLUE_WHALE;4,BLUE_WHALE,[Lvl {LVL}] Blue Whale,pet,Pets,"fishing,pet",5,,minecraft:skull,,NONE,"Fishing Pet
+Health: +{HEALTH}
+Ingest
+If you have any absorption active,
+gain +{0}% Damage Reduction.
+Bulk
+Gain {1} Defense per 20 Max 
+Health.
+Archimedes
+Gain +{2}% Max  Health.
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Blue_Whale_Pet,neu
+CHICKEN;4,CHICKEN,[Lvl {LVL}] Chicken,pet,Pets,"farming,pet",5,,minecraft:skull,,NONE,"Farming Pet
+Speed: +{SPEED}
+Farming Fortune: +{FARMING_FORTUNE}
+Free Range
+Grants +{0} Farming Fortune while
+on Public Islands.
+Eggstra Loot
+Chickens always drop an Egg when
+killed. Grants a {1}% chance for
+animals to drop an additional item.
+Light Feet
+Reduces fall damage by {2}%.
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Chicken_Pet,neu
+CROW;4,CROW,[Lvl {LVL}] Crow,pet,Pets,pet,5,,minecraft:skull,,NONE,"Combat Pet
+Intelligence: +{INTELLIGENCE}
+Ability Damage: +{ABILITY_DAMAGE}
+Quick Hands
+Lowers the cooldown of your Weapon
+abilities by {0}.
+Camouflage
+After casting an ability, increase
+your  Defense by +{1} for 20
+seconds.
+Capped at 500 Defense
+Insightful
+Gives a {2} chance to not consume
+Mana when using an ability.
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Crow_Pet,neu
+DOLPHIN;4,DOLPHIN,[Lvl {LVL}] Dolphin,pet,Pets,"fishing,pet",5,,minecraft:skull,,NONE,"Fishing Pet
+Intelligence: +{INTELLIGENCE}
+Sea Creature Chance: +{SEA_CREATURE_CHANCE}%
+Pod Tactics
+Grants +{0} Fishing Speed for
+each player within 30 blocks, up to 5
+players.
+Echolocation
+Grants +{1} Sea Creature Chance.
+Splash Surprise
+Stun Sea Creatures for 5s after
+fishing them up.
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Dolphin_Pet,neu
+DROPLET_WISP;1,DROPLET_WISP,[Lvl {LVL}] Droplet Wisp,pet,Pets,"pet,slayer",1,,minecraft:skull,,NONE,"Gabagool Pet, feed to gain XP
+Health: +{HEALTH}
+Damage: +{DAMAGE}
+Drophammer
+Lets you break fire pillars 2x
+faster, healing you for 15% of your
+max ❤ over 3s.
+Bulwark
+Kill Blazes to gain defense against
+them and demons.
+Bonus: +0 & +0
+Next Upgrade: +30 & +3 (0/100)
+Blaze Slayer
+Gain +{0}☯ Combat Wisdom towards
+Blazes.
+Right-click to add this pet to your pet menu!
+UNCOMMON PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Droplet_Wisp_Pet,neu
+EAGLE;4,EAGLE,[Lvl {LVL}] Eagle,pet,Pets,"mining,pet",5,,minecraft:skull,,NONE,"Hunting Pet
+Health: +25
+Speed: +50
+Hunting Wisdom: +30
+Critter Capturer
+Your Critter Capsules are 50% more
+likely to catch  Critters.
+Seer of the Skies
+Grants +30☯ Hunting Wisdom while in
+the Critter Safari.
+Flock Mentality
+Grants +2.5 Hunting Fortune for
+every Eagle Pet in the Critter Safari.
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Eagle_Pet,neu
+EERIE;4,EERIE,[Lvl {LVL}] Eerie,pet,Pets,"event,pet",3,,minecraft:skull,,NONE,"Combat Pet
+Edition: #???
+Intelligence: +{INTELLIGENCE}
+Speed: +{SPEED}
+Fearnesy
+Fear from Great Spook Armor in
+your wardrobe applies to you, even
+if you aren't wearing it.
+Fearama
+Increases damage dealt to Primal
+Fears and Spooky Mobs by {0}% for
+every Fear you have.
+Fearcreasing
+Gives +{1} Fear for every 10 Primal
+Fears killed, up to 150 Primal Fears.
+Primal Fear Kills: (111/150)
+Right-click to add this pet to your pet menu!
+* Soulbound *
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Eerie_Pet,neu
+ELEPHANT;5,ELEPHANT,[Lvl {LVL}] Elephant,pet,Pets,"farming,pet",6,,minecraft:skull,,NONE,"Farming Pet
+Health: +{HEALTH}
+Intelligence: +{INTELLIGENCE}
+Farming Fortune: +{FARMING_FORTUNE}
+Stomp
+Gain {0} Defense for every 100 
+Speed.
+Walking Fortress
+Gain {1} Health for every 10 
+Defense.
+Trunk Efficiency
+Grants +{2} Farming Fortune, which
+increases your chance for multiple
+drops.
+Abundant Harvest
+Earn +{3}% Sowdust while farming.
+Right-click to add this pet to your pet menu!
+MYTHIC PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Elephant_Pet,neu
+ENDER_DRAGON;4,ENDER_DRAGON,[Lvl {LVL}] Ender Dragon,pet,Pets,"mining,pet",2,,minecraft:skull,,NONE,"Combat Pet
+Strength: +{STRENGTH}
+Crit Damage: +{CRIT_DAMAGE}%
+Crit Chance: +{CRIT_CHANCE}%
+End Strike
+Deal {0}% more damage to  Ender
+mobs.
+One With The Dragon
+Buffs the Aspect of the Dragons
+sword by {1}  Damage and {2} 
+Strength.
+Superior
+Increases all Combat stats and 
+Magic Find by {3}%.
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ender_Dragon_Pet,neu
+ENDERMAN;5,ENDERMAN,[Lvl {LVL}] Enderman,pet,Pets,"pet,slayer",6,,minecraft:skull,,NONE,"Combat Pet
+Crit Damage: +{CRIT_DAMAGE}%
+Enderian
+Take {0}% less damage from  Ender
+mobs
+Teleport Savvy
+Buffs Transmission abilities, granting
+{1} weapon damage for 5s on use
+Zealot Madness
+Increases your odds to find a
+special Zealot by {2}%.
+Enderman Slayer
+Gain +{3}☯ Combat Wisdom towards
+Endermen.
+Right-click to add this pet to your pet menu!
+MYTHIC PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Enderman_Pet,neu
+ENDERMITE;5,ENDERMITE,[Lvl {LVL}] Endermite,pet,Pets,"fishing,mining,pet",6,,minecraft:skull,,NONE,"Mining Pet
+Intelligence: +{INTELLIGENCE}
+Pet Luck: +{PET_LUCK}
+More Stonks
+Gain more exp orbs for breaking end
+stone and gain a +{0}% chance to get
+an extra block dropped
+Daily Commuter
+Transmission Abilities cost {1}% less
+mana
+Mite Bait
+Gain a {2}% chance to dig up a bonus
+Nest Endermite per +1 Pet Luck
+(Stacks above 100%)
+Sacrificer
+Increases the odds of rolling for
+bonus items in the Draconic Altar by
+{3}%.
+Right-click to add this pet to your pet menu!
+MYTHIC PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Endermite_Pet,neu
+FLYING_FISH;5,FLYING_FISH,[Lvl {LVL}] Flying Fish,pet,Pets,"fishing,pet",4,,minecraft:skull,,NONE,"Fishing Pet
+Defense: +{DEFENSE}
+Strength: +{STRENGTH}
+Quick Reel
+Grants +{0} Fishing Speed.
+Lava Bender
+Gives {1}  Strength and  Defense
+when near water or lava
+Magmatic Diver
+Increases the stats of Diver Armor,
+Magma Lord Armor, and Abyssal
+Armor by {2}%.
+Rapid Decay
+Increases the chance to activate
+the Flash Enchantment by {3}%.
+Right-click to add this pet to your pet menu!
+MYTHIC PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Flying_Fish_Pet,neu
+FROG;5,FROG,[Lvl {LVL}] Frog,pet,Pets,"fishing,foraging,pet",6,,minecraft:skull,,NONE,"Foraging Pet
+Speed: +{SPEED}
+Fishing Speed: +{FISHING_SPEED}
+Trophy Chance: +{TROPHY_CHANCE}%
+Respiration: +{RESPIRATION}
+Sweep: +{SWEEP}
+Hop
+Grants {0} Foraging Fortune for
+20s every time you jump. Gain Jump
+Boost IV while on Foraging Islands.
+Happy Tree Friends
+Grants {1} Foraging Fortune and
+{2} Fishing Speed for every
+other Frog Pet on the island, up to
+10 frogs.
+Hunting Enjoyer
+Increases your chance of fishing up
+Water Shards by {3}% while on
+Foraging Islands.
+Home Sweet Home
+Increases your chance of catching
+GOLD and DIAMOND Trophy Frogs
+by {4}%.
+Right-click to add this pet to your pet menu!
+MYTHIC PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Frog_Pet,neu
+FROST_WISP;2,FROST_WISP,[Lvl {LVL}] Frost Wisp,pet,Pets,"pet,slayer",1,,minecraft:skull,,NONE,"Gabagool Pet, feed to gain XP
+Health: +{HEALTH}
+True Defense: +{TRUE_DEFENSE}
+Damage: +{DAMAGE}
+Intelligence: +{INTELLIGENCE}
+Icehammer
+Lets you break fire pillars 2x
+faster, healing you for 25% of your
+max ❤ over 3s.
+Bulwark
+Kill Blazes to gain defense against
+them and demons.
+Bonus: +0 & +0
+Next Upgrade: +30 & +3 (0/100)
+Blaze Slayer
+Gain +{0}☯ Combat Wisdom towards
+Blazes.
+Extinguish
+While in combat on the Crimson Isle,
+spawn a pool every 8s.
+Bathing in it heals 15%❤ now and
+4%❤/s for 8s.
+Right-click to add this pet to your pet menu!
+RARE PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Frost_Wisp_Pet,neu
+GHOUL;4,GHOUL,[Lvl {LVL}] Ghoul,pet,Pets,"mining,pet,slayer",2,,minecraft:skull,,NONE,"Combat Pet
+Health: +{HEALTH}
+Ferocity: +{FEROCITY}
+Intelligence: +{INTELLIGENCE}
+Vitality: +{VITALITY}
+Mending: +{MENDING}
+Undead Slayer
+Gain +{0}☯ Combat Wisdom towards
+Zombies.
+Army of the Dead
+Increases the amount of souls you
+can store by 2 and the chance of
+getting a mob's soul by {1}%.
+Reaper Soul
+Reduces the summoning cost of mobs
+by {2}% and increases their damage
+output by {3}%. Increases the health
+of all summoned mobs by {4}%.
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ghoul_Pet,neu
+GIRAFFE;4,GIRAFFE,[Lvl {LVL}] Giraffe,pet,Pets,"foraging,mining,pet",5,,minecraft:skull,,NONE,"Foraging Pet
+Health: +{HEALTH}
+Crit Chance: +{CRIT_CHANCE}%
+Swing Range: +{SWING_RANGE}
+Good Heart
+Grants +{0} Health Regen
+Higher Ground
+Increases your  Crit Damage and
+ Strength by {1}% for every
+0.1 Swing Range over 3 (up to
+6)
+Long Neck
+Increases your melee damage by
+{2}% if you are more than 3 blocks
+away from the target
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Giraffe_Pet,neu
+GLACIAL_WISP;3,GLACIAL_WISP,[Lvl {LVL}] Glacial Wisp,pet,Pets,"pet,slayer",1,,minecraft:skull,,NONE,"Gabagool Pet, feed to gain XP
+Health: +{HEALTH}
+Damage: +{DAMAGE}
+True Defense: +{TRUE_DEFENSE}
+Intelligence: +{INTELLIGENCE}
+Icehammer
+Lets you break fire pillars, which
+heals you for 40% of your max ❤
+over 3s.
+Bulwark
+Kill Blazes to gain defense against
+them and demons.
+Bonus: +0 & +0
+Next Upgrade: +30 & +3 (0/100)
+Blaze Slayer
+Gain +{0}☯ Combat Wisdom towards
+Blazes.
+Extinguish
+While in combat on the Crimson Isle,
+spawn a pool every 8s.
+Bathing in it heals 20%❤ now and
+7%❤/s for 8s.
+Right-click to add this pet to your pet menu!
+EPIC PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Glacial_Wisp_Pet,neu
+GLACITE_GOLEM;4,GLACITE_GOLEM,[Lvl {LVL}] Glacite Golem,pet,Pets,"mining,pet",5,,minecraft:skull,,NONE,"Mining Pet
+Cold Resistance: +{COLD_RESISTANCE}
+Mining Speed: +{MINING_SPEED}
+Powder-powered
+Gain {0}% more Glacite Powder from
+most sources.
+Iceborn
+Gain +{1}  Mining Fortune while in the
+Glacite Mineshafts.
+Frozen Perfection
+Gain +{2}  Pristine for every
+Frozen Corpse you've looted in the
+current Glacite Mineshaft.
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Glacite_Golem_Pet,neu
+GOBLIN;4,GOBLIN,[Lvl {LVL}] Goblin,pet,Pets,"mining,pet",1,,minecraft:skull,,NONE,"Mining Pet
+Magic Find: +{MAGIC_FIND}
+Ore Fortune: +{ORE_FORTUNE}
+Grunt Work
+Gain +{0} Mining Speed when mining
+Ores.
+Fetid Thief
+Gain +{1} Mining Spread while in the
+Mines of Divan.
+Free-range Eggs
+Increases the chance of finding
+rare goblin eggs by {2}%.
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Goblin_Pet,neu
+GOLDEN_DRAGON;4,GOLDEN_DRAGON,[Lvl {LVL}] Golden Dragon,pet,Pets,"foraging,pet",1,,minecraft:skull,,NONE,"Combat Pet
+Strength: +{STRENGTH}
+Attack Speed: +{BONUS_ATTACK_SPEED}%
+Magic Find: +{MAGIC_FIND}
+Gold's Power
+Increase the potency of Midas'
+Sword and Midas Staff's Greed Ability
+by {0}%.
+Shining Scales
+Grants +11.1 Strength and +2.2
+Magic Find to your pet for each digit
+in your Gold Collection.
+(Max 100M collection)
+Dragon's Greed
+Grants +{1}% Strength per 5
+Magic Find. (Max +{2}%)
+Legendary Treasure
+Gain {3}% damage for every million
+coins in your bank. (Max {4}%)
+Symbiosis
+If you own a level 200 Golden
+Dragon, gain +5 coins per monster
+kill for every other unique maxed
+Combat Pet that you own.
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Golden_Dragon_Pet,neu
+GOLEM;4,GOLEM,[Lvl {LVL}] Golem,pet,Pets,"mining,pet",2,,minecraft:skull,,NONE,"Combat Pet
+Health: +{HEALTH}
+Strength: +{STRENGTH}
+Swing Range: +{SWING_RANGE}
+Last Stand
+While at less than 20% HP, reduce
+incoming damage by 20%. Additionally,
+gain a temporary shield equal to 40%
+of your maximum health and deal 40%
+more damage.
+(Lasts 12s, 60s cooldown)
+Ricochet
+Your iron plating causes {0}% of
+attacks to ricochet and hit the
+attacker
+Toss
+Every 5 hits, throw the enemy up into
+the air and deal 5x damage (5s
+cooldown)
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Golem_Pet,neu
+GRANDMA_WOLF;4,GRANDMA_WOLF,[Lvl {LVL}] Grandma Wolf,pet,Pets,pet,5,,minecraft:skull,,NONE,"Combat Pet
+Health: +{HEALTH}
+Strength: +{STRENGTH}
+Kill Combo
+Gain buffs for combo kills. Effects
+stack as you increase your combo.
+5 Combo (lasts {0}s)
++3%  Magic Find
+10 Combo (lasts {1}s)
++10 coins per kill
+15 Combo (lasts {2}s)
++3%  Magic Find
+20 Combo (lasts {3}s)
++15☯ Combat Wisdom
+25 Combo (lasts {4}s)
++3%  Magic Find
+30 Combo (lasts {5}s)
++10 coins per kill
+This pet's perks are active even
+when the pet is not summoned!
+Right-click to add this pet to your pet menu!
+* Soulbound *
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Grandma_Wolf_Pet,neu
+GRIFFIN;5,GRIFFIN,[Lvl {LVL}] Griffin,pet,Pets,"foraging,pet",6,,minecraft:skull,,NONE,"Combat Pet
+Strength: +{STRENGTH}
+Crit Chance: +{CRIT_CHANCE}%
+Crit Damage: +{CRIT_DAMAGE}%
+Attack Speed: +{BONUS_ATTACK_SPEED}%
+Odyssey
+12 types of  Mythological mobs can
+spawn from Griffin Burrows. Their
+stats scale with your Griffin’s
+rarity.
+Sacred Strength
+Gain +{0}%  Strength when above
+85%  Health.
+King of Kings
+Grants +{1} Magic Find on 
+Mythological mobs.
+Ancient Earth
+Grants +1 Tracking on Griffin
+Burrows for each burrow excavated
+in your current chain.
+Right-click to add this pet to your pet menu!
+MYTHIC PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Griffin_Pet,neu
+GUARDIAN;5,GUARDIAN,[Lvl {LVL}] Guardian,pet,Pets,pet,6,,minecraft:skull,,NONE,"Enchanting Pet
+Defense: +{DEFENSE}
+Intelligence: +{INTELLIGENCE}
+Laserbeam
+Zaps your enemies for {0}x your 
+Intelligence every 3s.
+Enchanting Wisdom Boost
+Grants +{1}☯ Enchanting Wisdom.
+Mana Pool
+Regenerate {2}% extra mana, doubled
+when near or in water
+Lucky Seven
+Gain +{3}% chance to find ultra rare
+books in Superpairs.
+Right-click to add this pet to your pet menu!
+MYTHIC PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Guardian_Pet,neu
+HEDGEHOG;4,HEDGEHOG,[Lvl {LVL}] Hedgehog,pet,Pets,"farming,mining,pet",1,,minecraft:skull,,NONE,"Farming Pet
+Speed: +{SPEED}
+Spiky Quills
+Deal {0}% more damage to  Pests.
+Fearsome Farmer
+Grants +{1} Farming Fortune and
++{2} Overbloom on  Pests.
+Hunter's Insight
+Grants +0.7 Farming Fortune per
+Pest Bestiary Tier.
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hedgehog_Pet,neu
+HERMIT_CRAB;5,HERMIT_CRAB,[Lvl {LVL}] Hermit Crab,pet,Pets,"fishing,mining,pet",6,,minecraft:skull,,NONE,"Fishing Pet
+Defense: +{DEFENSE}
+Fishing Speed: +{FISHING_SPEED}
+Sea Creature Chance: +{SEA_CREATURE_CHANCE}%
+Comfort Zone
+Grants +{0} Fishing Speed for 30s
+upon catching Treasure.
+Seafloor Scalper
+Treasure catches are {1}% more
+likely to be GREAT or OUTSTANDING.
+Crab Rave
+Grants +{2} Treasure Chance
+for each player with a Hermit Crab
+Pet within 30 blocks, up to 5 players.
+Hotspot Hazard
+Increases the chance of catching
+Hotspot Sea Creatures by {3}%.
+Right-click to add this pet to your pet menu!
+MYTHIC PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hermit_Crab_Pet,neu
+HORSE;4,HORSE,[Lvl {LVL}] Horse,pet,Pets,"mining,pet",5,,minecraft:skull,,NONE,"Combat Pet
+Intelligence: +{INTELLIGENCE}
+Speed: +{SPEED}
+High Stride
+Grants permanent Jump Boost IV.
+Stampede
+Mob kills grant a stack of +{0} 
+Speed and +{1}  Strength for 5s.
+(Max 20 stacks)
+Trample
+After falling 20 or more blocks,
+absorb your fall damage and deal
+{2}% of your weapon's  Damage for
+every block fallen to mobs within 3
+blocks.
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Horse_Pet,neu
+HOUND;4,HOUND,[Lvl {LVL}] Hound,pet,Pets,"pet,slayer",2,,minecraft:skull,,NONE,"Combat Pet
+Strength: +{STRENGTH}
+Attack Speed: +{BONUS_ATTACK_SPEED}%
+Ferocity: +{FEROCITY}
+Speed: +{SPEED}
+Scavenger
+Gain +{0} coins per monster kill
+Finder
+Increases the chance for monsters
+to drop their armor by {1}%.
+Pack Slayer
+Gain {2}x Combat XP against Wolves.
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hound_Pet,neu
+JADE_DRAGON;4,JADE_DRAGON,[Lvl {LVL}] Jade Dragon,pet,Pets,"foraging,mining,pet",1,,minecraft:skull,,NONE,"Foraging Pet
+Strength: +{STRENGTH}
+Magic Find: +{MAGIC_FIND}
+Foraging Fortune: +{FORAGING_FORTUNE}
+Forest Power
+Adds {0} Strength and {1} Speed
+to all your Axes.
+Jade Scale
+Grants 15 Foraging Fortune and
+4 Sweep for every digit in your
+Mangrove Collection.
+(Max 10M collection)
+Dragon's Pride
+Grants 1 Foraging Fortune per 5
+Sweep.
+Apex Predator
+Increase your total  Sweep by
+0.1% for every Maxed out Attribute
+you unlocked.
+Symbiosis
+If you own a level 200 Jade Dragon,
+grants +4 Foraging Fortune for
+every other unique maxed Foraging
+Pet that you own.
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Jade_Dragon_Pet,neu
+JELLYFISH;4,JELLYFISH,[Lvl {LVL}] Jellyfish,pet,Pets,"dungeon,fishing,mining,pet",2,,minecraft:skull,,NONE,"Alchemy Pet
+Health: +{HEALTH}
+Health Regen: +{HEALTH_REGEN}
+Radiant Scyphozoa
+While in dungeons, reduces the mana
+cost of Power Orbs by {0}%.
+Stored Energy
+While in dungeons, for every 2,000
+HP you heal teammates the cooldown
+of Wish is reduced by {1}s, up to
+30s.
+Powerful Potions
+While in dungeons, increase the
+effectiveness of Dungeon Potions by
+{2}%.
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Jellyfish_Pet,neu
+JERRY;5,JERRY,[Lvl {LVL}] Jerry,pet,Pets,"event,pet",6,,minecraft:skull,,NONE,"Combat Pet
+Intelligence: -{INTELLIGENCE}
+Jerry
+Gain 50% chance to deal your
+regular damage
+Jerry
+Gain 100% chance to receive a
+normal amount of drops from mobs
+Jerry
+Actually adds {0} damage to the
+Aspect of the Jerry
+Jerry
+Tiny chance to find Jerry Candies
+when killing mobs
+Right-click to add this pet to your pet menu!
+MYTHIC PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Jerry_Pet,neu
+KUUDRA;4,KUUDRA,[Lvl {LVL}] Kuudra,pet,Pets,"dungeon,fishing,kuudra,mining,minion,pet",5,,minecraft:skull,,NONE,"Combat Pet
+Health: +{HEALTH}
+Strength: +{STRENGTH}
+Crimson
+Grants {0}% extra Crimson Essence.
+Wither Bait
+Increases the odds of finding a
+vanquisher by {1}%.
+Kuudra Fortune
+Grants +{2} Mining Fortune while on
+the Crimson Isle.
+Trophy Bait
+Grants +{3} Trophy Chance
+while on the Crimson Isle.
+Kuudra Specialist
+Increases all damage to Kuudra and
+his minions by {4}%.
+This pet's perks are active even
+when the pet is not summoned!
+This pet automatically has Exp share!
+This pet only gains XP on the
+Crimson Isle!
+Right-click to add this pet to your pet menu!
+* Soulbound *
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Kuudra_Pet,neu
+LION;4,LION,[Lvl {LVL}] Lion,pet,Pets,"foraging,mining,pet",5,,minecraft:skull,,NONE,"Foraging Pet
+Strength: +{STRENGTH}
+Ferocity: +{FEROCITY}
+Speed: +{SPEED}
+Primal Force
+Adds +{0}  Damage and +{1} 
+Strength to your weapons.
+First Pounce
+First Strike, Triple-Strike, and
+Combo are {2}% more effective.
+King of the Jungle
+Deal +{3}%  Damage against mobs
+that have attacked you.
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Lion_Pet,neu
+MAGMA_CUBE;4,MAGMA_CUBE,[Lvl {LVL}] Magma Cube,pet,Pets,"mining,minion,pet",5,,minecraft:skull,,NONE,"Combat Pet
+Health: +{HEALTH}
+Defense: +{DEFENSE}
+Strength: +{STRENGTH}
+Slimy Minions
+Slime and Magma Cube minions work
+{0}% faster while on your island
+Salt Blade
+Deal {1}% more damage to slimes
+Hot Ember
+Buffs the stats of Rekindled Ember
+Armor by {2}%.
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Magma_Cube_Pet,neu
+MAMMOTH;4,MAMMOTH,[Lvl {LVL}] Mammoth,pet,Pets,"mining,pet",1,,minecraft:skull,,NONE,"Combat Pet
+Defense: +{DEFENSE}
+Cold Resistance: +{COLD_RESISTANCE}
+Wooly Coat
+Gain a {0}% chance for mobs to not
+inflict ❄ Cold when damaging you in
+the Glacite Mineshafts.
+Tusk Luck
+Gain +{1} Magic Find for every
+100  Mining Fortune, doubled in the
+Glacite Tunnels and Glacite
+Mineshafts.
+Corpse Crusher
+Gain +{2} Mining Fortune for each
+Frozen Corpse looted in your
+current Glacite Mineshaft.
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Mammoth_Pet,neu
+MEGALODON;4,MEGALODON,[Lvl {LVL}] Megalodon,pet,Pets,"event,fishing,pet",2,,minecraft:skull,,NONE,"Fishing Pet
+Strength: +{STRENGTH}
+Ferocity: +{FEROCITY}
+Magic Find: +{MAGIC_FIND}
+Fishing Speed: +{FISHING_SPEED}
+Sea Creature Chance: +{SEA_CREATURE_CHANCE}%
+Blood Scent
+Deal up to +{0}%  Damage based on
+the enemy's missing health
+Enhanced Scales
+Doubles the pet's base stats during
+the Fishing Festival.
+Feeding Frenzy
+Grants a +{1}% chance to catch
+Sharks during the Fishing Festival.
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Megalodon_Pet,neu
+MITHRIL_GOLEM;5,MITHRIL_GOLEM,[Lvl {LVL}] Mithril Golem,pet,Pets,"mining,pet",6,,minecraft:skull,,NONE,"Mining Pet
+True Defense: +{TRUE_DEFENSE}
+Mining Fortune: +{MINING_FORTUNE}
+Mithril Affinity
+Grants +{0} Mining Speed when mining
+Mithril.
+Subterranean Battler
+Increases all Combat Stats by +{1}%
+on Mining Islands.
+The Smell Of Powder
+Grants +{2}% ᠅ Mithril Powder from
+all sources.
+Refined Senses
+Grants +{3}%  Magic Find while on
+Mining Islands.
+Right-click to add this pet to your pet menu!
+MYTHIC PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Mithril_Golem_Pet,neu
+MOLE;4,MOLE,[Lvl {LVL}] Mole,pet,Pets,"foraging,mining,pet",1,,minecraft:skull,,NONE,"Mining Pet
+Intelligence: +{INTELLIGENCE}
+Magic Find: +{MAGIC_FIND}
+Mining Speed: +{MINING_SPEED}
+Archaeologist
+Scavenged Items appear {0}% more
+often while in the Mines of Divan.
+Magnetic Nose
+Automatons drop their parts {1}%
+more frequently.
+Nucleic Veins
+The Crystal Nucleus has a {2}%
+chance to drop an additional item.
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Mole_Pet,neu
+MONKEY;4,MONKEY,[Lvl {LVL}] Monkey,pet,Pets,"foraging,pet",5,,minecraft:skull,,NONE,"Foraging Pet
+Intelligence: +{INTELLIGENCE}
+Speed: +{SPEED}
+Treeborn
+Grants +{0}  Foraging Fortune,
+which increases your chance at
+double logs.
+Vine Swing
+Grants {1} Speed while in The Park.
+Evolved Axes
+Grants +{2} Sweep while in The Park.
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Monkey_Pet,neu
+MOOSHROOM_COW;4,MOOSHROOM_COW,[Lvl {LVL}] Mooshroom Cow,pet,Pets,"farming,pet",5,,minecraft:skull,,NONE,"Farming Pet
+Health: +{HEALTH}
+Farming Fortune: +{FARMING_FORTUNE}
+Mushroom Eater
+You have a {0}% chance to drop a
+Mushroom when farming crops.
+Farming Strength
+Grants +0.7 Farming Fortune for
+every {1}  Strength you have.
+Bovine Blessing
+You have a {2}% chance to find
+Tasty Cheese or Dung when farming
+crops.
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Mooshroom_Cow_Pet,neu
+MOSQUITO;4,MOSQUITO,[Lvl {LVL}] Mosquito,pet,Pets,"farming,mining,pet",5,,minecraft:skull,,NONE,"Farming Pet
+Speed: +{SPEED}
+Bonus Pest Chance: +{BONUS_PEST_CHANCE}%
+Smooth Jazz
+Pest Vinyls are {0}% more effective.
+Buzzin' Barterer
+Gain +{1} Sugar Cane Fortune for
+every unique visitor you've served
+in The Garden.
+Your Bonus: 1.7 Sugar Cane Fortune
+Capped at 175 Fortune
+Bloodsucker's Betrayal
+When collected, Pest Traps will catch
+the next pest {2}% faster.
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Mosquito_Pet,neu
+OCELOT;4,OCELOT,[Lvl {LVL}] Ocelot,pet,Pets,"foraging,minion,pet",5,,minecraft:skull,,NONE,"Foraging Pet
+Ferocity: +{FEROCITY}
+Speed: +{SPEED}
+Foraging Wisdom Boost
+Grants +{0}☯ Foraging Wisdom.
+Tree Hugger
+Foraging minions work {1}% faster
+while on your island
+Tree Essence
+Gain a {2}% chance to get exp from
+breaking a log
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ocelot_Pet,neu
+ORCHID_MANTIS;4,ORCHID_MANTIS,[Lvl {LVL}] Orchid Mantis,pet,Pets,"farming,mining,pet",5,,minecraft:skull,,NONE,"Farming Pet
+Speed: +{SPEED}
+Overbloom: +{OVERBLOOM}
+Intelligent Specimen
+Earn +{0}% more Farming Tool Exp.
+Swift Sickles
+Convert every 3  Speed you have
+above 100 into +{1} Farming
+Fortune.
+Orchid Nectar
+You have a {2}% chance to find
+Jelly or Plant Matter when farming
+crops.
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Orchid_Mantis_Pet,neu
+OWL;4,OWL,[Lvl {LVL}] Owl,pet,Pets,"mining,pet",1,,minecraft:skull,,NONE,"Taming Pet
+Training Refunds
+The more coins you spend on Fann's
+Sessions, the less coins they will
+cost in the future. (Max 5% off).
+Next Milestone: 1% off
+0/1M
+Efficient Trainer
+Makes training sessions at Fann
+more efficient when added into a
+session.
+Increased EXP: +{0}% EXP
+Fast Learner
+Passively grants +{1}☯ Taming
+Wisdom.
+This pet's perks are active even
+when the pet is not summoned!
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Owl_Pet,neu
+PARROT;4,PARROT,[Lvl {LVL}] Parrot,pet,Pets,pet,2,,minecraft:skull,,NONE,"Alchemy Pet
+Crit Damage: +{CRIT_DAMAGE}%
+Intelligence: +{INTELLIGENCE}
+Flamboyant
+Adds {0} levels to intimidation
+accessories
+Repeat
+Boosts potions duration by {1}%.
+Bird Discourse
+Gives +{2} Strength to players
+within 20 blocks
+Doesn't stack
+Parrot Feather Infusion
+When summoned or in your Pets menu,
+boost the duration of consumed God
+Potions and Mixins by {3}%.
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Parrot_Pet,neu
+PENGUIN;4,PENGUIN,[Lvl {LVL}] Penguin,pet,Pets,"fishing,mining,pet",1,,minecraft:skull,,NONE,"Fishing Pet
+Sea Creature Chance: +{SEA_CREATURE_CHANCE}
+Cold Resistance: +{COLD_RESISTANCE}
+Thick Blubber
+Each time you catch a Sea Creature,
+reduce your ❄ Cold by {0}.
+Chilly Reception
+Grants +{1} Cold Resistance for
+each player within 30 blocks, up to
+10 players.
+Subzero Hero
+Grants +{2} Fishing Speed while in
+the Glacite Tunnels.
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Penguin_Pet,neu
+PHOENIX;8,PHOENIX,[Lvl {LVL}] Phoenix,pet,Pets,"farming,mining,pet",2,,minecraft:skull,,NONE,"Combat Pet
+Strength: +{STRENGTH}
+Intelligence: +{INTELLIGENCE}
+Rekindle
+Before death, become immune and
+gain {0}  Strength for {1} seconds
+60s cooldown
+Fourth Flare
+On 4th melee strike, ignite mobs,
+dealing {2}x your  Crit Damage each
+second for {3} seconds
+Magic Bird
+You may always fly on your private
+island and garden
+Eternal Coins
+Don't lose coins from death.
+Right-click to add this pet to your pet menu!
+VERY SPECIAL PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Phoenix_Pet,neu
+PIG;4,PIG,[Lvl {LVL}] Pig,pet,Pets,"farming,pet",5,,minecraft:skull,,NONE,"Farming Pet
+Speed: +{SPEED}
+Potato Fortune: +{POTATO_FORTUNE}
+Hamfisted
+Increases Coin gain from Shiny Pigs
+by {0}%.
+Shining Stampede
+Grants +{1} Potato Fortune per
+Shiny Pig Bestiary tier.
+Pig Parade
+Increases the base stats of this pet
+by {2}% during the Year of the Pig.
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pig_Pet,neu
+PIGMAN;4,PIGMAN,[Lvl {LVL}] Pigman,pet,Pets,"farming,minion,pet,slayer",5,,minecraft:skull,,NONE,"Combat Pet
+Defense: +{DEFENSE}
+Strength: +{STRENGTH}
+Ferocity: +{FEROCITY}
+Bacon Farmer
+Pig minions work {0}% faster while on
+your island
+Pork Master
+Buffs the Pigman Sword by {1} 
+Damage and {2}  Strength.
+Giant Slayer
+Deal +50% damage to monsters Level
+50+ and +75% damage to monsters
+Level 100+.
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pigman_Pet,neu
+PRECURSOR_DRONE;4,PRECURSOR_DRONE,[Lvl {LVL}] Precursor Drone,pet,Pets,pet,1,,minecraft:skull,,NONE,"All Skills
+Speed: +{SPEED}
+Creative Mind
+This pet can have Drone Mods
+applied to it, which allows you to
+modify its Perks to your liking.
+Precursor Drones may possess up
+to 3 perks at a time, this one included.
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Precursor_Drone_Pet,neu
+RABBIT;5,RABBIT,[Lvl {LVL}] Rabbit,pet,Pets,"farming,fishing,minion,pet",7,,minecraft:skull,,NONE,"Farming Pet
+Health: +{HEALTH}
+Speed: +{SPEED}
+Happy Feet
+Jump potions also give +{0} speed
+Farming Wisdom Boost
+Grants +{1}☯ Farming Wisdom.
+Efficient Farming
+Farming minions work {2}% faster
+while on your island
+Chocolate Injections
+Increases Chocolate Factory
+production by +{3}x. Duplicate
+Chocolate Rabbits that you find
+grant +{4}% Chocolate.
+Right-click to add this pet to your pet menu!
+MYTHIC PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rabbit_Pet,neu
+RAT;5,RAT,[Lvl {LVL}] Rat,pet,Pets,pet,2,,minecraft:skull,,NONE,"Combat Morph
+Health: +{HEALTH}
+Strength: +{STRENGTH}
+Crit Damage: +{CRIT_DAMAGE}
+Morph
+Right-click your summoned pet to
+morph into it!
+CHEESE!
+As a Rat, you smell CHEESE nearby!
+Yummy!
+Rat's Blessing
+Has a chance to grant a random
+player +{0} Magic Find for {1}
+seconds after finding a yummy piece
+of Cheese! If the player gets a drop
+during this buff, you have a 20%
+chance to get it too.
+Extreme Speed
+The Rat is TWO times faster AND can
+fly!
+Right-click to add this pet to your pet menu!
+MYTHIC PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rat_Pet,neu
+REINDEER;4,REINDEER,[Lvl {LVL}] Reindeer,pet,Pets,"event,fishing,pet",1,,minecraft:skull,,NONE,"Fishing Pet
+Health: +{HEALTH}
+Fishing Speed: +{FISHING_SPEED}
+Sea Creature Chance: +{SEA_CREATURE_CHANCE}
+Winter Sprint
+Gain double pet EXP.
+Infused
+Gives +{0} Fishing Speed and +5
+Treasure Chance while on Jerry's
+Workshop.
+Snow Power
+Grants +{1}% bonus gift chance
+during the Gift Attack event.
+Icy Wind
+Grants +{2}% chance of getting
+double Ice Essence.
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Reindeer_Pet,neu
+RIFT_FERRET;3,RIFT_FERRET,[Lvl {LVL}] Rift Ferret,pet,Pets,"pet,rift",1,,minecraft:skull,,NONE,"Combat Pet
+Intelligence: -{INTELLIGENCE}
+Speed: +{SPEED}
+Orbs are Fun
+Gain +10% experience from XP Orbs.
+Right-click to add this pet to your pet menu!
+* Soulbound *
+X Rift-Transferable X
+EPIC PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rift_Ferret_Pet,neu
+ROCK;4,ROCK,[Lvl {LVL}] Rock,pet,Pets,"mining,pet",5,,minecraft:skull,,NONE,"Mining Mount
+Defense: +{DEFENSE}
+True Defense: +{TRUE_DEFENSE}
+Ridable
+Right-click your summoned pet to
+ride it!
+Sailing Stone
+Sneak to move your rock to your
+location (15s cooldown)
+Fortify
+While sitting on your rock, gain +{0}%
+defense
+Steady Ground
+While sitting on your rock, deal +{1}x
+damage
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rock_Pet,neu
+ROSE_DRAGON;4,ROSE_DRAGON,[Lvl {LVL}] Rose Dragon,pet,Pets,"farming,foraging,mining,pet",1,,minecraft:skull,,NONE,"Farming Pet
+Speed: +{SPEED}
+Farming Fortune: +{FARMING_FORTUNE}
+Garden Power
+Grants +{0} Farming Fortune per
+Farming level.
+Rosy Scales
+Grants +{1} Farming Fortune and
++{2} Speed per Crop Milestone.
+Dragon's Gluttony
+Grants +{3} Overbloom.
+Spiritual Perfection
+Gain {4}% more Copper from Garden
+Visitors and from analyzing Mutations.
+Symbiosis
+If you own a level 200 Rose Dragon,
+grants +3 Farming Fortune for
+every other unique maxed Farming
+Pet that you own.
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rose_Dragon_Pet,neu
+SCATHA;4,SCATHA,[Lvl {LVL}] Scatha,pet,Pets,"mining,pet",3,,minecraft:skull,,NONE,"Mining Pet
+Mining Speed: +{MINING_SPEED}
+Mining Fortune: +{MINING_FORTUNE}
+Burrowing
+Grants a +{0}% chance to find
+Treasure Chests while mining.
+Drill Infusion
+Grants +{1} Gemstone Fortune to
+Drills.
+Bejeweled Eyes
+Earn +{2}% Gemstone Powder from all
+sources.
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Scatha_Pet,neu
+SEAL;4,SEAL,[Lvl {LVL}] Seal,pet,Pets,"fishing,pet",5,,minecraft:skull,,NONE,"Fishing Pet
+Fishing Speed: +{FISHING_SPEED}
+Sea Creature Chance: +{SEA_CREATURE_CHANCE}%
+Treasure Chance: +{TREASURE_CHANCE}%
+Showboater
+Increases your chance of catching
+Bouncy Beach Balls and Giant Bouncy
+Beach Balls during the Year of the
+Seal by {0}%.
+Peak Performance
+Gain a {1}% chance to materialize
+some Treasure Bait in your
+inventory upon catching Treasure.
+Materializes Golden Bait instead
+during the Year of the Seal.
+Amphibious
+Increases the base stats of this pet
+by {2}% during the Year of the Seal.
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Seal_Pet,neu
+SHEEP;4,SHEEP,[Lvl {LVL}] Sheep,pet,Pets,"dungeon,pet",5,,minecraft:skull,,NONE,"Alchemy Pet
+Intelligence: +{INTELLIGENCE}
+Ability Damage: +{ABILITY_DAMAGE}%
+Mana Saver
+Reduces the mana cost of abilities by
+{0}%.
+Overheal
+Gives a {1}% shield after not taking
+damage for 10s
+Dungeon Wizard
+Increases your total mana by {2}%
+while in dungeons
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Sheep_Pet,neu
+SILVERFISH;4,SILVERFISH,[Lvl {LVL}] Silverfish,pet,Pets,"fishing,mining,pet",5,,minecraft:skull,,NONE,"Mining Pet
+Defense: +{DEFENSE}
+Mining Fortune: +{MINING_FORTUNE}
+Magnetic
+Earn +{0}% more Exp when mining.
+Experienced Burrower
+Grants +{1}☯ Mining Wisdom.
+Dexterity
+Grants +{2} Mining Speed and
+permanent Haste {3}.
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Silverfish_Pet,neu
+SKELETON;4,SKELETON,[Lvl {LVL}] Skeleton,pet,Pets,"dungeon,pet",5,,minecraft:skull,,NONE,"Combat Pet
+Crit Chance: +{CRIT_CHANCE}%
+Crit Damage: +{CRIT_DAMAGE}%
+Bone Arrows
+Increase arrow damage by {0}%
+which is doubled while in dungeons
+Combo
+Gain a combo stack for every bow hit
+granting +3  Strength. Max {1}
+stacks, stacks disappear after 8
+seconds.
+Skeletal Defense
+Your skeleton shoots an arrow
+dealing 30x your  Crit Damage
+when a mob gets close to you (5s
+cooldown).
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Skeleton_Pet,neu
+SKELETON_HORSE;4,SKELETON_HORSE,[Lvl {LVL}] Skeleton Horse,pet,Pets,"mining,pet",1,,minecraft:skull,,NONE,"Combat Pet
+Intelligence: +{INTELLIGENCE}
+Speed: +{SPEED}
+High Stride
+Grants permanent Jump Boost IV.
+Stampede
+Mob kills grant a stack of +{0} 
+Attack Speed and +{1}  Strength for
+5s.
+(Max 20 stacks)
+Trample
+After falling 20 or more blocks,
+absorb your fall damage and deal
+{2}% of your weapon's  Damage for
+every block fallen to mobs within 3
+blocks.
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Skeleton_Horse_Pet,neu
+SLOTH;4,SLOTH,[Lvl {LVL}] Sloth,pet,Pets,"foraging,mining,pet",5,,minecraft:skull,,NONE,"Foraging Pet
+Sweep: +{SWEEP}
+Foraging Fortune: +{FORAGING_FORTUNE}
+Slow Start
+Every 60s, your next cut gains
++{0} Sweep and +{1} Foraging
+Fortune.
+Stronk Arm
+Gains +{2} Sweep and +{3}
+Foraging Fortune on Axe throws.
+Starlyn's Favorite
+Cutting Trees give +{4}% more points
+towards Starlyn Contests.
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Sloth_Pet,neu
+SLUG;4,SLUG,[Lvl {LVL}] Slug,pet,Pets,"farming,fishing,pet",2,,minecraft:skull,,NONE,"Farming Pet
+Defense: +{DEFENSE}
+Intelligence: +{INTELLIGENCE}
+Slow and Steady
+When fishing in the Crimson Isle,
+Slugfish take {0}% less time to catch.
+Pest Friends
+Grants +{1} Bonus Pest Chance.
+Repugnant Aroma
+When farming in a plot affected by a
+Sprayonator, gain +{2} Farming
+Fortune.
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Slug_Pet,neu
+SNAIL;4,SNAIL,[Lvl {LVL}] Snail,pet,Pets,"mining,minion,pet",5,,minecraft:skull,,NONE,"Mining Pet
+Defense: +{DEFENSE}
+Intelligence: +{INTELLIGENCE}
+Red Sand Enjoyer
+Red Sand Minions work {0}% faster
+while on your Private Island.
+Slow and Steady
+Convert every {1} Speed you
+have above 100 into +1 Block
+Fortune.
+Slimy Reach
+Grants +{2} Mining Spread while
+mining Blocks.
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Snail_Pet,neu
+SNOWMAN;5,SNOWMAN,[Lvl {LVL}] Snowman,pet,Pets,pet,3,,minecraft:skull,,NONE,"Combat Pet
+Fight alongside your pet Snowman!
+Damage: +{DAMAGE}
+Strength: +{STRENGTH}
+Crit Damage: +{CRIT_DAMAGE}%
+Blizzard
+Enemies within {0} blocks are slowed
+by 25% and deal {1}% less damage.
+Frostbite
+Your freezing aura slows enemy
+attacks causing you to take {2}%
+reduced damage
+Snow Cannon
+Shoots a snowball towards an enemy
+when you attack dealing {3}% of
+your last dealt melee damage,
+capped at 200,000. (1s cooldown)
+Ouch!
+Your snowballs have 50% chance of
+dealing double damage!
+Right-click to add this pet to your pet menu!
+MYTHIC PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Snowman_Pet,neu
+SPIDER;5,SPIDER,[Lvl {LVL}] Spider,pet,Pets,"minion,pet,slayer",6,,minecraft:skull,,NONE,"Combat Pet
+Strength: +{STRENGTH}
+Crit Chance: +{CRIT_CHANCE}%
+One With The Spider
+Applies +{0} Strength to all
+Arachnal  weapons, armor, and
+equipment you have equipped.
+Web-weaver
+Upon hitting a monster, it becomes
+slowed by {1}%.
+Spider Whisperer
+Spider, Cave Spider and Tarantula
+minions work {2}% faster while on
+your island.
+Web Battlefield
+Killing mobs grants +0.06 Strength
+and +0.01 Magic Find for 40s to all
+players staying within 20 blocks of
+where they died. Stacks up to 10
+times.
+Right-click to add this pet to your pet menu!
+MYTHIC PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Spider_Pet,neu
+SPINOSAURUS;4,SPINOSAURUS,[Lvl {LVL}] Spinosaurus,pet,Pets,"fishing,pet",1,,minecraft:skull,,NONE,"Fishing Pet
+Fishing Speed: +{FISHING_SPEED}
+Sea Creature Chance: +{SEA_CREATURE_CHANCE}
+Trophy Chance: +{TROPHY_CHANCE}
+Sharp Attitude
+Sea Creatures spawn with {0}% of
+their maximum health missing.
+Pursuit
+Increases the chance of catching
+GOLD and DIAMOND tier Trophy
+Fish by {1}%.
+Adaptive Predator
+Increases this pet's base stats by
+{2}% during any Weather.
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Spinosaurus_Pet,neu
+SPIRIT;4,SPIRIT,[Lvl {LVL}] Spirit,pet,Pets,"dungeon,mining,pet",2,,minecraft:skull,,NONE,"Combat Pet
+Intelligence: +{INTELLIGENCE}
+Speed: +{SPEED}
+Spirit Assistance
+Spawns and assists you when you
+are a ghost in Dungeons.
+Spirit Cooldowns
+Reduces the cooldown of your ghost
+abilities in dungeons by {0}%.
+Half Life
+If you are the first player to die in
+a dungeon, the score penalty for
+that death is reduced to 1.
+This pet's perks are active even
+when the pet is not summoned!
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Spirit_Pet,neu
+SQUID;4,SQUID,[Lvl {LVL}] Squid,pet,Pets,"fishing,mining,pet",5,,minecraft:skull,,NONE,"Fishing Pet
+Health: +{HEALTH}
+Intelligence: +{INTELLIGENCE}
+More Ink
+Gain a {0}% chance to get double
+drops from squids
+Ink Specialty
+Buffs the Ink Wand by {1}  Damage
+and {2}  Strength.
+Fishing Wisdom Boost
+Grants +{3}☯ Fishing Wisdom.
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Squid_Pet,neu
+SUBZERO_WISP;4,SUBZERO_WISP,[Lvl {LVL}] Subzero Wisp,pet,Pets,"pet,slayer",1,,minecraft:skull,,NONE,"Gabagool Pet, feed to gain XP
+Health: +{HEALTH}
+True Defense: +{TRUE_DEFENSE}
+Damage: +{DAMAGE}
+Intelligence: +{INTELLIGENCE}
+Icehammer
+Lets you break fire pillars 2x
+faster, healing you for 50% of your
+max ❤ over 3s.
+Bulwark
+Kill Blazes to gain defense against
+them and demons.
+Bonus: +0 & +0
+Next Upgrade: +30 & +3 (0/100)
+Blaze Slayer
+Gain +{0}☯ Combat Wisdom towards
+Blazes.
+Extinguish
+While in combat on the Crimson Isle,
+spawn a pool every 8s.
+Bathing in it heals 25%❤ now and
+10%❤/s for 8s.
+Ephemeral Stability
+Regenerate mana 40% faster
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Subzero_Wisp_Pet,neu
+TYRANNOSAURUS;4,TYRANNOSAURUS,[Lvl {LVL}] T-Rex,pet,Pets,"mining,pet",1,,minecraft:skull,,NONE,"Combat Pet
+Strength: +{STRENGTH}
+Crit Chance: +{CRIT_CHANCE}%
+Ferocity: +{FEROCITY}
+Close Combat
+Deal {0}% more damage to enemies
+within 1.5 blocks.
+Ferocious Roar
+Attacks have a {1}% chance to stun
+the target (10s cooldown).
+Tyrant
+Combat stats granted by pet items on
+this pet are increased by {2}%.
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/T-Rex_Pet,neu
+TARANTULA;5,TARANTULA,[Lvl {LVL}] Tarantula,pet,Pets,"pet,slayer",3,,minecraft:skull,,NONE,"Combat Pet
+Strength: +{STRENGTH}
+Crit Chance: +{CRIT_CHANCE}%
+Crit Damage: +{CRIT_DAMAGE}%
+Webbed Cells
+Tarantula Broodfather's  Vitality
+reduction is {0}% less effective
+against you.
+Eight Legs
+Decreases the mana cost of Spider,
+Tarantula, Primordial and Spirit Boots
+by {1}%.
+Arachnid Slayer
+Gain +{2}☯ Combat Wisdom towards
+Spiders.
+Web Battlefield
+Killing mobs grants +0.06 Strength
+and +0.01 Magic Find for 40s to all
+players staying within 20 blocks of
+where they died. Stacks up to 10
+times.
+Right-click to add this pet to your pet menu!
+MYTHIC PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Tarantula_Pet,neu
+TIGER;4,TIGER,[Lvl {LVL}] Tiger,pet,Pets,pet,5,,minecraft:skull,,NONE,"Combat Pet
+Strength: +{STRENGTH}
+Crit Chance: +{CRIT_CHANCE}%
+Crit Damage: +{CRIT_DAMAGE}%
+Ferocity: +{FEROCITY}
+Merciless Swipe
+Gain +{0}%  Ferocity.
+Hemorrhage
+Melee attacks reduce healing by {1}%
+for 10s.
+Apex Predator
+Deal +{2}% damage against targets with
+no other mobs within 15 blocks.
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Tiger_Pet,neu
+TURTLE;4,TURTLE,[Lvl {LVL}] Turtle,pet,Pets,pet,2,,minecraft:skull,,NONE,"Combat Pet
+Health: +{HEALTH}
+Defense: +{DEFENSE}
+True Defense: +{TRUE_DEFENSE}
+Turtle Tactics
+Gain +{0}%  Defense and an
+additional +10%  Defense when
+standing still.
+Genius Amniote
+Grants +{1}%  Defense to 4
+players within 50 blocks of you.
+Unflippable
+Gain immunity to knockback
+Turtle Shell
+When under 40% maximum HP, you take
+{2}% less damage. Gain +{3}
+Vitality after taking 10 hits.
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Turtle_Pet,neu
+WITCH;4,WITCH,[Lvl {LVL}] Witch,pet,Pets,pet,5,,minecraft:skull,,NONE,"Alchemy Pet
+Intelligence: +{INTELLIGENCE}
+Alchemy Wisdom: +{ALCHEMY_WISDOM}
+Toil and Trouble
+Increases your chance of dropping
+Ingredients during the Year of the
+Witch by {0}%.
+Alchemism
+Reduces how long Potions take to
+brew by {1}%.
+Witching Hour
+Increases the base stats of this pet
+by {2}% during the Year of the Witch.
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Witch_Pet,neu
+WITHER_SKELETON;4,WITHER_SKELETON,[Lvl {LVL}] Wither Skeleton,pet,Pets,"dungeon,mining,pet",5,,minecraft:skull,,NONE,"Mining Pet
+Defense: +{DEFENSE}
+Strength: +{STRENGTH}
+Crit Chance: +{CRIT_CHANCE}%
+Crit Damage: +{CRIT_DAMAGE}%
+Intelligence: +{INTELLIGENCE}
+Stronger Bones
+Take {0}% less damage from 
+Skeletal mobs.
+Wither Blood
+Deal {1}% more damage to  Wither
+mobs.
+Death's Touch
+Upon hitting an enemy inflict the
+wither effect for {2}% damage over 3
+seconds
+Does not stack
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Wither_Skeleton_Pet,neu
+WOLF;4,WOLF,[Lvl {LVL}] Wolf,pet,Pets,pet,5,,minecraft:skull,,NONE,"Combat Pet
+Health: +{HEALTH}
+True Defense: +{TRUE_DEFENSE}
+Crit Damage: +{CRIT_DAMAGE}%
+Speed: +{SPEED}
+Alpha Dog
+Take {0}% less damage from wolves
+Pack Leader
+Gain {1}  Crit Damage for every
+nearby wolf monster
+Max 10 wolves
+Combat Wisdom Boost
+Grants +{2}☯ Combat Wisdom.
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Wolf_Pet,neu
+ZOMBIE;4,ZOMBIE,[Lvl {LVL}] Zombie,pet,Pets,"mining,pet",5,,minecraft:skull,,NONE,"Combat Pet
+Health: +{HEALTH}
+Crit Damage: +{CRIT_DAMAGE}%
+Bite Shield
+Reduce the damage taken from
+zombies by {0}%.
+Rotten Blade
+Deal {1}% more damage to  Undead
+mobs
+Living Dead
+Increases all stats on Undead 
+armor by {2}%.
+Right-click to add this pet to your pet menu!
+LEGENDARY PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Zombie_Pet,neu
+PET,PET,Pet,item,Pets,,1,,SKULL_ITEM,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Pet,api

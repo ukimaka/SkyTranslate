@@ -1,0 +1,101 @@
+plugins {
+	id 'net.fabricmc.fabric-loom' version "${loom_version}"
+	id 'maven-publish'
+}
+
+evaluationDependsOn(':core')
+
+version = project.mod_version
+group = project.maven_group
+
+repositories {
+	mavenCentral()
+	maven {
+		name = 'Modrinth'
+		url = 'https://api.modrinth.com/maven'
+	}
+}
+
+dependencies {
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+	implementation project(':core')
+	implementation "org.xerial:sqlite-jdbc:${project.sqlite_version}"
+	include "org.xerial:sqlite-jdbc:${project.sqlite_version}"
+	compileOnly files('libs/hypixel-mod-api-1.0.3.jar')
+}
+
+loom {
+	mods {
+		"${project.archives_base_name}" {
+			sourceSet sourceSets.main
+		}
+	}
+}
+
+// Для воспроизводимой сборки берём снапшот базы из репозитория кода; при его отсутствии — рабочую копию владельца.
+def dataSrcDir = file('data_snapshot')
+if (!new File(dataSrcDir, 'items_by_category').isDirectory()) dataSrcDir = file('../SkyTranslate/data')
+def dataIndexFile = layout.buildDirectory.file('generated/data-index.txt')
+
+tasks.register('generateDataIndex') {
+	inputs.dir(new File(dataSrcDir, 'items_by_category'))
+	inputs.file(new File(dataSrcDir, 'glossary_draft.csv'))
+	outputs.file(dataIndexFile)
+	doLast {
+		def lines = []
+		fileTree(dir: new File(dataSrcDir, 'items_by_category'), include: '*.csv').files
+			.sort { it.name }
+			.each { lines << ('items_by_category/' + it.name) }
+		lines << 'glossary_draft.csv'
+		def out = dataIndexFile.get().asFile
+		out.parentFile.mkdirs()
+		out.text = lines.join('\n') + '\n'
+	}
+}
+
+processResources {
+	inputs.property 'version', project.version
+	dependsOn 'generateDataIndex'
+	filesMatching('fabric.mod.json') {
+		expand 'version': project.version
+	}
+	from(dataSrcDir) {
+		include 'items_by_category/*.csv'
+		include 'glossary_draft.csv'
+		include 'manifest.json'
+		into 'assets/skytranslate/data'
+	}
+	from(dataIndexFile) {
+		into 'assets/skytranslate/data'
+		rename { 'index.txt' }
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	options.release = 25
+	options.encoding = 'UTF-8'
+}
+
+java {
+	withSourcesJar()
+}
+
+jar {
+	inputs.property 'archivesName', project.archives_base_name
+	// Ядро — отдельный Gradle-модуль без Minecraft; в no-remap Loom его классы нужно положить в jar вручную.
+	dependsOn ':core:jar'
+	from(zipTree(project(':core').tasks.named('jar').flatMap { it.archiveFile }))
+	from('LICENSE') {
+		rename { "${it}_${project.archives_base_name}" }
+	}
+}
+
+publishing {
+	publications {
+		create('mavenJava', MavenPublication) {
+			from components.java
+		}
+	}
+}

@@ -1,0 +1,515 @@
+package ru.skytranslate.core.service;
+
+import ru.skytranslate.core.cache.StoredTranslation;
+import ru.skytranslate.core.cache.TranslationStore;
+import ru.skytranslate.core.config.Config;
+import ru.skytranslate.core.data.BaseData;
+import ru.skytranslate.core.data.ItemEntry;
+import ru.skytranslate.core.data.TranslationStatus;
+import ru.skytranslate.core.llm.LlmBatchResult;
+import ru.skytranslate.core.llm.LlmClient;
+import ru.skytranslate.core.llm.LlmItem;
+import ru.skytranslate.core.prompt.LlmPrompt;
+import ru.skytranslate.core.text.MaskedText;
+import ru.skytranslate.core.text.TextMasker;
+import ru.skytranslate.core.text.TermHint;
+import ru.skytranslate.core.text.TermValidator;
+import ru.skytranslate.core.text.TextNormalizer;
+
+import java.util.ArrayList;
+import java.util.LinkedHashMap;
+import java.util.LinkedHashSet;
+import java.util.List;
+import java.util.Locale;
+import java.util.Map;
+import java.util.Set;
+import java.util.concurrent.ConcurrentHashMap;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
+import java.util.concurrent.atomic.AtomicInteger;
+import java.util.function.Consumer;
+import java.util.logging.Level;
+import java.util.logging.Logger;
+
+/**
+ * Оркестратор перевода: ручная правка -> ручная база -> (REVIEW/KEEP) -> LLM-кэш -> LLM.
+ * Никогда не блокирует render thread: LLM-запросы уходят в пул, на промахе возвращается оригинал.
+ */
+public final class TranslationService {
+	private static final Logger LOG = Logger.getLogger("SkyTranslate");
+	/** Версия ключа auto-кэша: меняется при смене контракта маскирования/склонений, чтобы старые auto не подмешивались. */
+	public static final String CACHE_VERSION = "2";
+	public enum Origin { ORIGINAL, BASE, USER, LLM, PENDING }
+
+	public record Query(TranslationKind kind, String text, String itemId) {
+		public Query(TranslationKind kind, String text) { this(kind, text, null); }
+	}
+
+	public record Result(String text, Origin origin, boolean pending, String kind, String sourceText) {
+		public boolean translated() { return origin == Origin.BASE || origin == Origin.USER || origin == Origin.LLM; }
+	}
+
+	public record Event(TranslationKind kind, String sourceText, String translation, Origin origin) {}
+
+	private final Object baseLock = new Object();
+	private volatile BaseData base;
+	private final TranslationStore store;
+	private final Config config;
+	private final LlmClient llm;
+	private final ExecutorService executor;
+	private final Map<String, Boolean> pendingKeys = new ConcurrentHashMap<>();
+	/** Ключи, по которым LLM недавно ошиблась/вернула невалидный ответ: не долбим запросами каждый кадр. */
+	private final Map<String, Long> failedUntil = new ConcurrentHashMap<>();
+	/** Какие строки уже записаны в сборщик непереведённого в этой сессии (чтобы не писать каждый кадр). */
+	private final Set<String> missingRecorded = ConcurrentHashMap.newKeySet();
+	private final AtomicInteger queued = new AtomicInteger();
+	private volatile Consumer<Event> listener;
+	private volatile String lastError = "";
+	private volatile boolean budgetExceeded = false;
+	private volatile String lastPromptHash = "";
+
+	public TranslationService(BaseData base, TranslationStore store, Config config, LlmClient llm) {
+		this.base = base;
+		this.store = store;
+		this.config = config;
+		this.llm = llm;
+		this.executor = Executors.newFixedThreadPool(2, r -> {
+			Thread t = new Thread(r, "SkyTranslate-LLM");
+			t.setDaemon(true);
+			return t;
+		});
+	}
+
+	public void setListener(Consumer<Event> listener) { this.listener = listener; }
+
+	public BaseData base() { return base; }
+	public TranslationStore store() { return store; }
+	public Config config() { return config; }
+	public LlmClient llm() { return llm; }
+	public String lastError() { return lastError; }
+	public boolean budgetExceeded() { return budgetExceeded; }
+	public String lastPromptHash() { return lastPromptHash; }
+	public int pendingCount() { return pendingKeys.size(); }
+	public int queuedCount() { return queued.get(); }
+
+	public void reloadBase(BaseData newBase) {
+		synchronized (baseLock) { this.base = newBase; }
+	}
+
+	public boolean llmUsable() {
+		if (!config.llmEnabled || config.safeMode) {
+			if (config.safeMode && config.llmEnabled) {
+				// safe mode разрешает только локальные провайдеры
+				String url = config.provider.baseUrl == null ? "" : config.provider.baseUrl.toLowerCase(Locale.ROOT);
+				if (!(url.contains("localhost") || url.contains("127.0.0.1"))) return false;
+			} else return false;
+		}
+		if (!llm.isConfigured()) return false;
+		long[] u = store.usageToday();
+		if (config.provider.dailyRequests > 0 && u[0] >= config.provider.dailyRequests) { budgetExceeded = true; return false; }
+		if (config.provider.dailyTokens > 0 && u[1] + u[2] >= config.provider.dailyTokens) { budgetExceeded = true; return false; }
+		return true;
+	}
+
+	public Result translate(TranslationKind kind, String text, String itemId) {
+		List<Result> r = translateBatch(List.of(new Query(kind, text, itemId)), "", null, null);
+		return r.get(0);
+	}
+
+	public Result translate(TranslationKind kind, String text) { return translate(kind, text, null); }
+
+	/**
+	 * Батч: сначала ищем готовое (USER -> база -> LLM-кэш), остальное одним запросом отправляем в LLM.
+	 * @param context контекст для LLM (например, «тултип предмета Hyperion»); пустая строка допустима.
+	 * @param surface поверхность для сборщика непереведённого.
+	 */
+	public List<Result> translateBatch(List<Query> queries, String context, String surface, Consumer<List<Result>> onReady) {
+		List<Result> out = new ArrayList<>(queries.size());
+		if (queries.isEmpty()) return out;
+		if (!config.enabled) {
+			for (Query q : queries) out.add(new Result(q.text(), Origin.ORIGINAL, false, q.kind().id, q.text()));
+			return out;
+		}
+		BaseData b = base;
+		// Промежуточные данные для LLM-батча: индекс в out -> (mask, llmKey, query)
+		List<Integer> unresolvedIdx = new ArrayList<>();
+		List<MaskedText> masks = new ArrayList<>();
+		List<String> llmKeys = new ArrayList<>();
+		List<Query> unresolvedQueries = new ArrayList<>();
+		for (Query q : queries) {
+			String source = q.text() == null ? "" : q.text();
+			if (source.isBlank()) {
+				out.add(new Result(source, Origin.ORIGINAL, false, q.kind().id, source));
+				continue;
+			}
+			Result r = lookupReady(b, q, source);
+			if (r != null) {
+				out.add(r);
+				continue;
+			}
+			if (!groupEnabled(q.kind())) {
+				out.add(new Result(source, Origin.ORIGINAL, false, q.kind().id, source));
+				continue;
+			}
+			MaskedText mask = TextMasker.mask(source, b);
+			String llmKey = q.kind().id + "|v" + CACHE_VERSION + "|" + TextNormalizer.normalizeKey(mask.masked);
+			StoredTranslation cached = store.get(llmKey);
+			if (cached != null && !cached.isUser()) {
+				String restored = mask.restore(cached.translation());
+				if (restored != null) {
+					out.add(new Result(restored, Origin.LLM, false, q.kind().id, source));
+					continue;
+				}
+			}
+			long until = failedUntil.getOrDefault(llmKey, 0L);
+			if (until > System.currentTimeMillis()) {
+				// Недавняя ошибка/невалидный ответ: не повторяем запрос на каждом кадре.
+				out.add(new Result(source, Origin.ORIGINAL, false, q.kind().id, source));
+				recordMissingOnce(q.kind(), source, surface, llmKey);
+				continue;
+			}
+			// Нет готового перевода: оригинал + задача в LLM (если разрешено)
+			out.add(new Result(source, Origin.PENDING, true, q.kind().id, source));
+			int idx = out.size() - 1;
+			unresolvedIdx.add(idx);
+			masks.add(mask);
+			llmKeys.add(llmKey);
+			unresolvedQueries.add(q);
+		}
+		if (!unresolvedQueries.isEmpty()) {
+			boolean canLlm = llmUsable();
+			if (!canLlm || !config.llmEnabled) {
+				// Оригинал и сборщик непереведённого
+				for (int j = 0; j < unresolvedQueries.size(); j++) {
+					Query q = unresolvedQueries.get(j);
+					int idx = unresolvedIdx.get(j);
+					out.set(idx, new Result(q.text(), Origin.ORIGINAL, false, q.kind().id, q.text()));
+					recordMissingOnce(q.kind(), q.text(), surface, llmKeys.get(j));
+				}
+				if (config.llmEnabled && !canLlm && llm.isConfigured()) {
+					// причина: бюджет/ключ/safe mode — уже отражена в lastError/budgetExceeded
+				}
+			} else {
+				// Собираем батчи, соблюдая лимиты; дубликаты llmKey отправляем один раз.
+				Map<String, LlmItem> unique = new LinkedHashMap<>();
+				Map<String, MaskedText> maskByKey = new LinkedHashMap<>();
+				Map<String, Query> queryByKey = new LinkedHashMap<>();
+				for (int j = 0; j < unresolvedQueries.size(); j++) {
+					String key = llmKeys.get(j);
+					Query q = unresolvedQueries.get(j);
+					recordMissingOnce(q.kind(), q.text(), surface, key);
+					if (pendingKeys.containsKey(key)) continue;
+					if (!unique.containsKey(key)) {
+						String id = Integer.toString(unique.size());
+						unique.put(key, new LlmItem(id, q.kind(), masks.get(j).masked));
+						maskByKey.put(key, masks.get(j));
+						queryByKey.put(key, q);
+					}
+				}
+				if (!unique.isEmpty()) submitBatches(unique, maskByKey, queryByKey, out, unresolvedIdx, llmKeys, context, onReady);
+				else {
+					// всё уже в полёте: уведомим onReady не нужно — чат обновится по событию
+				}
+			}
+		}
+		return out;
+	}
+
+	/** Готовые переводы: USER -> база -> KEEP/REVIEW. */
+	private Result lookupReady(BaseData b, Query q, String source) {
+		String literalKey = q.kind().id + "|" + TextNormalizer.normalizeKey(source);
+		StoredTranslation user = store.getUser(literalKey);
+		if (user != null) return new Result(user.translation(), Origin.USER, false, q.kind().id, source);
+
+		if (!groupEnabled(q.kind())) return new Result(source, Origin.ORIGINAL, false, q.kind().id, source);
+
+		// Точное совпадение строки с ручным термином: не зависим от LLM и склонения.
+		String exactTerm = b.lookupTermExact(source);
+		if (exactTerm != null && !exactTerm.isBlank()) return new Result(exactTerm, Origin.BASE, false, q.kind().id, source);
+		if (b.isKeepTerm(source)) return new Result(source, Origin.ORIGINAL, false, q.kind().id, source);
+
+		// База
+		String baseRu = null;
+		boolean baseKeep = false, baseReview = false;
+		if (q.kind() == TranslationKind.ITEM_NAME) {
+			ItemEntry e = b.findItemByName(source);
+			if (e == null && q.itemId() != null) e = b.findById(q.itemId());
+			if (e != null) {
+				if (e.isNameManual()) baseRu = e.ruName;
+				else if (e.isNameKeep()) baseKeep = true;
+				else if (e.isNameReview()) baseReview = true;
+			}
+		} else if (q.kind() == TranslationKind.ITEM_LORE || q.kind() == TranslationKind.LORE_LINE) {
+			baseRu = b.lookupLoreLine(source);
+		} else if (q.kind() == TranslationKind.ABILITY) {
+			baseRu = b.lookupAbility(source);
+		} else if (q.kind() == TranslationKind.STAT) {
+			baseRu = b.lookupStat(source);
+		} else if (q.kind() == TranslationKind.NPC_NAME) {
+			ItemEntry e = b.findEntity("npc", source);
+			if (e != null && e.isNameManual()) baseRu = e.ruName;
+			else if (e != null) { baseKeep = e.isNameKeep(); baseReview = e.isNameReview(); }
+		} else if (q.kind() == TranslationKind.MOB_NAME) {
+			ItemEntry e = b.findEntity("mob", source);
+			if (e != null && e.isNameManual()) baseRu = e.ruName;
+			else if (e != null) { baseKeep = e.isNameKeep(); baseReview = e.isNameReview(); }
+		} else if (q.kind() == TranslationKind.LOCATION) {
+			ItemEntry e = b.findEntity("location", source);
+			if (e != null && e.isNameManual()) baseRu = e.ruName;
+			else if (e != null) { baseKeep = e.isNameKeep(); baseReview = e.isNameReview(); }
+		} else if (q.kind() == TranslationKind.ENCHANTMENT || q.kind() == TranslationKind.REFORGE
+				|| q.kind() == TranslationKind.RARITY || q.kind() == TranslationKind.UI
+				|| q.kind() == TranslationKind.MENU_TITLE || q.kind() == TranslationKind.SIDEBAR
+				|| q.kind() == TranslationKind.TAB || q.kind() == TranslationKind.ACTION_BAR
+				|| q.kind() == TranslationKind.TITLE || q.kind() == TranslationKind.BOSS_BAR
+				|| q.kind() == TranslationKind.SIGN) {
+			baseRu = b.lookupUi(source);
+		}
+		if (baseRu != null && !baseRu.isBlank()) {
+			// Ручной перевод (MANUAL) и ванильные UI-строки не трогаем даже при forceLlmEverything.
+			return new Result(baseRu, Origin.BASE, false, q.kind().id, source);
+		}
+		if (baseReview && config.showReview) {
+			// REVIEW-переводы базы: показываем только при включённой настройке; для этого нужен сам текст.
+			// lookupReady не хранит его в baseRu; обработаем в lookupReviewBase ниже.
+			String review = reviewBase(b, q, source);
+			if (review != null) return new Result(review, Origin.BASE, false, q.kind().id, source);
+		}
+		if (baseKeep && !(config.forceLlmEverything && llmUsable())) {
+			return new Result(source, Origin.ORIGINAL, false, q.kind().id, source);
+		}
+		return null; // нужен LLM
+	}
+
+	private String reviewBase(BaseData b, Query q, String source) {
+		if (q.kind() == TranslationKind.ITEM_NAME) {
+			ItemEntry e = b.findItemByName(source);
+			if (e == null && q.itemId() != null) e = b.findById(q.itemId());
+			if (e != null && e.isNameReview()) return e.ruName;
+		} else if (q.kind() == TranslationKind.NPC_NAME) {
+			ItemEntry e = b.findEntity("npc", source); if (e != null && e.isNameReview()) return e.ruName;
+		} else if (q.kind() == TranslationKind.MOB_NAME) {
+			ItemEntry e = b.findEntity("mob", source); if (e != null && e.isNameReview()) return e.ruName;
+		} else if (q.kind() == TranslationKind.LOCATION) {
+			ItemEntry e = b.findEntity("location", source); if (e != null && e.isNameReview()) return e.ruName;
+		}
+		return null;
+	}
+
+	private void submitBatches(Map<String, LlmItem> unique, Map<String, MaskedText> maskByKey,
+			Map<String, Query> queryByKey, List<Result> out, List<Integer> unresolvedIdx, List<String> llmKeys,
+			String context, Consumer<List<Result>> onReady) {
+		// Индекс ключа -> позиция в out (для обновления, если LLM успеет до возврата — не блокируем, просто вернём PENDING)
+		// Разбиваем по лимитам; один батч — один HTTP-запрос.
+		List<List<Map.Entry<String, LlmItem>>> chunks = new ArrayList<>();
+		List<Map.Entry<String, LlmItem>> cur = new ArrayList<>();
+		int chars = 0, items = 0;
+		for (Map.Entry<String, LlmItem> e : unique.entrySet()) {
+			int len = e.getValue().maskedText().length();
+			if (!cur.isEmpty() && (items >= Math.max(1, config.limits.maxBatchItems) || chars + len > Math.max(200, config.limits.maxBatchChars))) {
+				chunks.add(cur); cur = new ArrayList<>(); chars = 0; items = 0;
+			}
+			cur.add(e); chars += len; items++;
+		}
+		if (!cur.isEmpty()) chunks.add(cur);
+		for (List<Map.Entry<String, LlmItem>> chunk : chunks) {
+			List<LlmItem> itemsForReq = new ArrayList<>();
+			for (var e : chunk) itemsForReq.add(e.getValue());
+			for (var e : chunk) pendingKeys.put(e.getKey(), Boolean.TRUE);
+			queued.incrementAndGet();
+			executor.submit(() -> runBatch(chunk, maskByKey, queryByKey, context, onReady));
+		}
+	}
+
+	private void runBatch(List<Map.Entry<String, LlmItem>> chunk, Map<String, MaskedText> maskByKey,
+			Map<String, Query> queryByKey, String context, Consumer<List<Result>> onReady) {
+		try {
+			BaseData b = base;
+			String hash = LlmPrompt.hash(b, llm.model());
+			lastPromptHash = hash;
+			// Термины, которые встретились в исходниках батча: LLM обязана их использовать (в любой словоформе).
+			Map<String, List<TermHint>> requiredByKey = new LinkedHashMap<>();
+			List<TermHint> batchHints = new ArrayList<>();
+			Set<String> hintSeen = new LinkedHashSet<>();
+			for (var e : chunk) {
+				Query q = queryByKey.get(e.getKey());
+				List<TermHint> req = q == null ? List.of() : b.findTermHints(q.text());
+				requiredByKey.put(e.getKey(), req);
+				for (TermHint h : req) {
+					if (hintSeen.add(h.en().toLowerCase(Locale.ROOT))) batchHints.add(h);
+				}
+			}
+			String sysBase = LlmPrompt.systemPrompt(b, batchHints);
+			List<LlmItem> itemsForReq = new ArrayList<>();
+			for (var e : chunk) itemsForReq.add(e.getValue());
+			String extra = "";
+			for (int attempt = 0; attempt < 2; attempt++) {
+				LlmBatchResult res = llm.translate(itemsForReq, context, sysBase + extra);
+				store.addUsage(1, res.promptTokens, res.completionTokens);
+				if (!res.ok) {
+					lastError = res.error;
+					LOG.log(Level.WARNING, "LLM batch failed: {0} (HTTP {1})", new Object[]{res.error, res.httpStatus});
+					long until = System.currentTimeMillis() + (res.httpStatus == 429 ? 60_000L : 120_000L);
+					for (var e : chunk) { pendingKeys.remove(e.getKey()); failedUntil.put(e.getKey(), until); }
+					return;
+				}
+				lastError = "";
+				Map<String, String> restoredByKey = new LinkedHashMap<>();
+				Map<String, String> maskedByKey = new LinkedHashMap<>();
+				Map<String, String> invalidByKey = new LinkedHashMap<>();
+				List<String> violated = new ArrayList<>();
+				Set<String> violatedSeen = new LinkedHashSet<>();
+				for (var e : chunk) {
+					String key = e.getKey();
+					LlmItem item = e.getValue();
+					String translated = res.translations.get(item.id());
+					if (translated != null) translated = TextNormalizer.stripStress(translated);
+					MaskedText mask = maskByKey.get(key);
+					String restored = (translated == null || translated.isBlank() || mask == null) ? null : mask.restore(translated);
+					if (restored == null || restored.isBlank()) {
+						invalidByKey.put(key, translated == null ? "модель не вернула строку" : "потеряны/дублированы плейсхолдеры");
+						continue;
+					}
+					restoredByKey.put(key, restored);
+					maskedByKey.put(key, translated.trim());
+					for (TermHint miss : TermValidator.missing(restored, requiredByKey.getOrDefault(key, List.of()))) {
+						String v = miss.en() + " => " + miss.ru();
+						if (violatedSeen.add(v)) violated.add(v);
+					}
+				}
+				if (!violated.isEmpty() && attempt == 0 && invalidByKey.size() < chunk.size()) {
+					LOG.log(Level.INFO, "LLM didn''t use required terms {0}; retrying once with stricter prompt", violated);
+					extra = "\nВАЖНО: в предыдущем ответе не использованы обязательные термины: " + String.join("; ", violated)
+							+ ". Обязательно используй их в правильной форме (склонение/число допустимо), не заменяй синонимами. Верни JSON заново для всех id.";
+					continue;
+				}
+				if (!violated.isEmpty()) LOG.log(Level.WARNING, "LLM term validation failed after retry: {0}", violated);
+				if (!invalidByKey.isEmpty()) LOG.log(Level.WARNING, "LLM returned no/invalid translation: {0}", invalidByKey);
+				List<Event> events = new ArrayList<>();
+				for (var e : chunk) {
+					String key = e.getKey();
+					LlmItem item = e.getValue();
+					Query q = queryByKey.get(key);
+					String sourceText = q == null ? item.maskedText() : q.text();
+					String restored = restoredByKey.get(key);
+					if (restored == null) {
+						failedUntil.put(key, System.currentTimeMillis() + 300_000L);
+						pendingKeys.remove(key);
+						continue;
+					}
+					MaskedText mask = maskByKey.get(key);
+					// Храним версию с плейсхолдерами: она переиспользуется для других чисел.
+					String maskedTranslation = maskedByKey.get(key);
+					store.putLlm(key, item.kind().id, sourceText, TextNormalizer.normalizeKey(mask.masked), maskedTranslation,
+							context, llm.model(), hash);
+					store.removeMissing(item.kind().id, TextNormalizer.normalizeKey(sourceText));
+					pendingKeys.remove(key);
+					events.add(new Event(item.kind(), sourceText, restored, Origin.LLM));
+				}
+				if (!events.isEmpty()) {
+					Consumer<Event> l = listener;
+					if (l != null) for (Event ev : events) { try { l.accept(ev); } catch (Exception ignored) { } }
+				}
+				return;
+			}
+		} catch (Exception ex) {
+			lastError = "Ошибка перевода: " + (ex.getMessage() == null ? ex.getClass().getSimpleName() : ex.getMessage());
+			LOG.log(Level.WARNING, "LLM batch exception", ex);
+			for (var e : chunk) { pendingKeys.remove(e.getKey()); failedUntil.put(e.getKey(), System.currentTimeMillis() + 120_000L); }
+		} finally {
+			for (var e : chunk) pendingKeys.remove(e.getKey());
+			queued.decrementAndGet();
+		}
+	}
+
+	private void recordMissingOnce(TranslationKind kind, String source, String surface, String dedupeKey) {
+		if (!config.collectMissing || source == null || source.isBlank()) return;
+		if (dedupeKey != null && !missingRecorded.add(dedupeKey)) return;
+		String norm = TextNormalizer.normalizeKey(source);
+		if (norm.isEmpty()) return;
+		store.recordMissing(kind.id, source, norm, surface);
+	}
+
+	private static String abbreviate(String s) {
+		if (s == null) return "";
+		return s.length() <= 80 ? s : s.substring(0, 80) + "…";
+	}
+
+	public boolean groupEnabled(TranslationKind kind) {
+		Config.Groups g = config.groups;
+		return switch (kind) {
+			case ITEM_NAME -> g.itemNames;
+			case ITEM_LORE, LORE_LINE -> g.itemLore;
+			case ABILITY -> g.abilities;
+			case ENCHANTMENT -> g.enchantments;
+			case REFORGE -> g.reforges;
+			case STAT -> g.stats;
+			case RARITY -> g.rarities;
+			case UI, MENU_TITLE, SIDEBAR, TAB, ACTION_BAR, TITLE, BOSS_BAR, SIGN -> g.ui;
+			case NPC_NAME -> g.npcs;
+			case MOB_NAME -> g.mobs;
+			case LOCATION -> g.locations;
+			case CHAT_NPC, QUEST -> g.npcDialogue;
+			case CHAT_SYSTEM -> g.systemMessages;
+			case PLAYER_CHAT -> !"OFF".equalsIgnoreCase(config.chat.playerMode);
+		};
+	}
+
+	/** Ручная правка из UI: сохраняется как USER и перекрывает базу/auto. */
+	public boolean saveUser(TranslationKind kind, String source, String translation) {
+		String literalKey = kind.id + "|" + TextNormalizer.normalizeKey(source);
+		boolean ok = store.putUser(literalKey, kind.id, source, translation);
+		if (ok) store.removeMissing(kind.id, TextNormalizer.normalizeKey(source));
+		if (ok) {
+			Consumer<Event> l = listener;
+			if (l != null) { try { l.accept(new Event(kind, source, translation, Origin.USER)); } catch (Exception ignored) { } }
+		}
+		return ok;
+	}
+
+	/** Перевод для показа человеку: для auto подставляет числа/термины обратно из плейсхолдеров. */
+	public String displayTranslation(ru.skytranslate.core.cache.StoredTranslation t) {
+		if (t == null) return "";
+		if (t.isUser()) return t.translation();
+		try {
+			MaskedText m = TextMasker.mask(t.sourceText(), base);
+			String r = m.restore(t.translation());
+			return r == null || r.isBlank() ? t.translation() : r;
+		} catch (Throwable ignored) {
+			return t.translation();
+		}
+	}
+
+	/** Удалить и ручную правку, и auto для строки (полный сброс). */
+	public boolean deleteEntry(TranslationKind kind, String source) {
+		String literalKey = kind.id + "|" + TextNormalizer.normalizeKey(source);
+		MaskedText mask = TextMasker.mask(source, base);
+		String llmKey = kind.id + "|v" + CACHE_VERSION + "|" + TextNormalizer.normalizeKey(mask.masked);
+		boolean a = store.delete(literalKey);
+		boolean b = store.delete(llmKey);
+		return a || b;
+	}
+
+	/** Удалить ручную правку/auto для строки (возврат к базе). */
+	public boolean forget(TranslationKind kind, String source) {
+		String literalKey = kind.id + "|" + TextNormalizer.normalizeKey(source);
+		StoredTranslation u = store.getUser(literalKey);
+		if (u != null) return store.delete(literalKey);
+		// auto ищем по llmKey
+		MaskedText mask = TextMasker.mask(source, base);
+		String llmKey = kind.id + "|v" + CACHE_VERSION + "|" + TextNormalizer.normalizeKey(mask.masked);
+		return store.delete(llmKey);
+	}
+
+	public String statusSummary() {
+		long[] u = store.usageToday();
+		return "LLM: " + (llmUsable() ? "готов" : (config.llmEnabled ? (llm.isConfigured() ? (budgetExceeded ? "бюджет исчерпан" : "недоступен") : "нет ключа") : "выключен"))
+				+ " • запросов сегодня: " + u[0] + " • токенов: " + (u[1] + u[2])
+				+ " • кэш: " + store.count() + " • непереведённых: " + store.missingCount()
+				+ (lastError.isBlank() ? "" : " • ошибка: " + lastError);
+	}
+
+	public void close() {
+		executor.shutdownNow();
+	}
+}

@@ -1,0 +1,151 @@
+id,base_id,name_en,kind,category,tags,variants,tier,itemid,ru_name,name_status,lore_en,ru_lore,lore_status,wiki_url,source
+BATTLE_DISC,BATTLE_DISC,Battle Disc,item,Music Discs,,1,RARE,minecraft:record_13,,NONE,"Place this inside a jukebox to play a
+battle song!
+Blast in Banter Battle
+By ShinkoNet
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Battle_Disc,neu
+VINYL_BUZZIN_BEATS,VINYL_BUZZIN_BEATS,Buzzin' Beats Vinyl,item,Music Discs,farming,1,UNCOMMON,minecraft:paper,,NONE,"Place in a Chirping Stereo to play
+funky tunes for  Pests.
+When playing, this vinyl attracts
+Mosquito Pests.
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Buzzin%27_Beats_Vinyl,neu
+BUZZYBEES_FANTABULOUS_DISCO_DESTINATION,BUZZYBEES_FANTABULOUS_DISCO_DESTINATION,Buzzybee's Fantabulous Disco Destination,item,Music Discs,farming,1,UNCOMMON,minecraft:mob_spawner,,NONE,"Place this in your Garden and fill it
+with Pest Vinyls.
+Offline  Pests will spawn within 10
+blocks of this if their Pest Vinyl has
+been placed in this.
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Buzzybee%27s_Fantabulous_Disco_Destination,neu
+CARROT_COLORED_VINYL_SET,CARROT_COLORED_VINYL_SET,Empty Carrot-Colored Vinyl Set,item,Music Discs,"farming,mining",1,RARE,minecraft:hopper_minecart,,NONE,"Fill this with any 5 Pest Vinyls.
+Once full, you may gift this to a
+Visitor to charm them.
+Charmed Visitors can give better
+rewards next time they visit!
+Vinyls: 0/5
+Right-click to open!
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Empty_Carrot-Colored_Vinyl_Set,neu
+VINYL_CICADA_SYMPHONY,VINYL_CICADA_SYMPHONY,Cicada Symphony Vinyl,item,Music Discs,farming,1,UNCOMMON,minecraft:paper,,NONE,"Place in a Chirping Stereo to play
+funky tunes for  Pests.
+When playing, this vinyl attracts
+Locust Pests.
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Cicada_Symphony_Vinyl,neu
+DUNGEON_DISC_2,DUNGEON_DISC_2,Clown Disc,item,Music Discs,dungeon,1,EPIC,minecraft:record_mellohi,,NONE,"Place this inside a jukebox to play a
+dungeon song!
+Superior Judgement
+By SirCatcelot
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Clown_Disc,neu
+VINYL_CRICKET_CHOIR,VINYL_CRICKET_CHOIR,Cricket Choir Vinyl,item,Music Discs,farming,1,UNCOMMON,minecraft:paper,,NONE,"Place in a Chirping Stereo to play
+funky tunes for  Pests.
+When playing, this vinyl attracts
+Cricket Pests.
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Cricket_Choir_Vinyl,neu
+DISCRITE,DISCRITE,Discrite,item,Music Discs,rift,1,RARE,minecraft:skull,,NONE,"Consume to boost your  Health and
+ Rift Time for 60m.
+Keep this item in your inventory to
+increase the bonus up to +150
+Health and +150 Rift Time, at which
+point the item evolves!
+Current Bonus: +0 Health
+PRO TIP!
+Bonus  Rift Time will be granted
+whenever you enter the Rift- only
+while this item is active!
+X Rift-Exportable X
+Loses motes value when crossing
+dimensions.
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Discrite,neu
+DUNGEON_DISC_1,DUNGEON_DISC_1,Dungeon Disc,item,Music Discs,dungeon,1,EPIC,minecraft:record_stal,,NONE,"Place this inside a jukebox to play a
+dungeon song!
+Dungeon Drama
+By ShinkoNet
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Dungeon_Disc,neu
+VINYL_DYNAMITES,VINYL_DYNAMITES,DynaMITES Vinyl,item,Music Discs,farming,1,UNCOMMON,minecraft:paper,,NONE,"Place in a Chirping Stereo to play
+funky tunes for  Pests.
+When playing, this vinyl attracts Mite
+Pests.
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/DynaMITES_Vinyl,neu
+VINYL_EARTHWORM_ENSEMBLE,VINYL_EARTHWORM_ENSEMBLE,Earthworm Ensemble Vinyl,item,Music Discs,farming,1,UNCOMMON,minecraft:paper,,NONE,"Place in a Chirping Stereo to play
+funky tunes for  Pests.
+When playing, this vinyl attracts
+Earthworm Pests.
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Earthworm_Ensemble_Vinyl,neu
+VINYL_FIREFLY,VINYL_FIREFLY,Firefly in the Hole Vinyl,item,Music Discs,farming,1,UNCOMMON,minecraft:record_blocks,,NONE,"Place in a Chirping Stereo to play
+funky tunes for  Pests.
+When playing, this vinyl attracts
+Firefly Pests.
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Firefly_in_the_Hole_Vinyl,neu
+VINYL_IMAGINE_DRAGONFLIES,VINYL_IMAGINE_DRAGONFLIES,Imagine Dragonflies Vinyl,item,Music Discs,farming,1,UNCOMMON,minecraft:paper,,NONE,"Place in a Chirping Stereo to play
+funky tunes for  Pests.
+When playing, this vinyl attracts
+Dragonfly Pests.
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Imagine_Dragonflies_Vinyl,neu
+RECORD_11,RECORD_11,Music Disc - 11,item,Music Discs,,1,UNCOMMON,minecraft:record_11,,NONE,UNCOMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Music_Disc_-_11,neu
+GOLD_RECORD,GOLD_RECORD,Music Disc - 13,item,Music Discs,,1,UNCOMMON,minecraft:record_13,,NONE,UNCOMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Music_Disc_-_13,neu
+RECORD_3,RECORD_3,Music Disc - Blocks,item,Music Discs,,1,UNCOMMON,minecraft:record_blocks,,NONE,UNCOMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Music_Disc_-_Blocks,neu
+GREEN_RECORD,GREEN_RECORD,Music Disc - Cat,item,Music Discs,,1,UNCOMMON,minecraft:record_cat,,NONE,UNCOMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Music_Disc_-_Cat,neu
+RECORD_4,RECORD_4,Music Disc - Chirp,item,Music Discs,,1,UNCOMMON,minecraft:record_chirp,,NONE,UNCOMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Music_Disc_-_Chirp,neu
+RECORD_5,RECORD_5,Music Disc - Far,item,Music Discs,,1,UNCOMMON,minecraft:record_far,,NONE,UNCOMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Music_Disc_-_Far,neu
+RECORD_6,RECORD_6,Music Disc - Mall,item,Music Discs,,1,UNCOMMON,minecraft:record_mall,,NONE,UNCOMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Music_Disc_-_Mall,neu
+RECORD_7,RECORD_7,Music Disc - Mellohi,item,Music Discs,,1,UNCOMMON,minecraft:record_mellohi,,NONE,UNCOMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Music_Disc_-_Mellohi,neu
+RECORD_8,RECORD_8,Music Disc - Stal,item,Music Discs,,1,UNCOMMON,minecraft:record_stal,,NONE,UNCOMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Music_Disc_-_Stal,neu
+RECORD_9,RECORD_9,Music Disc - Strad,item,Music Discs,,1,UNCOMMON,minecraft:record_strad,,NONE,UNCOMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Music_Disc_-_Strad,neu
+RECORD_12,RECORD_12,Music Disc - Wait,item,Music Discs,,1,UNCOMMON,minecraft:record_wait,,NONE,UNCOMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Music_Disc_-_Wait,neu
+RECORD_10,RECORD_10,Music Disc - Ward,item,Music Discs,,1,UNCOMMON,minecraft:record_ward,,NONE,UNCOMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Music_Disc_-_Ward,neu
+DUNGEON_DISC_5,DUNGEON_DISC_5,Necron Disc,item,Music Discs,dungeon,1,EPIC,minecraft:record_13,,NONE,"Place this inside a jukebox to play a
+dungeon song!
+Necron Doom
+By ShinkoNet
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Necron_Disc,neu
+VINYL_BEETLE,VINYL_BEETLE,Not Just a Pest Vinyl,item,Music Discs,farming,1,UNCOMMON,minecraft:paper,,NONE,"Place in a Chirping Stereo to play
+funky tunes for  Pests.
+When playing, this vinyl attracts
+Beetle Pests.
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Not_Just_a_Pest_Vinyl,neu
+DUNGEON_DISC_4,DUNGEON_DISC_4,Old Disc,item,Music Discs,dungeon,1,LEGENDARY,minecraft:record_11,,NONE,"Place this inside a jukebox to play a
+dungeon song!
+The Wither King
+By ShinkoNet
+LEGENDARY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Old_Disc,neu
+VINYL_PRAY_FOR_ME,VINYL_PRAY_FOR_ME,Pray For Me Vinyl,item,Music Discs,farming,1,UNCOMMON,minecraft:paper,,NONE,"Place in a Chirping Stereo to play
+funky tunes for  Pests.
+When playing, this vinyl attracts
+Praying Mantis Pests.
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pray_For_Me_Vinyl,neu
+VINYL_PRETTY_FLY,VINYL_PRETTY_FLY,Pretty Fly Vinyl,item,Music Discs,farming,1,UNCOMMON,minecraft:paper,,NONE,"Place in a Chirping Stereo to play
+funky tunes for  Pests.
+When playing, this vinyl attracts Fly
+Pests.
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pretty_Fly_Vinyl,neu
+VINYL_RODENT_REVOLUTION,VINYL_RODENT_REVOLUTION,Rodent Revolution Vinyl,item,Music Discs,"farming,fishing",1,UNCOMMON,minecraft:paper,,NONE,"Place in a Chirping Stereo to play
+funky tunes for  Pests.
+When playing, this vinyl attracts Rat
+Pests.
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rodent_Revolution_Vinyl,neu
+VINYL_SLOW_AND_GROOVY,VINYL_SLOW_AND_GROOVY,Slow and Groovy Vinyl,item,Music Discs,farming,1,UNCOMMON,minecraft:paper,,NONE,"Place in a Chirping Stereo to play
+funky tunes for  Pests.
+When playing, this vinyl attracts Slug
+Pests.
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Slow_and_Groovy_Vinyl,neu
+SPOOKY_DISC,SPOOKY_DISC,Spooky Disc,item,Music Discs,event,1,RARE,minecraft:record_cat,,NONE,"Place this inside a jukebox to play a
+spooky song!
+Hallow Hallow
+By ShinkoNet
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Spooky_Disc,neu
+DUNGEON_DISC_3,DUNGEON_DISC_3,Watcher Disc,item,Music Discs,dungeon,1,EPIC,minecraft:record_strad,,NONE,"Place this inside a jukebox to play a
+dungeon song!
+The Watcher
+By ShinkoNet
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Watcher_Disc,neu
+VINYL_WINGS_OF_HARMONY,VINYL_WINGS_OF_HARMONY,Wings of Harmony Vinyl,item,Music Discs,farming,1,UNCOMMON,minecraft:paper,,NONE,"Place in a Chirping Stereo to play
+funky tunes for  Pests.
+When playing, this vinyl attracts Moth
+Pests.
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Wings_of_Harmony_Vinyl,neu
+WINTER_DISC,WINTER_DISC,Winter Disc,item,Music Discs,,1,RARE,minecraft:record_strad,,NONE,"Place this inside a jukebox to play a
+winter song!
+Let Them Eat Cake
+By ShinkoNet
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Winter_Disc,neu
+LAPIS_LEGACY_DISC,LAPIS_LEGACY_DISC,Gunpowder Mines Legacy Disc,item,Music Discs,new_2026_12_08,1,RARE,minecraft:record_12,,NONE,"Place this inside a jukebox to play an ambient song!
+
+Ambient Caves
+ By ShinkoNet",,TODO,https://hypixelskyblock.minecraft.wiki/w/Gunpowder_Mines_Legacy_Disc,api

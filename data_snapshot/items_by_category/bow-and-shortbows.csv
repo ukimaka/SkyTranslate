@@ -1,0 +1,438 @@
+id,base_id,name_en,kind,category,tags,variants,tier,itemid,ru_name,name_status,lore_en,ru_lore,lore_status,wiki_url,source
+AIMING_BOW,AIMING_BOW,Aiming Bow,item,Bow and Shortbows,,1,EPIC,BOW,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Aiming_Bow,api
+ARTISANAL_SHORTBOW,ARTISANAL_SHORTBOW,Artisanal Shortbow,item,Bow and Shortbows,,1,RARE,minecraft:bow,,NONE,"Damage: +40
+Shot Cooldown: 0.5s
+Shortbow: Instantly shoots!
+This item can be reforged!
+❣ Requires Combat Skill 4.
+RARE BOW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Artisanal_Shortbow,neu
+BINGBOW,BINGBOW,Bingbow,item,Bow and Shortbows,,1,,minecraft:bow,,NONE,"Damage: +210
+Strength: +100
+Shot Cooldown: 0.5s
+Your arrows have a 20% chance to
+bounce to another target after it
+hits something. (max 2 bounces)
+Shortbow: Instantly shoots!
+This item can be reforged!
+* Soulbound *
+EPIC BOW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bingbow,neu
+BONE_BOOMERANG,BONE_BOOMERANG,Bonemerang,item,Bow and Shortbows,"dungeon,mining",1,LEGENDARY,minecraft:bone,,NONE,"Gear Score: 440
+Damage: +270
+Strength: +130
+Ability: Swing  RIGHT CLICK
+Throw the bone a short distance,
+dealing the damage an arrow would.
+Deals double damage when coming
+back. Pierces up to 10 foes.
+This item can be reforged!
+❣ Requires The Catacombs Floor IV Completion.
+LEGENDARY DUNGEON BOW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bonemerang,neu
+BOW,BOW,Bow,item,Bow and Shortbows,,1,,minecraft:bow,,NONE,"Damage: +30
+This item can be reforged!
+COMMON BOW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bow,neu
+BREAD_BOWL,BREAD_BOWL,Bread Bowl,item,Bow and Shortbows,,1,SPECIAL,minecraft:skull,,NONE,"Can be gifted to another player to
+show your appreciation towards them.
+Back in the time of Helios, being
+gifted a Bread Bowl was seen as an
+immense honor.
+Right-click a player to gift!
+* Co-op Soulbound *
+SPECIAL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bread_Bowl,neu
+BRONZE_BOWL,BRONZE_BOWL,Bronze Bowl,item,Bow and Shortbows,,1,UNCOMMON,minecraft:paper,,NONE,"A broken old bowl. Maybe you can
+use it to upgrade your Ship?
+Right-click to view recipes!
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bronze_Bowl,neu
+CANDY_BOWL,CANDY_BOWL,Candy Bowl,item,Bow and Shortbows,,1,,minecraft:skull,,NONE,"Furniture
+Halloween Cosmetic
+This exclusive Halloween cosmetic
+can be placed on your island or
+traded.
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Candy_Bowl,neu
+DEATH_BOW,DEATH_BOW,Death Bow,item,Bow and Shortbows,"dungeon,mining",1,EPIC,minecraft:bow,,NONE,"Gear Score: 340
+Damage: +300
+Deals +100% damage to  Undead
+mobs.
+Your arrows have a 50% chance to
+bounce to another target after it
+hits something.
+This item can be reforged!
+❣ Requires The Catacombs Floor VI Completion.
+EPIC DUNGEON BOW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Death_Bow,neu
+DECENT_BOW,DECENT_BOW,Decent Bow,item,Bow and Shortbows,,1,UNCOMMON,minecraft:bow,,NONE,"Damage: +45
+This item can be reforged!
+UNCOMMON BOW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Decent_Bow,neu
+DRAGON_SHORTBOW,DRAGON_SHORTBOW,Dragon Shortbow,item,Bow and Shortbows,,1,EPIC,minecraft:bow,,NONE,"Damage: +120
+Strength: +40
+Crit Chance: +15%
+Crit Damage: +50%
+Shot Cooldown: 0.5s
+Dragon Tracer V
+Arrows home towards dragons if
+they are within 10 blocks.
+Some of your enchantments require
+a higher Enchanting level!
+Ability: Dragon Stalker
+Deal 15% bonus damage to Dragons.
+Shortbow: Instantly shoots!
+This item can be reforged!
+* Co-op Soulbound *
+EPIC BOW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Dragon_Shortbow,neu
+END_STONE_BOW,END_STONE_BOW,End Stone Bow,item,Bow and Shortbows,mining,1,EPIC,minecraft:bow,,NONE,"Damage: +140
+Ability: Extreme Focus  LEFT CLICK
+Consumes all your mana, and your next hit will
+deal that much more damage!
+This item can be reforged!
+❣ Requires Combat Skill 15.
+EPIC BOW",,TODO,https://hypixelskyblock.minecraft.wiki/w/End_Stone_Bow,neu
+ENDER_BOW,ENDER_BOW,Ender Bow,item,Bow and Shortbows,,1,RARE,minecraft:bow,,NONE,"Damage: +60
+Ability: Ender Warp  LEFT CLICK
+Shoots an Ender Pearl. Upon landing you deal
+damage to all Monsters in a 8 block radius for
+10% of their  Health. (Max 500 damage)
+Mana Cost: 50
+Cooldown: 5s
+This item can be reforged!
+RARE BOW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ender_Bow,neu
+EXPLOSIVE_BOW,EXPLOSIVE_BOW,Explosive Bow,item,Bow and Shortbows,,1,EPIC,minecraft:bow,,NONE,"Damage: +100
+Strength: +20
+Ability: Explosive Shot
+Creates an explosion on impact!
+Every Monster caught in this
+explosion takes the full damage of
+the weapon!
+Acts as Superboom TNT!
+This item can be reforged!
+EPIC BOW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Explosive_Bow,neu
+FRUIT_BOWL,FRUIT_BOWL,Fruit Bowl,item,Bow and Shortbows,farming,1,RARE,minecraft:skull,,NONE,"Consumable
+Click on a player while holding this
+item to add the name of their profile
+to this item.
+Find one of each default profile
+name to permanently consume this
+item and permanently gain +1☯
+Farming Wisdom and 250,000 Coins.
+Names missing:
+Apple, Banana, Blueberry, Cucumber, Coconut,
+Grapes, Kiwi, Lemon, Lime, Mango, Orange,
+Papaya, Pineapple, Peach, Pear, Pomegranate,
+Raspberry, Strawberry, Tomato, Watermelon,
+Zucchini
+You may only gain the bonus once!
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fruit_Bowl,neu
+ARCHER_DUNGEON_ABILITY_3,ARCHER_DUNGEON_ABILITY_3,Healing Bow,item,Bow and Shortbows,,1,RARE,BOW,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Healing_Bow,api
+HURRICANE_BOW,HURRICANE_BOW,Hurricane Bow,item,Bow and Shortbows,"farming,mining",1,EPIC,minecraft:bow,,NONE,"Damage: +120
+Strength: +50
+Ability: Tempest
+The more kills you get using this bow
+the more powerful it becomes! Reach
+250 kills to unlock its full potential.
+Next Upgrade: Double Shot (0/20)
+Kills: 0
+This item can be reforged!
+EPIC BOW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hurricane_Bow,neu
+JUJU_SHORTBOW,JUJU_SHORTBOW,Juju Shortbow,item,Bow and Shortbows,slayer,1,EPIC,minecraft:bow,,NONE,"Damage: +310
+Strength: +40
+Crit Chance: +10%
+Crit Damage: +110%
+Shot Cooldown: 0.5s
+Hits 3 mobs on impact.
+Can damage endermen.
+Shortbow: Instantly shoots!
+This item can be reforged!
+☠ Requires Enderman Slayer 5.
+EPIC BOW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Juju_Shortbow,neu
+LARGE_FISH_BOWL,LARGE_FISH_BOWL,Large Fish Bowl,item,Bow and Shortbows,fishing,1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+Doubles the odds of fishing a rare
+Shard.
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Large_Fish_Bowl,neu
+LAST_BREATH,LAST_BREATH,Last Breath,item,Bow and Shortbows,"dungeon,mining",1,LEGENDARY,minecraft:bow,,NONE,"Gear Score: 460
+Damage: +200
+Strength: +180
+Crit Damage: +50%
+Reduces the defense of your target
+by 10% of their max  Defense on
+hit, stacking up to 5 times.
+This item can be reforged!
+❣ Requires The Catacombs Floor V Completion.
+LEGENDARY DUNGEON BOW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Last_Breath,neu
+MACHINE_GUN_BOW,MACHINE_GUN_BOW,Machine Gun Shortbow,item,Bow and Shortbows,"dungeon,mining",1,RARE,minecraft:bow,,NONE,"Gear Score: 105
+Damage: +75
+Strength: +20
+Crit Damage: +12%
+Shot Cooldown: 0.5s
+Ability: Rapid Fire  RIGHT CLICK
+Shoots 5 Arrows per second for 8
+seconds! Arrows deal 70% of what
+they would normally deal.
+Cooldown: 100s
+Shortbow: Instantly shoots!
+This item can be reforged!
+❣ Requires Catacombs Skill 2.
+RARE DUNGEON BOW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Machine_Gun_Shortbow,neu
+MAGMA_BOW,MAGMA_BOW,Magma Bow,item,Bow and Shortbows,,1,EPIC,minecraft:bow,,NONE,"Damage: +100
+Strength: +100
+Ability: Arrow Infusion  ON SHOOT
+Consumes 1 Magma Cream from the
+Inventory or Quiver to double the
+damage per shot.
+This item can be reforged!
+EPIC BOW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Magma_Bow,neu
+MEDIUM_FISH_BOWL,MEDIUM_FISH_BOWL,Medium Fish Bowl,item,Bow and Shortbows,fishing,1,UNCOMMON,minecraft:skull,,NONE,"Accessory Power: +5
+Increase the odds of fishing a rare
+Shard by 60%.
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Medium_Fish_Bowl,neu
+MOSQUITO_BOW,MOSQUITO_BOW,Mosquito Shortbow,item,Bow and Shortbows,slayer,1,LEGENDARY,minecraft:bow,,NONE,"Damage: +319
+Strength: +151
+Crit Damage: +39%
+Vitality: +20
+Shot Cooldown: 0.5s
+Ability: Eggsecute
+Arrows fired from this weapon deal
+3x damage to Egg Sacs spawned by
+the Tarantula Broodfather!
+Ability: Nasty Bite  LEFT CLICK
+Shoot an enhanced shot, healing you
+for 189❤ Health on hit.
+Vitality Cost: 10
+Shortbow: Instantly shoots!
+This item can be reforged!
+☠ Requires Spider Slayer 7.
+LEGENDARY BOW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Mosquito_Shortbow,neu
+PRISMARINE_BOW,PRISMARINE_BOW,Prismarine Bow,item,Bow and Shortbows,fishing,1,UNCOMMON,minecraft:bow,,NONE,"Damage: +50
+Strength: +25
+Ability: Arrow Infusion  ON SHOOT
+Consumes Prismarine Shards in your
+Inventory or Quiver which can harm
+sea creatures and deal +300%
+damage to Squids, Guardians and
+Elder Guardians.
+This item can be reforged!
+UNCOMMON BOW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Prismarine_Bow,neu
+RAYGUN,RAYGUN,Raygun,item,Bow and Shortbows,,1,UNOBTAINABLE,BOW,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Raygun,api
+RUNAANS_BOW,RUNAANS_BOW,Runaan's Bow,item,Bow and Shortbows,,1,LEGENDARY,minecraft:bow,,NONE,"Damage: +160
+Strength: +50
+Ability: Triple Shot
+Shoots 3 arrows at a time! The 2
+extra arrows deal 40% of the
+damage and home to targets.
+This item can be reforged!
+LEGENDARY BOW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Runaan%27s_Bow,neu
+SAVANA_BOW,SAVANA_BOW,Savanna Bow,item,Bow and Shortbows,,1,UNCOMMON,minecraft:bow,,NONE,"Damage: +50
+All damage dealt with this bow is
+doubled.
+This item can be reforged!
+UNCOMMON BOW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Savanna_Bow,neu
+SKELETON_LORD_BOW,SKELETON_LORD_BOW,Skeleton Lord Bow,item,Bow and Shortbows,,1,EPIC,BOW,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Skeleton_Lord_Bow,api
+SLIME_BOW,SLIME_BOW,Slime Bow,item,Bow and Shortbows,,1,EPIC,minecraft:bow,,NONE,"Damage: +100
+Crit Damage: +50%
+Ability: Arrow Infusion  ON SHOOT
+Will consume Slimeballs in your
+Inventory or Quiver to deal 5x
+damage to Magma Cubes and Slimes.
+This item can be reforged!
+EPIC BOW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Slime_Bow,neu
+SMALL_FISH_BOWL,SMALL_FISH_BOWL,Small Fish Bowl,item,Bow and Shortbows,fishing,1,COMMON,minecraft:skull,,NONE,"Accessory Power: +3
+Increase the odds of fishing a rare
+Shard by 30%.
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Small_Fish_Bowl,neu
+SNIPER_BOW,SNIPER_BOW,Sniper Bow,item,Bow and Shortbows,"dungeon,mining",1,EPIC,minecraft:bow,,NONE,"Gear Score: 95
+Damage: +94
+Crit Damage: +1%
+Allows you to shoot arrows much
+further!
+This item can be reforged!
+❣ Requires Catacombs Skill 10.
+RARE DUNGEON BOW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Sniper_Bow,neu
+SOULS_REBOUND,SOULS_REBOUND,Souls Rebound,item,Bow and Shortbows,,1,EPIC,minecraft:bow,,NONE,"Damage: +450
+Your arrows mark enemies you hit
+for 5 seconds. Marked Enemies don't
+take damage from you, once the mark
+expires the target will receive a
+burst of damage equal to all the
+damage dealt during the mark
+increased by up to 10%.
+This item is Arachnal !
+This item can be reforged!
+EPIC BOW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Souls_Rebound,neu
+CRYPT_BOW,CRYPT_BOW,Soulstealer Bow,item,Bow and Shortbows,"dungeon,mining",1,RARE,minecraft:bow,,NONE,"Gear Score: 129
+Strength: +50
+Intelligence: +157
+Replaces the arrows that you shoot
+with exploding wither skulls!
+This item can be reforged!
+❣ Requires Catacombs Skill 5.
+RARE DUNGEON BOW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Soulstealer_Bow,neu
+SPIDER_QUEENS_STINGER,SPIDER_QUEENS_STINGER,Spider Queen's Stinger,item,Bow and Shortbows,,1,EPIC,minecraft:bow,,NONE,"Damage: +360
+Arrows shot using this bow have an
+aura around them that deals 360
+Damage to nearby enemies instead of
+dealing impact damage. Arrows travel
+through enemies.
+This item is Arachnal !
+This item can be reforged!
+EPIC BOW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Spider_Queen%27s_Stinger,neu
+SCORPION_BOW,SCORPION_BOW,Spider Shortbow,item,Bow and Shortbows,slayer,1,EPIC,minecraft:bow,,NONE,"Damage: +50
+Strength: +25
+Crit Chance: +10%
+Shot Cooldown: 0.5s
+Ability: Eggsecute
+Arrows fired from this weapon deal
+2x damage to Egg Sacs spawned by
+the Tarantula Broodfather!
+Shortbow: Instantly shoots!
+This item can be reforged!
+☠ Requires Spider Slayer 3.
+EPIC BOW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Spider_Shortbow,neu
+BOSS_SPIRIT_BOW,BOSS_SPIRIT_BOW,Spirit Bow,item,Bow and Shortbows,"dungeon,mining",1,EPIC,minecraft:bow,,NONE,"Gear Score: 6
+Damage: +5.81
+An extremely fragile but powerful
+bow, capable of damaging Thorn,
+despite him being a spirit!
+This item can be reforged!
+EPIC DUNGEON BOW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Spirit_Bow,neu
+ITEM_SPIRIT_BOW,ITEM_SPIRIT_BOW,Spirit Shortbow,item,Bow and Shortbows,"dungeon,mining",1,LEGENDARY,minecraft:bow,,NONE,"Gear Score: 350
+Damage: +210
+Strength: +100
+Shot Cooldown: 0.75s
+Deals +2% damage to  Undead Mobs
+for every 1% of your missing health.
+Spirit Item: When turned into a ghost,
+this item becomes a Ghost Ability.
+Spirit Ability: Spirit Bomb
+Shoots a spirit that deals 8000
+damage on impact.
+Shortbow: Instantly shoots!
+This item can be reforged!
+❣ Requires The Catacombs Floor IV Completion.
+LEGENDARY DUNGEON BOW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Spirit_Shortbow,neu
+STINGER_BOW,STINGER_BOW,Stinger Bow,item,Bow and Shortbows,"dungeon,mining",1,RARE,minecraft:bow,,NONE,"Gear Score: 47
+Damage: +47
+Ability: Sting
+While in Dungeons, shooting your
+teammates grants them 20
+speed and 30 strength for
+30 seconds but deals 1
+damage.
+Mana Cost: 100
+This item can be reforged!
+RARE DUNGEON BOW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Stinger_Bow,neu
+ARCHER_DUNGEON_ABILITY_2,ARCHER_DUNGEON_ABILITY_2,Stun Bow,item,Bow and Shortbows,,1,UNCOMMON,BOW,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Stun_Bow,api
+SULPHUR_BOW,SULPHUR_BOW,Sulphur Bow,item,Bow and Shortbows,mining,1,EPIC,minecraft:bow,,NONE,"Damage: +200
+Strength: +100
+Gemstones: [⚔]
+Ability: Arrow Infusion  ON SHOOT
+Consumes 1 Sulphur from the
+Inventory or Quiver to double the
+damage per shot.
+This item can be reforged!
+❣ Requires Combat Skill 22.
+EPIC BOW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Sulphur_Bow,neu
+SUPER_UNDEAD_BOW,SUPER_UNDEAD_BOW,Super Undead Bow,item,Bow and Shortbows,"dungeon,mining",1,EPIC,minecraft:bow,,NONE,"Gear Score: 260
+Damage: +220
+Deals +100% damage to  Undead
+mobs.
+Your arrows have a 25% chance to
+bounce to another target after it
+hits something.
+This item can be reforged!
+❣ Requires The Catacombs Floor III Completion.
+EPIC DUNGEON BOW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Super_Undead_Bow,neu
+TERMINATOR,TERMINATOR,Terminator,item,Bow and Shortbows,slayer,1,LEGENDARY,minecraft:bow,,NONE,"Damage: +310
+Strength: +50
+Crit Damage: +250%
+Attack Speed: +40%
+Shot Cooldown: 0.5s
+Shoots 3 arrows at once.
+Can damage endermen.
+Divides your  Crit Chance by 4!
+Ability: Salvation  LEFT CLICK
+Can be cast after landing 3 hits.
+Shoot a beam, penetrating up to 5
+enemies.
+The beam always crits.
+Soulflow Cost: 1⸎
+Shortbow: Instantly shoots!
+This item can be reforged!
+☠ Requires Enderman Slayer 7.
+LEGENDARY BOW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Terminator,neu
+UNDEAD_BOW,UNDEAD_BOW,Undead Bow,item,Bow and Shortbows,"dungeon,mining",1,RARE,minecraft:bow,,NONE,"Gear Score: 80
+Damage: +80
+Deals +100% damage to  Undead
+mobs.
+This item can be reforged!
+RARE DUNGEON BOW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Undead_Bow,neu
+VENOMS_TOUCH,VENOMS_TOUCH,Venom's Touch,item,Bow and Shortbows,,1,EPIC,minecraft:bow,,NONE,"Damage: +250
+Strength: +100
+Fires a volley of 5 arrows. Arrows
+apply venom to all enemies hit dealing
+0 Damage every second for 3
+seconds.
+This item is Arachnal !
+This item can be reforged!
+EPIC BOW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Venom%27s_Touch,neu
+WITHER_BOW,WITHER_BOW,Wither Bow,item,Bow and Shortbows,dungeon,1,UNCOMMON,minecraft:bow,,NONE,"Damage: +30
+Deals +100% damage to  Wither
+mobs.
+This item can be reforged!
+UNCOMMON BOW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Wither_Bow,neu
+MIRRORED_BOW,MIRRORED_BOW,woB,item,Bow and Shortbows,mining,1,,minecraft:bow,,NONE,"This item can be reforged!
+COMMON BOW",,TODO,https://hypixelskyblock.minecraft.wiki/w/woB,neu
+STARRED_BONE_BOOMERANG,STARRED_BONE_BOOMERANG, Bonemerang,item,Bow and Shortbows,"dungeon,mining",1,LEGENDARY,minecraft:bone,,NONE,"Gear Score: 510
+Damage: +320
+Strength: +150
+Ability: Swing  RIGHT CLICK
+Throw the bone a short distance,
+dealing the damage an arrow would.
+Deals double damage when coming
+back. Pierces up to 10 foes.
+This item can be reforged!
+❣ Requires The Catacombs Floor IV Completion.
+LEGENDARY DUNGEON BOW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bonemerang,neu
+STARRED_LAST_BREATH,STARRED_LAST_BREATH, Last Breath,item,Bow and Shortbows,"dungeon,mining",1,LEGENDARY,minecraft:bow,,NONE,"Gear Score: 480
+Damage: +210
+Strength: +190
+Crit Damage: +50%
+Reduces the defense of your target
+by 10% of their max  Defense on
+hit, stacking up to 5 times.
+This item can be reforged!
+❣ Requires The Catacombs Floor V Completion.
+LEGENDARY DUNGEON BOW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Last_Breath,neu
+STARRED_SPIDER_QUEENS_STINGER,STARRED_SPIDER_QUEENS_STINGER, Spider Queen's Stinger,item,Bow and Shortbows,,1,EPIC,minecraft:bow,,NONE,"Damage: +600
+Arrows shot using this bow have an
+aura around them that deals 618
+Damage to nearby enemies instead of
+dealing impact damage. Arrows travel
+through enemies.
+This item is Arachnal !
+This item can be reforged!
+EPIC BOW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Spider_Queen%27s_Stinger,neu
+STARRED_ITEM_SPIRIT_BOW,STARRED_ITEM_SPIRIT_BOW, Spirit Shortbow,item,Bow and Shortbows,"dungeon,mining",1,LEGENDARY,minecraft:bow,,NONE,"Gear Score: 370
+Damage: +220
+Strength: +110
+Shot Cooldown: 0.7s
+Deals +2% damage to  Undead Mobs
+for every 1% of your missing health.
+Spirit Item: When turned into a ghost,
+this item becomes a Ghost Ability.
+Spirit Ability: Spirit Bomb
+Shoots a spirit that deals 8000
+damage on impact.
+Shortbow: Instantly shoots!
+This item can be reforged!
+❣ Requires The Catacombs Floor IV Completion.
+LEGENDARY DUNGEON BOW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Spirit_Shortbow,neu
+STARRED_VENOMS_TOUCH,STARRED_VENOMS_TOUCH, Venom's Touch,item,Bow and Shortbows,,1,EPIC,minecraft:bow,,NONE,"Damage: +370
+Strength: +180
+Fires a volley of 5 arrows. Arrows
+apply venom to all enemies hit dealing
+2 Damage every second for 3
+seconds.
+This item is Arachnal !
+This item can be reforged!
+EPIC BOW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Venom%27s_Touch,neu
+STARRED_TERMINATOR,STARRED_TERMINATOR,Terminator,item,Bow and Shortbows,"new_2026_12_08,starred",1,LEGENDARY,minecraft:bow,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Terminator,api
+STARRED_MOSQUITO_BOW,STARRED_MOSQUITO_BOW,Mosquito Shortbow,item,Bow and Shortbows,"new_2026_12_08,starred",1,LEGENDARY,minecraft:bow,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Mosquito_Shortbow,api

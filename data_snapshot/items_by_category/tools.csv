@@ -1,0 +1,1924 @@
+id,base_id,name_en,kind,category,tags,variants,tier,itemid,ru_name,name_status,lore_en,ru_lore,lore_status,wiki_url,source
+AXE_PREVIEW,AXE_PREVIEW,%%green%%Axe Preview %%gray%%(Right-Click),item,Tools,,1,SPECIAL,DIAMOND_AXE,,NONE,Use to preview the current axe rune!,,TODO,https://hypixelskyblock.minecraft.wiki/w/%25%25green%25%25Axe_Preview_%25%25gray%25%25%28Right-Click%29,api
+ABYSMAL_LASSO,ABYSMAL_LASSO,Abysmal Lasso,item,Tools,mining,1,COMMON,minecraft:paper,,NONE,"Hunting Tool
+This is barely holding together,
+seriously who made this?
+Ability: Throw  RIGHT CLICK
+Throw the Lasso at Forest
+creatures and hold them still until
+they lose all their stamina.
+Ability: Reel In  RIGHT CLICK
+Reel in creatures caught by the
+Lasso each time their stamina
+depletes.
+* Soulbound *
+COMMON LASSO",,TODO,https://hypixelskyblock.minecraft.wiki/w/Abysmal_Lasso,neu
+CHICKEN_AXE,CHICKEN_AXE,Advanced Chicken Axe,item,Tools,"farming,foraging",1,UNCOMMON,minecraft:stone_axe,,NONE,"Damage: +20
+Chickens killed with this drop 2
+additional Feather and Raw Chicken.
+This item can be reforged!
+❣ Requires Farming Skill 15.
+UNCOMMON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Advanced_Chicken_Axe,neu
+COW_AXE,COW_AXE,Advanced Cow Axe,item,Tools,"farming,foraging",1,UNCOMMON,minecraft:stone_axe,,NONE,"Damage: +20
+Cows killed with this drop 2 additional
+Raw Beef.
+This item can be reforged!
+❣ Requires Farming Skill 15.
+UNCOMMON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Advanced_Cow_Axe,neu
+ADVANCED_GARDENING_AXE,ADVANCED_GARDENING_AXE,Advanced Gardening Axe,item,Tools,"farming,foraging,mining",1,RARE,minecraft:golden_axe,,NONE,"Farming Fortune: +15
+Gemstones: []
+Replenish I
+Upon breaking crops, nether wart,
+cocoa, wild rose, or sunflower,
+automatically replant from materials
+in your inventory.
+This item can be reforged!
+❣ Requires Garden Level 6.
+RARE FARMING TOOL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Advanced_Gardening_Axe,neu
+ADVANCED_GARDENING_HOE,ADVANCED_GARDENING_HOE,Advanced Gardening Hoe,item,Tools,"farming,mining",1,RARE,minecraft:iron_hoe,,NONE,"Farming Fortune: +15
+Gemstones: []
+Replenish I
+Upon breaking crops, nether wart,
+cocoa, wild rose, or sunflower,
+automatically replant from materials
+in your inventory.
+This item can be reforged!
+❣ Requires Garden Level 3.
+❣ Requires Farming Skill 7.
+RARE FARMING TOOL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Advanced_Gardening_Hoe,neu
+MUSHROOM_COW_AXE,MUSHROOM_COW_AXE,Advanced Mooshroom Axe,item,Tools,"farming,foraging",1,UNCOMMON,minecraft:stone_axe,,NONE,"Damage: +20
+Mooshrooms killed with this drop 2
+additional Red Mushroom and Leather.
+This item can be reforged!
+❣ Requires Farming Skill 15.
+UNCOMMON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Advanced_Mooshroom_Axe,neu
+PIG_AXE,PIG_AXE,Advanced Pig Axe,item,Tools,"farming,foraging",1,UNCOMMON,minecraft:stone_axe,,NONE,"Damage: +20
+Pigs killed with this drop 2 additional
+Raw Porkchop.
+This item can be reforged!
+❣ Requires Farming Skill 15.
+UNCOMMON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Advanced_Pig_Axe,neu
+RABBIT_AXE,RABBIT_AXE,Advanced Rabbit Axe,item,Tools,"farming,foraging",1,UNCOMMON,minecraft:stone_axe,,NONE,"Damage: +20
+Rabbits killed with this drop 2
+additional Raw Rabbit, Rabbit Hide, and
+Rabbit's Foot.
+This item can be reforged!
+❣ Requires Farming Skill 15.
+UNCOMMON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Advanced_Rabbit_Axe,neu
+SHEEP_AXE,SHEEP_AXE,Advanced Sheep Axe,item,Tools,"farming,foraging",1,UNCOMMON,minecraft:stone_axe,,NONE,"Damage: +20
+Sheep killed with this drop 2
+additional White Wool and Raw Mutton.
+This item can be reforged!
+❣ Requires Farming Skill 15.
+UNCOMMON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Advanced_Sheep_Axe,neu
+ANCESTRAL_SPADE,ANCESTRAL_SPADE,Ancestral Spade,item,Tools,foraging,1,RARE,minecraft:wooden_shovel,,NONE,"Use to reveal and dig up Griffin
+Burrows in the hub while Diana's
+Mythological Ritual is active.
+Maximum Burrow Chain Length: 4
+Burrows dug with this item may contain:
+● Monsters
+● Griffin Feathers
+● Coins
+Ability: Echo  RIGHT CLICK
+Show the way to the next or nearby Griffin
+burrow.
+Cooldown: 3s
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ancestral_Spade,neu
+ANTI_SENTIENT_PICKAXE,ANTI_SENTIENT_PICKAXE,Anti-Sentient Pickaxe,item,Tools,"foraging,mining,rift",1,EPIC,minecraft:wooden_pickaxe,,NONE,"Rift Damage: +5
+Allows you to break living metal ore
+and Youngite.
+This pickaxe is not a particular fan
+of sentient pickaxes.
+EPIC SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Anti-Sentient_Pickaxe,neu
+ARCHAIC_SPADE,ARCHAIC_SPADE,Archaic Spade,item,Tools,foraging,1,EPIC,minecraft:stone_shovel,,NONE,"Use to reveal and dig up Griffin
+Burrows in the hub while Diana's
+Mythological Ritual is active.
+Maximum Burrow Chain Length: 6
+Burrows dug with this item may contain:
+● Monsters
+● Griffin Feathers
+● Coins
+● Mythos Fragments
+Ability: Echo  RIGHT CLICK
+Show the way to the next or nearby Griffin
+burrow.
+Cooldown: 2s
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Archaic_Spade,neu
+ASPECT_OF_THE_LEECH_3,ASPECT_OF_THE_LEECH_3,Aspect of the Leech,item,Tools,,1,EPIC,minecraft:wooden_shovel,,NONE,"Ability: Weird Transmission  RIGHT CLICK
+Teleport 5 blocks ahead of you.
+Mana Cost: 50
+EPIC WAND",,TODO,https://hypixelskyblock.minecraft.wiki/w/Aspect_of_the_Leech,neu
+ASPECT_OF_THE_LEECH_2,ASPECT_OF_THE_LEECH_2,Aspect of the Leech,item,Tools,,1,RARE,minecraft:wooden_shovel,,NONE,"Ability: Weird Transmission  RIGHT CLICK
+Teleport 4 blocks ahead of you.
+Mana Cost: 60
+RARE WAND",,TODO,https://hypixelskyblock.minecraft.wiki/w/Aspect_of_the_Leech,neu
+ASPECT_OF_THE_LEECH_1,ASPECT_OF_THE_LEECH_1,Aspect of the Leech,item,Tools,,1,UNCOMMON,minecraft:wooden_shovel,,NONE,"Ability: Weird Transmission  RIGHT CLICK
+Teleport 3 blocks ahead of you.
+Mana Cost: 60
+UNCOMMON WAND",,TODO,https://hypixelskyblock.minecraft.wiki/w/Aspect_of_the_Leech,neu
+AUGER_ROD,AUGER_ROD,Auger Rod,item,Tools,fishing,1,LEGENDARY,minecraft:fishing_rod,,NONE,"Damage: +135
+Strength: +90
+Fishing Speed: +110
+This rod is broken and cannot be
+used to fish.
+Bring it to Roddy in the Backwater
+Bayou to convert it into a new rod!
+This item can be reforged!
+❣ Requires Fishing Skill 25
+LEGENDARY FISHING ROD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Auger_Rod,neu
+BANDAGED_MITHRIL_PICKAXE,BANDAGED_MITHRIL_PICKAXE,Bandaged Mithril Pickaxe,item,Tools,"foraging,mining",1,UNCOMMON,minecraft:stone_pickaxe,,NONE,"Breaking Power 5
+Damage: +30
+Mining Speed: +250
+Mining Fortune: +4
+This item can be reforged!
+❣ Requires Heart of the Mountain Tier 2.
+UNCOMMON PICKAXE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bandaged_Mithril_Pickaxe,neu
+BASIC_CHICKEN_AXE,BASIC_CHICKEN_AXE,Basic Chicken Axe,item,Tools,foraging,1,COMMON,minecraft:wooden_axe,,NONE,"Damage: +10
+Chickens killed with this drop 1
+additional Feather and Raw Chicken.
+This item can be reforged!
+COMMON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Basic_Chicken_Axe,neu
+BASIC_COW_AXE,BASIC_COW_AXE,Basic Cow Axe,item,Tools,foraging,1,COMMON,minecraft:wooden_axe,,NONE,"Damage: +10
+Cows killed with this drop 1 additional
+Raw Beef.
+This item can be reforged!
+COMMON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Basic_Cow_Axe,neu
+BASIC_FISHING_NET,BASIC_FISHING_NET,Basic Fishing Net,item,Tools,fishing,1,UNCOMMON,minecraft:paper,,NONE,"Hunting Tool
+Pull: +5
+Ability: Yoink  RIGHT CLICK
+Throw your fishing net at swimming
+fish to catch them!
+Cooldown: 0.5s
+UNCOMMON FISHING NET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Basic_Fishing_Net,neu
+BASIC_GARDENING_AXE,BASIC_GARDENING_AXE,Basic Gardening Axe,item,Tools,"farming,foraging",1,UNCOMMON,minecraft:iron_axe,,NONE,"Farming Fortune: +10
+This item can be reforged!
+❣ Requires Garden Level 4.
+UNCOMMON FARMING TOOL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Basic_Gardening_Axe,neu
+BASIC_GARDENING_HOE,BASIC_GARDENING_HOE,Basic Gardening Hoe,item,Tools,farming,1,UNCOMMON,minecraft:iron_hoe,,NONE,"Farming Fortune: +10
+This item can be reforged!
+❣ Requires Farming Skill 5.
+UNCOMMON FARMING TOOL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Basic_Gardening_Hoe,neu
+BASIC_MUSHROOM_COW_AXE,BASIC_MUSHROOM_COW_AXE,Basic Mooshroom Axe,item,Tools,foraging,1,COMMON,minecraft:wooden_axe,,NONE,"Damage: +10
+Mooshrooms killed with this drop 1
+additional Red Mushroom and Leather.
+This item can be reforged!
+COMMON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Basic_Mooshroom_Axe,neu
+BASIC_PIG_AXE,BASIC_PIG_AXE,Basic Pig Axe,item,Tools,foraging,1,COMMON,minecraft:wooden_axe,,NONE,"Damage: +10
+Pigs killed with this drop 1 additional
+Raw Porkchop.
+This item can be reforged!
+COMMON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Basic_Pig_Axe,neu
+BASIC_RABBIT_AXE,BASIC_RABBIT_AXE,Basic Rabbit Axe,item,Tools,foraging,1,COMMON,minecraft:wooden_axe,,NONE,"Damage: +10
+Rabbits killed with this drop 1
+additional Raw Rabbit, Rabbit Hide, and
+Rabbit's Foot.
+This item can be reforged!
+COMMON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Basic_Rabbit_Axe,neu
+BASIC_SHEEP_AXE,BASIC_SHEEP_AXE,Basic Sheep Axe,item,Tools,foraging,1,COMMON,minecraft:wooden_axe,,NONE,"Damage: +10
+Sheep killed with this drop 1
+additional White Wool and Raw Mutton.
+This item can be reforged!
+COMMON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Basic_Sheep_Axe,neu
+BLAZE_ROD,BLAZE_ROD,Blaze Rod,item,Tools,fishing,1,,minecraft:blaze_rod,,NONE,"Collection Item
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Blaze_Rod,neu
+BUILDERS_WAND,BUILDERS_WAND,Builder's Wand,item,Tools,,1,LEGENDARY,minecraft:blaze_rod,,NONE,"Ability: Grand Architect  RIGHT CLICK
+Right-Click the face of a block to
+extend all connected block faces.
+Ability: Built-in Storage  LEFT CLICK
+Opens the wand storage. Blocks will
+be placed from your inventory or
+the wand storage.
+LEGENDARY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Builder%27s_Wand,neu
+CARNIVAL_FISHING_ROD,CARNIVAL_FISHING_ROD,Carnival Rod,item,Tools,"event,fishing",1,UNCOMMON,minecraft:fishing_rod,,NONE,"Used to catch fish in the Catch a
+Fish game.
+This item can be reforged!
+* Soulbound *
+UNCOMMON FISHING ROD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Carnival_Rod,neu
+CARNIVAL_SHOVEL,CARNIVAL_SHOVEL,Carnival Shovel,item,Tools,event,1,UNCOMMON,minecraft:iron_shovel,,NONE,"Used to dig up fruits in the Fruit
+Digging game.
+Dowsing Mode: Mines
+Reveals the amount of Bombs
+adjacent to this block when you dig.
+Right-click to cycle Dowsing Modes!
+* Soulbound *
+UNCOMMON SHOVEL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Carnival_Shovel,neu
+CELESTE_WAND,CELESTE_WAND,Celeste Wand,item,Tools,,1,UNCOMMON,minecraft:stick,,NONE,"Ability: Lightning Strike  RIGHT CLICK
+Strikes lightning up to 10 blocks away, dealing
+40 damage to the nearest monster.
+Mana Cost: 70
+❣ Requires Combat Skill 4.
+UNCOMMON WAND",,TODO,https://hypixelskyblock.minecraft.wiki/w/Celeste_Wand,neu
+CHALLENGE_ROD,CHALLENGE_ROD,Challenging Rod,item,Tools,fishing,1,UNCOMMON,minecraft:fishing_rod,,NONE,"Damage: +75
+Strength: +75
+Fishing Speed: +35
+Sea Creature Chance: +2%
+Treasure Chance: +0.5%
+ථ Hook NONE
+ꨃ Line NONE
+࿉ Sinker NONE
+Talk to Roddy in the Backwater
+Bayou to apply parts to this rod.
+This item can be reforged!
+❣ Requires Fishing Skill 5.
+UNCOMMON FISHING ROD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Challenging_Rod,neu
+CHRONO_PICKAXE,CHRONO_PICKAXE,Chrono Pickaxe,item,Tools,"foraging,mining,rift",1,EPIC,minecraft:iron_pickaxe,,NONE,"Rift Damage: +5
+Allows you to break living metal,
+Obsolite, Timite, and Youngite.
+This pickaxe is not a particular fan
+of the like, overall vibe.
+EPIC SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Chrono_Pickaxe,neu
+CHUM_ROD,CHUM_ROD,Chum Rod,item,Tools,fishing,1,RARE,minecraft:fishing_rod,,NONE,"Damage: +55
+Strength: +40
+Fishing Speed: +70
+Sea Creature Chance: +2%
+This rod is broken and cannot be
+used to fish.
+Bring it to Roddy in the Backwater
+Bayou to convert it into a new rod!
+This item can be reforged!
+❣ Requires Fishing Skill 5.
+RARE FISHING ROD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Chum_Rod,neu
+CHUM_SINKER,CHUM_SINKER,Chum Sinker,item,Tools,fishing,1,COMMON,minecraft:paper,,NONE,"Materializes Chum in your inventory
+whenever you catch something.
+Talk to Roddy in the Backwater
+Bayou to apply this Sinker to a
+Fishing Rod.
+❣ Requires Fishing Skill 5.
+COMMON ROD PART",,TODO,https://hypixelskyblock.minecraft.wiki/w/Chum_Sinker,neu
+COCO_CHOPPER,COCO_CHOPPER,Cocoa Chopper Mk. I,item,Tools,farming,1,UNCOMMON,minecraft:golden_axe,,NONE,"Farming Tool
+Cocoa Beans Fortune: +4
+Farming Wisdom: +1
+Right-click to view recipes!
+Level 1 -> 2   (0/1k)
+0%
+This item can be reforged!
+❣ Requires Farming Skill 10.
+❣ Requires Garden Level 8.
+UNCOMMON FARMING TOOL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Cocoa_Chopper,neu
+COCO_CHOPPER_2,COCO_CHOPPER_2,Cocoa Chopper Mk. II,item,Tools,farming,1,RARE,minecraft:golden_axe,,NONE,"Farming Tool
+Cocoa Beans Fortune: +4
+Farming Wisdom: +1
+Right-click to view recipes!
+Level 1 -> 2   (0/1k)
+0%
+This item can be reforged!
+❣ Requires Farming Skill 15.
+❣ Requires Garden Level 8.
+RARE FARMING TOOL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Cocoa_Chopper,neu
+COCO_CHOPPER_3,COCO_CHOPPER_3,Cocoa Chopper Mk. III,item,Tools,farming,1,EPIC,minecraft:golden_axe,,NONE,"Farming Tool
+Cocoa Beans Fortune: +4
+Farming Wisdom: +1
+Level 1 -> 2   (0/1k)
+0%
+This item can be reforged!
+❣ Requires Farming Skill 20.
+❣ Requires Garden Level 8.
+EPIC FARMING TOOL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Cocoa_Chopper,neu
+COMMON_HOOK,COMMON_HOOK,Common Hook,item,Tools,fishing,1,COMMON,minecraft:paper,,NONE,"Increases the chance to catch
+COMMON Sea Creatures by 25%.
+Talk to Roddy in the Backwater
+Bayou to apply this Hook to a Fishing
+Rod.
+❣ Requires Fishing Skill 10.
+COMMON ROD PART",,TODO,https://hypixelskyblock.minecraft.wiki/w/Common_Hook,neu
+DECENT_AXE,DECENT_AXE,Decent Axe,item,Tools,foraging,1,RARE,minecraft:wooden_axe,,NONE,"Damage: +20
+Sweep: +24
+Foraging Fortune: +5
+Ability: Throwing Axe  RIGHT CLICK
+While on Foraging Islands, throw your Axe at a
+tree! It will sweep 50% of the logs it normally
+would!
+Cooldown: 1s
+This item can be reforged!
+❣ Requires Foraging Skill 15.
+RARE AXE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Decent_Axe,neu
+DEIFIC_SPADE,DEIFIC_SPADE,Deific Spade,item,Tools,foraging,1,LEGENDARY,minecraft:golden_shovel,,NONE,"Use to reveal and dig up Griffin
+Burrows in the hub while Diana's
+Mythological Ritual is active.
+Maximum Burrow Chain Length: 8
+Burrows dug with this item may contain:
+● Monsters
+● Griffin Feathers
+● Coins
+● Mythos Fragments
+● Braided Griffin Feathers
+Ability: Echo  RIGHT CLICK
+Show the way to the next or nearby Griffin
+burrow.
+Cooldown: 1s
+LEGENDARY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Deific_Spade,neu
+DIAMOND_AXE,DIAMOND_AXE,Diamond Axe,item,Tools,foraging,1,UNCOMMON,minecraft:diamond_axe,,NONE,"Damage: +30
+This item can be reforged!
+UNCOMMON AXE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Diamond_Axe,neu
+DIAMOND_HOE,DIAMOND_HOE,Diamond Hoe,item,Tools,farming,1,UNCOMMON,minecraft:diamond_hoe,,NONE,"This item can be reforged!
+UNCOMMON FARMING TOOL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Diamond_Hoe,neu
+DIAMOND_PICKAXE,DIAMOND_PICKAXE,Diamond Pickaxe,item,Tools,"foraging,mining",1,UNCOMMON,minecraft:diamond_pickaxe,,NONE,"Breaking Power 4
+Damage: +30
+Mining Speed: +220
+This item can be reforged!
+UNCOMMON PICKAXE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Diamond_Pickaxe,neu
+DIAMOND_SPADE,DIAMOND_SPADE,Diamond Shovel,item,Tools,,1,UNCOMMON,minecraft:diamond_shovel,,NONE,"Damage: +30
+UNCOMMON SHOVEL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Diamond_Shovel,neu
+DIRT_ROD,DIRT_ROD,Dirt Rod,item,Tools,fishing,1,UNCOMMON,minecraft:fishing_rod,,NONE,"Fishing Speed: +20
+This rod allows you to fish on dirt.
+At least you won't get wet!
+Purchased by: [MVP+] Moulberry
+Purchased for: 666,666,666  coins
+Auction #1
+Bid #1
+July 2022
+ථ Hook NONE
+ꨃ Line NONE
+࿉ Sinker NONE
+Talk to Roddy in the Backwater
+Bayou to apply parts to this rod.
+This item can be reforged!
+UNCOMMON FISHING ROD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Dirt_Rod,neu
+DIVAN_DRILL,DIVAN_DRILL,Divan's Drill,item,Tools,mining,1,MYTHIC,minecraft:diamond_pickaxe,,NONE,"Breaking Power 10
+Damage: +75
+Mining Speed: +1,800
+Mining Fortune: +150
+Gemstones: [] [] [] [] [✦]
+Fuel Tank: Not Installed
+Increases fuel capacity with part
+installed.
+Drill Engine: Not Installed
+Increases  Mining Speed with part
+installed.
+Upgrade Module: Not Installed
+Applies a passive upgrade with part
+installed.
+Apply Drill Parts to this Drill by
+talking to a Drill Mechanic!
+Fuel: 3,000/3k
+This item can be reforged!
+❣ Requires Heart of the Mountain Tier 7.
+MYTHIC DRILL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Divan%27s_Drill,neu
+THEORETICAL_HOE_SUNFLOWER_1,THEORETICAL_HOE_SUNFLOWER_1,Eclipse Sickle Mk. I,item,Tools,"farming,mining",1,UNCOMMON,minecraft:iron_hoe,,NONE,"Farming Tool
+Right-click to view recipes!
+Level 1 -> 2   (0/1k)
+0%
+This item can be reforged!
+❣ Requires Farming Skill 10.
+❣ Requires Garden Level 11.
+UNCOMMON FARMING TOOL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Eclipse_Sickle,neu
+THEORETICAL_HOE_SUNFLOWER_2,THEORETICAL_HOE_SUNFLOWER_2,Eclipse Sickle Mk. II,item,Tools,"farming,mining",1,RARE,minecraft:iron_hoe,,NONE,"Farming Tool
+Right-click to view recipes!
+Level 1 -> 2   (0/1k)
+0%
+This item can be reforged!
+❣ Requires Farming Skill 15.
+❣ Requires Garden Level 11.
+RARE FARMING TOOL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Eclipse_Hoe,neu
+THEORETICAL_HOE_SUNFLOWER_3,THEORETICAL_HOE_SUNFLOWER_3,Eclipse Sickle Mk. III,item,Tools,"farming,mining",1,EPIC,minecraft:iron_hoe,,NONE,"Farming Tool
+Level 1 -> 2   (0/1k)
+0%
+This item can be reforged!
+❣ Requires Farming Skill 20.
+❣ Requires Garden Level 11.
+EPIC FARMING TOOL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Eclipse_Hoe,neu
+EFFICIENT_AXE,EFFICIENT_AXE,Efficient Axe,item,Tools,foraging,1,UNCOMMON,minecraft:iron_axe,,NONE,"Damage: +25
+Drops 5 Planks from chopping Logs.
+This item can be reforged!
+UNCOMMON AXE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Efficient_Axe,neu
+ELLES_LAVA_ROD,ELLES_LAVA_ROD,Elle's Lava Rod,item,Tools,fishing,1,SPECIAL,minecraft:fishing_rod,,NONE,"Lava Rod
+Damage: +50
+Strength: +50
+Fishing Speed: +8
+This item can be reforged!
+SPECIAL FISHING ROD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Elle%27s_Lava_Rod,neu
+ELLES_PICKAXE,ELLES_PICKAXE,Elle's Pickaxe,item,Tools,"foraging,mining",1,SPECIAL,minecraft:iron_pickaxe,,NONE,"Breaking Power 5
+Damage: +10
+Mining Speed: +250
+This item can be reforged!
+SPECIAL PICKAXE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Elle%27s_Pickaxe,neu
+EMBER_ROD,EMBER_ROD,Ember Rod,item,Tools,fishing,1,EPIC,minecraft:blaze_rod,,NONE,"Damage: +80
+Strength: +35
+Intelligence: +50
+Ability: Fire Blast  RIGHT CLICK
+Shoot 3 Fireballs which deal 30 damage in
+rapid succession in front of you!
+Mana Cost: 150
+Cooldown: 30s
+This item can be reforged!
+❣ Requires Combat Skill 8.
+EPIC SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ember_Rod,neu
+ENCHANTED_BLAZE_ROD,ENCHANTED_BLAZE_ROD,Enchanted Blaze Rod,item,Tools,fishing,1,RARE,minecraft:blaze_rod,,NONE,"Brewing Ingredient
+Collection Item
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Enchanted_Blaze_Rod,neu
+ENCHANTED_SHEARS,ENCHANTED_SHEARS,Enchanted Shears,item,Tools,minion,1,,minecraft:shears,,NONE,"Minion Upgrade
+This item can be used as a minion
+upgrade for sheep generators. This
+will automatically shear sheep for
+you as they spawn.
+COMMON SHEARS",,TODO,https://hypixelskyblock.minecraft.wiki/w/Enchanted_Shears,neu
+ENTANGLER_LASSO,ENTANGLER_LASSO,Entangler Lasso,item,Tools,mining,1,RARE,minecraft:paper,,NONE,"Hunting Tool
+Ability: Throw  RIGHT CLICK
+Throw the Lasso at Forest
+creatures and hold them still until
+they lose all their stamina.
+Ability: Reel In  RIGHT CLICK
+Reel in creatures caught by the
+Lasso each time their stamina
+depletes.
+ Critters lose stamina 40% faster.
+Ability: Tug
+Grants +2.5 Hunting Fortune on
+Forest Shards caught with this Lasso.
+RARE LASSO",,TODO,https://hypixelskyblock.minecraft.wiki/w/Entangler_Lasso,neu
+EON_PICKAXE,EON_PICKAXE,Eon Pickaxe,item,Tools,"foraging,mining,rift",1,EPIC,minecraft:golden_pickaxe,,NONE,"Rift Damage: +5
+Allows you to break living metal ore,
+Timite, and Youngite.
+This pickaxe is not a particular fan
+of time passing.
+EPIC SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Eon_Pickaxe,neu
+THEORETICAL_HOE_WHEAT_1,THEORETICAL_HOE_WHEAT_1,Euclid's Wheat Sickle Mk. I,item,Tools,"farming,mining",1,UNCOMMON,minecraft:iron_hoe,,NONE,"Farming Tool
+Right-click to view recipes!
+Level 1 -> 2   (0/1k)
+0%
+This item can be reforged!
+❣ Requires Farming Skill 10.
+UNCOMMON FARMING TOOL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Euclid%27s_Wheat_Sickle,neu
+THEORETICAL_HOE_WHEAT_2,THEORETICAL_HOE_WHEAT_2,Euclid's Wheat Sickle Mk. II,item,Tools,"farming,mining",1,RARE,minecraft:iron_hoe,,NONE,"Farming Tool
+Right-click to view recipes!
+Level 1 -> 2   (0/1k)
+0%
+This item can be reforged!
+❣ Requires Farming Skill 15.
+RARE FARMING TOOL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Euclid%27s_Wheat_Hoe,neu
+THEORETICAL_HOE_WHEAT_3,THEORETICAL_HOE_WHEAT_3,Euclid's Wheat Sickle Mk. III,item,Tools,"farming,mining",1,EPIC,minecraft:iron_hoe,,NONE,"Farming Tool
+Level 1 -> 2   (0/1k)
+0%
+This item can be reforged!
+❣ Requires Farming Skill 20.
+EPIC FARMING TOOL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Euclid%27s_Wheat_Hoe,neu
+EVERSTRETCH_LASSO,EVERSTRETCH_LASSO,Everstretch Lasso,item,Tools,mining,1,EPIC,minecraft:paper,,NONE,"Hunting Tool
+Ability: Throw  RIGHT CLICK
+Throw the Lasso at Forest
+creatures and hold them still until
+they lose all their stamina.
+Ability: Reel In  RIGHT CLICK
+Reel in creatures caught by the
+Lasso each time their stamina
+depletes.
+ Critters lose stamina 60% faster.
+Ability: Wrangle
+Grants +5 Hunting Fortune on
+Forest Shards caught with this Lasso.
+EPIC LASSO",,TODO,https://hypixelskyblock.minecraft.wiki/w/Everstretch_Lasso,neu
+FARMER_ROD,FARMER_ROD,Farmer's Rod,item,Tools,"farming,fishing",1,UNCOMMON,minecraft:fishing_rod,,NONE,"Damage: +50
+Strength: +20
+Fishing Speed: +60
+This rod is broken and cannot be
+used to fish.
+Bring it to Roddy in the Backwater
+Bayou to convert it into a new rod!
+This item can be reforged!
+❣ Requires Fishing Skill 8.
+UNCOMMON FISHING ROD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Farmer%27s_Rod,neu
+FESTIVE_SINKER,FESTIVE_SINKER,Festive Sinker,item,Tools,"event,fishing",1,COMMON,minecraft:paper,,NONE,"Grants a small chance to catch Gifts
+during the Season of Jerry.
+Talk to Roddy in the Backwater
+Bayou to apply this Sinker to a
+Fishing Rod.
+❣ Requires Fishing Skill 5.
+COMMON ROD PART",,TODO,https://hypixelskyblock.minecraft.wiki/w/Festive_Sinker,neu
+FIG_AXE,FIG_AXE,Fig Hew,item,Tools,"foraging,mining",1,UNCOMMON,minecraft:wooden_axe,,NONE,"Damage: +30
+Strength: +10
+Sweep: +15
+Foraging Fortune: +20
+Gemstones: []
+Ability: Frenzy
+Gains 1 Sweep every 2,000 Logs
+cut on Galatea. (max 20)
+Current Bonus: +0
+Next Upgrade: +1 (0/2,000)
+Logs Cut: 0
+This item can be reforged!
+❣ Requires Foraging Skill 12.
+UNCOMMON AXE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fig_Hew,neu
+FIGSTONE_AXE,FIGSTONE_AXE,Figstone Splitter,item,Tools,"foraging,mining",1,RARE,minecraft:stone_axe,,NONE,"Damage: +50
+Strength: +15
+Sweep: +25
+Foraging Fortune: +35
+Gemstones: [] []
+Ability: Super Frenzy
+Gains 1 Sweep every 10,000 Logs
+cut on Galatea. (max 20)
+Current Bonus: +0
+Next Upgrade: +1 (0/10,000)
+Logs Cut: 0
+This item can be reforged!
+❣ Requires Foraging Skill 15.
+RARE AXE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Figstone_Splitter,neu
+FIRE_VEIL_WAND,FIRE_VEIL_WAND,Fire Veil Wand,item,Tools,,1,EPIC,minecraft:blaze_rod,,NONE,"Damage: +50
+Intelligence: +200
+Ability: Fire Veil  RIGHT CLICK
+Creates a veil of fire around you for 5s,
+dealing 15,000 damage per second to mobs
+within.
+Mana Cost: 300
+Cooldown: 1s
+❣ Requires Combat Skill 22.
+EPIC WAND",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fire_Veil_Wand,neu
+FISHING_ROD,FISHING_ROD,Fishing Rod,item,Tools,fishing,1,,minecraft:fishing_rod,,NONE,"Damage: +15
+Strength: +15
+Fishing Speed: +5
+Sea Creature Chance: +1%
+ථ Hook NONE
+ꨃ Line NONE
+࿉ Sinker NONE
+Talk to Roddy in the Backwater
+Bayou to apply parts to this rod.
+This item can be reforged!
+COMMON FISHING ROD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fishing_Rod,neu
+FLINT_SHOVEL,FLINT_SHOVEL,Flint Shovel,item,Tools,minion,1,,minecraft:iron_shovel,,NONE,"Minion Upgrade
+Grants a 100% chance of receiving
+flint from gravel.
+This item can be also used as a
+minion upgrade to allow gravel
+minions to always receive flint.
+COMMON SHOVEL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Flint_Shovel,neu
+FRACTURED_MITHRIL_PICKAXE,FRACTURED_MITHRIL_PICKAXE,Fractured Mithril Pickaxe,item,Tools,"foraging,mining",1,UNCOMMON,minecraft:stone_pickaxe,,NONE,"Breaking Power 5
+Damage: +30
+Mining Speed: +225
+Mining Fortune: +2
+This item can be reforged!
+UNCOMMON PICKAXE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fractured_Mithril_Pickaxe,neu
+FULL_TREE_AXE,FULL_TREE_AXE,Full-Tree Axe,item,Tools,,1,UNOBTAINABLE,DIAMOND_AXE,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Full-Tree_Axe,api
+FUNGI_CUTTER,FUNGI_CUTTER,Fungi Cutter Mk. I,item,Tools,farming,1,UNCOMMON,minecraft:iron_hoe,,NONE,"Farming Tool
+Right-click to view recipes!
+Level 1 -> 2   (0/1k)
+0%
+This item can be reforged!
+❣ Requires Farming Skill 10.
+❣ Requires Garden Level 9.
+UNCOMMON FARMING TOOL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fungi_Cutter,neu
+FUNGI_CUTTER_2,FUNGI_CUTTER_2,Fungi Cutter Mk. II,item,Tools,farming,1,RARE,minecraft:iron_hoe,,NONE,"Farming Tool
+Right-click to view recipes!
+Level 1 -> 2   (0/1k)
+0%
+This item can be reforged!
+❣ Requires Farming Skill 15.
+❣ Requires Garden Level 9.
+RARE FARMING TOOL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fungi_Cutter,neu
+FUNGI_CUTTER_3,FUNGI_CUTTER_3,Fungi Cutter Mk. III,item,Tools,farming,1,EPIC,minecraft:iron_hoe,,NONE,"Farming Tool
+Level 1 -> 2   (0/1k)
+0%
+This item can be reforged!
+❣ Requires Farming Skill 20.
+❣ Requires Garden Level 9.
+EPIC FARMING TOOL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fungi_Cutter,neu
+GAME_FIXER,GAME_FIXER,Game Fixer,item,Tools,,1,VERY_SPECIAL,WOOD_PICKAXE,,NONE,Given to individuals who broke the game too many times. Thanks for your great help!,,TODO,https://hypixelskyblock.minecraft.wiki/w/Game_Fixer,api
+GATEWAY_WAND,GATEWAY_WAND,Gateway Wand,item,Tools,,1,RARE,PAPER,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Gateway_Wand,api
+THEORETICAL_HOE_CARROT_1,THEORETICAL_HOE_CARROT_1,Gauss Carrot Shovel Mk. I,item,Tools,"farming,mining",1,UNCOMMON,minecraft:iron_hoe,,NONE,"Farming Tool
+Right-click to view recipes!
+Level 1 -> 2   (0/1k)
+0%
+This item can be reforged!
+❣ Requires Farming Skill 10.
+❣ Requires Garden Level 2.
+UNCOMMON FARMING TOOL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Gauss_Carrot_Shovel,neu
+THEORETICAL_HOE_CARROT_2,THEORETICAL_HOE_CARROT_2,Gauss Carrot Shovel Mk. II,item,Tools,"farming,mining",1,RARE,minecraft:iron_hoe,,NONE,"Farming Tool
+Right-click to view recipes!
+Level 1 -> 2   (0/1k)
+0%
+This item can be reforged!
+❣ Requires Farming Skill 15.
+❣ Requires Garden Level 2.
+RARE FARMING TOOL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Gauss_Carrot_Hoe,neu
+THEORETICAL_HOE_CARROT_3,THEORETICAL_HOE_CARROT_3,Gauss Carrot Shovel Mk. III,item,Tools,"farming,mining",1,EPIC,minecraft:iron_hoe,,NONE,"Farming Tool
+Level 1 -> 2   (0/1k)
+0%
+This item can be reforged!
+❣ Requires Farming Skill 20.
+❣ Requires Garden Level 2.
+EPIC FARMING TOOL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Gauss_Carrot_Hoe,neu
+GEMSTONE_DRILL_2,GEMSTONE_DRILL_2,Gemstone Drill LT-522,item,Tools,mining,1,RARE,minecraft:diamond_pickaxe,,NONE,"Breaking Power 8
+Damage: +75
+Mining Speed: +300
+Pristine: +1
+Gemstone Fortune: +80
+Gemstones: [] []
+Grants +10% Gemstone Powder, and
++800 Mining Speed when mining
+Gemstones.
+Fuel Tank: Not Installed
+Increases fuel capacity with part
+installed.
+Drill Engine: Not Installed
+Increases  Mining Speed with part
+installed.
+Upgrade Module: Not Installed
+Applies a passive upgrade with part
+installed.
+Apply Drill Parts to this Drill by
+talking to a Drill Mechanic!
+Fuel: 3,000/3k
+This item can be reforged!
+❣ Requires Heart of the Mountain Tier 4.
+RARE DRILL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Gemstone_Drill_Model_LT-522,neu
+GHOST_THROWING_AXE,GHOST_THROWING_AXE,Ghost Axe,item,Tools,,1,UNCOMMON,IRON_AXE,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Ghost_Axe,api
+GIANT_FISHING_ROD,GIANT_FISHING_ROD,Giant Fishing Rod,item,Tools,fishing,1,LEGENDARY,minecraft:fishing_rod,,NONE,"Double Hook Chance: +10%
+Purchased by: [YOUTUBE] Nullzee
+Purchased for: 666,666,666  coins
+Auction #1
+Bid #1
+July 2022
+ථ Hook NONE
+ꨃ Line NONE
+࿉ Sinker NONE
+Talk to Roddy in the Backwater
+Bayou to apply parts to this rod.
+This item can be reforged!
+LEGENDARY FISHING ROD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Giant_Fishing_Rod,neu
+GIGANTIC_FISHING_NET,GIGANTIC_FISHING_NET,Gigantic Fishing Net,item,Tools,fishing,1,LEGENDARY,minecraft:paper,,NONE,"Hunting Tool
+Pull: +100
+Ability: Yoink  RIGHT CLICK
+Throw your fishing net at swimming
+fish to catch them!
+Cooldown: 0.5s
+Throw Distance: +150%
+Ability: Overhaul
+Grants +10 Hunting Fortune on
+Water Shards caught with this net.
+LEGENDARY FISHING NET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Gigantic_Fishing_Net,neu
+GOLD_AXE,GOLD_AXE,Golden Axe,item,Tools,foraging,1,,minecraft:golden_axe,,NONE,"Damage: +20
+This item can be reforged!
+COMMON AXE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Golden_Axe,neu
+GOLD_HOE,GOLD_HOE,Golden Hoe,item,Tools,farming,1,,minecraft:golden_hoe,,NONE,"This item can be reforged!
+COMMON FARMING TOOL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Golden_Hoe,neu
+GOLD_PICKAXE,GOLD_PICKAXE,Golden Pickaxe,item,Tools,"foraging,mining",1,,minecraft:golden_pickaxe,,NONE,"Breaking Power 1
+Damage: +15
+Mining Speed: +250
+This item can be reforged!
+COMMON PICKAXE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Golden_Pickaxe,neu
+GOLD_SPADE,GOLD_SPADE,Golden Shovel,item,Tools,,1,,minecraft:golden_shovel,,NONE,"Damage: +15
+COMMON SHOVEL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Golden_Shovel,neu
+GYROKINETIC_WAND,GYROKINETIC_WAND,Gyrokinetic Wand,item,Tools,"dungeon,rift,slayer",1,EPIC,minecraft:blaze_rod,,NONE,"Ability: Gravity Storm  LEFT CLICK
+Create a large rift at the aimed
+location, pulling all mobs together.
+Regen mana 10x slower for 3s after
+cast.
+Soulflow Cost: 10
+Mana Cost: 1,200
+Cooldown: 30s
+Ability: Cells Alignment  RIGHT CLICK
+Apply Aligned to yourself for 6s,
+plus 4 nearby players on grouped
+islands. (Catacombs, etc.)
+||| Aligned
+Splits incoming damage and applies it
+over 3s.
+Soulflow Cost: 2
+Mana Cost: 220
+Cooldown: 10s
+☠ Requires Enderman Slayer 6.
+EPIC WAND",,TODO,https://hypixelskyblock.minecraft.wiki/w/Gyrokinetic_Wand,neu
+DUNGEON_HAMMER,DUNGEON_HAMMER,Hammer,item,Tools,,1,UNOBTAINABLE,IRON_AXE,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Hammer,api
+HELIX_CHOPPER,HELIX_CHOPPER,Helix Chopper,item,Tools,"foraging,mining",1,EPIC,minecraft:stone_axe,,NONE,"Damage: +75
+Strength: +25
+Sweep: +50
+Foraging Fortune: +50
+Gemstones: [] []
+Ability: Mega Frenzy
+Gains 1 Sweep every 20,000 Logs
+cut on Galatea. (max 40)
+Current Bonus: +0
+Next Upgrade: +1 (0/20,000)
+Logs Cut: 0
+This item can be reforged!
+❣ Requires Foraging Skill 20.
+EPIC AXE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Helix_Chopper,neu
+HELLFIRE_ROD,HELLFIRE_ROD,Hellfire Rod,item,Tools,"fishing,mining",1,LEGENDARY,minecraft:fishing_rod,,NONE,"Lava Rod
+Damage: +225
+Strength: +225
+Fishing Speed: +60
+Sea Creature Chance: +14%
+Trophy Chance: +25%
+Gemstones: [] []
+ථ Hook NONE
+ꨃ Line NONE
+࿉ Sinker NONE
+Talk to Roddy in the Backwater
+Bayou to apply parts to this rod.
+This item can be reforged!
+❣ Requires Fishing Skill 35.
+LEGENDARY FISHING ROD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hellfire_Rod,neu
+HELLSTORM_STAFF,HELLSTORM_STAFF,Hellstorm Wand,item,Tools,"dungeon,mining",1,EPIC,minecraft:redstone_torch,,NONE,"Damage: +120
+Strength: +50
+Intelligence: +100
+Gemstones: []
+Ability: Hellstorm  RIGHT CLICK
+Gain 5 Ability Damage, but take double
+damage for 30s.
+Mana Cost: 100
+Cooldown: 30s
+❣ Requires Combat Skill 25.
+EPIC WAND",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hellstorm_Wand,neu
+HOLLOW_WAND,HOLLOW_WAND,Hollow Wand,item,Tools,kuudra,1,LEGENDARY,minecraft:feather,,NONE,"Damage: +150
+Strength: +20
+Intelligence: +120
+Ability: Hollow Spirit LEFT/RIGHT CLICK
+Left Click to cast a stack of [✤] and Right Click to
+cast a stack of [✦]. Combine stacks to cast
+different spells!
+⊳ [✤✤] Spirit Spark (10 ⚶)
+⊳ [✦✦] Hollowed Rush (15 ⚶)
+⊳ [✦✤] Raging Wind (20 ⚶)
+⊳ [✤✦] Ichor Pool (30 ⚶)
+Type '/wandinfo' for detailed ability info.
+❣ Requires Combat Skill 22.
+❣ Requires Kuudra Basic Tier Completion.
+LEGENDARY WAND",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hollow_Wand,neu
+HOTSPOT_HOOK,HOTSPOT_HOOK,Hotspot Hook,item,Tools,fishing,1,EPIC,minecraft:paper,,NONE,"Grants a +20% chance to catch
+Hotspot Sea Creatures while fishing
+in a Hotspot.
+Talk to Roddy in the Backwater
+Bayou to apply this Hook to a Fishing
+Rod.
+❣ Requires Fishing Skill 20.
+EPIC ROD PART",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hotspot_Hook,neu
+HOTSPOT_SINKER,HOTSPOT_SINKER,Hotspot Sinker,item,Tools,fishing,1,RARE,minecraft:paper,,NONE,"Increases the bonuses of Fishing
+Hotspots by 100%.
+Talk to Roddy in the Backwater
+Bayou to apply this Sinker to a
+Fishing Rod.
+❣ Requires Fishing Skill 20.
+RARE ROD PART",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hotspot_Sinker,neu
+ICE_ROD,ICE_ROD,Ice Rod,item,Tools,fishing,1,RARE,minecraft:fishing_rod,,NONE,"Damage: +30
+Fishing Speed: +15
+This rod is broken and cannot be
+used to fish.
+Bring it to Roddy in the Backwater
+Bayou to convert it into a new rod!
+This item can be reforged!
+RARE FISHING ROD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ice_Rod,neu
+ICE_SPRAY_WAND,ICE_SPRAY_WAND,Ice Spray Wand,item,Tools,"dungeon,fishing,mining",1,LEGENDARY,minecraft:stick,,NONE,"Gear Score: 131
+Damage: +52
+Intelligence: +118
+Gemstones: []
+Ability: Ice Spray  RIGHT CLICK
+Produces a cone of ice in front of the caster
+that deals 17,000 damage to mobs and freezes
+them in place for 5 seconds! Frozen mobs
+take 10% increased damage!
+Mana Cost: 50
+Cooldown: 5s
+This item can be reforged!
+❣ Requires Catacombs Skill 20.
+RARE DUNGEON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ice_Spray_Wand,neu
+ICEBREAKER,ICEBREAKER,Icebreaker,item,Tools,"foraging,mining",1,SPECIAL,minecraft:diamond_pickaxe,,NONE,"Quest Item
+Found in the Icy Biome. Perhaps it
+has a use there?
+This item will vanish from your
+inventory after leaving the Critter
+Safari!
+This item can be reforged!
+SPECIAL PICKAXE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Icebreaker,neu
+ICY_SINKER,ICY_SINKER,Icy Sinker,item,Tools,fishing,1,COMMON,minecraft:paper,,NONE,"Materializes Ice in your inventory
+whenever you catch something.
+Talk to Roddy in the Backwater
+Bayou to apply this Sinker to a
+Fishing Rod.
+❣ Requires Fishing Skill 5.
+COMMON ROD PART",,TODO,https://hypixelskyblock.minecraft.wiki/w/Icy_Sinker,neu
+INFERNO_ROD,INFERNO_ROD,Inferno Rod,item,Tools,"fishing,mining",1,EPIC,minecraft:fishing_rod,,NONE,"Lava Rod
+Damage: +200
+Strength: +200
+Fishing Speed: +50
+Sea Creature Chance: +10%
+Trophy Chance: +20%
+Gemstones: []
+ථ Hook NONE
+ꨃ Line NONE
+࿉ Sinker NONE
+Talk to Roddy in the Backwater
+Bayou to apply parts to this rod.
+This item can be reforged!
+❣ Requires Fishing Skill 30.
+EPIC FISHING ROD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Inferno_Rod,neu
+INFINIDIRT_WAND,INFINIDIRT_WAND,InfiniDirt™ Wand,item,Tools,,1,UNCOMMON,minecraft:stick,,NONE,"Ability: Place Dirt  RIGHT CLICK
+Place a dirt block.
+Costs 1 coin.
+Can be used within the Builder's Wand!
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/InfiniDirt™_Wand,neu
+INK_WAND,INK_WAND,Ink Wand,item,Tools,,1,EPIC,minecraft:stick,,NONE,"Damage: +130
+Strength: +90
+Ability: Ink Bomb  RIGHT CLICK
+Shoot an ink bomb in front of you dealing
+10,000 damage and giving blindness!
+Mana Cost: 60
+Cooldown: 30s
+This item can be reforged!
+EPIC SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ink_Wand,neu
+IRON_AXE,IRON_AXE,Iron Axe,item,Tools,foraging,1,,minecraft:iron_axe,,NONE,"Damage: +25
+This item can be reforged!
+COMMON AXE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Iron_Axe,neu
+IRON_HOE,IRON_HOE,Iron Hoe,item,Tools,farming,1,,minecraft:iron_hoe,,NONE,"This item can be reforged!
+COMMON FARMING TOOL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Iron_Hoe,neu
+IRON_PICKAXE,IRON_PICKAXE,Iron Pickaxe,item,Tools,"foraging,mining",1,,minecraft:iron_pickaxe,,NONE,"Breaking Power 3
+Damage: +25
+Mining Speed: +160
+This item can be reforged!
+COMMON PICKAXE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Iron_Pickaxe,neu
+IRON_SPADE,IRON_SPADE,Iron Shovel,item,Tools,,1,,minecraft:iron_shovel,,NONE,"Damage: +25
+COMMON SHOVEL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Iron_Shovel,neu
+GEMSTONE_DRILL_4,GEMSTONE_DRILL_4,Jasper Drill X,item,Tools,mining,1,EPIC,minecraft:diamond_pickaxe,,NONE,"Breaking Power 9
+Damage: +75
+Mining Speed: +600
+Pristine: +2
+Gemstone Fortune: +120
+Gemstones: [] []
+Grants +20% Gemstone Powder, and
++800 Mining Speed when mining
+Gemstones.
+Fuel Tank: Not Installed
+Increases fuel capacity with part
+installed.
+Drill Engine: Not Installed
+Increases  Mining Speed with part
+installed.
+Upgrade Module: Not Installed
+Applies a passive upgrade with part
+installed.
+Apply Drill Parts to this Drill by
+talking to a Drill Mechanic!
+Fuel: 3,000/3k
+This item can be reforged!
+❣ Requires Heart of the Mountain Tier 6.
+EPIC DRILL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Jasper_Drill_X,neu
+JUNGLE_PICKAXE,JUNGLE_PICKAXE,Jungle Pickaxe,item,Tools,"foraging,mining",1,UNCOMMON,minecraft:wooden_pickaxe,,NONE,"Breaking Power 5
+Damage: +50
+Mining Speed: +330
+Gives a chance to drop Sludge Juice
+when mining in the Jungle of the
+Crystal Hollows.
+This item can be reforged!
+❣ Requires Heart of the Mountain Tier 4.
+UNCOMMON PICKAXE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Jungle_Pickaxe,neu
+JUNK_SINKER,JUNK_SINKER,Junk Sinker,item,Tools,fishing,1,UNCOMMON,minecraft:paper,,NONE,"Grants +10 Treasure Chance while
+in the Backwater Bayou but replaces
+all Treasure catches with Junk!
+Talk to Roddy in the Backwater
+Bayou to apply this Sinker to a
+Fishing Rod.
+❣ Requires Fishing Skill 5.
+UNCOMMON ROD PART",,TODO,https://hypixelskyblock.minecraft.wiki/w/Junk_Sinker,neu
+LAPIS_PICKAXE,LAPIS_PICKAXE,Golemheart Extractor,item,Tools,"foraging,mining",1,RARE,minecraft:diamond_pickaxe,,NONE,"Breaking Power 4
+Damage: +20
+Mining Speed: +200
+Grants a 25% chance to gain double
+experience when mining ores.
+This item can be reforged!
+UNCOMMON PICKAXE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Golemheart_Extractor,neu
+LOTUS_SINKER,LOTUS_SINKER,Lotus Sinker,item,Tools,fishing,1,RARE,minecraft:paper,,NONE,"Materializes Lotus in your inventory
+whenever you catch something.
+Talk to Roddy in the Backwater
+Bayou to apply this Sinker to a
+Fishing Rod.
+❣ Requires Fishing Skill 15.
+❣ Requires Lotus Collection V.
+RARE ROD PART",,TODO,https://hypixelskyblock.minecraft.wiki/w/Lotus_Sinker,neu
+MAGMA_ROD,MAGMA_ROD,Magma Rod,item,Tools,"fishing,mining",1,RARE,minecraft:fishing_rod,,NONE,"Lava Rod
+Damage: +175
+Strength: +175
+Fishing Speed: +40
+Sea Creature Chance: +6%
+Trophy Chance: +15%
+Gemstones: []
+ථ Hook NONE
+ꨃ Line NONE
+࿉ Sinker NONE
+Talk to Roddy in the Backwater
+Bayou to apply parts to this rod.
+This item can be reforged!
+❣ Requires Fishing Skill 27.
+RARE FISHING ROD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Magma_Rod,neu
+MEDIUM_FISHING_NET,MEDIUM_FISHING_NET,Medium Fishing Net,item,Tools,fishing,1,RARE,minecraft:paper,,NONE,"Hunting Tool
+Pull: +25
+Ability: Yoink  RIGHT CLICK
+Throw your fishing net at swimming
+fish to catch them!
+Cooldown: 0.5s
+Throw Distance: +50%
+Ability: Grab
+Grants +2.5 Hunting Fortune on
+Water Shards caught with this net.
+RARE FISHING NET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Medium_Fishing_Net,neu
+MELON_DICER,MELON_DICER,Melon Dicer Mk. I,item,Tools,farming,1,UNCOMMON,minecraft:melon,,NONE,"Farming Tool
+Melon Slice Fortune: +4
+Farming Wisdom: +1
+Right-click to view recipes!
+Level 1 -> 2   (0/1k)
+0%
+This item can be reforged!
+❣ Requires Farming Skill 10.
+❣ Requires Garden Level 6.
+UNCOMMON FARMING TOOL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Melon_Dicer,neu
+MELON_DICER_2,MELON_DICER_2,Melon Dicer Mk. II,item,Tools,farming,1,RARE,minecraft:golden_axe,,NONE,"Farming Tool
+Melon Slice Fortune: +4
+Farming Wisdom: +1
+Same as the Melon Dicer Mk. I, just
+better!
+Right-click to view recipes!
+Level 1 -> 2   (0/1k)
+0%
+This item can be reforged!
+❣ Requires Farming Skill 15.
+❣ Requires Garden Level 6.
+RARE FARMING TOOL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Melon_Dicer,neu
+MELON_DICER_3,MELON_DICER_3,Melon Dicer Mk. III,item,Tools,farming,1,EPIC,minecraft:golden_axe,,NONE,"Farming Tool
+Melon Slice Fortune: +4
+Farming Wisdom: +1
+Almost identical to the Melon Dicer Mk.
+II, but it has Mk. III in the name!
+Level 1 -> 2   (0/1k)
+0%
+This item can be reforged!
+❣ Requires Farming Skill 20.
+❣ Requires Garden Level 6.
+EPIC FARMING TOOL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Melon_Dicer,neu
+MITHRIL_DRILL_1,MITHRIL_DRILL_1,Mithril Drill SX-R226,item,Tools,mining,1,RARE,minecraft:diamond_pickaxe,,NONE,"Breaking Power 5
+Damage: +65
+Mining Speed: +450
+Mining Fortune: +15
+Grants +20% Mithril Powder.
+Fuel Tank: Not Installed
+Increases fuel capacity with part
+installed.
+Drill Engine: Not Installed
+Increases  Mining Speed with part
+installed.
+Upgrade Module: Not Installed
+Applies a passive upgrade with part
+installed.
+Apply Drill Parts to this Drill by
+talking to a Drill Mechanic!
+Fuel: 3,000/3k
+This item can be reforged!
+❣ Requires Heart of the Mountain Tier 2.
+RARE DRILL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Mithril_Drill_SX-R226,neu
+MITHRIL_DRILL_2,MITHRIL_DRILL_2,Mithril Drill SX-R326,item,Tools,mining,1,RARE,minecraft:diamond_pickaxe,,NONE,"Breaking Power 6
+Damage: +65
+Mining Speed: +600
+Mining Fortune: +20
+Grants +40% Mithril Powder.
+Fuel Tank: Not Installed
+Increases fuel capacity with part
+installed.
+Drill Engine: Not Installed
+Increases  Mining Speed with part
+installed.
+Upgrade Module: Not Installed
+Applies a passive upgrade with part
+installed.
+Apply Drill Parts to this Drill by
+talking to a Drill Mechanic!
+Fuel: 3,000/3k
+This item can be reforged!
+❣ Requires Heart of the Mountain Tier 3.
+RARE DRILL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Mithril_Drill_SX-R326,neu
+MITHRIL_PICKAXE,MITHRIL_PICKAXE,Mithril Pickaxe,item,Tools,"foraging,mining",1,UNCOMMON,minecraft:diamond_pickaxe,,NONE,"Breaking Power 5
+Damage: +40
+Mining Speed: +300
+Mining Fortune: +7
+This item can be reforged!
+❣ Requires Heart of the Mountain Tier 2.
+UNCOMMON PICKAXE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Mithril_Pickaxe,neu
+MOBYS_SHEARS,MOBYS_SHEARS,Moby's Shears,item,Tools,,1,RARE,minecraft:shears,,NONE,"Collects +1 Glowing Mushroom!
+RARE SHEARS",,TODO,https://hypixelskyblock.minecraft.wiki/w/Moby%27s_Shears,neu
+THEORETICAL_HOE_WARTS_1,THEORETICAL_HOE_WARTS_1,Newton Nether Wart Cutter Mk. I,item,Tools,"farming,mining",1,UNCOMMON,minecraft:iron_hoe,,NONE,"Farming Tool
+Right-click to view recipes!
+Level 1 -> 2   (0/1k)
+0%
+This item can be reforged!
+❣ Requires Farming Skill 10.
+❣ Requires Garden Level 10.
+UNCOMMON FARMING TOOL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Newton_Nether_Wart_Cutter,neu
+THEORETICAL_HOE_WARTS_2,THEORETICAL_HOE_WARTS_2,Newton Nether Wart Cutter Mk. II,item,Tools,"farming,mining",1,RARE,minecraft:iron_hoe,,NONE,"Farming Tool
+Right-click to view recipes!
+Level 1 -> 2   (0/1k)
+0%
+This item can be reforged!
+❣ Requires Farming Skill 15.
+❣ Requires Garden Level 10.
+RARE FARMING TOOL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Newton_Nether_Warts_Hoe,neu
+THEORETICAL_HOE_WARTS_3,THEORETICAL_HOE_WARTS_3,Newton Nether Wart Cutter Mk. III,item,Tools,"farming,mining",1,EPIC,minecraft:iron_hoe,,NONE,"Farming Tool
+Level 1 -> 2   (0/1k)
+0%
+This item can be reforged!
+❣ Requires Farming Skill 20.
+❣ Requires Garden Level 10.
+EPIC FARMING TOOL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Newton_Nether_Warts_Hoe,neu
+PHANTOM_ROD,PHANTOM_ROD,Phantom Rod,item,Tools,fishing,1,LEGENDARY,minecraft:fishing_rod,,NONE,"Damage: +200
+Strength: +125
+Fishing Speed: +100
+This rod is broken and cannot be
+used to fish.
+Bring it to Roddy in the Backwater
+Bayou to convert it into a new rod!
+This item can be reforged!
+❣ Requires Fishing Skill 21.
+LEGENDARY FISHING ROD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Phantom_Rod,neu
+PICKONIMBUS,PICKONIMBUS,Pickonimbus 2000,item,Tools,"foraging,mining",1,EPIC,minecraft:diamond_pickaxe,,NONE,"Breaking Power 8
+Damage: +30
+Mining Speed: +750
+A powerful tool that breaks after
+2,000 uses.
+This item can be reforged!
+❣ Requires Heart of the Mountain Tier 4.
+EPIC PICKAXE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pickonimbus_2000,neu
+ALPHA_PICK,ALPHA_PICK,Pioneer Pickaxe,item,Tools,"foraging,mining",1,SPECIAL,minecraft:wooden_pickaxe,,NONE,"Breaking Power 1
+Mining Speed: +1
+The very first pickaxe model!
+Invented by the famous Thomas
+Pickson.
+This item can be reforged!
+SPECIAL PICKAXE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pioneer_Pickaxe,neu
+PLASTIC_SHOVEL,PLASTIC_SHOVEL,Plastic Shovel,item,Tools,"event,mining",1,SPECIAL,minecraft:iron_shovel,,NONE,"Obtained during the 1st Carnival for
+achieving a high score in Fruit
+Digging!
+Player: Eisengolem
+Position: #10
+Score: 5,175
+* Co-op Soulbound *
+SPECIAL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Plastic_Shovel,neu
+REFINED_TITANIUM_PICKAXE,REFINED_TITANIUM_PICKAXE,Polished Titanium Pickaxe,item,Tools,"foraging,mining",1,RARE,minecraft:iron_pickaxe,,NONE,"Breaking Power 6
+Damage: +65
+Mining Speed: +200
+Grants +100 Mining Fortune when
+mining Titanium Ore.
+This item can be reforged!
+❣ Requires Heart of the Mountain Tier 4.
+RARE PICKAXE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Polished_Titanium_Pickaxe,neu
+NEX_TITANUM,NEX_TITANUM,Prime Huntaxe - Nex Titanum,item,Tools,foraging,1,LEGENDARY,minecraft:golden_axe,,NONE,"Hunting Tool
+Damage: +25
+Ability: Absorptio  RIGHT CLICK
+This weapon lets you absorb 25% of
+the basic combat stats of any
+weapon.
+Ability: Vis Temperata
+Each strike of this weapon has its
+damage capped at 50% of the
+enemy's max Health. This weapon
+cannot cause a fatal blow.
+Titanum ruina, mundi mutatio.
+This item can be reforged!
+LEGENDARY AXE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Prime_Huntaxe_-_Nex_Titanum,neu
+PRISMARINE_ROD,PRISMARINE_ROD,Prismarine Rod,item,Tools,fishing,1,,minecraft:fishing_rod,,NONE,"Damage: +15
+Strength: +10
+Fishing Speed: +15
+This rod is broken and cannot be
+used to fish.
+Bring it to Roddy in the Backwater
+Bayou to convert it into a new rod!
+This item can be reforged!
+❣ Requires Fishing Skill 3.
+COMMON FISHING ROD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Prismarine_Rod,neu
+PRISMARINE_SINKER,PRISMARINE_SINKER,Prismarine Sinker,item,Tools,fishing,1,COMMON,minecraft:paper,,NONE,"Materializes Prismarine Shard or
+Prismarine Crystals in your
+inventory whenever you catch
+something.
+Talk to Roddy in the Backwater
+Bayou to apply this Sinker to a
+Fishing Rod.
+❣ Requires Fishing Skill 5.
+COMMON ROD PART",,TODO,https://hypixelskyblock.minecraft.wiki/w/Prismarine_Sinker,neu
+PROMISING_AXE,PROMISING_AXE,Promising Axe,item,Tools,foraging,1,UNCOMMON,minecraft:iron_axe,,NONE,"Damage: +25
+Gains Efficiency I after breaking 50
+blocks!
+Blocks Broken: 0
+This item can be reforged!
+UNCOMMON AXE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Promising_Axe,neu
+PROMISING_HOE,PROMISING_HOE,Promising Hoe,item,Tools,,1,UNCOMMON,IRON_HOE,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Promising_Hoe,api
+PROMISING_PICKAXE,PROMISING_PICKAXE,Promising Pickaxe,item,Tools,"foraging,mining",1,UNCOMMON,minecraft:iron_pickaxe,,NONE,"Breaking Power 3
+Damage: +20
+Mining Speed: +50
+Ability: Stored Potential
+Grants +10 Mining Speed for every
+100 blocks mined.
+(Max +250 Mining Speed)
+Blocks Mined: 0
+Mining Speed: 0
+This item can be reforged!
+UNCOMMON PICKAXE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Promising_Pickaxe,neu
+PROMISING_SPADE,PROMISING_SPADE,Promising Shovel,item,Tools,,1,UNCOMMON,minecraft:iron_shovel,,NONE,"Gains Efficiency I after breaking 10
+blocks!
+Blocks Broken: 0
+UNCOMMON SHOVEL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Promising_Shovel,neu
+PUDDLE_JUMPER_HOOK,PUDDLE_JUMPER_HOOK,Puddle Jumper Hook,item,Tools,fishing,1,RARE,minecraft:paper,,NONE,"Increases the chance to catch a
+Puddle Jumper by 400%.
+Talk to Roddy in the Backwater
+Bayou to apply this Hook to a Fishing
+Rod.
+❣ Requires Fishing Skill 25.
+❣ Requires Lotus Collection VIII.
+RARE ROD PART",,TODO,https://hypixelskyblock.minecraft.wiki/w/Puddle_Jumper_Hook,neu
+PUMPKIN_DICER,PUMPKIN_DICER,Pumpkin Dicer Mk. I,item,Tools,farming,1,UNCOMMON,minecraft:pumpkin,,NONE,"Farming Tool
+Pumpkin Fortune: +4
+Farming Wisdom: +1
+Right-click to view recipes!
+Level 1 -> 2   (0/1k)
+0%
+This item can be reforged!
+❣ Requires Farming Skill 10.
+❣ Requires Garden Level 4.
+UNCOMMON FARMING TOOL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pumpkin_Dicer,neu
+PUMPKIN_DICER_2,PUMPKIN_DICER_2,Pumpkin Dicer Mk. II,item,Tools,farming,1,RARE,minecraft:golden_axe,,NONE,"Farming Tool
+Pumpkin Fortune: +4
+Farming Wisdom: +1
+Someone once said, II is always
+better than I!
+Right-click to view recipes!
+Level 1 -> 2   (0/1k)
+0%
+This item can be reforged!
+❣ Requires Farming Skill 15.
+❣ Requires Garden Level 4.
+RARE FARMING TOOL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pumpkin_Dicer,neu
+PUMPKIN_DICER_3,PUMPKIN_DICER_3,Pumpkin Dicer Mk. III,item,Tools,farming,1,EPIC,minecraft:golden_axe,,NONE,"Farming Tool
+Pumpkin Fortune: +4
+Farming Wisdom: +1
+""III is better than the II version"" -
+CEO of PumpkinDicer LLC.
+Level 1 -> 2   (0/1k)
+0%
+This item can be reforged!
+❣ Requires Farming Skill 20.
+❣ Requires Garden Level 4.
+EPIC FARMING TOOL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pumpkin_Dicer,neu
+THEORETICAL_HOE_POTATO_1,THEORETICAL_HOE_POTATO_1,Pythagorean Potato Shovel Mk. I,item,Tools,"farming,mining",1,UNCOMMON,minecraft:iron_hoe,,NONE,"Farming Tool
+Right-click to view recipes!
+Level 1 -> 2   (0/1k)
+0%
+This item can be reforged!
+❣ Requires Farming Skill 10.
+❣ Requires Garden Level 3.
+UNCOMMON FARMING TOOL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pythagorean_Potato_Shovel,neu
+THEORETICAL_HOE_POTATO_2,THEORETICAL_HOE_POTATO_2,Pythagorean Potato Shovel Mk. II,item,Tools,"farming,mining",1,RARE,minecraft:iron_hoe,,NONE,"Farming Tool
+Right-click to view recipes!
+Level 1 -> 2   (0/1k)
+0%
+This item can be reforged!
+❣ Requires Farming Skill 15.
+❣ Requires Garden Level 3.
+RARE FARMING TOOL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pythagorean_Potato_Hoe,neu
+THEORETICAL_HOE_POTATO_3,THEORETICAL_HOE_POTATO_3,Pythagorean Potato Shovel Mk. III,item,Tools,"farming,mining",1,EPIC,minecraft:iron_hoe,,NONE,"Farming Tool
+Level 1 -> 2   (0/1k)
+0%
+This item can be reforged!
+❣ Requires Farming Skill 20.
+❣ Requires Garden Level 3.
+EPIC FARMING TOOL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pythagorean_Potato_Hoe,neu
+REFINED_MITHRIL_PICKAXE,REFINED_MITHRIL_PICKAXE,Refined Mithril Pickaxe,item,Tools,"foraging,mining",1,RARE,minecraft:diamond_pickaxe,,NONE,"Breaking Power 5
+Damage: +50
+Mining Speed: +350
+Mining Fortune: +10
+This item can be reforged!
+❣ Requires Heart of the Mountain Tier 3.
+RARE PICKAXE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Refined_Mithril_Pickaxe,neu
+CURSUS_FERAE,CURSUS_FERAE,Reinforced Huntaxe - Cursus,item,Tools,foraging,1,RARE,minecraft:golden_axe,,NONE,"Hunting Tool
+Damage: +15
+Ability: Absorptio  RIGHT CLICK
+This weapon lets you absorb 15% of
+the basic combat stats of any
+weapon.
+Ability: Vis Temperata
+Each strike of this weapon has its
+damage capped at 25% of the
+enemy's max Health. This weapon
+cannot cause a fatal blow.
+Fera fugit, cursus sequitur.
+This item can be reforged!
+RARE AXE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Reinforced_Huntaxe_-_Cursus,neu
+ROCK_PAPER_SHEARS,ROCK_PAPER_SHEARS,Rock Paper Shears,item,Tools,,1,UNCOMMON,minecraft:shears,,NONE,"Click this item to initiate a tournament
+of Rock Paper Shears with all of the
+players on your island!
+Outsmart your opponents by
+choosing the least picked option to
+win the round! Final round uses
+classic rules.
+❣ Requires Social Skill 8.
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rock_Paper_Shears,neu
+CHAMP_ROD,CHAMP_ROD,Rod of Champions,item,Tools,"fishing,mining",1,RARE,minecraft:fishing_rod,,NONE,"Damage: +100
+Strength: +100
+Fishing Speed: +50
+Sea Creature Chance: +4%
+Gemstones: []
+ථ Hook NONE
+ꨃ Line NONE
+࿉ Sinker NONE
+Talk to Roddy in the Backwater
+Bayou to apply parts to this rod.
+This item can be reforged!
+❣ Requires Fishing Skill 15.
+RARE FISHING ROD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rod_of_Champions,neu
+LEGEND_ROD,LEGEND_ROD,Rod of Legends,item,Tools,"fishing,mining",1,EPIC,minecraft:fishing_rod,,NONE,"Damage: +125
+Strength: +125
+Fishing Speed: +65
+Sea Creature Chance: +6%
+Gemstones: []
+ථ Hook NONE
+ꨃ Line NONE
+࿉ Sinker NONE
+Talk to Roddy in the Backwater
+Bayou to apply parts to this rod.
+This item can be reforged!
+❣ Requires Fishing Skill 20.
+EPIC FISHING ROD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rod_of_Legends,neu
+ROD_OF_THE_SEA,ROD_OF_THE_SEA,Rod of the Sea,item,Tools,"fishing,mining",1,LEGENDARY,minecraft:fishing_rod,,NONE,"Damage: +150
+Strength: +150
+Fishing Speed: +80
+Sea Creature Chance: +8%
+Gemstones: [] []
+ථ Hook NONE
+ꨃ Line NONE
+࿉ Sinker NONE
+Talk to Roddy in the Backwater
+Bayou to apply parts to this rod.
+This item can be reforged!
+❣ Requires Fishing Skill 24.
+LEGENDARY FISHING ROD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rod_of_the_Sea,neu
+ROOKIE_FARMING_AXE,ROOKIE_FARMING_AXE,Rookie Farming Axe,item,Tools,"farming,foraging",1,,minecraft:stone_axe,,NONE,"Farming Fortune: +5
+ Farming Fortune increases your
+chance of dropping multiple crops
+when farming!
+This item can be reforged!
+❣ Requires Farming Skill 1.
+COMMON FARMING TOOL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rookie_Farming_Axe,neu
+ROOKIE_AXE,ROOKIE_AXE,Rookie Foraging Axe,item,Tools,foraging,1,,minecraft:stone_axe,,NONE,"Damage: +20
+Efficiency I
+Increases how quickly your tool
+breaks blocks.
+This item can be reforged!
+COMMON AXE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rookie_Foraging_Axe,neu
+ROOKIE_HOE,ROOKIE_HOE,Rookie Hoe,item,Tools,farming,1,,minecraft:stone_hoe,,NONE,"Farming Fortune: +5
+ Farming Fortune increases your
+chance of dropping multiple crops
+when farming!
+This item can be reforged!
+❣ Requires Farming Skill 1.
+COMMON FARMING TOOL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rookie_Hoe,neu
+ROOKIE_PICKAXE,ROOKIE_PICKAXE,Golemheart Ripper,item,Tools,"foraging,mining",1,UNCOMMON,minecraft:stone_pickaxe,,NONE,"Breaking Power 2
+Damage: +15
+Mining Speed: +150
+Ore Fortune: +5
+This item can be reforged!
+COMMON PICKAXE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Golemheart_Ripper,neu
+GEMSTONE_DRILL_1,GEMSTONE_DRILL_1,Ruby Drill TX-15,item,Tools,mining,1,RARE,minecraft:diamond_pickaxe,,NONE,"Breaking Power 7
+Damage: +75
+Mining Speed: +150
+Pristine: +0.5
+Gemstone Fortune: +60
+Gemstones: [] []
+Grants +5% Gemstone Powder, and
++800 Mining Speed when mining
+Gemstones.
+Fuel Tank: Not Installed
+Increases fuel capacity with part
+installed.
+Drill Engine: Not Installed
+Increases  Mining Speed with part
+installed.
+Upgrade Module: Not Installed
+Applies a passive upgrade with part
+installed.
+Apply Drill Parts to this Drill by
+talking to a Drill Mechanic!
+Fuel: 3,000/3k
+This item can be reforged!
+❣ Requires Heart of the Mountain Tier 4.
+RARE DRILL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ruby_Drill_Model_TX-15,neu
+RUSTY_TITANIUM_PICKAXE,RUSTY_TITANIUM_PICKAXE,Rusty Titanium Pickaxe,item,Tools,"foraging,mining",1,UNCOMMON,minecraft:wooden_pickaxe,,NONE,"Breaking Power 5
+Damage: +55
+Mining Speed: +100
+Grants +25 Mining Fortune when
+mining Titanium Ore.
+This item can be reforged!
+UNCOMMON PICKAXE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rusty_Titanium_Pickaxe,neu
+APEX_PRAEDATOR,APEX_PRAEDATOR,Savage Huntaxe - Praedator,item,Tools,foraging,1,EPIC,minecraft:golden_axe,,NONE,"Hunting Tool
+Damage: +20
+Ability: Absorptio  RIGHT CLICK
+This weapon lets you absorb 20% of
+the basic combat stats of any
+weapon.
+Ability: Vis Temperata
+Each strike of this weapon has its
+damage capped at 33% of the
+enemy's max Health. This weapon
+cannot cause a fatal blow.
+Supra omnes, Apex Praedator solus
+regnat.
+This item can be reforged!
+EPIC AXE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Savage_Huntaxe_-_Praedator,neu
+DWARVEN_DIAMOND_AXE,DWARVEN_DIAMOND_AXE,Scavenged Diamond Axe,item,Tools,foraging,1,SPECIAL,minecraft:diamond_axe,,NONE,"Quest Item
+Bring to the Keeper of Diamond in
+the Mines of Divan.
+SPECIAL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Scavenged_Diamond_Axe,neu
+SCULPTORS_AXE,SCULPTORS_AXE,Sculptor's Axe,item,Tools,foraging,1,,minecraft:stone_axe,,NONE,"Right-click on any log on your island
+to turn it into a 6 sided log!
+This item can be reforged!
+COMMON AXE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Sculptor%27s_Axe,neu
+SELF_RECURSIVE_PICKAXE,SELF_RECURSIVE_PICKAXE,Self-Recursive Pickaxe,item,Tools,"foraging,mining,rift",1,RARE,minecraft:diamond_pickaxe,,NONE,"Rift Damage: +5
+Speed: +2
+Allows you to break living metal ore
+and, potentially, living metal faces.
+Regens 4 Mana on hit.
+RARE SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Self-Recursive_Pickaxe,neu
+SERIOUSLY_DAMAGED_AXE,SERIOUSLY_DAMAGED_AXE,Seriously Damaged Axe,item,Tools,foraging,1,UNCOMMON,minecraft:wooden_axe,,NONE,"Damage: +10
+Sweep: +10
+Foraging Fortune: +5
+Ability: Throwing Axe  RIGHT CLICK
+While on Foraging Islands, throw your Axe at a
+tree! It will sweep 50% of the logs it normally
+would!
+Cooldown: 1s
+This item can be reforged!
+❣ Requires Foraging Skill 12.
+UNCOMMON AXE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Seriously_Damaged_Axe,neu
+SILVA_DOMINUS,SILVA_DOMINUS,Sharpened Huntaxe - Dominus,item,Tools,foraging,1,UNCOMMON,minecraft:golden_axe,,NONE,"Hunting Tool
+Damage: +10
+Ability: Absorptio  RIGHT CLICK
+This weapon lets you absorb 10% of
+the basic combat stats of any
+weapon.
+Ability: Vis Temperata
+Each strike of this weapon has its
+damage capped at 20% of the
+enemy's max Health. This weapon
+cannot cause a fatal blow.
+Silva vocat, Dominus respondet.
+This item can be reforged!
+UNCOMMON AXE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Sharpened_Huntaxe_-_Dominus,neu
+SHEARS,SHEARS,Shears,item,Tools,,1,,minecraft:shears,,NONE,COMMON SHEARS,,TODO,https://hypixelskyblock.minecraft.wiki/w/Shears,neu
+SHINY_ROD,SHINY_ROD,Shiny Rod,item,Tools,fishing,1,LEGENDARY,minecraft:carrot_on_a_stick,,NONE,"Shiny pigs run away from you 30%
+faster while holding this.
+Extract 25% extra coins from shiny
+orbs.
+LEGENDARY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Shiny_Rod,neu
+SHREDDED_LINE,SHREDDED_LINE,Shredded Line,item,Tools,fishing,1,RARE,minecraft:paper,,NONE,"Grants +250 Damage and +50
+Ferocity.
+Talk to Roddy in the Backwater
+Bayou to apply this Line to a Fishing
+Rod.
+❣ Requires Fishing Skill 20.
+RARE ROD PART",,TODO,https://hypixelskyblock.minecraft.wiki/w/Shredded_Line,neu
+THE_SHREDDER,THE_SHREDDER,Shredder,item,Tools,fishing,1,LEGENDARY,minecraft:fishing_rod,,NONE,"Damage: +120
+Ferocity: +50
+Fishing Speed: +115
+This rod is broken and cannot be
+used to fish.
+Bring it to Roddy in the Backwater
+Bayou to convert it into a new rod!
+This item can be reforged!
+❣ Requires Fishing Skill 20.
+LEGENDARY FISHING ROD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Shredder,neu
+SKYMART_HYPER_VACUUM,SKYMART_HYPER_VACUUM,SkyMart Hyper Vacuum,item,Tools,farming,1,RARE,minecraft:paper,,NONE,"Damage: +200
+Farming Fortune: +15
+Can be used to damage  Pests.
+Ability: Vacuum  HOLD RIGHT CLICK
+Deals 200  Damage per second to
+nearby  Pests.
+Ability: Pest Tracker  LEFT CLICK
+Leads you in the direction of the
+nearest  Pest.
+Cooldown: 1s
+Vacuum Bag: 0 Pests
+Vacuum  Pests in your Garden to
+increase!
+❣ Requires Garden Level 5.
+RARE VACUUM",,TODO,https://hypixelskyblock.minecraft.wiki/w/SkyMart_Hyper_Vacuum,neu
+SKYMART_TURBO_VACUUM,SKYMART_TURBO_VACUUM,SkyMart Turbo Vacuum,item,Tools,farming,1,UNCOMMON,minecraft:paper,,NONE,"Damage: +150
+Farming Fortune: +10
+Can be used to damage  Pests.
+Ability: Vacuum  HOLD RIGHT CLICK
+Deals 150  Damage per second to
+nearby  Pests.
+Ability: Pest Tracker  LEFT CLICK
+Leads you in the direction of the
+nearest  Pest.
+Cooldown: 1s
+Vacuum Bag: 0 Pests
+Vacuum  Pests in your Garden to
+increase!
+❣ Requires Garden Level 5.
+UNCOMMON VACUUM",,TODO,https://hypixelskyblock.minecraft.wiki/w/SkyMart_Turbo_Vacuum,neu
+SKYMART_VACUUM,SKYMART_VACUUM,SkyMart Vacuum,item,Tools,farming,1,COMMON,minecraft:paper,,NONE,"Damage: +100
+Farming Fortune: +5
+Can be used to damage  Pests.
+Ability: Vacuum  HOLD RIGHT CLICK
+Deals 100  Damage per second to
+nearby  Pests.
+Ability: Pest Tracker  LEFT CLICK
+Leads you in the direction of the
+nearest  Pest.
+Cooldown: 1s
+Vacuum Bag: 0 Pests
+Vacuum  Pests in your Garden to
+increase!
+❣ Requires Garden Level 5.
+COMMON VACUUM",,TODO,https://hypixelskyblock.minecraft.wiki/w/SkyMart_Vacuum,neu
+SNOW_SHOVEL,SNOW_SHOVEL,Snow Shovel,item,Tools,,1,RARE,minecraft:iron_shovel,,NONE,"Ability: Snow Placer  RIGHT CLICK
+Right-Click a block to place a 3x3
+snow layer.
+Cost: 10 Coins
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Snow_Shovel,neu
+SPEEDSTER_ROD,SPEEDSTER_ROD,Speedster Rod,item,Tools,fishing,1,UNCOMMON,minecraft:fishing_rod,,NONE,"Damage: +30
+Strength: +15
+Fishing Speed: +45
+This rod is broken and cannot be
+used to fish.
+Bring it to Roddy in the Backwater
+Bayou to convert it into a new rod!
+This item can be reforged!
+❣ Requires Fishing Skill 6.
+UNCOMMON FISHING ROD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Speedster_Rod,neu
+SPEEDY_LINE,SPEEDY_LINE,Speedy Line,item,Tools,fishing,1,UNCOMMON,minecraft:paper,,NONE,"Grants +10 Fishing Speed.
+Talk to Roddy in the Backwater
+Bayou to apply this Line to a Fishing
+Rod.
+❣ Requires Fishing Skill 5.
+UNCOMMON ROD PART",,TODO,https://hypixelskyblock.minecraft.wiki/w/Speedy_Line,neu
+SPONGE_ROD,SPONGE_ROD,Sponge Rod,item,Tools,fishing,1,,minecraft:fishing_rod,,NONE,"Damage: +20
+Strength: +15
+Fishing Speed: +30
+This rod is broken and cannot be
+used to fish.
+Bring it to Roddy in the Backwater
+Bayou to convert it into a new rod!
+This item can be reforged!
+❣ Requires Fishing Skill 5.
+COMMON FISHING ROD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Sponge_Rod,neu
+SPONGE_SINKER,SPONGE_SINKER,Sponge Sinker,item,Tools,fishing,1,COMMON,minecraft:paper,,NONE,"Materializes Sponge in your
+inventory whenever you catch
+something.
+Talk to Roddy in the Backwater
+Bayou to apply this Sinker to a
+Fishing Rod.
+❣ Requires Fishing Skill 5.
+COMMON ROD PART",,TODO,https://hypixelskyblock.minecraft.wiki/w/Sponge_Sinker,neu
+PHANTOM_HOOK,PHANTOM_HOOK,Spooky Hook,item,Tools,"event,fishing",1,EPIC,minecraft:paper,,NONE,"Grants a +20% chance to catch
+Spooky Sea Creatures during the
+Spooky Festival.
+Talk to Roddy in the Backwater
+Bayou to apply this Hook to a Fishing
+Rod.
+❣ Requires Fishing Skill 21.
+EPIC ROD PART",,TODO,https://hypixelskyblock.minecraft.wiki/w/Spooky_Hook,neu
+JUNGLE_AXE,JUNGLE_AXE,Spruce Axe,item,Tools,"foraging,mining",1,UNCOMMON,minecraft:wooden_axe,,NONE,"Sweep: +4
+Gemstones: []
+Ability: Throwing Axe  RIGHT CLICK
+While on Foraging Islands, throw your Axe at a
+tree! It will sweep 50% of the logs it normally
+would!
+Cooldown: 1s
+Ability: Park Enjoyer
+Gain +50 Foraging Fortune while in The Park.
+This item can be reforged!
+UNCOMMON AXE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Spruce_Axe,neu
+HOPE_OF_THE_RESISTANCE,HOPE_OF_THE_RESISTANCE,Staff of the Rising Sun,item,Tools,,1,EPIC,minecraft:double_plant,,NONE,"Ability: Ray of Hope  RIGHT CLICK
+Channels your energy towards the target
+location, exploding on impact for 503.5 damage.
+Costs 10% of your total mana to use. This is
+the only item that can deal damage to Dante.
+EPIC WAND",,TODO,https://hypixelskyblock.minecraft.wiki/w/Staff_of_the_Rising_Sun,neu
+GENERALS_HOPE_OF_THE_RESISTANCE,GENERALS_HOPE_OF_THE_RESISTANCE,Staff of the Rising Sun,item,Tools,,1,LEGENDARY,minecraft:double_plant,,NONE,"Ability: Ray of Hope  RIGHT CLICK
+Channels your energy towards the target
+location, exploding on impact for 2,519.3
+damage. Costs 2% of your total mana to use.
+This is the only item that can deal damage to
+Dante.
+LEGENDARY WAND",,TODO,https://hypixelskyblock.minecraft.wiki/w/Staff_of_the_Rising_Sun,neu
+STAFF_OF_THE_VOLCANO,STAFF_OF_THE_VOLCANO,Staff of the Volcano,item,Tools,,1,RARE,minecraft:wheat,,NONE,"Damage: +60
+Intelligence: +150
+Ability: Explode  RIGHT CLICK
+Creates an explosion around you dealing
+24,000 damage and setting all mobs on fire in
+a 4 block radius over 1s.
+Mana Cost: 100
+Health Cost: 1,000
+Cooldown: 30s
+❣ Requires Combat Skill 22.
+RARE WAND",,TODO,https://hypixelskyblock.minecraft.wiki/w/Staff_of_the_Volcano,neu
+STARLIGHT_WAND,STARLIGHT_WAND,Starlight Wand,item,Tools,,1,RARE,minecraft:stick,,NONE,"Ability: Starfall  RIGHT CLICK
+Shower stars in a 3 blocks area for 5s,
+dealing 300 damage per second to mobs within.
+Mana Cost: 100
+Cooldown: 2s
+❣ Requires Combat Skill 8.
+RARE WAND",,TODO,https://hypixelskyblock.minecraft.wiki/w/Starlight_Wand,neu
+STARTER_LAVA_ROD,STARTER_LAVA_ROD,Starter Lava Rod,item,Tools,"fishing,mining",1,UNCOMMON,minecraft:fishing_rod,,NONE,"Lava Rod
+Damage: +50
+Strength: +50
+Fishing Speed: +10
+Trophy Chance: +5%
+Gemstones: []
+ථ Hook NONE
+ꨃ Line NONE
+࿉ Sinker NONE
+Talk to Roddy in the Backwater
+Bayou to apply parts to this rod.
+This item can be reforged!
+❣ Requires Fishing Skill 10.
+* Co-op Soulbound *
+UNCOMMON FISHING ROD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Starter_Lava_Rod,neu
+STINGY_SINKER,STINGY_SINKER,Stingy Sinker,item,Tools,fishing,1,UNCOMMON,minecraft:paper,,NONE,"Grants a 10% chance to not consume
+Bait.
+Talk to Roddy in the Backwater
+Bayou to apply this Sinker to a
+Fishing Rod.
+❣ Requires Fishing Skill 5.
+UNCOMMON ROD PART",,TODO,https://hypixelskyblock.minecraft.wiki/w/Stingy_Sinker,neu
+STONE_AXE,STONE_AXE,Stone Axe,item,Tools,foraging,1,,minecraft:stone_axe,,NONE,"Damage: +15
+This item can be reforged!
+COMMON AXE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Stone_Axe,neu
+STONE_HOE,STONE_HOE,Stone Hoe,item,Tools,farming,1,,minecraft:stone_hoe,,NONE,"This item can be reforged!
+COMMON FARMING TOOL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Stone_Hoe,neu
+STONE_PICKAXE,STONE_PICKAXE,Stone Pickaxe,item,Tools,"foraging,mining",1,,minecraft:stone_pickaxe,,NONE,"Breaking Power 2
+Damage: +20
+Mining Speed: +110
+This item can be reforged!
+COMMON PICKAXE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Stone_Pickaxe,neu
+STONE_SPADE,STONE_SPADE,Stone Shovel,item,Tools,,1,,minecraft:stone_shovel,,NONE,"Damage: +20
+COMMON SHOVEL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Stone_Shovel,neu
+STONK_PICKAXE,STONK_PICKAXE,Stonk,item,Tools,"foraging,mining",1,EPIC,minecraft:golden_pickaxe,,NONE,"Breaking Power 1
+Mining Speed: +510
+Efficiency VI
+Grants +130  Mining Speed.
+When mining End Stone with this
+pickaxe, Endermites won't spawn,
+experience will be dropped!
+5% chance to drop an extra End
+Stone block.
+This item can be reforged!
+EPIC PICKAXE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Stonk,neu
+STRANDED_TREECAPITATOR,STRANDED_TREECAPITATOR,Stranded Treecapitator,item,Tools,"foraging,mining",1,EPIC,minecraft:golden_axe,,NONE,"Gemstones: [☘] [☘]
+A forceful Gold Axe which can break
+a large amount of logs in a single hit!
+Only available for Stranded players.
+Cooldown: 2s
+This item can be reforged!
+EPIC AXE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Stranded_Treecapitator,neu
+SWEEP_AXE,SWEEP_AXE,Sweep Axe,item,Tools,,1,UNOBTAINABLE,IRON_AXE,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Sweep_Axe,api
+SWEET_AXE,SWEET_AXE,Sweet Axe,item,Tools,foraging,1,UNCOMMON,minecraft:iron_axe,,NONE,"Damage: +25
+20% chance of dropping an Apple
+when chopping logs.
+This item can be reforged!
+UNCOMMON AXE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Sweet_Axe,neu
+TEST_WAND_WEAPON,TEST_WAND_WEAPON,Test Rift Wand,item,Tools,,1,RARE,STICK,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Test_Rift_Wand,api
+THROWING_AXE,THROWING_AXE,Throwing Axe,item,Tools,,1,UNOBTAINABLE,GOLD_AXE,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Throwing_Axe,api
+TITAN_LINE,TITAN_LINE,Titan Line,item,Tools,fishing,1,LEGENDARY,minecraft:paper,,NONE,"Grants +2 Double Hook Chance.
+Talk to Roddy in the Backwater
+Bayou to apply this Line to a Fishing
+Rod.
+❣ Requires Fishing Skill 30.
+LEGENDARY ROD PART",,TODO,https://hypixelskyblock.minecraft.wiki/w/Titan_Line,neu
+TITANIUM_DRILL_1,TITANIUM_DRILL_1,Titanium Drill DR-X355,item,Tools,mining,1,EPIC,minecraft:diamond_pickaxe,,NONE,"Breaking Power 7
+Damage: +75
+Mining Speed: +700
+Mining Fortune: +25
+Fuel Tank: Not Installed
+Increases fuel capacity with part
+installed.
+Drill Engine: Not Installed
+Increases  Mining Speed with part
+installed.
+Upgrade Module: Not Installed
+Applies a passive upgrade with part
+installed.
+Apply Drill Parts to this Drill by
+talking to a Drill Mechanic!
+Fuel: 3,000/3k
+This item can be reforged!
+❣ Requires Heart of the Mountain Tier 5.
+EPIC DRILL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Titanium_Drill_DR-X355,neu
+TITANIUM_DRILL_2,TITANIUM_DRILL_2,Titanium Drill DR-X455,item,Tools,mining,1,EPIC,minecraft:diamond_pickaxe,,NONE,"Breaking Power 8
+Damage: +75
+Mining Speed: +900
+Mining Fortune: +40
+Gemstones: []
+Fuel Tank: Not Installed
+Increases fuel capacity with part
+installed.
+Drill Engine: Not Installed
+Increases  Mining Speed with part
+installed.
+Upgrade Module: Not Installed
+Applies a passive upgrade with part
+installed.
+Apply Drill Parts to this Drill by
+talking to a Drill Mechanic!
+Fuel: 3,000/3k
+This item can be reforged!
+❣ Requires Heart of the Mountain Tier 5.
+EPIC DRILL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Titanium_Drill_DR-X455,neu
+TITANIUM_DRILL_3,TITANIUM_DRILL_3,Titanium Drill DR-X555,item,Tools,mining,1,EPIC,minecraft:diamond_pickaxe,,NONE,"Breaking Power 9
+Damage: +75
+Mining Speed: +1,200
+Mining Fortune: +70
+Gemstones: [] []
+Fuel Tank: Not Installed
+Increases fuel capacity with part
+installed.
+Drill Engine: Not Installed
+Increases  Mining Speed with part
+installed.
+Upgrade Module: Not Installed
+Applies a passive upgrade with part
+installed.
+Apply Drill Parts to this Drill by
+talking to a Drill Mechanic!
+Fuel: 3,000/3k
+This item can be reforged!
+❣ Requires Heart of the Mountain Tier 5.
+EPIC DRILL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Titanium_Drill_DR-X555,neu
+TITANIUM_DRILL_4,TITANIUM_DRILL_4,Titanium Drill DR-X655,item,Tools,mining,1,LEGENDARY,minecraft:diamond_pickaxe,,NONE,"Breaking Power 9
+Damage: +75
+Mining Speed: +1,600
+Mining Fortune: +120
+Gemstones: [] [] [✦]
+Fuel Tank: Not Installed
+Increases fuel capacity with part
+installed.
+Drill Engine: Not Installed
+Increases  Mining Speed with part
+installed.
+Upgrade Module: Not Installed
+Applies a passive upgrade with part
+installed.
+Apply Drill Parts to this Drill by
+talking to a Drill Mechanic!
+Fuel: 3,000/3k
+This item can be reforged!
+❣ Requires Heart of the Mountain Tier 6.
+LEGENDARY DRILL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Titanium_Drill_DR-X655,neu
+TITANIUM_PICKAXE,TITANIUM_PICKAXE,Titanium Pickaxe,item,Tools,"foraging,mining",1,RARE,minecraft:iron_pickaxe,,NONE,"Breaking Power 6
+Damage: +60
+Mining Speed: +140
+Grants +50 Mining Fortune when
+mining Titanium Ore.
+This item can be reforged!
+❣ Requires Heart of the Mountain Tier 3.
+RARE PICKAXE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Titanium_Pickaxe,neu
+GEMSTONE_DRILL_3,GEMSTONE_DRILL_3,Topaz Drill KGR-12,item,Tools,mining,1,EPIC,minecraft:diamond_pickaxe,,NONE,"Breaking Power 9
+Damage: +75
+Mining Speed: +450
+Pristine: +1.5
+Gemstone Fortune: +100
+Gemstones: [] []
+Grants +15% Gemstone Powder, and
++800 Mining Speed when mining
+Gemstones.
+Fuel Tank: Not Installed
+Increases fuel capacity with part
+installed.
+Drill Engine: Not Installed
+Increases  Mining Speed with part
+installed.
+Upgrade Module: Not Installed
+Applies a passive upgrade with part
+installed.
+Apply Drill Parts to this Drill by
+talking to a Drill Mechanic!
+Fuel: 3,000/3k
+This item can be reforged!
+❣ Requires Heart of the Mountain Tier 5.
+EPIC DRILL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Topaz_Drill_KGR-12,neu
+POLISHED_TOPAZ_ROD,POLISHED_TOPAZ_ROD,Topaz Rod,item,Tools,"fishing,mining",1,RARE,minecraft:fishing_rod,,NONE,"Lava Rod
+Damage: +100
+Strength: +100
+Fishing Speed: +50
+Sea Creature Chance: +2%
+Gemstones: []
+ථ Hook NONE
+ꨃ Line NONE
+࿉ Sinker NONE
+Talk to Roddy in the Backwater
+Bayou to apply parts to this rod.
+This item can be reforged!
+❣ Requires Fishing Skill 19.
+❣ Requires Heart of the Mountain Tier 5.
+RARE FISHING ROD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Topaz_Rod,neu
+TREASURE_HOOK,TREASURE_HOOK,Treasure Hook,item,Tools,fishing,1,LEGENDARY,minecraft:paper,,NONE,"Only allows you to catch items and
+Treasure.
+Talk to Roddy in the Backwater
+Bayou to apply this Hook to a Fishing
+Rod.
+❣ Requires Fishing Skill 25.
+LEGENDARY ROD PART",,TODO,https://hypixelskyblock.minecraft.wiki/w/Treasure_Hook,neu
+TREECAPITATOR_AXE,TREECAPITATOR_AXE,Treecapitator,item,Tools,"foraging,mining",1,EPIC,minecraft:golden_axe,,NONE,"Sweep: +25
+Gemstones: [] []
+Ability: Throwing Axe  RIGHT CLICK
+While on Foraging Islands, throw your Axe at a
+tree! It will sweep 50% of the logs it normally
+would!
+Cooldown: 1s
+Ability: Park Enthusiast
+Gain +100 Foraging Fortune while in The Park.
+This item can be reforged!
+EPIC AXE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Treecapitator,neu
+TURBO_FISHING_NET,TURBO_FISHING_NET,Turbo Fishing Net,item,Tools,fishing,1,EPIC,minecraft:paper,,NONE,"Hunting Tool
+Pull: +50
+Ability: Yoink  RIGHT CLICK
+Throw your fishing net at swimming
+fish to catch them!
+Cooldown: 0.5s
+Throw Distance: +100%
+Ability: Haul
+Grants +5 Hunting Fortune on
+Water Shards caught with this net.
+EPIC FISHING NET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Turbo_Fishing_Net,neu
+THEORETICAL_HOE_CANE_1,THEORETICAL_HOE_CANE_1,Turing Sugar Cane Cutter Mk. I,item,Tools,"farming,mining",1,UNCOMMON,minecraft:iron_hoe,,NONE,"Farming Tool
+Right-click to view recipes!
+Level 1 -> 2   (0/1k)
+0%
+This item can be reforged!
+❣ Requires Farming Skill 10.
+❣ Requires Garden Level 5.
+UNCOMMON FARMING TOOL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Turing_Sugar_Cane_Cutter,neu
+THEORETICAL_HOE_CANE_2,THEORETICAL_HOE_CANE_2,Turing Sugar Cane Cutter Mk. II,item,Tools,"farming,mining",1,RARE,minecraft:iron_hoe,,NONE,"Farming Tool
+Right-click to view recipes!
+Level 1 -> 2   (0/1k)
+0%
+This item can be reforged!
+❣ Requires Farming Skill 15.
+❣ Requires Garden Level 5.
+RARE FARMING TOOL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Turing_Sugar_Cane_Hoe,neu
+THEORETICAL_HOE_CANE_3,THEORETICAL_HOE_CANE_3,Turing Sugar Cane Cutter Mk. III,item,Tools,"farming,mining",1,EPIC,minecraft:iron_hoe,,NONE,"Farming Tool
+Level 1 -> 2   (0/1k)
+0%
+This item can be reforged!
+❣ Requires Farming Skill 20.
+❣ Requires Garden Level 5.
+EPIC FARMING TOOL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Turing_Sugar_Cane_Hoe,neu
+VINERIP_LASSO,VINERIP_LASSO,Vinerip Lasso,item,Tools,mining,1,UNCOMMON,minecraft:paper,,NONE,"Hunting Tool
+Ability: Throw  RIGHT CLICK
+Throw the Lasso at Forest
+creatures and hold them still until
+they lose all their stamina.
+Ability: Reel In  RIGHT CLICK
+Reel in creatures caught by the
+Lasso each time their stamina
+depletes.
+ Critters lose stamina 20% faster.
+UNCOMMON LASSO",,TODO,https://hypixelskyblock.minecraft.wiki/w/Vinerip_Lasso,neu
+WAND_OF_ATONEMENT,WAND_OF_ATONEMENT,Wand of Atonement,item,Tools,slayer,1,LEGENDARY,minecraft:stick,,NONE,"Ability: Huge Heal  RIGHT CLICK
+Heal 120❤ per second for 6s.
+Wand heals don't stack.
+Vitality Cost: 25
+Cooldown: 1s
+☠ Requires Zombie Slayer 7.
+LEGENDARY WAND",,TODO,https://hypixelskyblock.minecraft.wiki/w/Wand_of_Atonement,neu
+FARMING_WAND,FARMING_WAND,Wand of Farming,item,Tools,"farming,rift",1,RARE,minecraft:golden_hoe,,NONE,"Allows you to farm the peculiar
+crops from the rift while held.
+RARE WAND",,TODO,https://hypixelskyblock.minecraft.wiki/w/Wand_of_Farming,neu
+WAND_OF_HEALING,WAND_OF_HEALING,Wand of Healing,item,Tools,slayer,1,UNCOMMON,minecraft:stick,,NONE,"Ability: Small Heal  RIGHT CLICK
+Heal 60❤ per second for 5s.
+Wand heals don't stack.
+Vitality Cost: 25
+Cooldown: 1s
+☠ Requires Zombie Slayer 1.
+UNCOMMON WAND",,TODO,https://hypixelskyblock.minecraft.wiki/w/Wand_of_Healing,neu
+WAND_OF_MENDING,WAND_OF_MENDING,Wand of Mending,item,Tools,slayer,1,RARE,minecraft:stick,,NONE,"Ability: Medium Heal  RIGHT CLICK
+Heal 80❤ per second for 5s.
+Wand heals don't stack.
+Vitality Cost: 25
+Cooldown: 1s
+☠ Requires Zombie Slayer 3.
+RARE WAND",,TODO,https://hypixelskyblock.minecraft.wiki/w/Wand_of_Mending,neu
+WAND_OF_RECALL,WAND_OF_RECALL,Wand of Recall,item,Tools,,1,EPIC,IRON_HOE,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Wand_of_Recall,api
+WAND_OF_RESTORATION,WAND_OF_RESTORATION,Wand of Restoration,item,Tools,slayer,1,EPIC,minecraft:stick,,NONE,"Ability: Big Heal  RIGHT CLICK
+Heal 100❤ per second for 6s.
+Wand heals don't stack.
+Vitality Cost: 25
+Cooldown: 1s
+☠ Requires Zombie Slayer 6.
+EPIC WAND",,TODO,https://hypixelskyblock.minecraft.wiki/w/Wand_of_Restoration,neu
+WAND_OF_STRENGTH,WAND_OF_STRENGTH,Wand of Strength,item,Tools,,1,EPIC,minecraft:stick,,NONE,"Damage: +50
+Strength: +20
+Ability: Life Blood  RIGHT CLICK
+Use 10% of your max health to boost your
+nearby allies by +30 Strength for 10
+seconds.
+Health Cost: 10
+Cooldown: 1s
+❣ Requires Combat Skill 22.
+EPIC WAND",,TODO,https://hypixelskyblock.minecraft.wiki/w/Wand_of_Strength,neu
+WEATHER_STICK,WEATHER_STICK,Weather Wand,item,Tools,,1,UNCOMMON,minecraft:stick,,NONE,"Ability: Weather  RIGHT CLICK
+Allows you to change the weather on your
+island.
+Cooldown: 5s
+UNCOMMON WAND",,TODO,https://hypixelskyblock.minecraft.wiki/w/Weather_Wand,neu
+THEORETICAL_HOE_WILD_ROSE_1,THEORETICAL_HOE_WILD_ROSE_1,Wild Rose Cutter Mk. I,item,Tools,"farming,mining",1,UNCOMMON,minecraft:iron_hoe,,NONE,"Farming Tool
+Right-click to view recipes!
+Level 1 -> 2   (0/1k)
+0%
+This item can be reforged!
+❣ Requires Farming Skill 10.
+❣ Requires Garden Level 12.
+UNCOMMON FARMING TOOL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Wild_Rose_Cutter,neu
+THEORETICAL_HOE_WILD_ROSE_2,THEORETICAL_HOE_WILD_ROSE_2,Wild Rose Cutter Mk. II,item,Tools,"farming,mining",1,RARE,minecraft:iron_hoe,,NONE,"Farming Tool
+Right-click to view recipes!
+Level 1 -> 2   (0/1k)
+0%
+This item can be reforged!
+❣ Requires Farming Skill 15.
+❣ Requires Garden Level 12.
+RARE FARMING TOOL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Wild_Rose_Hoe,neu
+THEORETICAL_HOE_WILD_ROSE_3,THEORETICAL_HOE_WILD_ROSE_3,Wild Rose Cutter Mk. III,item,Tools,"farming,mining",1,EPIC,minecraft:iron_hoe,,NONE,"Farming Tool
+Level 1 -> 2   (0/1k)
+0%
+This item can be reforged!
+❣ Requires Farming Skill 20.
+❣ Requires Garden Level 12.
+EPIC FARMING TOOL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Wild_Rose_Hoe,neu
+WINTER_ROD,WINTER_ROD,Winter Rod,item,Tools,fishing,1,RARE,minecraft:fishing_rod,,NONE,"Damage: +50
+Strength: +50
+Fishing Speed: +75
+This rod is broken and cannot be
+used to fish.
+Bring it to Roddy in the Backwater
+Bayou to convert it into a new rod!
+This item can be reforged!
+❣ Requires Fishing Skill 10.
+RARE FISHING ROD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Winter_Rod,neu
+WIZARD_WAND,WIZARD_WAND,Wizard Wand,item,Tools,,1,EPIC,minecraft:blaze_rod,,NONE,"A private joke amongst Wizards, but
+you wouldn't understand.
+Ability: Time Warp!  RIGHT CLICK
+Teleport through time (a work in progress).
+Purchased by: [MVP+] Eisengolem
+Purchased for: 666,666,666  coins
+Auction #1
+Bid #1
+July 2022
+EPIC WAND",,TODO,https://hypixelskyblock.minecraft.wiki/w/Wizard_Wand,neu
+WOOD_AXE,WOOD_AXE,Wooden Axe,item,Tools,foraging,1,,minecraft:wooden_axe,,NONE,"Damage: +10
+This item can be reforged!
+COMMON AXE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Wooden_Axe,neu
+WOOD_HOE,WOOD_HOE,Wooden Hoe,item,Tools,"farming,foraging",1,,minecraft:wooden_hoe,,NONE,"This item can be reforged!
+COMMON FARMING TOOL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Wooden_Hoe,neu
+WOOD_PICKAXE,WOOD_PICKAXE,Wooden Pickaxe,item,Tools,"foraging,mining",1,,minecraft:wooden_pickaxe,,NONE,"Breaking Power 1
+Damage: +15
+Mining Speed: +70
+This item can be reforged!
+COMMON PICKAXE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Wooden_Pickaxe,neu
+WOOD_SPADE,WOOD_SPADE,Wooden Shovel,item,Tools,foraging,1,,minecraft:wooden_shovel,,NONE,"Damage: +15
+COMMON SHOVEL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Wooden_Shovel,neu
+VENATOR_GENESIS,VENATOR_GENESIS,Worn Huntaxe - Genesis,item,Tools,foraging,1,COMMON,minecraft:golden_axe,,NONE,"Hunting Tool
+Damage: +5
+Ability: Absorptio  RIGHT CLICK
+This weapon lets you absorb 5% of
+the basic combat stats of any
+weapon.
+Ability: Vis Temperata
+Each strike of this weapon has its
+damage capped at 15% of the
+enemy's max Health. This weapon
+cannot cause a fatal blow.
+Ex tenebris, primus venator surgit.
+This item can be reforged!
+COMMON AXE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Worn_Huntaxe_-_Genesis,neu
+YETI_ROD,YETI_ROD,Yeti Rod,item,Tools,fishing,1,EPIC,minecraft:fishing_rod,,NONE,"Damage: +150
+Strength: +130
+Fishing Speed: +75
+This rod is broken and cannot be
+used to fish.
+Bring it to Roddy in the Backwater
+Bayou to convert it into a new rod!
+This item can be reforged!
+❣ Requires Fishing Skill 25.
+EPIC FISHING ROD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Yeti_Rod,neu
+ZOMBIE_PICKAXE,ZOMBIE_PICKAXE,Zombie Pickaxe,item,Tools,"foraging,mining",1,,minecraft:iron_pickaxe,,NONE,"Breaking Power 3
+Mining Speed: +190
+Ability: Rotten
+Grants +5 Mining Fortune per
+Undead mob within 30 blocks of you.
+(Max 25 Mining Fortune)
+This item can be reforged!
+COMMON PICKAXE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Zombie_Pickaxe,neu
+ZOOM_PICKAXE,ZOOM_PICKAXE,Zoom,item,Tools,,1,UNOBTAINABLE,WOOD_PICKAXE,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Zoom,api
+STARRED_ICE_SPRAY_WAND,STARRED_ICE_SPRAY_WAND, Ice Spray Wand,item,Tools,"dungeon,fishing,mining",1,LEGENDARY,minecraft:stick,,NONE,"Gear Score: 148
+Damage: +60
+Intelligence: +135
+Gemstones: []
+Ability: Ice Spray  RIGHT CLICK
+Produces a cone of ice in front of the caster
+that deals 19,114.1 damage to mobs and
+freezes them in place for 5 seconds! Frozen
+mobs take 10% increased damage!
+Mana Cost: 50
+Cooldown: 5s
+This item can be reforged!
+❣ Requires Catacombs Skill 20.
+RARE DUNGEON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ice_Spray_Wand,neu
+COD_SINKER,COD_SINKER,Cod Sinker,item,Tools,new_2026_12_08,1,COMMON,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Cod_Sinker,api
+EPIC_HOOK,EPIC_HOOK,Epic Hook,item,Tools,new_2026_12_08,1,EPIC,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Epic_Hook,api
+UNCOMMON_HOOK,UNCOMMON_HOOK,Uncommon Hook,item,Tools,new_2026_12_08,1,UNCOMMON,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Uncommon_Hook,api
+RARE_HOOK,RARE_HOOK,Rare Hook,item,Tools,new_2026_12_08,1,RARE,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Rare_Hook,api
+COPPER_PICKAXE,COPPER_PICKAXE,Copper Pickaxe,item,Tools,new_2026_12_08,1,,minecraft:copper_pickaxe,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Copper_Pickaxe,api
+COPPER_AXE,COPPER_AXE,Copper Axe,item,Tools,new_2026_12_08,1,,minecraft:copper_axe,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Copper_Axe,api
+COPPER_SPADE,COPPER_SPADE,Copper Shovel,item,Tools,new_2026_12_08,1,,minecraft:copper_spade,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Copper_Shovel,api
+SPARE_WOOD_PICKAXE,SPARE_WOOD_PICKAXE,Spare Wooden Pickaxe,item,Tools,new_2026_12_08,1,,minecraft:wood_pickaxe,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Spare_Wooden_Pickaxe,api
+COPPER_HOE,COPPER_HOE,Copper Hoe,item,Tools,new_2026_12_08,1,,minecraft:copper_hoe,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Copper_Hoe,api
+WOLF_REPELLENT,WOLF_REPELLENT,Wolf Repellent,item,Tools,new_2026_12_08,1,EPIC,minecraft:paper,,NONE,Smells like chocolate.,,TODO,https://hypixelskyblock.minecraft.wiki/w/Wolf_Repellent,api

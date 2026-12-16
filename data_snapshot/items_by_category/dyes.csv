@@ -1,0 +1,10 @@
+id,base_id,name_en,kind,category,tags,variants,tier,itemid,ru_name,name_status,lore_en,ru_lore,lore_status,wiki_url,source
+ENCHANTED_INK_SACK,ENCHANTED_INK_SACK,Enchanted Ink Sac,item,Dyes,sack,1,UNCOMMON,minecraft:dye,,NONE,"Brewing Ingredient
+Collection Item
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Enchanted_Ink_Sac,neu
+INK_SACK,INK_SACK,Ink Sac,item,Dyes,sack,1,,minecraft:dye,,NONE,"Brewing Ingredient
+Collection Item
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ink_Sac,neu
+INK_SPLAT,INK_SPLAT,Ink Splat,item,Dyes,,1,RARE,minecraft:paper,,NONE,"Avoid getting in eyes. It’ll hurt!
+Right-click to view recipes!
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ink_Splat,neu

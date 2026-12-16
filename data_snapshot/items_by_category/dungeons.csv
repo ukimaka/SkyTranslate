@@ -1,0 +1,46 @@
+id,base_id,name_en,kind,category,tags,variants,tier,itemid,ru_name,name_status,lore_en,ru_lore,lore_status,wiki_url,source
+MASTER_CATACOMBS_PASS_0,MASTER_CATACOMBS_PASS_0,Catacombs Pass 0,item,Dungeons,,1,UNCOMMON,SKULL_ITEM,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Catacombs_Pass_0,api
+CATACOMBS_PASS_0,CATACOMBS_PASS_0,Catacombs Pass 0,item,Dungeons,,1,UNCOMMON,SKULL_ITEM,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Catacombs_Pass_0,api
+CATACOMBS_PASS_1,CATACOMBS_PASS_1,Catacombs Pass I,item,Dungeons,,1,UNCOMMON,SKULL_ITEM,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Catacombs_Pass_I,api
+CATACOMBS_PASS_2,CATACOMBS_PASS_2,Catacombs Pass II,item,Dungeons,,1,UNCOMMON,SKULL_ITEM,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Catacombs_Pass_II,api
+CATACOMBS_PASS_3,CATACOMBS_PASS_3,Catacombs Pass III,item,Dungeons,,1,UNCOMMON,SKULL_ITEM,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Catacombs_Pass_III,api
+CATACOMBS_PASS_4,CATACOMBS_PASS_4,Catacombs Pass IV,item,Dungeons,,1,RARE,SKULL_ITEM,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Catacombs_Pass_IV,api
+CATACOMBS_PASS_9,CATACOMBS_PASS_9,Catacombs Pass IX,item,Dungeons,,1,LEGENDARY,SKULL_ITEM,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Catacombs_Pass_IX,api
+CATACOMBS_PASS_5,CATACOMBS_PASS_5,Catacombs Pass V,item,Dungeons,,1,RARE,SKULL_ITEM,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Catacombs_Pass_V,api
+CATACOMBS_PASS_6,CATACOMBS_PASS_6,Catacombs Pass VI,item,Dungeons,,1,RARE,SKULL_ITEM,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Catacombs_Pass_VI,api
+CATACOMBS_PASS_7,CATACOMBS_PASS_7,Catacombs Pass VII,item,Dungeons,,1,EPIC,SKULL_ITEM,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Catacombs_Pass_VII,api
+CATACOMBS_PASS_8,CATACOMBS_PASS_8,Catacombs Pass VIII,item,Dungeons,,1,EPIC,SKULL_ITEM,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Catacombs_Pass_VIII,api
+CATACOMBS_PASS_10,CATACOMBS_PASS_10,Catacombs Pass X,item,Dungeons,,1,LEGENDARY,SKULL_ITEM,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Catacombs_Pass_X,api
+DUNGEON_DECOY,DUNGEON_DECOY,Decoy,item,Dungeons,dungeon,1,UNCOMMON,minecraft:polar_bear_spawn_egg,,NONE,"Runs around and draws attention
+from nearby mobs, very handy for
+creating a distraction!
+Dungeons only!
+UNCOMMON DUNGEON ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Decoy,neu
+DUNGEON_CHEST_KEY,DUNGEON_CHEST_KEY,Dungeon Chest Key,item,Dungeons,dungeon,1,RARE,minecraft:paper,,NONE,"Allows you to open an additional
+treasure chest at the end of a
+dungeon!
+RARE DUNGEON ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Dungeon_Chest_Key,neu
+DUNGEON_STONE,DUNGEON_STONE,Dungeon Orb,item,Dungeons,dungeon,1,LEGENDARY,minecraft:skull,,NONE,"When entering a Dungeon, this stone
+adapts to its user and allows them to
+use their class abilities.
+LEGENDARY DUNGEON ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Dungeon_Orb,neu
+MASTER_CATACOMBS_PASS_1,MASTER_CATACOMBS_PASS_1,Master Catacombs Pass I,item,Dungeons,,1,UNCOMMON,SKULL_ITEM,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Master_Catacombs_Pass_I,api
+MASTER_CATACOMBS_PASS_2,MASTER_CATACOMBS_PASS_2,Master Catacombs Pass II,item,Dungeons,,1,UNCOMMON,SKULL_ITEM,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Master_Catacombs_Pass_II,api
+MASTER_CATACOMBS_PASS_3,MASTER_CATACOMBS_PASS_3,Master Catacombs Pass III,item,Dungeons,,1,UNCOMMON,SKULL_ITEM,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Master_Catacombs_Pass_III,api
+MASTER_CATACOMBS_PASS_4,MASTER_CATACOMBS_PASS_4,Master Catacombs Pass IV,item,Dungeons,,1,RARE,SKULL_ITEM,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Master_Catacombs_Pass_IV,api
+MASTER_CATACOMBS_PASS_9,MASTER_CATACOMBS_PASS_9,Master Catacombs Pass IX,item,Dungeons,,1,LEGENDARY,SKULL_ITEM,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Master_Catacombs_Pass_IX,api
+MASTER_CATACOMBS_PASS_5,MASTER_CATACOMBS_PASS_5,Master Catacombs Pass V,item,Dungeons,,1,RARE,SKULL_ITEM,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Master_Catacombs_Pass_V,api
+MASTER_CATACOMBS_PASS_6,MASTER_CATACOMBS_PASS_6,Master Catacombs Pass VI,item,Dungeons,,1,RARE,SKULL_ITEM,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Master_Catacombs_Pass_VI,api
+MASTER_CATACOMBS_PASS_7,MASTER_CATACOMBS_PASS_7,Master Catacombs Pass VII,item,Dungeons,,1,EPIC,SKULL_ITEM,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Master_Catacombs_Pass_VII,api
+MASTER_CATACOMBS_PASS_8,MASTER_CATACOMBS_PASS_8,Master Catacombs Pass VIII,item,Dungeons,,1,EPIC,SKULL_ITEM,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Master_Catacombs_Pass_VIII,api
+MASTER_CATACOMBS_PASS_10,MASTER_CATACOMBS_PASS_10,Master Catacombs Pass X,item,Dungeons,,1,LEGENDARY,SKULL_ITEM,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Master_Catacombs_Pass_X,api
+DUNGEON_LORE_PAPER,DUNGEON_LORE_PAPER,Journal,item,Dungeons,"dungeon,mining",1,RARE,minecraft:book,,NONE,"Click to read!
+RARE DUNGEON ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Journal,neu
+DUNGEON_TRAP,DUNGEON_TRAP,Trap,item,Dungeons,dungeon,1,UNCOMMON,minecraft:heavy_weighted_pressure_plate,,NONE,"Place an explosive trap that
+triggers when mobs walk over it
+dealing 20,000-250,000 damage
+based on the dungeon floor you are
+on.
+Dungeons only!
+UNCOMMON DUNGEON ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Trap,neu
+DUNGEON_WIZARD_CRYSTAL,DUNGEON_WIZARD_CRYSTAL,Wizard's Crystal,item,Dungeons,dungeon,1,RARE,minecraft:skull,,NONE,RARE DUNGEON ITEM,,TODO,https://hypixelskyblock.minecraft.wiki/w/Wizard%27s_Crystal,neu

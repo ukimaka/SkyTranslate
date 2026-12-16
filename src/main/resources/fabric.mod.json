@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "skytranslate",
+	"version": "${version}",
+	"name": "SkyTranslate",
+	"description": "Полная русская локализация Hypixel SkyBlock. Текст переводится только при отрисовке; база обновляется без пересборки мода.",
+	"authors": ["ukimaka"],
+	"contact": {
+		"homepage": "https://github.com/ukimaka/SkyTranslate",
+		"sources": "https://github.com/ukimaka/SkyTranslate",
+		"issues": "https://github.com/ukimaka/SkyTranslate/issues"
+	},
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["ru.skytranslate.SkyTranslateMod"]
+	},
+	"mixins": ["skytranslate.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"modmenu": "*",
+		"hypixel-mod-api": "*"
+	}
+}

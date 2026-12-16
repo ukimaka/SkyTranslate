@@ -1,0 +1,1195 @@
+id,base_id,name_en,kind,category,tags,variants,tier,itemid,ru_name,name_status,lore_en,ru_lore,lore_status,wiki_url,source
+TANK_DUNGEON_ABILITY_2,TANK_DUNGEON_ABILITY_2,Absorption Potion,item,Consumables,dungeon,1,UNCOMMON,minecraft:skull,,NONE,"Ability: Absorption Potion  RIGHT CLICK
+Throw a potion which gives all teammates in a
+10 block radius 200 HP worth of absorption
+for 3 seconds.
+Cooldown: 20s
+UNCOMMON DUNGEON ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Absorption_Potion,neu
+POTION_ABSORPTION;8,POTION_ABSORPTION,Absorption VIII Potion,item,Consumables,,8,,minecraft:potion,,NONE,"Absorption VIII (3:00)
+Grants +300 of absorption.
+EPIC",,TODO,,neu
+POTION_ADRENALINE;8,POTION_ADRENALINE,Adrenaline VIII Potion,item,Consumables,,8,,minecraft:potion,,NONE,"Adrenaline VIII (3:00)
+Grants +300 of absorption and +40
+ Speed.
+EPIC",,TODO,,neu
+AGARICUS_SOUP,AGARICUS_SOUP,Agaricus Soup,item,Consumables,,1,UNCOMMON,minecraft:rabbit_stew,,NONE,"Consumable
+Consume to gain Speed I for 60s.
+Cooldown: 60s
+Right-click to consume!
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Agaricus_Soup,neu
+POTION_AGILITY;4,POTION_AGILITY,Agility IV Potion,item,Consumables,,4,,minecraft:potion,,NONE,"Agility IV (3:00)
+Grants +40  Speed and increases
+the chance for mob attacks to miss
+by 40%.
+UNCOMMON",,TODO,,neu
+POTION_ALCHEMY_XP_BOOST;3,POTION_ALCHEMY_XP_BOOST,Alchemy XP Boost III Potion,item,Consumables,,3,,minecraft:potion,,NONE,"Alchemy XP Boost III (36:00)
+Grants +20☯ Alchemy Wisdom.
+UNCOMMON",,TODO,,neu
+ALERT_FLARE,ALERT_FLARE,Alert Flare,item,Consumables,"kuudra,slayer",1,RARE,minecraft:fireworks,,NONE,"Ability: Deploy  RIGHT CLICK
+Shoot the flare up in the sky for 3m
+buffing up to 8 players within 40
+blocks.
+Vitality Cost: 10
+Mana Cost: 300
+Cooldown: 20s
+Flare Buff: Alert Flare
+• Grants +50% base mana regen.
+• Gain +15 Vitality.
+• Gain +20 True Defense.
+• Heal 40❤ per second while on the
+Crimson Isle and Kuudra.
+• Gain +10 Ferocity.
+Only one deployable buff applies.
+☠ Requires Blaze Slayer 6.
+RARE DEPLOYABLE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Alert_Flare,neu
+ALL_SKILLS_SUPER_BOOST,ALL_SKILLS_SUPER_BOOST,All Skills Exp Super-Boost,item,Consumables,pet,1,UNCOMMON,minecraft:diamond,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Gives +20% pet exp for all skills.
+Right-click on your summoned pet to
+give it this item!
+UNCOMMON PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/All_Skills_Exp_Super-Boost,neu
+ANTI_MORPH_POTION,ANTI_MORPH_POTION,Anti-Morph Potion,item,Consumables,,1,EPIC,minecraft:skull,,NONE,"Right-click to throw the potion
+at ugly people.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Anti-Morph_Potion,neu
+POTION_ARCHERY;4,POTION_ARCHERY,Archery IV Potion,item,Consumables,,4,,minecraft:potion,,NONE,"Archery IV (3:00)
+Increases bow damage by 75%.
+UNCOMMON",,TODO,,neu
+ARMORSHRED_ARROW,ARMORSHRED_ARROW,Armorshred Arrow,item,Consumables,mining,1,RARE,minecraft:arrow,,NONE,"Damage: +5
+Passive: Defense Reduction
+Hits ignore 5% of target's  Defense.
+❣ Requires Combat Skill 22.
+❣ Requires Sand Collection VII.
+❣ Requires Target Practice III.
+Stats added when shot!
+RARE ARROW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Armorshred_Arrow,neu
+POTION_AWKWARD,POTION_AWKWARD,Awkward Potion,item,Consumables,,1,,minecraft:potion,,NONE,"Use Awkward Potions in Brewing
+Stands with items labeled as Brewing
+Ingredients to brew Potions.
+COMMON",,TODO,,neu
+EPOCH_CAKE_AQUA,EPOCH_CAKE_AQUA,Barry Century Cake,item,Consumables,,1,UNCOMMON,minecraft:skull,,NONE,"Furniture
+Furniture can be placed on your
+world. Some furniture is interactable
+while some are purely cosmetic.
+Invite your friends to share a slice
+of cake! Eating this cake grants +5
+Intelligence for 48 hours.
+Obtained in Year 500.
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Barry_Century_Cake,neu
+BAT_FIREWORK,BAT_FIREWORK,Bat Firework,item,Consumables,,1,RARE,minecraft:fireworks,,NONE,"Launches a firework that
+explodes into several Bat
+Piñatas, each dropping a bunch
+of candies. Only usable in the
+Village.
+Cooldown: 30s
+Bat Piñata drops do not
+count towards leaderboard
+progress!
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bat_Firework,neu
+BEE_SALIVA,BEE_SALIVA,Bee Saliva,item,Consumables,"foraging,mining",1,EPIC,minecraft:paper,,NONE,"Consumable
+Consume this item to permanently
+gain +1 Foraging Fortune.
+You can only consume 5 of this item
+before the scratching at the back
+of your throat becomes too much to
+ignore.
+Right-click to consume!
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bee_Saliva,neu
+BEHEMOTH_POT_OF_HONEYCOMB,BEHEMOTH_POT_OF_HONEYCOMB,Behemoth Pot of Honeycomb,item,Consumables,foraging,1,LEGENDARY,minecraft:paper,,NONE,"Consumed on use
+Use on a Tree with an active Tree
+Protection Order to lather it with
+Honeycomb!
+Upon use, a unique  Critter will
+INSTANTLY be attracted to the
+Honeycomb!
+Type of mob depends upon type of
+tree lathered.
+Right-click to consume!
+❣ Requires Foraging Skill 30.
+LEGENDARY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Behemoth_Pot_of_Honeycomb,neu
+BLESSED_BAIT,BLESSED_BAIT,Blessed Bait,item,Consumables,fishing,1,UNCOMMON,minecraft:paper,,NONE,"Fishing Bait
+Consumes on Catch
+Increases the chance for Treasure
+catches to be GREAT or
+OUTSTANDING by 50%.
+UNCOMMON BAIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Blessed_Bait,neu
+POTION_BLINDNESS;3,POTION_BLINDNESS,Blindness III Potion,item,Consumables,,3,,minecraft:potion,,NONE,"Blindness III (0:03)
+Grants blindness to the affected
+player.
+UNCOMMON",,TODO,,neu
+BOOSTER_COOKIE,BOOSTER_COOKIE,Booster Cookie,item,Consumables,"farming,fishing",1,LEGENDARY,minecraft:cookie,,NONE,"Consume to gain the Cookie Buff for
+4 days:
+‣ Ability to gain Bits!
+‣ +25☯ on all Wisdom stats
+‣ +15 Magic Find
+‣ Keep coins on death
+‣ Permafly on private islands and gardens
+‣ Quick access to some menus using their
+respective commands:
+/ah, /bazaar, /bank, /accessorybag,
+/fishingbag, /timepocket, /anvil, /hex,
+/etable, /potionbag, and /quiver
+‣ Sell items directly to the trades and cookie menu
+‣ AFK immunity on your island and garden
+‣ Toggle specific potion effects
+‣ Link your items in chat using /show
+‣ Insta-sell your Material stash to the Bazaar
+‣ Increases Chocolate Factory production by +0.25x
+‣ Allows consuming Mixins directly from your inventory
+‣ Call Abiphone Contacts with /call
+LEGENDARY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Booster_Cookie,neu
+FREE_COOKIE,FREE_COOKIE,Booster Cookie §8(FREE),item,Consumables,"farming,fishing",1,LEGENDARY,minecraft:cookie,,NONE,"Consume to gain the Cookie Buff for
+4 days:
+‣ Ability to gain Bits!
+‣ +25☯ on all Wisdom stats
+‣ +15 Magic Find
+‣ Keep coins on death
+‣ Permafly on private islands and gardens
+‣ Quick access to some menus using their
+respective commands:
+/ah, /bazaar, /bank, /accessorybag,
+/fishingbag, /timepocket, /anvil, /hex,
+/etable, /potionbag, and /quiver
+‣ Sell items directly to the trades and cookie menu
+‣ AFK immunity on your island and garden
+‣ Toggle specific potion effects
+‣ Link your items in chat using /show
+‣ Insta-sell your Material stash to the Bazaar
+‣ Increases Chocolate Factory production by +0.25x
+‣ Allows consuming Mixins directly from your inventory
+‣ Call Abiphone Contacts with /call
+Cookie given for free! (Untradable!)
+LEGENDARY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Booster_Cookie_%C2%A78%28FREE%29,neu
+QUEST_COOKIE,QUEST_COOKIE,Booster Cookie §8(Quest),item,Consumables,"farming,fishing",1,LEGENDARY,minecraft:cookie,,NONE,"Consume to gain the Cookie Buff for
+4 days:
+‣ Ability to gain Bits!
+‣ +25☯ on all Wisdom stats
+‣ +15 Magic Find
+‣ Keep coins on death
+‣ Permafly on private islands and gardens
+‣ Quick access to some menus using their
+respective commands:
+/ah, /bazaar, /bank, /accessorybag,
+/fishingbag, /timepocket, /anvil, /hex,
+/etable, /potionbag, and /quiver
+‣ Sell items directly to the trades and cookie menu
+‣ AFK immunity on your island and garden
+‣ Toggle specific potion effects
+‣ Link your items in chat using /show
+‣ Insta-sell your Material stash to the Bazaar
+‣ Increases Chocolate Factory production by +0.25x
+‣ Allows consuming Mixins directly from your inventory
+‣ Call Abiphone Contacts with /call
+Reward for completing the Safety Quest! (Untradable)
+* Soulbound *
+LEGENDARY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Booster_Cookie_%C2%A78%28Quest%29,neu
+REFUND_COOKIE,REFUND_COOKIE,Booster Cookie §8(Untradable),item,Consumables,"farming,fishing",1,LEGENDARY,minecraft:cookie,,NONE,"Consume to gain the Cookie Buff for
+4 days:
+‣ Ability to gain Bits!
+‣ +25☯ on all Wisdom stats
+‣ +15 Magic Find
+‣ Keep coins on death
+‣ Permafly on private islands and gardens
+‣ Quick access to some menus using their
+respective commands:
+/ah, /bazaar, /bank, /accessorybag,
+/fishingbag, /timepocket, /anvil, /hex,
+/etable, /potionbag, and /quiver
+‣ Sell items directly to the trades and cookie menu
+‣ AFK immunity on your island and garden
+‣ Toggle specific potion effects
+‣ Link your items in chat using /show
+‣ Insta-sell your Material stash to the Bazaar
+‣ Increases Chocolate Factory production by +0.25x
+‣ Allows consuming Mixins directly from your inventory
+‣ Call Abiphone Contacts with /call
+Cookie given as refund! (Untradable)
+LEGENDARY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Booster_Cookie_%C2%A78%28Untradable%29,neu
+BOUNCY_ARROW,BOUNCY_ARROW,Bouncy Arrow,item,Consumables,,1,RARE,minecraft:arrow,,NONE,"Damage: +5
+Passive: Bouncy!
+Arrows have a 50% chance to
+bounce to another target.
+Bounces up to 4 targets, each
+bounce dealing 15% less damage.
+❣ Requires Combat Skill 20.
+❣ Requires Slimeball Collection VII.
+❣ Requires Target Practice II.
+Stats added when shot!
+RARE ARROW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bouncy_Arrow,neu
+BRAIN_FOOD,BRAIN_FOOD,Brain Food,item,Consumables,mining,1,EPIC,minecraft:skull,,NONE,"Consumable
+Consume this item to permanently
+gain +1 Tracking.
+You can only consume 5 of this item
+before the information overload
+starts to cause you physical pain.
+Is it called brain food because it's
+good for the brain, or because it's
+made of them?
+Right-click to consume!
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Brain_Food,neu
+BRINE_TONIC,BRINE_TONIC,Brine Tonic,item,Consumables,fishing,1,RARE,minecraft:paper,,NONE,"Hunting Tool
+Grants 2.75❣ Charm Chance on
+Moonglade Marsh Sea Creatures and
+Torrhus Canyon Sea Creatures.
+Duration: 24h
+Left-click to consume!
+RARE SALT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Brine_Tonic,neu
+POTION_BURNING;4,POTION_BURNING,Burning IV Potion,item,Consumables,,4,,minecraft:potion,,NONE,"Burning IV (3:00)
+Increases the duration of fire
+damage that you inflict on enemies by
+20%.
+UNCOMMON",,TODO,,neu
+CAKE,CAKE,Cake,item,Consumables,,1,,minecraft:cake,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Cake,neu
+CAKE_COUNTER,CAKE_COUNTER,Cake Counter,item,Consumables,,1,EPIC,minecraft:skull,,NONE,"Furniture
+Counts and displays the number of
+century cakes eaten on your island.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Cake_Counter,neu
+CENTURY_MEMENTO_YELLOW,CENTURY_MEMENTO_YELLOW,Cake Slice of the Century,item,Consumables,,1,SPECIAL,minecraft:skull,,NONE,"Commemorates the victory of the
+BLUE team in the Year 400
+celebrations.
+SPECIAL MEMENTO",,TODO,https://hypixelskyblock.minecraft.wiki/w/Cake_Slice_of_the_Century,neu
+CENTURY_MEMENTO_RED,CENTURY_MEMENTO_RED,Cake Slice of the Century,item,Consumables,,1,SPECIAL,minecraft:skull,,NONE,"Commemorates the victory of the
+GREEN team in the Year 300
+celebrations.
+SPECIAL MEMENTO",,TODO,https://hypixelskyblock.minecraft.wiki/w/Cake_Slice_of_the_Century,neu
+CENTURY_MEMENTO_PINK,CENTURY_MEMENTO_PINK,Cake Slice of the Century,item,Consumables,,1,SPECIAL,minecraft:skull,,NONE,"Commemorates the victory of the
+GREEN team in the Year 300
+celebrations.
+SPECIAL MEMENTO",,TODO,https://hypixelskyblock.minecraft.wiki/w/Cake_Slice_of_the_Century,neu
+CENTURY_MEMENTO_GREEN,CENTURY_MEMENTO_GREEN,Cake Slice of the Century,item,Consumables,,1,SPECIAL,minecraft:skull,,NONE,"Commemorates the victory of the
+GREEN team in the Year 300
+celebrations.
+SPECIAL MEMENTO",,TODO,https://hypixelskyblock.minecraft.wiki/w/Cake_Slice_of_the_Century,neu
+CENTURY_MEMENTO_BLUE,CENTURY_MEMENTO_BLUE,Cake Slice of the Century,item,Consumables,,1,SPECIAL,minecraft:skull,,NONE,"Commemorates the victory of the
+GREEN team in the Year 300
+celebrations.
+SPECIAL MEMENTO",,TODO,https://hypixelskyblock.minecraft.wiki/w/Cake_Slice_of_the_Century,neu
+CAKE_SOUL,CAKE_SOUL,Cake Soul,item,Consumables,,1,MYTHIC,minecraft:dye,,NONE,"Quickly click on a player several
+times while holding this item to
+capture their Soul in it!
+Capturing a soul will soulbind this item.
+MYTHIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Cake_Soul,neu
+CARROT_BAIT,CARROT_BAIT,Carrot Bait,item,Consumables,fishing,1,,minecraft:paper,,NONE,"Fishing Bait
+Consumes on Catch
+Chance of fishing up... a rabbit?
+COMMON BAIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Carrot_Bait,neu
+EPOCH_CAKE_CYAN,EPOCH_CAKE_CYAN,Century Cake of Hype,item,Consumables,mining,1,UNCOMMON,minecraft:skull,,NONE,"Furniture
+Furniture can be placed on your
+world. Some furniture is interactable
+while some are purely cosmetic.
+Invite your friends to share a slice
+of cake! Eating this cake grants +5
+Mining Fortune for 48 hours.
+Obtained in Year 500.
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Century_Cake_of_Hype,neu
+EPOCH_CAKE_BLACK,EPOCH_CAKE_BLACK,Century Cake of the Next Dungeon Floor,item,Consumables,dungeon,1,UNCOMMON,minecraft:skull,,NONE,"Furniture
+Furniture can be placed on your
+world. Some furniture is interactable
+while some are purely cosmetic.
+Invite your friends to share a slice
+of cake! Eating this cake grants +1
+Magic Find for 48 hours.
+Obtained in Year 500.
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Century_Cake_of_the_Next_Dungeon_Floor,neu
+EPOCH_CAKE_SEVEN_SEAS,EPOCH_CAKE_SEVEN_SEAS,Century Cake of the Seven Seas,item,Consumables,,1,UNCOMMON,minecraft:skull,,NONE,"Furniture
+Furniture can be placed on your
+world. Some furniture is interactable
+while some are purely cosmetic.
+Invite your friends to share a slice
+of cake! Eating this cake grants +1
+Treasure Chance for 48 hours.
+Obtained in Year 500.
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Century_Cake_of_the_Seven_Seas,neu
+EPOCH_CAKE_BROWN,EPOCH_CAKE_BROWN,Chocolate Century Cake,item,Consumables,farming,1,UNCOMMON,minecraft:skull,,NONE,"Furniture
+Furniture can be placed on your
+world. Some furniture is interactable
+while some are purely cosmetic.
+Invite your friends to share a slice
+of cake! Eating this cake grants +5
+Farming Fortune for 48 hours.
+Obtained in Year 500.
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Chocolate_Century_Cake,neu
+EPOCH_CAKE_WHITE,EPOCH_CAKE_WHITE,Cloudy Century Cake,item,Consumables,foraging,1,UNCOMMON,minecraft:skull,,NONE,"Furniture
+Furniture can be placed on your
+world. Some furniture is interactable
+while some are purely cosmetic.
+Invite your friends to share a slice
+of cake! Eating this cake grants +5
+Foraging Fortune for 48 hours.
+Obtained in Year 100.
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Cloudy_Century_Cake,neu
+POTION_COLD_RESISTANCE;4,POTION_COLD_RESISTANCE,Cold Resistance IV Potion,item,Consumables,,4,,minecraft:potion,,NONE,"Cold Resistance IV (3:00)
+Gain +10 Cold Resistance.
+UNCOMMON",,TODO,,neu
+POTION_COMBAT_XP_BOOST;3,POTION_COMBAT_XP_BOOST,Combat XP Boost III Potion,item,Consumables,,3,,minecraft:potion,,NONE,"Combat XP Boost III (36:00)
+Grants +20☯ Combat Wisdom.
+UNCOMMON",,TODO,,neu
+FIGHTING_BOOSTER,FIGHTING_BOOSTER,Common Fighting Booster,item,Consumables,foraging,1,COMMON,minecraft:paper,,NONE,"Booster
+Combinable in Anvil
+Applies the ४ Fighting booster when
+combined with Foraging Armor,
+Equipment, or Axes.
+Increases damage against Foraging
+Island creatures.
+COMMON BOOSTER",,TODO,https://hypixelskyblock.minecraft.wiki/w/Common_Fighting_Booster,neu
+FORAGING_FORTUNE_BOOSTER,FORAGING_FORTUNE_BOOSTER,Common Foraging Fortune Booster,item,Consumables,foraging,1,COMMON,minecraft:paper,,NONE,"Booster
+Combinable in Anvil
+Applies the ⎋ Foraging Fortune
+booster when combined with Foraging
+Armor, Equipment, or Axes.
+Grants  Foraging Fortune.
+COMMON BOOSTER",,TODO,https://hypixelskyblock.minecraft.wiki/w/Common_Foraging_Fortune_Booster,neu
+FORAGING_WISDOM_BOOSTER,FORAGING_WISDOM_BOOSTER,Common Foraging Wisdom Booster,item,Consumables,foraging,1,COMMON,minecraft:paper,,NONE,"Booster
+Combinable in Anvil
+Applies the  Foraging Wisdom
+booster when combined with Foraging
+Armor, Equipment, or Axes.
+Grants ☯ Foraging Wisdom.
+COMMON BOOSTER",,TODO,https://hypixelskyblock.minecraft.wiki/w/Common_Foraging_Wisdom_Booster,neu
+HUNTING_WISDOM_BOOSTER_COMMON,HUNTING_WISDOM_BOOSTER_COMMON,Common Hunting Wisdom Booster,item,Consumables,foraging,1,COMMON,minecraft:paper,,NONE,"Booster
+Combinable in Anvil
+Applies the ☯ Common Hunting Wisdom
+booster when combined with Foraging
+Armor, Equipment, or Axes.
+Grants ☯ Hunting Wisdom.
+COMMON BOOSTER",,TODO,https://hypixelskyblock.minecraft.wiki/w/Common_Hunting_Wisdom_Booster,neu
+LUCK_BOOSTER,LUCK_BOOSTER,Common Luck Booster,item,Consumables,,1,COMMON,PAPER,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Common_Luck_Booster,api
+SWEEP_BOOSTER,SWEEP_BOOSTER,Common Sweep Booster,item,Consumables,foraging,1,COMMON,minecraft:paper,,NONE,"Booster
+Combinable in Anvil
+Applies the ꕮ Sweep booster when
+combined with Foraging Armor,
+Equipment, or Axes.
+Grants  Sweep.
+COMMON BOOSTER",,TODO,https://hypixelskyblock.minecraft.wiki/w/Common_Sweep_Booster,neu
+FULL_CENTURY_CAKE_PACK,FULL_CENTURY_CAKE_PACK,Complete Century Cake Bundle,item,Consumables,,1,MYTHIC,minecraft:skull,,NONE,"Consumable
+Consume to unwrap a Century Cake
+of every color!
+Right-click to consume!
+MYTHIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Complete_Century_Cake_Bundle,neu
+COOKIE,COOKIE,Cookie,item,Consumables,,1,,minecraft:cookie,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Cookie,neu
+EPOCH_CAKE_SILVER,EPOCH_CAKE_SILVER,Corpse-Flavored Century Cake,item,Consumables,mining,1,UNCOMMON,minecraft:skull,,NONE,"Furniture
+Furniture can be placed on your
+world. Some furniture is interactable
+while some are purely cosmetic.
+Invite your friends to share a slice
+of cake! Eating this cake grants +1
+Cold Resistance for 48 hours.
+Obtained in Year 500.
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Corpse-Flavored_Century_Cake,neu
+CORRUPTED_BAIT,CORRUPTED_BAIT,Corrupted Bait,item,Consumables,fishing,1,,minecraft:paper,,NONE,"Fishing Bait
+Consumes on Catch
+Decreases your  Fishing Speed by
+50%, but lures a special Trophy Fish
+in the Crimson Isle.
+COMMON BAIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Corrupted_Bait,neu
+EPOCH_CAKE_PINK,EPOCH_CAKE_PINK,Crab-Colored Century Cake,item,Consumables,mining,1,UNCOMMON,minecraft:skull,,NONE,"Furniture
+Furniture can be placed on your
+world. Some furniture is interactable
+while some are purely cosmetic.
+Invite your friends to share a slice
+of cake! Eating this cake grants
++10 Health for 48 hours.
+Obtained in Year 500.
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Crab-Colored_Century_Cake,neu
+POTION_CRITICAL;4,POTION_CRITICAL,Critical IV Potion,item,Consumables,,4,,minecraft:potion,,NONE,"Critical IV (3:00)
+Increases  Crit Chance by 25% and
+ Crit Damage by 40%.
+UNCOMMON",,TODO,,neu
+CRITTER_CAPSULE,CRITTER_CAPSULE,Critter Capsule,item,Consumables,mining,1,SPECIAL,minecraft:paper,,NONE,"Hunting Tool
+Ability: Capture  RIGHT CLICK
+Throw your Critter Capsule in the
+direction you're facing. If it hits a 
+Critter, the capsule will attempt to
+catch them. Critters that drop a
+more valuable Shard are less likely
+to be caught.
+This item will vanish from your
+inventory after leaving the Critter
+Safari!
+SPECIAL CAPSULE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Critter_Capsule,neu
+POTION_DAMAGE;8,POTION_DAMAGE,Damage VIII Potion,item,Consumables,,8,,minecraft:potion,,NONE,"Damage VIII
+Instantly deals 500 damage.
+EPIC",,TODO,,neu
+DARK_BAIT,DARK_BAIT,Epic Bait,item,Consumables,fishing,1,EPIC,minecraft:paper,,NONE,"Fishing Bait
+Consumes on Catch
+Increases your chance to catch
+rare Sea Creatures during the night.
+COMMON BAIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Epic_Bait,neu
+POTION_DODGE;4,POTION_DODGE,Dodge IV Potion,item,Consumables,,4,,minecraft:potion,,NONE,"Dodge IV (3:00)
+Mob attacks have a 40% chance to
+miss.
+UNCOMMON",,TODO,,neu
+POTION_STINKY_CHEESE;1,POTION_STINKY_CHEESE,Douce Pluie de Stinky Cheese I Potion,item,Consumables,farming,1,,minecraft:potion,,NONE,"Douce Pluie de Stinky Cheese I (1:00:00)
+Gain +20 Bonus Pest Chance.
+COMMON",,TODO,,neu
+POTION_DUNGEON;7,POTION_DUNGEON,Dungeon VII Potion,item,Consumables,dungeon,7,,minecraft:potion,,NONE,"Regeneration IV (40:00)
+Grants +10 Health Regen.
+Strength V (40:00)
+Increases  Strength by 40.
+Critical III (40:00)
+Increases  Crit Chance by 20% and
+ Crit Damage by 30%.
+Speed III (40:00)
+Grants +15  Speed.
+Resistance V (40:00)
+Increases  Defense by +30.
+Archery III (40:00)
+Increases bow damage by 50%.
+EPIC",,TODO,,neu
+DWARVEN_OS_GEMSTONE_GRAHAMS,DWARVEN_OS_GEMSTONE_GRAHAMS,Dwarven O's Gemstone Grahams,item,Consumables,mining,1,EPIC,minecraft:skull,,NONE,"Consumable
+The first 5 times you consume this,
+gain a permanent +2 Gemstone
+Fortune.
+Right-click to consume!
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Dwarven_O%27s_Gemstone_Grahams,neu
+DWARVEN_OS_METALLIC_MINIS,DWARVEN_OS_METALLIC_MINIS,Dwarven O's Metallic Minis,item,Consumables,,1,LEGENDARY,minecraft:skull,,NONE,"Consumable
+The first 5 times you consume this,
+gain a permanent +2 Dwarven Metal
+Fortune.
+Right-click to consume!
+LEGENDARY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Dwarven_O%27s_Metallic_Minis,neu
+DWARVEN_OS_ORE_OATS,DWARVEN_OS_ORE_OATS,Dwarven O's Ore Oats,item,Consumables,mining,1,UNCOMMON,minecraft:skull,,NONE,"Consumable
+The first 5 times you consume this,
+gain a permanent +2 Ore Fortune.
+Right-click to consume!
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Dwarven_O%27s_Ore_Oats,neu
+EMERALD_TIPPED_ARROW,EMERALD_TIPPED_ARROW,Emerald-tipped Arrow,item,Consumables,,1,UNCOMMON,minecraft:arrow,,NONE,"Damage: +20
+❣ Requires Combat Skill 18.
+❣ Requires Target Practice II.
+Stats added when shot!
+UNCOMMON ARROW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Arrows,neu
+ENCHANTED_CAKE,ENCHANTED_CAKE,Enchanted Cake,item,Consumables,,1,UNCOMMON,minecraft:cake,,NONE,"Brewing Ingredient
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Enchanted_Cake,neu
+ENCHANTED_COOKIE,ENCHANTED_COOKIE,Enchanted Cookie,item,Consumables,,1,RARE,minecraft:cookie,,NONE,"Brewing Ingredient
+Collection Item
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Enchanted_Cookie,neu
+ENCHANTED_FIREWORK_ROCKET,ENCHANTED_FIREWORK_ROCKET,Enchanted Firework Rocket,item,Consumables,,1,RARE,minecraft:fireworks,,NONE,"Collection Item
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Enchanted_Firework_Rocket,neu
+POTION_ENCHANTING_XP_BOOST;3,POTION_ENCHANTING_XP_BOOST,Enchanting XP Boost III Potion,item,Consumables,,3,,minecraft:potion,,NONE,"Enchanting XP Boost III (36:00)
+Grants +20☯ Enchanting Wisdom.
+UNCOMMON",,TODO,,neu
+POTION_EXPERIENCE;4,POTION_EXPERIENCE,Experience IV Potion,item,Consumables,mining,4,,minecraft:potion,,NONE,"Experience IV (3:00)
+Gain 20% more experience orbs.
+UNCOMMON",,TODO,,neu
+EXPLOSIVE_ARROW,EXPLOSIVE_ARROW,Explosive Arrow,item,Consumables,,1,RARE,minecraft:arrow,,NONE,"Damage: +3
+Passive: Explosive
+This arrow explodes after 2s or on
+impact.
+The explosion deals the arrow's
+damage split to mobs within 2.5 blocks.
+You will lose 10% of your  Health if
+you are in the explosion.
+❣ Requires Combat Skill 23.
+❣ Requires Coal Collection VII.
+❣ Requires Target Practice III.
+Stats added when shot!
+RARE ARROW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Explosive_Arrow,neu
+FAMILY_SIZED_POT_OF_HONEYCOMB,FAMILY_SIZED_POT_OF_HONEYCOMB,Family-Sized Pot of Honeycomb,item,Consumables,foraging,1,RARE,minecraft:paper,,NONE,"Consumed on use
+Use on a Tree with an active Tree
+Protection Order to lather it with
+Honeycomb!
+After 30m, a unique  Critter will be
+attracted to the Honeycomb!
+Type of mob depends upon type of
+tree lathered.
+Right-click to consume!
+❣ Requires Honeycomb Collection III.
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Family-Sized_Pot_of_Honeycomb,neu
+POTION_FARMING_XP_BOOST;3,POTION_FARMING_XP_BOOST,Farming XP Boost III Potion,item,Consumables,farming,3,,minecraft:potion,,NONE,"Farming XP Boost III (36:00)
+Grants +20☯ Farming Wisdom.
+UNCOMMON",,TODO,,neu
+FEAST_BURGER,FEAST_BURGER,Feast Burger with a Side of Deepfries,item,Consumables,mining,1,EPIC,minecraft:paper,,NONE,"Consumable
+Consume this item to permanently
+gain +1 Overbloom.
+You can only consume 5 of these
+before the texture just becomes
+too unbearable.
+Straight from the counter of the
+Fast Food Barn Skin!
+Right-click to consume!
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Feast_Burger_with_a_Side_of_Deepfries,neu
+FEAST_FLASK,FEAST_FLASK,Feast Flask,item,Consumables,,1,EPIC,minecraft:skull,,NONE,"A cup of soup from the Communal
+Stew.
+Right-click to view recipes!
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Feast_Flask,neu
+FIESTA_FLASK,FIESTA_FLASK,Fiesta Flask,item,Consumables,mining,1,LEGENDARY,minecraft:skull,,NONE,"Consumable
+Grants +25%  Mining Fortune while
+Mayor Cole's Mining Fiesta perk is
+active.
+Duration: 60m
+Right-click to consume!
+* Soulbound *
+LEGENDARY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fiesta_Flask,neu
+FILLED_ROSEWATER_FLASK,FILLED_ROSEWATER_FLASK,Filled Rosewater Flask,item,Consumables,"farming,mining",1,LEGENDARY,minecraft:paper,,NONE,"Consume to grow crops within the
+Greenhouse by 4 Growth Stages.
+Aged Like Fine Wine
+Consuming this grants permanent
++1 Farming Fortune.
+You may consume 5 of these before
+they lose their magical energy.
+Co-op wide 2h cooldown.
+LEGENDARY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Filled_Rosewater_Flask,neu
+POTION_FIRE_RESISTANCE;1,POTION_FIRE_RESISTANCE,Fire Resistance I Potion,item,Consumables,,1,,minecraft:potion,,NONE,"Fire Resistance I (3:00)
+Receive 10% reduced damage from
+fire and lava.
+COMMON",,TODO,,neu
+FIREWORK,FIREWORK,Firework Rocket,item,Consumables,,1,,minecraft:fireworks,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Firework_Rocket,neu
+FIREWORK_CHARGE,FIREWORK_CHARGE,Firework Star,item,Consumables,,1,,minecraft:firework_charge,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Firework_Star,neu
+FISH_BAIT,FISH_BAIT,Fish Bait,item,Consumables,fishing,1,UNCOMMON,minecraft:paper,,NONE,"Fishing Bait
+Consumes on Catch
+Grants +45 Fishing Speed.
+COMMON BAIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fish_Bait,neu
+POTION_FISHING_XP_BOOST;3,POTION_FISHING_XP_BOOST,Fishing XP Boost III Potion,item,Consumables,fishing,3,,minecraft:potion,,NONE,"Fishing XP Boost III (36:00)
+Grants +20☯ Fishing Wisdom.
+UNCOMMON",,TODO,,neu
+ATTRIBUTE_SHARD_BLAZING;1,ATTRIBUTE_SHARD_BLAZING,Flare Shard,item,Consumables,mining,1,,minecraft:skull,,NONE,"Infernal Ruler I
+Grants +3% more  Damage against
+ Infernal mobs.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+EPIC COMBAT SHARD (ID E18)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Flare_Shard,neu
+ARROW,ARROW,Flint Arrow,item,Consumables,,1,,minecraft:arrow,,NONE,"Damage: +1
+Stats added when shot!
+COMMON ARROW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Arrows,neu
+POTION_FORAGING_XP_BOOST;3,POTION_FORAGING_XP_BOOST,Foraging XP Boost III Potion,item,Consumables,foraging,3,,minecraft:potion,,NONE,"Foraging XP Boost III (36:00)
+Grants +20☯ Foraging Wisdom.
+UNCOMMON",,TODO,,neu
+FROZEN_BAIT,FROZEN_BAIT,Frozen Bait,item,Consumables,"event,fishing",1,RARE,minecraft:paper,,NONE,"Fishing Bait
+Consumes on Catch
+Grants +50 Fishing Speed.
+Grants +8 Sea Creature Chance.
+Can only be used in Jerry's
+Workshop.
+RARE BAIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Frozen_Bait,neu
+EPOCH_CAKE_RED,EPOCH_CAKE_RED,Fruit Century Cake,item,Consumables,,1,UNCOMMON,minecraft:skull,,NONE,"Furniture
+Furniture can be placed on your
+world. Some furniture is interactable
+while some are purely cosmetic.
+Invite your friends to share a slice
+of cake! Eating this cake grants +2
+Strength for 48 hours.
+Obtained in Year 100.
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fruit_Century_Cake,neu
+FUN_SIZED_POT_OF_HONEYCOMB,FUN_SIZED_POT_OF_HONEYCOMB,Fun-Sized Pot of Honeycomb,item,Consumables,foraging,1,UNCOMMON,minecraft:paper,,NONE,"Consumed on use
+Use on a Tree with an active Tree
+Protection Order to lather it with
+Honeycomb!
+After 60m, a unique  Critter will be
+attracted to the Honeycomb!
+Type of mob depends upon type of
+tree lathered.
+Right-click to consume!
+❣ Requires Honeycomb Collection I.
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fun-Sized_Pot_of_Honeycomb,neu
+GLOWY_CHUM_BAIT,GLOWY_CHUM_BAIT,Glowy Chum Bait,item,Consumables,fishing,1,UNCOMMON,minecraft:paper,,NONE,"Fishing Bait
+Consumes on Catch
+Grants +25 Fishing Speed.
+Grants +3 Sea Creature Chance.
+Adds +2 Chums dropped on Sea
+Creatures fished with this bait.
+UNCOMMON BAIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Glowy_Chum_Bait,neu
+GLUE_ARROW,GLUE_ARROW,Glue Arrow,item,Consumables,"event,slayer",1,RARE,minecraft:arrow,,NONE,"Damage: +15
+Passive: Stuck in goo
+Prevents victims from walking for
+1.5s when hit.
+6s cooldown per victim
+❣ Requires Combat Skill 24.
+☠ Requires Spider Slayer 3.
+❣ Requires Target Practice III.
+Stats added when shot!
+RARE ARROW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Glue_Arrow,neu
+GOD_POTION_2,GOD_POTION_2,God Potion,item,Consumables,pet,1,SPECIAL,minecraft:skull,,NONE,"Consume this potion to receive an
+assortment of positive potion effects!
+Duration: 28h 48m
++12h Default
++12h Alchemy Level
+x1.2 Parrot Pet
+The duration of God Potions can be stacked!
+Right-click to consume!
+SPECIAL",,TODO,https://hypixelskyblock.minecraft.wiki/w/God_Potion,neu
+GOD_POTION,GOD_POTION,God Potion,item,Consumables,,1,SPECIAL,minecraft:skull,,NONE,"Legacy
+Consuming this potion gives the
+player 24 hours of all positive
+potion effects!
+Right-click to consume!
+* Co-op Soulbound *
+SPECIAL",,TODO,https://hypixelskyblock.minecraft.wiki/w/God_Potion,neu
+GOLD_TIPPED_ARROW,GOLD_TIPPED_ARROW,Gold-tipped Arrow,item,Consumables,,1,,minecraft:arrow,,NONE,"Damage: +10
+❣ Requires Combat Skill 8.
+❣ Requires Target Practice I.
+Stats added when shot!
+COMMON ARROW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Arrows,neu
+GOLDEN_BAIT,GOLDEN_BAIT,Golden Bait,item,Consumables,fishing,1,UNCOMMON,minecraft:paper,,NONE,"Fishing Bait
+Consumes on Catch
+Grants +4 Treasure Chance.
+UNCOMMON BAIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Golden_Bait,neu
+POTION_RIFT_GRAVITY;1,POTION_RIFT_GRAVITY,Gravity I Splash Potion,item,Consumables,"mining,rift",1,,minecraft:potion,,NONE,"Gravity I (10:00)
+Increases Gravity around you,
+spawning Puffs more often.
+COMMON",,TODO,,neu
+GREAT_SPOOK_POTION,GREAT_SPOOK_POTION,Great Spook Potion,item,Consumables,,1,,minecraft:skull,,NONE,"Consuming this potion grants +3 Fear
+for 24 hours.
+* Soulbound *
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Great_Spook_Potion,neu
+POTION_HARVEST_HARBINGER;5,POTION_HARVEST_HARBINGER,Harvest Harbinger V Potion,item,Consumables,farming,1,,minecraft:potion,,NONE,"Harvest Harbinger V (25:00)
+Grants +50 Farming Fortune.
+RARE",,TODO,,neu
+POTION_HASTE;4,POTION_HASTE,Haste IV Potion,item,Consumables,mining,4,,minecraft:potion,,NONE,"Haste IV (3:00)
+Grants +200  Mining Speed.
+UNCOMMON",,TODO,,neu
+POTION_HEALING;8,POTION_HEALING,Healing VIII Potion,item,Consumables,,8,,minecraft:potion,,NONE,"Healing VIII (0:05)
+Heals for +40 every second.
+EPIC",,TODO,,neu
+EPOCH_CAKE_HEPHAESTUS,EPOCH_CAKE_HEPHAESTUS,Hephaestus' Century Cake,item,Consumables,,1,UNCOMMON,minecraft:skull,,NONE,"Furniture
+Furniture can be placed on your
+world. Some furniture is interactable
+while some are purely cosmetic.
+Invite your friends to share a slice
+of cake! Eating this cake grants +1
+Tracking for 48 hours.
+Obtained in Year 500.
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hephaestus%27_Century_Cake,neu
+HOT_BAIT,HOT_BAIT,Hot Bait,item,Consumables,fishing,1,UNCOMMON,minecraft:paper,,NONE,"Fishing Bait
+Consumes on Catch
+Grants +15 Fishing Speed and +5
+Trophy Chance.
+UNCOMMON BAIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hot_Bait,neu
+HOT_CHOCOLATE_AND_COOKIES,HOT_CHOCOLATE_AND_COOKIES,Hot Chocolate and Cookies,item,Consumables,,1,EPIC,minecraft:skull,,NONE,"Furniture
+Holiday Cosmetic
+This exclusive Holiday cosmetic can
+be placed on your island or traded.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hot_Chocolate_and_Cookies,neu
+HOTSPOT_BAIT,HOTSPOT_BAIT,Hotspot Bait,item,Consumables,fishing,1,RARE,minecraft:paper,,NONE,"Fishing Bait
+Consumes on Catch
+Grants a +20% chance to catch
+Hotspot Sea Creatures while fishing
+in a Hotspot.
+RARE BAIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hotspot_Bait,neu
+HOTSPOT_TONIC_MIXIN,HOTSPOT_TONIC_MIXIN,Hotspot Tonic Mixin,item,Consumables,fishing,1,RARE,minecraft:skull,,NONE,"Brewing Ingredient
+Mixins provide a buff that can be
+added to God Potions in a brewing
+stand and lasts for the full duration.
+Grants a +10% chance to catch
+Hotspot Sea Creatures while fishing
+in a Hotspot.
+Duration: 36h 0m
+The duration of Mixins can be stacked!
+Right-click to consume!
+(Requires active Booster Cookie)
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hotspot_Tonic_Mixin,neu
+ICE_BAIT,ICE_BAIT,Ice Bait,item,Consumables,"event,fishing",1,UNCOMMON,minecraft:paper,,NONE,"Fishing Bait
+Consumes on Catch
+Grants +25 Fishing Speed.
+Grants +4 Sea Creature Chance.
+Can only be used in Jerry's
+Workshop.
+UNCOMMON BAIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ice_Bait,neu
+ICY_ARROW,ICY_ARROW,Icy Arrow,item,Consumables,,1,RARE,minecraft:arrow,,NONE,"Damage: +24
+Passive: Muscle Freeze
+Applies Slowness 1 for 3s to targets.
+❣ Requires Combat Skill 21.
+❣ Requires Ice Collection VII.
+❣ Requires Target Practice II.
+Stats added when shot!
+RARE ARROW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Icy_Arrow,neu
+POTION_INVISIBILITY;1,POTION_INVISIBILITY,Invisibility I Potion,item,Consumables,,1,,minecraft:potion,,NONE,"Invisibility I (3:00)
+Grants invisibility from players and
+mobs.
+COMMON",,TODO,,neu
+ISOPOD_HUSK,ISOPOD_HUSK,Isopod Husk,item,Consumables,mining,1,EPIC,minecraft:paper,,NONE,"Consumable
+Consume this item to permanently
+gain +1 Respiration.
+You can only consume 5 of this item
+before the scratching at the back
+of your throat becomes too much to
+ignore.
+Right-click to consume!
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Isopod_Husk,neu
+JUMBO_POT_OF_HONEYCOMB,JUMBO_POT_OF_HONEYCOMB,Jumbo Pot of Honeycomb,item,Consumables,foraging,1,EPIC,minecraft:paper,,NONE,"Consumed on use
+Use on a Tree with an active Tree
+Protection Order to lather it with
+Honeycomb!
+After 15m, a unique  Critter will be
+attracted to the Honeycomb!
+Type of mob depends upon type of
+tree lathered.
+Right-click to consume!
+❣ Requires Honeycomb Collection V.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Jumbo_Pot_of_Honeycomb,neu
+POTION_JUMP_BOOST;4,POTION_JUMP_BOOST,Jump Boost IV Potion,item,Consumables,,4,,minecraft:potion,,NONE,"Jump Boost IV (3:00)
+Increases your jump height to 4.1
+blocks.
+UNCOMMON",,TODO,,neu
+RIFT_JUMP_ELIXIR,RIFT_JUMP_ELIXIR,Jump Elixir,item,Consumables,rift,1,RARE,minecraft:skull,,NONE,"Grants Jump Boost I (0:20)
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Jump_Elixir,neu
+POTION_KNOCKBACK;4,POTION_KNOCKBACK,Knockback IV Potion,item,Consumables,mining,4,,minecraft:potion,,NONE,"Knockback IV (3:00)
+Damaging enemies deals 80% more
+knockback.
+UNCOMMON",,TODO,,neu
+EPOCH_CAKE_ORANGE,EPOCH_CAKE_ORANGE,Latest Update Century Cake,item,Consumables,,1,UNCOMMON,minecraft:skull,,NONE,"Furniture
+Furniture can be placed on your
+world. Some furniture is interactable
+while some are purely cosmetic.
+Invite your friends to share a slice
+of cake! Eating this cake grants +2
+Ferocity for 48 hours.
+Obtained in Year 500.
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Latest_Update_Century_Cake,neu
+LIGHT_BAIT,LIGHT_BAIT,Legendary Bait,item,Consumables,fishing,1,LEGENDARY,minecraft:paper,,NONE,"Fishing Bait
+Consumes on Catch
+Increases your chance to catch
+rare Sea Creatures during the day.
+COMMON BAIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Legendary_Bait,neu
+EPOCH_CAKE_EXPIRED,EPOCH_CAKE_EXPIRED,Long-Expired Century Cake,item,Consumables,foraging,1,UNCOMMON,minecraft:skull,,NONE,"Furniture
+Furniture can be placed on your
+world. Some furniture is interactable
+while some are purely cosmetic.
+Invite your friends to share a slice
+of cake! Eating this cake grants +5
+Sweep for 48 hours.
+Obtained in Year 500.
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Long-Expired_Century_Cake,neu
+POTION_MAGIC_FIND;4,POTION_MAGIC_FIND,Magic Find IV Potion,item,Consumables,,4,,minecraft:potion,,NONE,"Magic Find IV (3:00)
+Gain +75% chance to find rare items
+from monsters and bosses.
+UNCOMMON",,TODO,,neu
+MAGIC_MUSHROOM_SOUP,MAGIC_MUSHROOM_SOUP,Magical Mushroom Soup,item,Consumables,farming,1,UNCOMMON,minecraft:skull,,NONE,"Consuming this soup on your private
+island or garden allows the player
+to fly for 2 minutes.
+Leaving the island will pause the
+effect!
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Magical_Mushroom_Soup,neu
+MAGMA_ARROW,MAGMA_ARROW,Magma Arrow,item,Consumables,,1,EPIC,minecraft:arrow,,NONE,"Damage: +40
+Crit Chance: +10%
+Stats added when shot!
+EPIC ARROW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Magma_Arrow,neu
+POTION_MANA;8,POTION_MANA,Mana VIII Potion,item,Consumables,,8,,minecraft:potion,,NONE,"Mana VIII (3:00)
+Grants +8 ✎ Mana per second.
+EPIC",,TODO,,neu
+MARSH_SPORE_SOUP,MARSH_SPORE_SOUP,Marsh Spore Soup,item,Consumables,mining,1,RARE,minecraft:mushroom_stew,,NONE,"Consumable
+A bubbling soup filled with poisonous
+mushrooms.
+Right-click to consume!
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Marsh_Spore_Soup,neu
+MASTERFUL_CRITTER_CAPSULE,MASTERFUL_CRITTER_CAPSULE,Masterful Critter Capsule,item,Consumables,,1,SPECIAL,minecraft:paper,,NONE,"Hunting Tool
+Ability: Certain Capture  RIGHT CLICK
+Throw your Masterful Critter
+Capsule in the direction you're
+facing. If it hits a  Critter, it will
+catch them.
+This item will vanish from your
+inventory after leaving the Critter
+Safari!
+SPECIAL CAPSULE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Masterful_Critter_Capsule,neu
+POTION_MINING_XP_BOOST;3,POTION_MINING_XP_BOOST,Mining XP Boost III Potion,item,Consumables,mining,3,,minecraft:potion,,NONE,"Mining XP Boost III (36:00)
+Grants +20☯ Mining Wisdom.
+UNCOMMON",,TODO,,neu
+MINNOW_BAIT,MINNOW_BAIT,Basic Bait,item,Consumables,fishing,1,,minecraft:paper,,NONE,"Fishing Bait
+Consumes on Catch
+Grants +25 Fishing Speed.
+COMMON BAIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Basic_Bait,neu
+POTION_MUSHED_GLOWY_TONIC;1,POTION_MUSHED_GLOWY_TONIC,Mushed Glowy Tonic I Potion,item,Consumables,fishing,1,,minecraft:potion,,NONE,"Mushed Glowy Tonic I (1:00:00)
+Grants +30 Fishing Speed.
+COMMON",,TODO,,neu
+MUSHROOM_SOUP,MUSHROOM_SOUP,Mushroom Soup,item,Consumables,,1,,minecraft:mushroom_stew,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Mushroom_Soup,neu
+SUPER_MAGIC_MUSHROOM_SOUP,SUPER_MAGIC_MUSHROOM_SOUP,Mystical Mushroom Soup,item,Consumables,farming,1,RARE,minecraft:skull,,NONE,"Consuming this soup on your private
+island or garden allows the player
+to fly for 200 minutes.
+Leaving the island will pause the
+effect!
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Mystical_Mushroom_Soup,neu
+NANSORB_ARROW,NANSORB_ARROW,Nansorb Arrow,item,Consumables,,1,RARE,minecraft:arrow,,NONE,"Damage: +5
+Replaces the damage reduction from
+the Piercing enchant to Skewer.
+Passive: Skewer
+Hits through Piercing deal +7.5%
+damage than the previous one, up to
+5 victims.
+❣ Requires Combat Skill 25.
+❣ Requires Cactus Collection VII.
+❣ Requires Target Practice III.
+Stats added when shot!
+RARE ARROW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Nansorb_Arrow,neu
+NEW_YEAR_CAKE,NEW_YEAR_CAKE,New Year Cake,item,Consumables,,1,SPECIAL,minecraft:cake,,NONE,"Given to every player as a
+celebration for the 69th SkyBlock
+year!
+SPECIAL",,TODO,https://hypixelskyblock.minecraft.wiki/w/New_Year_Cake,neu
+NEW_YEAR_CAKE_BAG,NEW_YEAR_CAKE_BAG,New Year Cake Bag,item,Consumables,,1,UNCOMMON,minecraft:skull,,NONE,"Accessory Power: +5
+Holds New Year Cakes. Each unique
+New Year Cake within this bag grants
++1 Health.
+Current Bonus: +0 Health
+Right-click to open!
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/New_Year_Cake_Bag,neu
+POTION_NIGHT_VISION;2,POTION_NIGHT_VISION,Night Vision II Potion,item,Consumables,,2,,minecraft:potion,,NONE,"Night Vision II (3:00)
+Grants greater visibility at night.
+COMMON",,TODO,,neu
+EPOCH_CAKE_GRAY,EPOCH_CAKE_GRAY,Not-a-lie Century Cake,item,Consumables,,1,UNCOMMON,minecraft:skull,,NONE,"Furniture
+Furniture can be placed on your
+world. Some furniture is interactable
+while some are purely cosmetic.
+Invite your friends to share a slice
+of cake! Eating this cake grants +1
+True Defense for 48 hours.
+Obtained in Year 500.
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Century_Cake,neu
+PET_CAKE,PET_CAKE,Pet Cake,item,Consumables,pet,1,COMMON,minecraft:cake,,NONE,"Consumable
+Feeding this to your pets gives them
+a boost of 10,000 Exp!
+Right-click on your summoned pet to
+feed it!
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pet_Cake,neu
+POTION_PET_LUCK;4,POTION_PET_LUCK,Pet Luck IV Potion,item,Consumables,pet,4,,minecraft:potion,,NONE,"Pet Luck IV (3:00)
+Gain +20% chance to find pets and
+craft higher tier pets.
+UNCOMMON",,TODO,,neu
+EPOCH_CAKE_GREEN,EPOCH_CAKE_GREEN,Pet Rock Century Cake,item,Consumables,pet,1,UNCOMMON,minecraft:skull,,NONE,"Furniture
+Furniture can be placed on your
+world. Some furniture is interactable
+while some are purely cosmetic.
+Invite your friends to share a slice
+of cake! Eating this cake grants +3
+Defense for 48 hours.
+Obtained in Year 500.
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pet_Rock_Century_Cake,neu
+POIGNANT_CARROT_BAIT,POIGNANT_CARROT_BAIT,Poignant Carrot Bait,item,Consumables,"farming,fishing",1,LEGENDARY,minecraft:paper,,NONE,"Consumable
+Consume this while on The Garden to
+attract a certain carrot-craving
+Visitor.
+Right-click to consume!
+LEGENDARY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Poignant_Carrot_Bait,neu
+POTION_POISON;4,POTION_POISON,Poison IV Potion,item,Consumables,,4,,minecraft:potion,,NONE,"Poison IV (3:00)
+Deals 60 damage per second.
+UNCOMMON",,TODO,,neu
+EPOCH_CAKE_YELLOW,EPOCH_CAKE_YELLOW,Potato-Style Century Cake,item,Consumables,,1,UNCOMMON,minecraft:skull,,NONE,"Furniture
+Furniture can be placed on your
+world. Some furniture is interactable
+while some are purely cosmetic.
+Invite your friends to share a slice
+of cake! Eating this cake grants
++10 Speed for 48 hours.
+Obtained in Year 500.
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Potato-Style_Century_Cake,neu
+POTION_RABBIT;6,POTION_RABBIT,Rabbit VI Potion,item,Consumables,,6,,minecraft:potion,,NONE,"Rabbit VI (3:00)
+Grants Jump Boost III and +60 
+Speed.
+RARE",,TODO,,neu
+RANDOM_CENTURY_CAKE_PACK,RANDOM_CENTURY_CAKE_PACK,Random Century Cake Bundle,item,Consumables,,1,LEGENDARY,minecraft:skull,,NONE,"Consumable
+Consume to unwrap a randomized
+assortment of 5 Century Cakes.
+Right-click to consume!
+LEGENDARY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Random_Century_Cake_Bundle,neu
+RECALL_POTION,RECALL_POTION,Recall Potion,item,Consumables,,1,EPIC,minecraft:skull,,NONE,"A mystical and glowing elixir imbued
+with special abilities from another
+dimension.
+Ability: Ancient Recall  RIGHT CLICK
+When in the Crystal Hollows allows you to save
+and warp back to a saved location.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Recall_Potion,neu
+REDSTONE_TIPPED_ARROW,REDSTONE_TIPPED_ARROW,Redstone-tipped Arrow,item,Consumables,,1,UNCOMMON,minecraft:arrow,,NONE,"Damage: +15
+❣ Requires Combat Skill 13.
+❣ Requires Target Practice I.
+Stats added when shot!
+UNCOMMON ARROW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Arrows,neu
+POTION_REGENERATION;9,POTION_REGENERATION,Regeneration IX Potion,item,Consumables,,9,,minecraft:potion,,NONE,"Regeneration IX (2:30)
+Grants +30 Health Regen.
+EPIC",,TODO,,neu
+REINFORCED_IRON_ARROW,REINFORCED_IRON_ARROW,Reinforced Iron Arrow,item,Consumables,,1,,minecraft:arrow,,NONE,"Damage: +5
+❣ Requires Combat Skill 4.
+❣ Requires Target Practice I.
+Stats added when shot!
+COMMON ARROW",,TODO,https://hypixelskyblock.minecraft.wiki/w/Reinforced_Iron_Arrow,neu
+POTION_RESISTANCE;8,POTION_RESISTANCE,Resistance VIII Potion,item,Consumables,,8,,minecraft:potion,,NONE,"Resistance VIII (3:00)
+Increases  Defense by +60.
+EPIC",,TODO,,neu
+ROSEWATER_FLASK,ROSEWATER_FLASK,Rosewater Flask,item,Consumables,farming,1,RARE,minecraft:paper,,NONE,"Consume to grow crops within the
+Greenhouse by several Growth
+Stages.
+Keep this item in your inventory to
+increase the bonus up to 4 Growth
+Stages, at which point the item
+evolves!
+Current Bonus: +0 Growth Stages
+Co-op wide 2h cooldown.
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rosewater_Flask,neu
+EPOCH_CAKE_BLUE,EPOCH_CAKE_BLUE,Sea Emperor Century Cake,item,Consumables,fishing,1,UNCOMMON,minecraft:skull,,NONE,"Furniture
+Furniture can be placed on your
+world. Some furniture is interactable
+while some are purely cosmetic.
+Invite your friends to share a slice
+of cake! Eating this cake grants +1
+Sea Creature Chance for 48 hours.
+Obtained in Year 500.
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Sea_Emperor_Century_Cake,neu
+POTION_SECRETS;1,POTION_SECRETS,Secret I Potion,item,Consumables,,1,,minecraft:potion,,NONE,"Secret I
+An enigmatic elixir steeped in
+mystery. One sip reveals the unseen,
+but be wary, for not all secrets wish
+to be known.
+* Soulbound *
+COMMON",,TODO,,neu
+SHARK_BAIT,SHARK_BAIT,Shark Bait,item,Consumables,"event,fishing",1,UNCOMMON,minecraft:paper,,NONE,"Fishing Bait
+Consumes on Catch
+Grants a +20% chance to catch
+Sharks during the Fishing Festival.
+UNCOMMON BAIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Shark_Bait,neu
+SLICE_OF_BLUEBERRY_CAKE,SLICE_OF_BLUEBERRY_CAKE,Slice of Blueberry Cake,item,Consumables,rift,1,SPECIAL,minecraft:skull,,NONE,"Right-Click on a player on the BLUE
+team while holding this item to feed it
+to them!
+Feeding a slice of cake to another
+player gives both of you a reward!
+* Soulbound *
+X Rift-Transferable X
+SPECIAL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Slice_of_Blueberry_Cake,neu
+SLICE_OF_GREEN_VELVET_CAKE,SLICE_OF_GREEN_VELVET_CAKE,Slice of Matcha Cake,item,Consumables,rift,1,SPECIAL,minecraft:skull,,NONE,"Right-Click on a player on the
+GREEN team while holding this item to
+feed it to them!
+Feeding a slice of cake to another
+player gives both of you a reward!
+* Soulbound *
+X Rift-Transferable X
+SPECIAL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Slice_of_Matcha_Cake,neu
+SLICE_OF_RED_VELVET_CAKE,SLICE_OF_RED_VELVET_CAKE,Slice of Red Velvet Cake,item,Consumables,rift,1,SPECIAL,minecraft:skull,,NONE,"Right-Click on a player on the RED
+team while holding this item to feed it
+to them!
+Feeding a slice of cake to another
+player gives both of you a reward!
+* Soulbound *
+X Rift-Transferable X
+SPECIAL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Slice_of_Red_Velvet_Cake,neu
+POTION_SLOWNESS;8,POTION_SLOWNESS,Slowness VIII Potion,item,Consumables,,8,,minecraft:potion,,NONE,"Slowness VIII (3:00)
+Removes 500 Speed.
+EPIC",,TODO,,neu
+SOS_FLARE,SOS_FLARE,SOS Flare,item,Consumables,"kuudra,slayer",1,EPIC,minecraft:fireworks,,NONE,"Ability: Deploy  RIGHT CLICK
+Shoot the flare up in the sky for 3m
+buffing up to 8 players within 40
+blocks.
+Vitality Cost: 10
+Mana Cost: 250
+Cooldown: 10s
+Flare Buff: SOS Flare
+• Grants +125% base mana regen.
+• Gain +25 Vitality.
+• Gain +30 True Defense.
+• Heal 50❤ per second while on the
+Crimson Isle and Kuudra.
+• Gain +10 Ferocity.
+• Gain +5 Attack Speed.
+Only one deployable buff applies.
+☠ Requires Blaze Slayer 7.
+EPIC DEPLOYABLE",,TODO,https://hypixelskyblock.minecraft.wiki/w/SOS_Flare,neu
+RIFT_SPEED_ELIXIR,RIFT_SPEED_ELIXIR,Speed Elixir,item,Consumables,rift,1,RARE,minecraft:skull,,NONE,"Grants Speed I (5:00)
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Speed_Elixir,neu
+POTION_SPEED;8,POTION_SPEED,Speed VIII Potion,item,Consumables,,8,,minecraft:potion,,NONE,"Speed VIII (3:00)
+Grants +40  Speed.
+EPIC",,TODO,,neu
+POTION_SPELUNKER;5,POTION_SPELUNKER,Spelunker V Potion,item,Consumables,mining,5,,minecraft:potion,,NONE,"Spelunker V (3:00)
+Grants 25  Mining Fortune.
+RARE",,TODO,,neu
+SPIKED_BAIT,SPIKED_BAIT,Spiked Bait,item,Consumables,fishing,1,,minecraft:paper,,NONE,"Fishing Bait
+Consumes on Catch
+Grants +6 Sea Creature Chance.
+COMMON BAIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Spiked_Bait,neu
+POTION_SPIRIT;4,POTION_SPIRIT,Spirit IV Potion,item,Consumables,,4,,minecraft:potion,,NONE,"Spirit IV (3:00)
+Grants +40  Speed and +40% 
+Crit Damage.
+UNCOMMON",,TODO,,neu
+SPOOKY_BAIT,SPOOKY_BAIT,Spooky Bait,item,Consumables,"event,fishing",1,,minecraft:paper,,NONE,"Fishing Bait
+Consumes on Catch
+Grants +25 Fishing Speed and a
++15% chance to catch Spooky Sea
+Creatures during the Spooky Festival.
+COMMON BAIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Spooky_Bait,neu
+RIFT_STABILITY_ELIXIR,RIFT_STABILITY_ELIXIR,Stability Elixir,item,Consumables,rift,1,RARE,minecraft:skull,,NONE,"Useful to stay integral in case
+you've accidentally inverted
+yourself.
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Stability_Elixir,neu
+POTION_STAMINA;4,POTION_STAMINA,Stamina IV Potion,item,Consumables,,4,,minecraft:potion,,NONE,"Stamina IV
+Instantly heals for +515 and a
+grants a 200 ✎ Mana boost.
+UNCOMMON",,TODO,,neu
+EPOCH_CAKE_STARBORN,EPOCH_CAKE_STARBORN,Starborn Century Cake,item,Consumables,,1,UNCOMMON,minecraft:skull,,NONE,"Furniture
+Furniture can be placed on your
+world. Some furniture is interactable
+while some are purely cosmetic.
+Invite your friends to share a slice
+of cake! Eating this cake grants +1
+Hunting Fortune for 48 hours.
+Obtained in Year 500.
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Starborn_Century_Cake,neu
+EPOCH_CAKE_PURPLE,EPOCH_CAKE_PURPLE,Streamer's Century Cake,item,Consumables,pet,1,UNCOMMON,minecraft:skull,,NONE,"Furniture
+Furniture can be placed on your
+world. Some furniture is interactable
+while some are purely cosmetic.
+Invite your friends to share a slice
+of cake! Eating this cake grants +1
+Pet Luck for 48 hours.
+Obtained in Year 500.
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Streamer%27s_Century_Cake,neu
+RIFT_STRENGTH_ELIXIR,RIFT_STRENGTH_ELIXIR,Strength Elixir,item,Consumables,rift,1,RARE,minecraft:skull,,NONE,"Grants Strength (10:00), granting
++3 Rift Damage.
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Strength_Elixir,neu
+POTION_STRENGTH;8,POTION_STRENGTH,Strength VIII Potion,item,Consumables,,8,,minecraft:potion,,NONE,"Strength VIII (3:00)
+Increases  Strength by 75.
+EPIC",,TODO,,neu
+POTION_STUN;4,POTION_STUN,Stun IV Potion,item,Consumables,,4,,minecraft:potion,,NONE,"Stun IV (3:00)
+When applied to yourself, your hits
+have a 40% chance to stun enemies
+for 1s. When splashed, enemies are
+stunned for 1.75s.
+UNCOMMON",,TODO,,neu
+TANK_DUNGEON_ABILITY_1,TANK_DUNGEON_ABILITY_1,Stun Potion,item,Consumables,dungeon,1,UNCOMMON,minecraft:skull,,NONE,"Ability: Stun Potion  RIGHT CLICK
+Throw a potion which temporarily stuns all
+monsters in a 10 block radius.
+Cooldown: 20s
+UNCOMMON DUNGEON ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Stun_Potion,neu
+THE_CAKE,THE_CAKE,The Cake,item,Consumables,,1,SPECIAL,minecraft:cake,,NONE,"There is no cake.
+* Soulbound *
+SPECIAL",,TODO,https://hypixelskyblock.minecraft.wiki/w/The_Cake,neu
+THE_SOUP_PAINTING,THE_SOUP_PAINTING,The Soup,item,Consumables,,1,,minecraft:paper,,NONE,"From a painter in hard times...
+* Co-op Soulbound *
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/The_Soup,neu
+TOXIC_ARROW_POISON,TOXIC_ARROW_POISON,Toxic Arrow Poison,item,Consumables,,1,UNCOMMON,minecraft:dye,,NONE,"Consumed on arrow shot
+Arrows deal an additional 10% of
+damage as poison and reduce
+healing by 24% over 4 seconds.
+UNCOMMON ARROW POISON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Toxic_Arrow_Poison,neu
+TREASURE_BAIT,TREASURE_BAIT,Treasure Bait,item,Consumables,fishing,1,RARE,minecraft:paper,,NONE,"Fishing Bait
+Consumes on Catch
+Grants +10 Fishing Speed and +2
+Treasure Chance.
+RARE BAIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Treasure_Bait,neu
+POTION_TRUE_DEFENSE;4,POTION_TRUE_DEFENSE,True Resistance IV Potion,item,Consumables,,4,,minecraft:potion,,NONE,"True Resistance IV (3:00)
+Gain +20 True Defense.
+UNCOMMON",,TODO,,neu
+TWILIGHT_ARROW_POISON,TWILIGHT_ARROW_POISON,Twilight Arrow Poison,item,Consumables,,1,UNCOMMON,minecraft:dye,,NONE,"Consumed on arrow shot
+Arrows apply a ᛤ poison that
+increases all incoming damage by
+1.1x for 20s.
+UNCOMMON ARROW POISON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Twilight_Arrow_Poison,neu
+FIGHTING_BOOSTER_UNCOMMON,FIGHTING_BOOSTER_UNCOMMON,Uncommon Fighting Booster Upgrade,item,Consumables,foraging,1,UNCOMMON,minecraft:paper,,NONE,"Booster
+Combinable in Anvil
+Apply to an item with a Common
+Fighting Booster to upgrade it to an
+Uncommon Fighting Booster, which
+increases damage against Foraging
+Island mobs.
+UNCOMMON BOOSTER",,TODO,https://hypixelskyblock.minecraft.wiki/w/Uncommon_Fighting_Booster_Upgrade,neu
+FORAGING_FORTUNE_BOOSTER_UNCOMMON,FORAGING_FORTUNE_BOOSTER_UNCOMMON,Uncommon Foraging Fortune Booster Upgrade,item,Consumables,foraging,1,UNCOMMON,minecraft:paper,,NONE,"Booster
+Combinable in Anvil
+Apply to an item with a Common
+Foraging Fortune Booster to
+upgrade it to an Uncommon Foraging
+Fortune Booster, which increases
+the amount of  Foraging Fortune it
+gives.
+UNCOMMON BOOSTER",,TODO,https://hypixelskyblock.minecraft.wiki/w/Uncommon_Foraging_Fortune_Booster_Upgrade,neu
+FORAGING_WISDOM_BOOSTER_UNCOMMON,FORAGING_WISDOM_BOOSTER_UNCOMMON,Uncommon Foraging Wisdom Booster Upgrade,item,Consumables,foraging,1,UNCOMMON,minecraft:paper,,NONE,"Booster
+Combinable in Anvil
+Apply to an item with a Common
+Foraging Wisdom Booster to upgrade
+it to an Uncommon Foraging Wisdom
+Booster, which increases the amount
+of ☯ Foraging Wisdom it gives.
+UNCOMMON BOOSTER",,TODO,https://hypixelskyblock.minecraft.wiki/w/Uncommon_Foraging_Wisdom_Booster_Upgrade,neu
+HUNTING_WISDOM_BOOSTER_UNCOMMON,HUNTING_WISDOM_BOOSTER_UNCOMMON,Uncommon Hunting Wisdom Booster Upgrade,item,Consumables,,1,UNCOMMON,minecraft:paper,,NONE,"Booster
+Combinable in Anvil
+Apply to an item with a Common
+Hunting Wisdom Booster to upgrade it
+to an Uncommon Hunting Wisdom
+Booster, which increases the amount
+of ☯ Hunting Wisdom it gives.
+UNCOMMON BOOSTER",,TODO,https://hypixelskyblock.minecraft.wiki/w/Uncommon_Hunting_Wisdom_Booster_Upgrade,neu
+LUCK_BOOSTER_UNCOMMON,LUCK_BOOSTER_UNCOMMON,Uncommon Luck Booster Upgrade,item,Consumables,,1,UNCOMMON,PAPER,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Uncommon_Luck_Booster_Upgrade,api
+SWEEP_BOOSTER_UNCOMMON,SWEEP_BOOSTER_UNCOMMON,Uncommon Sweep Booster Upgrade,item,Consumables,foraging,1,UNCOMMON,minecraft:paper,,NONE,"Booster
+Combinable in Anvil
+Apply to an item with a Common Sweep
+Booster to upgrade it to an
+Uncommon Sweep Booster, which
+increases the amount of  Sweep it
+gives.
+UNCOMMON BOOSTER",,TODO,https://hypixelskyblock.minecraft.wiki/w/Uncommon_Sweep_Booster_Upgrade,neu
+EPOCH_CAKE_DARK_GREEN,EPOCH_CAKE_DARK_GREEN,Undead Century Cake,item,Consumables,,1,UNCOMMON,minecraft:skull,,NONE,"Furniture
+Furniture can be placed on your
+world. Some furniture is interactable
+while some are purely cosmetic.
+Invite your friends to share a slice
+of cake! Eating this cake grants +1
+Vitality for 48 hours.
+Obtained in Year 500.
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Undead_Century_Cake,neu
+POTION_VENOMOUS;4,POTION_VENOMOUS,Venomous IV Potion,item,Consumables,,4,,minecraft:potion,,NONE,"Venomous IV (3:00)
+Grants -20  Speed and deals 20
+damage per second.
+UNCOMMON",,TODO,,neu
+WARNING_FLARE,WARNING_FLARE,Warning Flare,item,Consumables,"kuudra,slayer",1,UNCOMMON,minecraft:fireworks,,NONE,"Ability: Deploy  RIGHT CLICK
+Shoot the flare up in the sky for 3m
+buffing up to 8 players within 40
+blocks.
+Mana Cost: 300
+Vitality Cost: 10
+Cooldown: 20s
+Flare Buff: Warning Flare
+• Gain +10 Vitality.
+• Gain +10 True Defense.
+• Heal 30❤ per second while on the
+Crimson Isle and Kuudra.
+Only one deployable buff applies.
+☠ Requires Blaze Slayer 3.
+UNCOMMON DEPLOYABLE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Warning_Flare,neu
+POTION_WATER_BREATHING;6,POTION_WATER_BREATHING,Water Breathing VI Potion,item,Consumables,,6,,minecraft:potion,,NONE,"Water Breathing VI (3:00)
+Grants a 100% chance of not taking
+drowning damage.
+RARE",,TODO,,neu
+POTION_WEAKNESS;8,POTION_WEAKNESS,Weakness VIII Potion,item,Consumables,,8,,minecraft:potion,,NONE,"Weakness VIII (3:00)
+Reduces  Damage when attacking
+enemies by 50.
+EPIC",,TODO,,neu
+WHALE_BAIT,WHALE_BAIT,Whale Bait,item,Consumables,fishing,1,MYTHIC,minecraft:paper,,NONE,"Fishing Bait
+Consumes on Catch
+Grants +30 Fishing Speed and
+increases your chance to catch
+rare Sea Creatures.
+RARE BAIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Whale_Bait,neu
+POTION_WISP_ICE;1,POTION_WISP_ICE,Wisp's Ice-Flavored Water I Splash Potion,item,Consumables,mining,1,,minecraft:potion,,NONE,"Wisp's Ice-Flavored Water I (5:00)
+Gain +10 Health Regen and +25
+True Defense.
+COMMON",,TODO,,neu
+WOODEN_BAIT,WOODEN_BAIT,Wooden Bait,item,Consumables,"fishing,foraging",1,UNCOMMON,minecraft:paper,,NONE,"Fishing Bait
+Consumes on Catch
+Ensures your next GOOD CATCH
+hooks a Rare Fish Shard.
+Will not be consumed if no Rare
+Shards are available to catch.
+UNCOMMON BAIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Wooden_Bait,neu
+WORM_BAIT,WORM_BAIT,Worm Bait,item,Consumables,fishing,1,UNCOMMON,minecraft:paper,,NONE,"Fishing Bait
+Consumes on Catch
+Grants +60 Fishing Speed but only
+Worms will bite.
+Only works in the Crystal Hollows.
+UNCOMMON BAIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Worm_Bait,neu
+POTION_WOUNDED;4,POTION_WOUNDED,Wounded IV Potion,item,Consumables,,4,,minecraft:potion,,NONE,"Wounded IV (3:00)
+Reduces 100% of healing.
+UNCOMMON",,TODO,,neu
+BOX_OF_FISHING_BAIT_BASIC,BOX_OF_FISHING_BAIT_BASIC,Box of Basic Bait,item,Consumables,new_2026_12_08,1,COMMON,minecraft:paper,,NONE,Smells of the sea salt and brine that permeates the Fishing Outpost.,,TODO,https://hypixelskyblock.minecraft.wiki/w/Box_of_Basic_Bait,api
+BOX_OF_FISHING_BAIT_CARROT,BOX_OF_FISHING_BAIT_CARROT,Box of Carrot Bait,item,Consumables,new_2026_12_08,1,COMMON,minecraft:paper,,NONE,Eat all of this and you'll be able to see for miles on the darkest of nights.,,TODO,https://hypixelskyblock.minecraft.wiki/w/Box_of_Carrot_Bait,api
+BOX_OF_FISHING_BAIT_COMMON,BOX_OF_FISHING_BAIT_COMMON,Box of Common Bait,item,Consumables,new_2026_12_08,1,COMMON,minecraft:paper,,NONE,Reeks of the sea salt and brine that permeates the Fishing Outpost.,,TODO,https://hypixelskyblock.minecraft.wiki/w/Box_of_Common_Bait,api
+BOX_OF_FISHING_BAIT_LEGENDARY,BOX_OF_FISHING_BAIT_LEGENDARY,Box of Legendary Bait,item,Consumables,new_2026_12_08,1,LEGENDARY,minecraft:paper,,NONE,The contents of the box shine brightly as they catch the sun.,,TODO,https://hypixelskyblock.minecraft.wiki/w/Box_of_Legendary_Bait,api
+BOX_OF_FISHING_BAIT_UNCOMMON,BOX_OF_FISHING_BAIT_UNCOMMON,Box of Uncommon Bait,item,Consumables,new_2026_12_08,1,UNCOMMON,minecraft:paper,,NONE,The box seems to be covered in a chalky substance of sorts. Best not to inhale it.,,TODO,https://hypixelskyblock.minecraft.wiki/w/Box_of_Uncommon_Bait,api
+BOX_OF_FISHING_BAIT_ICE,BOX_OF_FISHING_BAIT_ICE,Box of Ice Bait,item,Consumables,new_2026_12_08,1,UNCOMMON,minecraft:paper,,NONE,"Cold water leaks from the box, slowly numbing your palms.",,TODO,https://hypixelskyblock.minecraft.wiki/w/Box_of_Ice_Bait,api
+BOX_OF_FISHING_BAIT_RARE,BOX_OF_FISHING_BAIT_RARE,Box of Rare Bait,item,Consumables,new_2026_12_08,1,RARE,minecraft:paper,,NONE,"Though permeated by a strange smell, the bait inside looks promising.",,TODO,https://hypixelskyblock.minecraft.wiki/w/Box_of_Rare_Bait,api
+BOX_OF_FISHING_BAIT_FISH,BOX_OF_FISHING_BAIT_FISH,Box of Fish Bait,item,Consumables,new_2026_12_08,1,UNCOMMON,minecraft:paper,,NONE,A fishy aroma permeates the box and clings to your fingertips.,,TODO,https://hypixelskyblock.minecraft.wiki/w/Box_of_Fish_Bait,api
+BOX_OF_FISHING_BAIT_EPIC,BOX_OF_FISHING_BAIT_EPIC,Box of Epic Bait,item,Consumables,new_2026_12_08,1,EPIC,minecraft:paper,,NONE,"Heavier than it looks, it exudes a sweet scent. A flower blooms within.",,TODO,https://hypixelskyblock.minecraft.wiki/w/Box_of_Epic_Bait,api
+BOX_OF_FISHING_BAIT_MYTHIC,BOX_OF_FISHING_BAIT_MYTHIC,Box of Mythic Bait,item,Consumables,new_2026_12_08,1,MYTHIC,minecraft:paper,,NONE,"Whatever is in the box is still squirming, as if trying desperately to replicate itself.",,TODO,https://hypixelskyblock.minecraft.wiki/w/Box_of_Mythic_Bait,api
+BOX_OF_FISHING_BAIT_WHALE,BOX_OF_FISHING_BAIT_WHALE,Box of Whale Bait,item,Consumables,new_2026_12_08,1,MYTHIC,minecraft:paper,,NONE,The end of a long pursuit.,,TODO,https://hypixelskyblock.minecraft.wiki/w/Box_of_Whale_Bait,api
+BOX_OF_FISHING_BAIT_SPOOKY,BOX_OF_FISHING_BAIT_SPOOKY,Box of Spooky Bait,item,Consumables,new_2026_12_08,1,COMMON,minecraft:paper,,NONE,A sense of foreboding gradually envelops those who stay close to the box for too long.,,TODO,https://hypixelskyblock.minecraft.wiki/w/Box_of_Spooky_Bait,api
+RARE_BAIT,RARE_BAIT,Rare Bait,item,Consumables,new_2026_12_08,1,RARE,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Rare_Bait,api
+COMMON_BAIT,COMMON_BAIT,Common Bait,item,Consumables,new_2026_12_08,1,COMMON,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Common_Bait,api
+UNCOMMON_BAIT,UNCOMMON_BAIT,Uncommon Bait,item,Consumables,new_2026_12_08,1,UNCOMMON,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Uncommon_Bait,api
+MYTHIC_BAIT,MYTHIC_BAIT,Mythic Bait,item,Consumables,new_2026_12_08,1,MYTHIC,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Mythic_Bait,api

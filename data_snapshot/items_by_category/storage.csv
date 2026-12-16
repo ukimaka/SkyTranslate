@@ -1,0 +1,85 @@
+id,base_id,name_en,kind,category,tags,variants,tier,itemid,ru_name,name_status,lore_en,ru_lore,lore_status,wiki_url,source
+BAG_OF_CASH,BAG_OF_CASH,Bag of Cash,item,Storage,,1,RARE,minecraft:skull,,NONE,"Sold to shops for 1,000,000 coins!
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bag_of_Cash,neu
+BAG_OF_GOLD,BAG_OF_GOLD,Bag of Gold,item,Storage,,1,RARE,minecraft:skull,,NONE,"A thank you present from a grateful
+person in the Crimson Isle.
+* Soulbound *
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bag_of_Gold,neu
+BAG_OF_SEEDS,BAG_OF_SEEDS,Bag of Seeds,item,Storage,farming,1,SPECIAL,minecraft:paper,,NONE,"Quest Item
+Can be placed in the Birdfeeder to
+attract Birds.
+A small bag containing a large
+amount of birdseed.
+This item will vanish from your
+inventory after leaving the Critter
+Safari!
+SPECIAL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bag_of_Seeds,neu
+CHEST_SHELVES,CHEST_SHELVES,Chest Storage,item,Storage,,1,,minecraft:skull,,NONE,"Furniture
+Storage
+This extra large chest looks great
+in any build.
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Chest_Storage,neu
+GIFTBAG_OF_THE_CENTURY,GIFTBAG_OF_THE_CENTURY,Gift Bag of the Century,item,Storage,,1,EPIC,minecraft:skull,,NONE,"Been out of luck? Open this gift bag
+and pick 1 item from a curated
+selection of minor rewards!
+Cake, raffles, and now gift bags too?
+Maybe we're doing too much...
+Right-click to open!
+* Soulbound *
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Gift_Bag_of_the_Century,neu
+GREATER_BACKPACK,GREATER_BACKPACK,Greater Backpack,item,Storage,mining,1,EPIC,minecraft:skull,,NONE,"A bag with 36 slots which can be
+placed in your Storage Menu to
+store additional items.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Greater_Backpack,neu
+JUMBO_BACKPACK,JUMBO_BACKPACK,Jumbo Backpack,item,Storage,mining,1,LEGENDARY,minecraft:skull,,NONE,"A bag with 45 slots which can be
+placed in your Storage Menu to
+store additional items.
+LEGENDARY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Jumbo_Backpack,neu
+JUMBO_BACKPACK_UPGRADE,JUMBO_BACKPACK_UPGRADE,Jumbo Backpack Upgrade,item,Storage,,1,SPECIAL,minecraft:skull,,NONE,"Craft with a Greater Backpack to
+upgrade it to 45 slots.
+Right-click to view recipes!
+SPECIAL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Jumbo_Backpack_Upgrade,neu
+LARGE_BACKPACK,LARGE_BACKPACK,Large Backpack,item,Storage,mining,1,EPIC,minecraft:skull,,NONE,"A bag with 27 slots which can be
+placed in your Storage Menu to
+store additional items.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Large_Backpack,neu
+LARGE_ENCHANTED_CHEST,LARGE_ENCHANTED_CHEST,Large Storage,item,Storage,"mining,minion",1,RARE,minecraft:chest,,NONE,"Minion Storage
+Place this chest next to a minion and
+the minion will store items inside once
+its storage is full!
+Storage space: 15 items
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Large_Storage,neu
+MEDIUM_BACKPACK,MEDIUM_BACKPACK,Medium Backpack,item,Storage,mining,1,RARE,minecraft:skull,,NONE,"A bag with 18 slots which can be
+placed in your Storage Menu to
+store additional items.
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Medium_Backpack,neu
+MEDIUM_ENCHANTED_CHEST,MEDIUM_ENCHANTED_CHEST,Medium Storage,item,Storage,"mining,minion",1,UNCOMMON,minecraft:chest,,NONE,"Minion Storage
+Place this chest next to a minion and
+the minion will store items inside once
+its storage is full!
+Storage space: 9 items
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Medium_Storage,neu
+SMALL_BACKPACK,SMALL_BACKPACK,Small Backpack,item,Storage,mining,1,UNCOMMON,minecraft:skull,,NONE,"A bag with 9 slots which can be
+placed in your Storage Menu to
+store additional items.
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Small_Backpack,neu
+PURPLE_SMALL_BACKPACK,PURPLE_SMALL_BACKPACK,Small Backpack,item,Storage,,1,UNCOMMON,minecraft:skull,,NONE,"* Co-op Soulbound *
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Small_Backpack,neu
+SMALL_ENCHANTED_CHEST,SMALL_ENCHANTED_CHEST,Small Storage,item,Storage,"mining,minion",1,,minecraft:chest,,NONE,"Minion Storage
+Place this chest next to a minion and
+the minion will store items inside once
+its storage is full!
+Storage space: 3 items
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Small_Storage,neu
+XLARGE_ENCHANTED_CHEST,XLARGE_ENCHANTED_CHEST,X-Large Storage,item,Storage,"mining,minion",1,EPIC,minecraft:chest,,NONE,"Minion Storage
+Place this chest next to a minion and
+the minion will store items inside once
+its storage is full!
+Storage space: 21 items
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/X-Large_Storage,neu
+XXLARGE_ENCHANTED_CHEST,XXLARGE_ENCHANTED_CHEST,XX-Large Storage,item,Storage,"mining,minion",1,SPECIAL,minecraft:chest,,NONE,"Minion Storage
+Place this chest next to a minion and
+the minion will store items inside once
+its storage is full!
+Storage space: 27 items
+SPECIAL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Minion_Chests,neu

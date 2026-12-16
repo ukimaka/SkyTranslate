@@ -1,0 +1,140 @@
+term_en,term_ru,status,variants,source,notes,wiki_url
+SkyBlock,SkyBlock,APPROVED,,user,"Бренд, не переводим.",https://hypixelskyblock.minecraft.wiki/w/Hypixel_SkyBlock
+Rift,Рифт,APPROVED,,user,Подтверждено пользователем.,https://hypixelskyblock.minecraft.wiki/w/The_Rift
+Kuudra,Кудра,APPROVED,,user,"Подтверждено «Кудра». «Куудра» — опечатка, не использовать.",https://hypixelskyblock.minecraft.wiki/w/Kuudra
+Hyperion,Гиперион,APPROVED,,user,Транслитерация.,https://hypixelskyblock.minecraft.wiki/w/Hyperion
+Terminator,Терминатор,APPROVED,,user,Транслитерация.,https://hypixelskyblock.minecraft.wiki/w/Terminator
+Necron,Некрон,APPROVED,,user,Из подтверждённого «Клинок Некрона».,https://hypixelskyblock.minecraft.wiki/w/Necron
+End,Край,APPROVED,Край; Энд,user,Пользователь: в РУ-сообществе «энд» или «край»; для мечей лучше «Край».,https://hypixelskyblock.minecraft.wiki/w/The_End
+Aspect of the End,Аспект Края,DISPUTED,Аспект Края; Клинок Края; Меч Края,user,Пользователь отверг «Аспект Конца». Нужно выбрать между «Аспект Края» и «Клинок Края».,https://hypixelskyblock.minecraft.wiki/w/Aspect_of_the_End
+Giant Sword,Гигантский меч,APPROVED,,user,Подтверждено пользователем.,https://hypixelskyblock.minecraft.wiki/w/Giant%27s_Sword
+Reaper Armor,Броня жнеца,APPROVED,,user,Подтверждено пользователем.,https://hypixelskyblock.minecraft.wiki/w/Reaper_Armor
+Wither,Иссушитель,APPROVED,Иссушитель; Увядание,official_ru,Официальный русский Minecraft.,https://hypixelskyblock.minecraft.wiki/w/Wither
+Catacombs,Катакомбы,PROPOSED,Катакомбы; Подземелья,project,"В project.md было «Подземелья», но это скорее Dungeons. В РУ-сообществе Catacombs — «Катакомбы».",https://hypixelskyblock.minecraft.wiki/w/The_Catacombs
+Dungeons,Подземелья,PROPOSED,Подземелья,project,Общий термин; Catacombs — «Катакомбы».,https://hypixelskyblock.minecraft.wiki/w/Dungeons
+Crystal Hollows,Кристальные пещеры,PROPOSED,Кристальные пещеры; Кристальные полости,community,Устойчивый вариант РУ-сообщества.,https://hypixelskyblock.minecraft.wiki/w/Crystal_Hollows
+Magma Fields,Магмовые поля,PROPOSED,Магмовые поля,wiki,Перевод зоны.,https://hypixelskyblock.minecraft.wiki/w/Magma_Fields
+Glacite Mineshafts,Глацитовые шахты,DISPUTED,Глацитовые шахты; Гласитовые шахты,user,"Связано с Glacite: в старой базе «глацит», в заметке 4-й партии «гласит».",https://hypixelskyblock.minecraft.wiki/w/Glacite_Mineshaft
+Public Islands,Публичные острова,PROPOSED,Публичные острова; Общественные острова,community,Противопоставление приватному острову.,https://hypixelskyblock.minecraft.wiki/w/Public_Islands
+Crimson Isle,Багровый остров,PROPOSED,Багровый остров; Красный остров,wiki,Crimson — «багровый».,https://hypixelskyblock.minecraft.wiki/w/Crimson_Isle
+Galatea,Галатея,PROPOSED,Галатея,wiki,Собственное имя.,https://hypixelskyblock.minecraft.wiki/w/Galatea
+Heat,Жар,PROPOSED,Жар; Нагрев,wiki,Механика Crystal Hollows/Magma Fields.,https://hypixelskyblock.minecraft.wiki/w/Heat
+Absorption,Поглощение,APPROVED,Поглощение; Абсорбция,official_ru,Официальный перевод эффекта Minecraft.,https://hypixelskyblock.minecraft.wiki/w/Absorption
+Absorb,Впитывание,APPROVED,Впитывание; Поглощение; Абсорбция,user,Утверждено в калибровке; «Впитывание» отличает от Absorption — «Поглощение».,https://hypixelskyblock.minecraft.wiki/w/Armor_of_Magma
+Fortune,Удача,APPROVED,Удача; Фортуна,user,Утверждено на «Удача Кудры»; для статов — «...удача» (Фермерская удача и т.п.).,https://hypixelskyblock.minecraft.wiki/w/Fortune
+Farming Fortune,Фермерская удача,PROPOSED,Фермерская удача; Farming Fortune,wiki,Если Fortune переводим.,https://hypixelskyblock.minecraft.wiki/w/Farming_Fortune
+Mining Fortune,Шахтёрская удача,PROPOSED,Шахтёрская удача; Mining Fortune,wiki,Если Fortune переводим.,https://hypixelskyblock.minecraft.wiki/w/Mining_Fortune
+Foraging Fortune,Удача лесоруба,PROPOSED,Удача лесоруба; Лесорубская удача,wiki,Если Fortune переводим.,https://hypixelskyblock.minecraft.wiki/w/Foraging_Fortune
+Block Fortune,Удача блоков,PROPOSED,Удача блоков; Block Fortune,wiki,Если Fortune переводим.,https://hypixelskyblock.minecraft.wiki/w/Block_Fortune
+Magic Find,Магическая находка,PROPOSED,Магическая находка; Magic Find,community,Часто оставляют английским; русский вариант — для полной локализации.,https://hypixelskyblock.minecraft.wiki/w/Magic_Find
+Pristine,Чистота,PROPOSED,Чистота; Пристин,community,Горный стат; в РУ-сообществе часто оставляют Pristine.,https://hypixelskyblock.minecraft.wiki/w/Pristine
+Health Regen,Восстановление здоровья,PROPOSED,Восстановление здоровья; Регенерация здоровья,wiki,Стат.,https://hypixelskyblock.minecraft.wiki/w/Health_Regen
+Sweep,Размах,PROPOSED,Размах; Sweep,wiki,Лесорубный стат.,https://hypixelskyblock.minecraft.wiki/w/Sweep
+Vitality,Живучесть,PROPOSED,Живучесть; Vitality,community,"Стат, усиливающий лечение.",https://hypixelskyblock.minecraft.wiki/w/Vitality
+Ability Damage,Урон способностей,PROPOSED,Урон способностей; Ability Damage,wiki,Стат.,https://hypixelskyblock.minecraft.wiki/w/Ability_Damage
+True Defense,Истинная защита,PROPOSED,Истинная защита; True Defense,wiki,Стат.,https://hypixelskyblock.minecraft.wiki/w/True_Defense
+Ferocity,Свирепость,PROPOSED,Свирепость; Ferocity,wiki,Стат.,https://hypixelskyblock.minecraft.wiki/w/Ferocity
+Crit Chance,Критический шанс,PROPOSED,Критический шанс; Крит. шанс,wiki,Стат.,https://hypixelskyblock.minecraft.wiki/w/Crit_Chance
+Crit Damage,Критический урон,PROPOSED,Критический урон; Крит. урон,wiki,Стат.,https://hypixelskyblock.minecraft.wiki/w/Crit_Damage
+Hollow,Полый,APPROVED,Полый; Пустой; Пустота,user,В Hollow Wand — «Полый дух»; Hollow Armor — «Полые доспехи».,https://hypixelskyblock.minecraft.wiki/w/Hollow_Wand
+Fervor,Пыл,PROPOSED,Пыл; Рвение,wiki,Fervor Armor; «Броня пыла».,https://hypixelskyblock.minecraft.wiki/w/Fervor_Armor
+Aspect of the Dragons,Аспект Драконов,PROPOSED,Аспект Драконов; Грань Драконов,wiki,Название меча; по аналогии с Aspect of the End.,https://hypixelskyblock.minecraft.wiki/w/Aspect_of_the_Dragons
+Full Set Bonus,Бонус полного комплекта,APPROVED,Бонус полного комплекта; Бонус сета,user,Утверждено в калибровке.,
+Shadow Assassin,Владыка теней,APPROVED,Владыка теней; Теневой убийца,user,Утверждено в калибровке.,
+Candy Man,Кэндимэн,APPROVED,Кэндимэн; Конфетный человек,user,Утверждено в калибровке; транслитерация отсылки к Candyman.,
+Witherborn,Порождение Иссушителя,APPROVED,Порождение Иссушителя; Рождённый иссушителем,user,Утверждено в калибровке.,
+Implosion,Имплозия,APPROVED,Имплозия; Схлопывание,user,Утверждено в калибровке.,
+Ice Spray,Ледяной залп,APPROVED,Ледяной залп; Ледяная струя,user,Утверждено в калибровке.,
+Stronk Arm,Рука-базука,APPROVED,Рука-базука; Сильна рука,user,Утверждено в калибровке; сохранена шутливая интонация.,
+Splash Yo Face,Брызнуть в рожу,APPROVED,Брызнуть в рожу; Плесни в лицо,user,Утверждено в калибровке.,
+Fourth Flare,Четвёртая вспышка,APPROVED,Четвёртая вспышка; Четвёртое пламя,user,Утверждено в калибровке.,
+Giant's Slam,Удар гиганта,APPROVED,Удар гиганта; Сокрушение гиганта,user,Утверждено в калибровке.,
+Ground Pound,Сокрушающий топот,APPROVED,Сокрушающий топот; Землетряс,user,Утверждено в калибровке.,
+Yoink,Йоинк,APPROVED,Йоинк; Цап!,user,Утверждено в калибровке; выбран мемный вариант.,
+Soiling,Грязюка,APPROVED,Грязюка; Пачкаюсь,user,Утверждено в калибровке.,
+Frosty Familiarity,Братья по морозу,APPROVED,Братья по морозу; Морозное родство,user,Утверждено в калибровке.,
+Frozen Perfection,Обледеневшее совершенство,APPROVED,Обледеневшее совершенство; Ледяное совершенство,user,Утверждено в калибровке.,
+Good Heart,Мощное сердце,APPROVED,Мощное сердце; Доброе сердце,user,Утверждено в калибровке.,
+One With The Dragon,Единство с драконом,APPROVED,Единство с драконом; Одно целое с драконом,user,Утверждено в калибровке.,
+Holy Blood,Святая кровь,APPROVED,Святая кровь; Священная кровь,user,Утверждено в калибровке.,
+Frozen Blazing Aura,Обжигающе-морозная аура,APPROVED,Обжигающе-морозная аура; Застывшая пылающая аура,user,Утверждено в калибровке; оксюморон сохранён.,
+Battalion,—,REJECTED,—,user,Способность удалена в 0.27.3 (17.11.2026); перевод отклонён.,
+Trophy Fish,Трофейная рыба,APPROVED,Трофейная рыба; Улов трофейной рыбы,user,Утверждено в калибровке (фрагмент лора).,
+Piece Bonus,Бонус части,APPROVED,Бонус части; Бонус предмета,user,Утверждено в партии 2.,
+Follower,Адепт,APPROVED,Адепт; Последователь,user,Пользователь выбрал «Адепт» для Kuudra Follower.,
+Nether Lord,Владыка Незера,APPROVED,Владыка Незера; Владыка Нижнего мира,user,Пользователь выбрал «Незер».,
+Deflect,Острые колючки,APPROVED,Острые колючки; Отражение,user,Кактусовая броня; пользовательский вариант.,
+Cold Thumb,Ледяная хватка,APPROVED,Ледяная хватка; Морозный палец,user,Пользовательский вариант.,
+Dashing,Красота требует жертв,APPROVED,Красота требует жертв; Шик!,user,"Смокинг, низкое HP и высокий урон; шутка сохранена.",
+Springsneak,Прыжок из засады,APPROVED,Прыжок из засады; Пружинокрад,user,Пользовательский вариант.,
+Spooky,Бу!,APPROVED,Бу!; Жуть!,user,Пользовательский вариант.,
+Vindicate,Вернуть былое величие,APPROVED,Вернуть былое величие; Возмездие,user,Пользовательский вариант.,
+Vivacious Darkness,Неуемная тьма,APPROVED,Неуемная тьма; Живая тьма,user,Пользовательский вариант.,
+Training,Боевая закалка,APPROVED,Боевая закалка; Тренировка,user,Пользовательский вариант.,
+Smart Miner,Сила есть — ума не надо,APPROVED,Сила есть — ума не надо; Умный шахтёр,user,Пользовательский вариант.,
+One with the Fish,Как рыба в воде,APPROVED,Как рыба в воде; Единство с рыбой,user,Пользовательский вариант.,
+Power of the Resistance,Долой тирана!,APPROVED,Долой тирана!; Сила сопротивления,user,Событие Dante; пользовательский вариант.,
+Newton's Demise,Ньютон в гробу перевернулся,APPROVED,Ньютон в гробу перевернулся; Гибель Ньютона,user,Пользовательский вариант.,
+Octodexterity,Восьмилапая ловкость,APPROVED,Восьмилапая ловкость; Осьминожество,user,Пользовательский вариант.,
+Gemstone Gatherer,Охотник за самоцветами,APPROVED,Охотник за самоцветами; Собиратель самоцветов,user,Пользовательский вариант.,
+Intimidate,Угроза,APPROVED,Угроза; Устрашение,user,Пользовательский вариант.,
+Bat Powers Activate!,Сила Бэт-костюма!,APPROVED,"Сила Бэт-костюма!; Силы нетопыря, активировать!",user,Пользовательский вариант.,
+Bouncing Arrow,Рикошет,APPROVED,Рикошет; Рикошетящая стрела,user,Пользовательский вариант.,
+Bonus Speed,Я скорость,APPROVED,Я скорость; Прибавка к скорости,user,Пользовательский вариант.,
+Night Affinity,Ночное зрение,APPROVED,Ночное зрение; Ночное родство,user,Пользовательский вариант.,
+Protective Blood,Стальная кровь,APPROVED,Стальная кровь; Защитная кровь,user,Пользовательский вариант.,
+Shoal,Строй,APPROVED,Строй; Стая,user,Пользовательский вариант.,
+Efficient training,Учение — свет,APPROVED,Учение — свет; Эффективная тренировка,user,"Пользовательский вариант (был DRAFT, перенесён).",
+Blaze Consumer,Блейзоед,APPROVED,Блейзоед; Пожиратель блейзов,user,Пользовательский вариант.,
+Bloodrush,Кровавый выпад,APPROVED,Кровавый выпад; Кровавый рывок,user,Пользовательский вариант.,
+Enderman Bulwark,Оплот против эндерменов,APPROVED,Оплот против эндерменов; Эндерменский оплот,user,Пользовательский вариант.,
+Florist,Садовник,APPROVED,Садовник; Цветовод,user,Пользовательский вариант.,
+Magnetic,Магнетизм,APPROVED,Магнетизм; Магнит,user,Пользовательский вариант.,
+Pursuit,Неуловимость,APPROVED,Неуловимость; Погоня,user,Пользовательский вариант.,
+Sinew,Жилка к силе,APPROVED,Жилка к силе; Жила,user,Пользовательский вариант.,
+Spider Bulwark,Оплот против пауков,APPROVED,Оплот против пауков; Паучий оплот,user,Пользовательский вариант.,
+Zombie Bulwark,Оплот против зомби,APPROVED,Оплот против зомби; Зомби-оплот,user,Пользовательский вариант.,
+Magma Cube Absorber,Магмоед,APPROVED,Магмоед; Поглотитель магмы,user,Пользовательский вариант.,
+Growth,Живучесть,APPROVED,Живучесть; Рост,user,Также для зачарования Growth — указание пользователя.,
+Last Stand,Последний рубеж,APPROVED,Последний рубеж; Последний бой,user,Также для одноимённого зачарования — указание пользователя.,
+Hotspot,Точка клёва,APPROVED,Точка клёва; Хотспот,user,Указание пользователя: хотспоты переводим как «Точка клёва».,
+Hotspotter,Клёвоискатель,APPROVED,Клёвоискатель; Локатор хотспотов,user,Пользовательский вариант.,
+Hotspot Hazard,Опасный клёв,APPROVED,Опасный клёв; Опасная точка клёва,user,Пользовательский вариант; hotspot = «точка клёва».,
+Friendship is Power,Дружба — это сила,APPROVED,Дружба — это сила; Дружба — сила,user,"Пользовательский вариант, поправлена пунктуация.",
+Guided Bat,Мышь-камикадзе,APPROVED,Мышь-камикадзе; Путеводный нетопырь,user,Пользовательский вариант.,
+Gold's Power,Мощь Мидаса,APPROVED,Мощь Мидаса; Сила золота,user,После реворка бафает только оружие Мидаса — примечание пользователя.,
+Furnace,Огненная огранка,APPROVED,Огненная огранка; Горнило,user,Пользовательский вариант для Bal Pet.,
+Infused,Новогоднее настроение,APPROVED,Новогоднее настроение; Насыщение,user,Адаптация под русский; пользовательский вариант.,
+Icehammer,Ледоруб,APPROVED,Ледоруб; Ледомолот,user,Пользовательский вариант.,
+Ink Specialty,Чернильный мастер,APPROVED,Чернильный мастер; Чернильное мастерство,user,Пользовательский вариант.,
+Half Life,Период полураспада,APPROVED,Период полураспада; Полужизнь,user,Пользовательский вариант.,
+Haunt,Явиться,APPROVED,Явиться; Морок,user,Пользовательский вариант; действие — инфинитив.,
+Huge Heal,Мощная регенерация,DRAFT,Мощная регенерация; Мощное исцеление,user,Оставлено на завтра: палка хилит постепенно.,
+Indulgence,Потакание,DRAFT,Потакание; Потворство,user,Оставлено на завтра.,
+Drill Infusion,Насыщение буров,TODO,Насыщение буров; Инфузия буров,user,Долг: пользователь оставил на завтра.,
+Free-range Eggs,Яйца вольного выгула,TODO,Яйца вольного выгула; Свободные яйца,user,Долг: пользователь оставил на завтра.,
+Frostbite,Обморожение,TODO,Обморожение; Отморозка,user,Долг: пользователь оставил на завтра.,
+Fusion-Style Potato,Картофель по-фьюжн,TODO,Картофель по-фьюжн; Фьюжн-картофель,user,Долг: пользователь оставил на завтра.,
+Honey Harvester,Медосборщик,TODO,Медосборщик; Сборщик мёда,user,Долг: пользователь оставил на завтра.,
+Instant Transmission,Мгновенная трансмиссия,TODO,Мгновенная трансмиссия; Телепортация,user,Долг: пользователь оставил на завтра.,
+Soulflow,Эфир,APPROVED,Эфир; Soulflow,user,Указание пользователя из 4-й партии.,
+Raw Soulflow,Нестабильный эфир,APPROVED,Нестабильный эфир; Сырой эфир,user,Указание пользователя.,
+Soulflow Pile,Конденсатор Эфира,APPROVED,Конденсатор Эфира; Куча эфира,user,Указание пользователя.,
+Soulflow Battery,Эфирная батарея,APPROVED,Эфирная батарея,user,Указание пользователя.,
+Soulflow Supercell,Эфирная сверхъячейка,APPROVED,Эфирная сверхъячейка,user,Указание пользователя.,
+Lesser Soulflow Engine,Малый эфирный двигатель,APPROVED,Малый эфирный двигатель,user,Указание пользователя.,
+Soulflow Engine,Эфирный двигатель,APPROVED,Эфирный двигатель,user,Указание пользователя.,
+Overflow,Сверхмана,APPROVED,Сверхмана; Переполнение,user,Указание пользователя.,
+Crystal Nucleus,Кристальное ядро,APPROVED,Кристальное ядро,user,Примечание к Nucleic Veins.,
+Diver Armor,Броня дайвера,APPROVED,Броня дайвера,user,Примечание к Magmatic Diver.,
+Sven Packmaster,Свен Вожак стаи,APPROVED,Свен Вожак стаи,user,Примечание к Pack Leader.,
+Armor of the Pack,Броня стаи,APPROVED,Броня стаи,user,Примечание к Pack Leader.,
+Pack Spirit,Дух стаи,APPROVED,Дух стаи,user,Примечание к Pack Leader.,
+Pack Enforcer,Страж стаи,APPROVED,Страж стаи,user,Мини-босс; примечание к Pack Leader.,
+Glacite,Глацит,DISPUTED,Глацит; Гласит,user,В 4-й партии пользователь написал «На гласитовой тяге»; в старой базе «Глацит». Массово не менять без подтверждения.,
+Pack Leader,Вожак стаи,APPROVED,Вожак стаи; Глава стаи,user,Пользователь выбрал «Вожак стаи». Внимание: Alpha Dog уже переведён как «Вожак стаи» — возможен дубль.,
+Alpha Dog,Вожак стаи,DISPUTED,Вожак стаи; Альфа-волк,user,Совпадает с Pack Leader; при желании развести позже.,
+Leap,Прыгнуть,APPROVED,Прыгнуть; Подпрыгнуть,user,Название способности — «Прыгнуть»; в описании пользователь предлагает «Подпрыгнуть».,
+Fragment Extract,Извлечение фрагмента,APPROVED,Извлечение фрагмента,user,Примечание к Beasts' Biggest Fear!.,
+Rift Time,Время Рифта,DISPUTED,Время Рифта; Время Разлома,user,В лоре Punch in! пользователь использовал «Время Разлома» и «Время в Рифте»; нужно выбрать единый вариант.,
+Jerry-chine Gun,Джерримёт,APPROVED,Джерримёт,user,Название предмета по примечанию к Rapid-fire.,

@@ -1,0 +1,1479 @@
+id,base_id,name_en,kind,category,tags,variants,tier,itemid,ru_name,name_status,lore_en,ru_lore,lore_status,wiki_url,source
+STONE_BLADE,STONE_BLADE,Adaptive Blade,item,Swords,"dungeon,mining",1,EPIC,minecraft:stone_sword,,NONE,"Gear Score: 220
+Damage: +170
+Gemstones: [☤]
+As a weapon created by Scarf, it automatically
+adapts to its user inside Dungeons.
+Berserk: +10 Damage, +75 Strength, +10
+Speed
+Healer: +10 Mending & tethered players and
+players within 10 blocks are healed for 33%
+of your Life Steal, Drain, and Vampirism healing.
+Mage: +100 Intelligence, +10 Damage &
+melee attacks restore 25% additional mana.
+Tank: +100 Defense, +5 Vitality, +5 True
+Defense
+Archer: Your melee attacks cause enemies to
+take 10% more damage from your arrows for
+5 seconds.
+Right-click to use your class ability!
+This item can be reforged!
+❣ Requires The Catacombs Floor II Completion.
+EPIC DUNGEON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Adaptive_Blade,neu
+ARACK,ARACK,Arack,item,Swords,,1,EPIC,minecraft:iron_sword,,NONE,"Damage: +90
+Ability: Venom Mold
+Grants +100 Strength while
+poisoned.
+This item can be reforged!
+EPIC SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Arack,neu
+ASPECT_OF_THE_DRAGON,ASPECT_OF_THE_DRAGON,Aspect of the Dragons,item,Swords,mining,1,LEGENDARY,minecraft:diamond_sword,,NONE,"Damage: +225
+Strength: +100
+Gemstones: []
+Ability: Dragon Rage  RIGHT CLICK
+All Monsters in front of you take 12,000
+damage. Hit monsters take large knockback.
+Mana Cost: 100
+This item can be reforged!
+❣ Requires Combat Skill 18.
+LEGENDARY SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Aspect_of_the_Dragons,neu
+ASPECT_OF_THE_END,ASPECT_OF_THE_END,Aspect of the End,item,Swords,mining,1,RARE,minecraft:diamond_sword,,NONE,"Damage: +100
+Strength: +100
+Gemstones: []
+Ability: Instant Transmission  RIGHT CLICK
+Teleport 8 blocks ahead of you and
+gain +50  Speed for 3 seconds.
+Mana Cost: 50
+This item can be reforged!
+RARE SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Aspect_of_the_End,neu
+ASPECT_OF_THE_VOID,ASPECT_OF_THE_VOID,Aspect of the Void,item,Swords,mining,1,EPIC,minecraft:diamond_shovel,,NONE,"Damage: +120
+Strength: +100
+Gemstones: []
+Ability: Instant Transmission  RIGHT CLICK
+Teleport 8 blocks ahead of you and
+gain +50  Speed for 3 seconds.
+Mana Cost: 45
+This item can be reforged!
+EPIC SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Aspect_of_the_Void,neu
+ASTRAEA,ASTRAEA,Astraea,item,Swords,"dungeon,mining",1,LEGENDARY,minecraft:iron_sword,,NONE,"Gear Score: 985
+Defense: +250
+True Defense: +20
+Damage: +270
+Strength: +150
+Ferocity: +30
+Intelligence: +50
+Gemstones: [☤] [⚔]
+Deals +50% damage to  Wither mobs.
+Grants +1  Damage and +2 
+Defense per Catacombs level.
+Right-click to use your class ability!
+This item can be reforged!
+❣ Requires The Catacombs Floor VII Completion.
+LEGENDARY DUNGEON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Astraea,neu
+ATOMSPLIT_KATANA,ATOMSPLIT_KATANA,Atomsplit Katana,item,Swords,"mining,slayer",1,LEGENDARY,minecraft:blaze_rod,,NONE,"Damage: +305
+Strength: +100
+Crit Damage: +50%
+Intelligence: +300
+Gemstones: [] [] []
+Deal +300% damage to Endermen.
+Receive 12% less damage from
+Endermen when held.
+Gain +45☯ Combat Wisdom against
+Endermen.
+Ability: Soulcry  RIGHT CLICK
+Gain +400 Ferocity against Endermen for 4s
+Soulflow Cost: 2
+Mana Cost: 200
+Cooldown: 4s
+This item can be reforged!
+☠ Requires Enderman Slayer 6.
+LEGENDARY SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Atomsplit_Katana,neu
+RUNIC_STAFF,RUNIC_STAFF,Aurora Staff,item,Swords,"kuudra,mining",1,LEGENDARY,minecraft:blaze_rod,,NONE,"Damage: +20
+Intelligence: +250
+Gemstones: [] []
+Runic Item
+Use with Aurora Armor! Cast Runic
+Zap while matching the rune of your
+targets.
+Left-Click To Swap Rune
+Ability: Runic Zap  RIGHT CLICK
+Fires a beam of energy, hitting the
+first enemy on its path for 10,000.
+Deals reduced damage past 10
+blocks.
+Mana Cost: 10
+Cooldown: 1s
+This item can be reforged!
+❣ Requires Combat Skill 22.
+❣ Requires Kuudra Basic Tier Completion.
+LEGENDARY SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Aurora_Staff,neu
+BLADE_OF_THE_VOLCANO,BLADE_OF_THE_VOLCANO,Blade of the Volcano,item,Swords,,1,RARE,minecraft:iron_sword,,NONE,"Damage: +220
+Strength: +70
+Crit Damage: +20%
+A powerful blade forged in the
+depths of the Blazing Volcano.
+Gain +100 Strength against enemies
+who are in lava.
+This item can be reforged!
+❣ Requires Combat Skill 22.
+RARE SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Blade_of_the_Volcano,neu
+BONE_REAVER,BONE_REAVER,Bone Reaver,item,Swords,"dungeon,mining",1,EPIC,minecraft:iron_sword,,NONE,"Gear Score: 325
+Damage: +235
+Strength: +90
+Swing Range: +0.5
+Ability: Reaving Strike  RIGHT CLICK
+Slash in a huge arc, dealing 125% melee
+damage to all enemies hit!
+Deals +1% damage to Undead
+monsters for every 1% of your
+missing health.
+This item can be reforged!
+❣ Requires The Catacombs Floor IV Completion.
+EPIC DUNGEON LONGSWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bone_Reaver,neu
+BONZO_STAFF,BONZO_STAFF,Bonzo's Staff,item,Swords,"dungeon,mining",1,RARE,minecraft:blaze_rod,,NONE,"Gear Score: 285
+Damage: +160
+Intelligence: +250
+Gemstones: []
+Ability: Showtime  RIGHT CLICK
+Shoots balloons that create a large explosion
+on impact, dealing up to 1,000 damage.
+Mana Cost: 90
+This item can be reforged!
+❣ Requires The Catacombs Floor I Completion.
+RARE DUNGEON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bonzo%27s_Staff,neu
+BOUQUET_OF_LIES,BOUQUET_OF_LIES,Bouquet of Lies,item,Swords,"dungeon,mining,pet",1,LEGENDARY,minecraft:double_plant,,NONE,"Gear Score: 560
+Damage: +220
+Strength: +300
+Crit Damage: +50%
+Gemstones: []
+Ability: Petal Barrage  RIGHT CLICK
+Fire a barrage of 3 roses that ricochets
+between enemies, hitting up to 5 foes. For
+every 10% of your health missing, your roses
+deal 2% more damage.
+Health Cost: 250
+Cooldown: 1s
+This item can be reforged!
+❣ Requires The Catacombs Floor VI Completion.
+LEGENDARY DUNGEON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bouquet_of_Lies,neu
+CACTUS_KNIFE,CACTUS_KNIFE,Cactus Knife Mk. I,item,Swords,farming,1,UNCOMMON,minecraft:iron_sword,,NONE,"Farming Tool
+Slices through cactus instantly!
+Ability: Swift Slicer
+Increases your speed cap by 100
+while in The Garden.
+Right-click to view recipes!
+Level 1 -> 2   (0/1k)
+0%
+This item can be reforged!
+❣ Requires Farming Skill 10.
+❣ Requires Garden Level 7.
+UNCOMMON FARMING TOOL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Cactus_Knife,neu
+CACTUS_KNIFE_2,CACTUS_KNIFE_2,Cactus Knife Mk. II,item,Swords,farming,1,RARE,minecraft:iron_sword,,NONE,"Farming Tool
+Slices through cactus instantly!
+Ability: Swift Slicer
+Increases your speed cap by 100
+while in The Garden.
+Right-click to view recipes!
+Level 1 -> 2   (0/1k)
+0%
+This item can be reforged!
+❣ Requires Farming Skill 15.
+❣ Requires Garden Level 7.
+RARE FARMING TOOL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Cactus_Knife,neu
+CACTUS_KNIFE_3,CACTUS_KNIFE_3,Cactus Knife Mk. III,item,Swords,farming,1,EPIC,minecraft:iron_sword,,NONE,"Farming Tool
+Slices through cactus instantly!
+Ability: Swift Slicer
+Increases your speed cap by 100
+while in The Garden.
+Level 1 -> 2   (0/1k)
+0%
+This item can be reforged!
+❣ Requires Farming Skill 20.
+❣ Requires Garden Level 7.
+EPIC FARMING TOOL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Cactus_Knife,neu
+CLEAVER,CLEAVER,Cleaver,item,Swords,,1,UNCOMMON,minecraft:golden_sword,,NONE,"Damage: +40
+Strength: +10
+Ability: Cleave
+When hitting an entity, monsters in a 3 block
+range will be hit for a portion of that damage
+too.
+This item can be reforged!
+UNCOMMON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Cleaver,neu
+CONJURING_SWORD,CONJURING_SWORD,Conjuring,item,Swords,"dungeon,event,mining",1,RARE,minecraft:stone_sword,,NONE,"Gear Score: 172
+Damage: +68
+Strength: +36
+Intelligence: +85
+Reduces the cooldown of Guided
+Sheep by 5 seconds, and prevents
+Guided Sheep from spawning
+randomly while holding this item.
+This item can be reforged!
+❣ Requires Catacombs Skill 13.
+RARE DUNGEON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Conjuring,neu
+CRYPT_WITHERLORD_SWORD,CRYPT_WITHERLORD_SWORD,Crypt Witherlord Sword,item,Swords,"dungeon,mining",1,EPIC,minecraft:diamond_sword,,NONE,"Gear Score: 169
+Damage: +62
+Strength: +50
+Intelligence: +113
+Ability: Witherlord  RIGHT CLICK
+Shoot 3 skulls each dealing 304.5 Damage.
+Mana Cost: 40
+Cooldown: 3s
+This item can be reforged!
+❣ Requires Catacombs Skill 18.
+EPIC DUNGEON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Crypt_Witherlord_Sword,neu
+CUTLASS,CUTLASS,Cutlass,item,Swords,,1,LEGENDARY,IRON_SWORD,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Cutlass,api
+DAEDALUS_AXE,DAEDALUS_AXE,Daedalus Blade,item,Swords,"foraging,mining,pet",1,LEGENDARY,minecraft:golden_sword,,NONE,"Gemstones: [⚔] [⚔]
+Gains +4 Damage per Taming level
+and copies the base Combat stats of
+your active pet.
+Grants +1%  Damage and +0.2
+Magic Find on  Mythological mobs
+per Bestiary tier you have across
+all of them.
+ Mythological Bestiary Tiers: 0
++0%  Damage
++0 Magic Find
+This item can be reforged!
+LEGENDARY SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Daedalus_Blade,neu
+DARK_CLAYMORE,DARK_CLAYMORE,Dark Claymore,item,Swords,"dungeon,mining",1,LEGENDARY,minecraft:stone_sword,,NONE,"Gear Score: 680
+Damage: +500
+Strength: +100
+Crit Damage: +100%
+Swing Range: +2
+Gemstones: [⚔] [⚔]
+That thing was too big to be called a
+sword, it was more like a large hunk
+of stone.
+This item can be reforged!
+❣ Requires Master Mode The Catacombs Floor VII
+Completion.
+LEGENDARY DUNGEON LONGSWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Dark_Claymore,neu
+HEARTMAW_DAGGER,HEARTMAW_DAGGER,Deathripper Dagger,item,Swords,"mining,slayer",1,LEGENDARY,minecraft:iron_sword,,NONE,"Damage: +160
+Strength: +75
+Crit Chance: +10%
+Crit Damage: +25%
+Attack Speed: +20%
+Gemstones: [⚔] []
+Deal 3.5x damage to  Infernal mobs.
+Deal 2x damage to  Skeletal mobs.
+Gain +45☯ Combat Wisdom against 
+Infernal mobs.
+Ability: Attunement  RIGHT CLICK
+Swap between Spirit and Crystal mode in order
+to attack through Hellion Shields.
+Attuned: Spirit
+Ability: Wraith Drain
+On hit, heal for 200 + 4%❤ after 6s
+if the Hellion Shield has switched
+attunement.
+This item can be reforged!
+☠ Requires Blaze Slayer 6.
+LEGENDARY SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Deathripper_Dagger,neu
+DIAMOND_SWORD,DIAMOND_SWORD,Diamond Sword,item,Swords,,1,UNCOMMON,minecraft:diamond_sword,,NONE,"Damage: +35
+This item can be reforged!
+UNCOMMON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Diamond_Sword,neu
+CRYPT_DREADLORD_SWORD,CRYPT_DREADLORD_SWORD,Dreadlord Sword,item,Swords,"dungeon,mining",1,RARE,minecraft:iron_sword,,NONE,"Gear Score: 118
+Damage: +52
+Strength: +23
+Intelligence: +85
+Ability: Dreadlord  RIGHT CLICK
+Shoot a skull that deals 504 damage.
+Mana Cost: 40
+This item can be reforged!
+❣ Requires Catacombs Skill 3.
+RARE DUNGEON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Dreadlord_Sword,neu
+EARTH_SHARD,EARTH_SHARD,Earthen Blade,item,Swords,"dungeon,mining",1,RARE,minecraft:stone_sword,,NONE,"Gear Score: 261
+Defense: +73
+Damage: +105
+This shard automatically adapts to
+its user inside Dungeons, allowing
+you to perform your class ability.
+Reduces the cooldown of Seismic
+Wave by 2s.
+Right-click to use your class ability!
+This item can be reforged!
+❣ Requires Catacombs Skill 19.
+EPIC DUNGEON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Earthen_Blade,neu
+EDIBLE_MACE,EDIBLE_MACE,Edible Mace,item,Swords,slayer,1,RARE,minecraft:mutton,,NONE,"Damage: +125
+Strength: +25
+Ability: ME SMASH HEAD  RIGHT CLICK
+Your next attack deals double damage and
+weakens  Animal mobs, making them deal -35%
+damage for 30 seconds.
+Debuff doesn't stack.
+Mana Cost: 100
+This item can be reforged!
+☠ Requires Wolf Slayer 5.
+RARE SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Edible_Mace,neu
+ELECTRIC_WAND_ITEM,ELECTRIC_WAND_ITEM,Electric Wand,item,Swords,,1,RARE,STICK,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Electric_Wand,api
+EMERALD_BLADE,EMERALD_BLADE,Emerald Blade,item,Swords,mining,1,EPIC,minecraft:emerald,,NONE,"Damage: +130
+A powerful blade made from pure
+Emeralds. This blade becomes
+stronger as you carry more coins in
+your purse (Capped at 2B coins)
+Receive Curse of Greed when striking,
+CANCELLING any effect modifying your coins
+loss on death!
+Current Damage Bonus: 0.0
+This item can be reforged!
+EPIC SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Emerald_Blade,neu
+END_STONE_SWORD,END_STONE_SWORD,End Stone Sword,item,Swords,,1,EPIC,minecraft:golden_sword,,NONE,"Damage: +120
+Strength: +80
+Ability: Extreme Focus  RIGHT CLICK
+While in the The End, consume all of your
+remaining  Mana and gain the following buffs
+for every 100 Mana consumed:
+- Damage Reduction: 1% (Max 20%, last 5s)
+- Next Hit Damage: +25% (Max 500%)
+Mana Cost: 20
+This item can be reforged!
+EPIC SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/End_Stone_Sword,neu
+END_SWORD,END_SWORD,End Sword,item,Swords,,1,UNCOMMON,minecraft:diamond_sword,,NONE,"Damage: +35
+Deals +100% damage to  Ender
+mobs.
+This item can be reforged!
+UNCOMMON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/End_Sword,neu
+ENRAGER,ENRAGER,Enrager,item,Swords,mining,1,EPIC,minecraft:iron_sword,,NONE,"Damage: +270
+Strength: +150
+Gemstones: []
+Ability: Enrage  RIGHT CLICK
+Taunt enemies in a 10 block radius and reduce
+their damage against you by 10% for 10s.
+Mana Cost: 500
+Health Cost: 15.6
+Cooldown: 20s
+This item can be reforged!
+❣ Requires Combat Skill 25.
+EPIC SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Enrager,neu
+FANCY_SWORD,FANCY_SWORD,Fancy Sword,item,Swords,mining,1,,minecraft:golden_sword,,NONE,"Damage: +20
+Ability: Bejeweled Blade
+Deals +150% damage to mobs on
+Mining Islands.
+This item can be reforged!
+COMMON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fancy_Sword,neu
+FEL_SWORD,FEL_SWORD,Fel Sword,item,Swords,"dungeon,mining",1,EPIC,minecraft:stone_sword,,NONE,"Gear Score: 375
+Damage: +190
+Strength: +135
+Every 100 Kills with this sword
+grants +1 Weapon Damage, up to 100
+extra.
+Current Kills: 0 (+0 Damage)
+Dungeon Healer Bonuses:
+- Increases healing from your
+Healing Circle by 10%.
+- Reduces the cooldown of your Wish
+Ultimate by 10 seconds.
+Right-click to use Class Ability!
+This item can be reforged!
+❣ Requires Catacombs Skill 20.
+EPIC DUNGEON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fel_Sword,neu
+FELTHORN_REAPER,FELTHORN_REAPER,Felthorn Reaper,item,Swords,"dungeon,mining",1,LEGENDARY,minecraft:iron_sword,,NONE,"Gear Score: 367
+Damage: +275
+Crit Damage: +115%
+Swing Range: +1
+Ability: Reaving Strike  RIGHT CLICK
+Slash in a huge arc, dealing 135% melee
+damage to all enemies hit!
+Deals +1% damage for every 1% of
+missing health on the target.
+This item can be reforged!
+❣ Requires The Catacombs Floor VI Completion.
+LEGENDARY DUNGEON LONGSWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Felthorn_Reaper,neu
+FEROCITY_SWORD_150,FEROCITY_SWORD_150,Ferocity Sword 150,item,Swords,,1,UNOBTAINABLE,GOLD_SWORD,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Ferocity_Sword_150,api
+FEROCITY_SWORD_50,FEROCITY_SWORD_50,Ferocity Sword 50,item,Swords,,1,UNOBTAINABLE,GOLD_SWORD,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Ferocity_Sword_50,api
+FIRE_FURY_STAFF,FIRE_FURY_STAFF,Fire Fury Staff,item,Swords,"dungeon,mining",1,EPIC,minecraft:blaze_rod,,NONE,"Damage: +100
+Intelligence: +300
+Gemstones: []
+Ability: Firestorm  RIGHT CLICK
+Shoots a projectile that on impact creates a
+firestorm, dealing up to 42,000 damage over
+10 seconds to mobs in a 7 block radius.
+Mana Cost: 1,000
+Cooldown: 20s
+This item can be reforged!
+❣ Requires Combat Skill 22.
+EPIC SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fire_Fury_Staff,neu
+FIREDUST_DAGGER,FIREDUST_DAGGER,Firedust Dagger,item,Swords,"dungeon,mining,slayer",1,RARE,minecraft:stone_sword,,NONE,"Damage: +90
+Strength: +45
+Crit Damage: +15%
+Gemstones: [⚔]
+Deal 1.2x damage to  Infernal mobs.
+Deal 1.1x damage to  Wither mobs.
+Gain +15☯ Combat Wisdom against 
+Infernal mobs.
+Ability: Attunement  RIGHT CLICK
+Swap between Ashen and Auric mode in order
+to attack through Hellion Shields.
+Attuned: Ashen
+Ability: Burning Vengeance ﬗ
+On hit, repeat the last 8 hits of dealt
+damage after 6s if the Hellion Shield
+has switched attunement.
+This item can be reforged!
+☠ Requires Blaze Slayer 2.
+RARE SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Firedust_Dagger,neu
+FLAMING_FLAY,FLAMING_FLAY,Flaming Flay,item,Swords,"fishing,mining",1,LEGENDARY,minecraft:fishing_rod,,NONE,"Damage: +200
+Strength: +250
+Ferocity: +25
+Gemstones: [⚔] [⚔]
+Deals 3x damage to Sea Creatures.
+Ability: Flay  RIGHT CLICK
+Flay your whip in an arc, dealing your melee
+damage to all enemies in its path. Heal 1% 
+for each Sea Creature hit, up to 25 .
+This item can be reforged!
+❣ Requires Fishing Skill 47.
+LEGENDARY SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Flaming_Flay,neu
+FLAMING_SWORD,FLAMING_SWORD,Flaming Sword,item,Swords,,1,UNCOMMON,minecraft:iron_sword,,NONE,"Damage: +50
+Strength: +20
+Ignites enemies for 3s.
+This item can be reforged!
+UNCOMMON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Flaming_Sword,neu
+FLORID_ZOMBIE_SWORD,FLORID_ZOMBIE_SWORD,Florid Zombie Sword,item,Swords,mining,1,LEGENDARY,minecraft:golden_sword,,NONE,"Damage: +150
+Strength: +80
+Intelligence: +100
+Gemstones: [] []
+Ability: Instant Heal  RIGHT CLICK
+Heal for 500❤ and heal players within 8
+blocks for 100❤.
+Vitality Cost: 25
+This item can be reforged!
+LEGENDARY SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Florid_Zombie_Sword,neu
+FROZEN_SCYTHE,FROZEN_SCYTHE,Frozen Scythe,item,Swords,,1,RARE,minecraft:iron_hoe,,NONE,"Damage: +80
+Ability: Ice Bolt  RIGHT CLICK
+Shoots 1 Ice Bolt that deals 1,000 damage and
+slows enemies hit for 5 seconds!
+Mana Cost: 50
+This item can be reforged!
+RARE SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Frozen_Scythe,neu
+GHOUL_BUSTER,GHOUL_BUSTER,Ghoul Buster,item,Swords,"event,mining",1,EPIC,minecraft:iron_hoe,,NONE,"Damage: +140
+Strength: +90
+Crit Damage: +25%
+Ability: Spooktacular
+Deal 100% more damage to  Spooky
+mobs during the Spooky Festival.
+This item can be reforged!
+EPIC SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ghoul_Buster,neu
+GIANT_CLEAVER,GIANT_CLEAVER,Giant Cleaver,item,Swords,"dungeon,mining",1,LEGENDARY,minecraft:golden_sword,,NONE,"Gear Score: 501
+Damage: +235
+Strength: +120
+Crit Damage: +120%
+Ability: Cleave
+When hitting an entity, monsters in a 5 block
+range will be hit for a portion of that damage
+too.
+This item can be reforged!
+❣ Requires The Catacombs Floor VI Completion.
+LEGENDARY DUNGEON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Giant_Cleaver,neu
+GIANTS_EYE_SWORD,GIANTS_EYE_SWORD,Giant's Eye Sword,item,Swords,"dungeon,mining",1,LEGENDARY,minecraft:iron_sword,,NONE,"Gear Score: 500
+Damage: +500
+Swing Range: +1
+Ability: Eye Beam  RIGHT CLICK
+Fire a laser in front of you
+dealing 4000 damage and
+costing 40 mana. The damage
+increases by 100% every
+second for 5 seconds and the
+mana cost increases by 25%
+every second. You can
+right-click again to de-activate
+the laser. Damage of the laser
+is increased by x1.5 while
+wearing Precursor Eye.
+This item can be reforged!
+❣ Requires Master Mode
+Catacombs Floor VI Completion.
+LEGENDARY DUNGEON LONGSWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Giant%27s_Eye_Sword,neu
+GIANTS_SWORD,GIANTS_SWORD,Giant's Sword,item,Swords,"dungeon,mining",1,LEGENDARY,minecraft:iron_sword,,NONE,"Gear Score: 600
+Damage: +500
+Swing Range: +1
+Gemstones: [] []
+Ability: Giant's Slam  RIGHT CLICK
+Slam your sword into the ground dealing
+100,000 damage to nearby enemies.
+Mana Cost: 100
+Cooldown: 30s
+This item can be reforged!
+❣ Requires The Catacombs Floor VI Completion.
+LEGENDARY DUNGEON LONGSWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Giant%27s_Sword,neu
+GLACIAL_SCYTHE,GLACIAL_SCYTHE,Glacial Scythe,item,Swords,mining,1,EPIC,minecraft:diamond_hoe,,NONE,"Damage: +120
+Intelligence: +30
+Gemstones: []
+Ability: Ice Bolt  RIGHT CLICK
+Shoots 1 Ice Bolt that deals 1,500 damage and
+slows enemies hit for 5 seconds! When hitting
+the ground, also creates an explosion of 3
+blocks, dealing the same damage.
+Mana Cost: 75
+This item can be reforged!
+EPIC SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Glacial_Scythe,neu
+GOLD_SWORD,GOLD_SWORD,Golden Sword,item,Swords,,1,,minecraft:golden_sword,,NONE,"Damage: +20
+This item can be reforged!
+COMMON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Golden_Sword,neu
+GOLEM_SWORD,GOLEM_SWORD,Golem Sword,item,Swords,,1,RARE,minecraft:iron_sword,,NONE,"Defense: +25
+Damage: +80
+Strength: +125
+Ability: Iron Punch  RIGHT CLICK
+Punch the ground, damaging enemies in a
+hexagon around you for 250 base Magic
+Damage.
+Mana Cost: 70
+Cooldown: 3s
+This item can be reforged!
+RARE SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Golem_Sword,neu
+GREAT_SPOOK_SWORD,GREAT_SPOOK_SWORD,Great Spook Sword,item,Swords,,1,LEGENDARY,minecraft:wooden_sword,,NONE,"Damage: +6
+Strength: +6
+Gains +1 Damage and +1 Strength
+for every Fear you have.
+Obtained during the Alchemist
+experiments!
+This item can be reforged!
+LEGENDARY SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Great_Spook_Sword,neu
+AXE_OF_THE_SHREDDED,AXE_OF_THE_SHREDDED,Halberd of the Shredded,item,Swords,"foraging,mining,slayer",1,LEGENDARY,minecraft:diamond_sword,,NONE,"Damage: +140
+Strength: +115
+Gemstones: [] [⚔]
+Heal 25❤ per hit.
+Deal +250% damage to  Undead mobs.
+Gain +45☯ Combat Wisdom against 
+Undead mobs.
+Ability: Throw  RIGHT CLICK
+Throw your Halberd, damaging all
+enemies in its path, dealing 10% melee
+damage. Consecutive throws cost 2x
+more mana and deal 2x more damage
+than the previous. (max 16x)
+Mana Cost: 20
+This item can be reforged!
+☠ Requires Zombie Slayer 8.
+LEGENDARY SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Halberd_of_the_Shredded,neu
+HARVESTING_SWORD,HARVESTING_SWORD,Harvesting Sword,item,Swords,,1,UNCOMMON,DIAMOND_SWORD,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Harvesting_Sword,api
+HEALING_CIRCLE_ITEM,HEALING_CIRCLE_ITEM,Healing Circle,item,Swords,,1,RARE,STICK,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Healing_Circle,api
+HORSEMAN_SCYTHE,HORSEMAN_SCYTHE,Horseman's Scythe,item,Swords,,1,LEGENDARY,DIAMOND_HOE,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Horseman%27s_Scythe,api
+HUNTER_KNIFE,HUNTER_KNIFE,Hunter Knife,item,Swords,,1,UNCOMMON,minecraft:iron_sword,,NONE,"Damage: +50
+Speed: +40
+This item can be reforged!
+* Co-op Soulbound *
+UNCOMMON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hunter_Knife,neu
+HYPER_CLEAVER,HYPER_CLEAVER,Hyper Cleaver,item,Swords,"dungeon,mining",1,EPIC,minecraft:golden_sword,,NONE,"Gear Score: 375
+Damage: +175
+Strength: +100
+Crit Damage: +100%
+Ability: Cleave
+When hitting an entity, monsters in a 4 block
+range will be hit for a portion of that damage
+too.
+This item can be reforged!
+❣ Requires The Catacombs Floor III Completion.
+EPIC DUNGEON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hyper_Cleaver,neu
+HYPERION,HYPERION,Hyperion,item,Swords,"dungeon,mining",1,LEGENDARY,minecraft:iron_sword,,NONE,"Gear Score: 615
+Damage: +260
+Strength: +150
+Ferocity: +30
+Intelligence: +350
+Gemstones: [] [⚔]
+Deals +50% damage to  Wither mobs.
+Grants +1  Damage and +2 
+Intelligence per Catacombs level.
+Right-click to use your class ability!
+This item can be reforged!
+❣ Requires The Catacombs Floor VII Completion.
+LEGENDARY DUNGEON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hyperion,neu
+IRON_SWORD,IRON_SWORD,Iron Sword,item,Swords,,1,,minecraft:iron_sword,,NONE,"Damage: +30
+This item can be reforged!
+COMMON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Iron_Sword,neu
+BURSTFIRE_DAGGER,BURSTFIRE_DAGGER,Kindlebane Dagger,item,Swords,"dungeon,mining,slayer",1,EPIC,minecraft:stone_sword,,NONE,"Damage: +130
+Strength: +55
+Crit Damage: +20%
+Attack Speed: +10%
+Gemstones: [⚔] []
+Deal 1.5x damage to  Infernal mobs.
+Deal 1.2x damage to  Wither mobs.
+Gain +30☯ Combat Wisdom against 
+Infernal mobs.
+Ability: Attunement  RIGHT CLICK
+Swap between Ashen and Auric mode in order
+to attack through Hellion Shields.
+Attuned: Ashen
+Ability: Burning Vengeance ﬗ
+On hit, repeat the last 8 hits of dealt
+damage after 6s if the Hellion Shield
+has switched attunement.
+This item can be reforged!
+☠ Requires Blaze Slayer 4.
+EPIC SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Kindlebane_Dagger,neu
+LEAPING_SWORD,LEAPING_SWORD,Leaping Sword,item,Swords,,1,EPIC,minecraft:golden_sword,,NONE,"Damage: +150
+Strength: +100
+Crit Damage: +25%
+Ability: Leap  RIGHT CLICK
+Leap into the air and deal 350 damage to
+nearby enemies upon landing on the ground.
+Damaged enemies will also be frozen for 1
+second.
+Mana Cost: 50
+Cooldown: 1s
+This item can be reforged!
+EPIC SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Leaping_Sword,neu
+LEECH_SWORD,LEECH_SWORD,Leech Sword,item,Swords,,1,RARE,minecraft:wooden_sword,,NONE,"Regens 3 Mana on hit.
+This item can be reforged!
+RARE SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Leech_Sword,neu
+LIVID_DAGGER,LIVID_DAGGER,Livid Dagger,item,Swords,"dungeon,mining",1,LEGENDARY,minecraft:iron_sword,,NONE,"Gear Score: 685
+Damage: +210
+Strength: +60
+Crit Chance: +100%
+Crit Damage: +50%
+Attack Speed: +50%
+Gemstones: []
+Ability: Throw  RIGHT CLICK
+Throw your dagger at your enemies!
+Mana Cost: 150
+Cooldown: 5s
+Your Critical Hits deal 100% more
+damage if you are behind your
+target.
+This item can be reforged!
+❣ Requires The Catacombs Floor V Completion.
+LEGENDARY DUNGEON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Livid_Dagger,neu
+BURSTMAW_DAGGER,BURSTMAW_DAGGER,Mawdredge Dagger,item,Swords,"mining,slayer",1,EPIC,minecraft:iron_sword,,NONE,"Damage: +130
+Strength: +55
+Crit Damage: +20%
+Attack Speed: +10%
+Gemstones: [⚔] []
+Deal 2.5x damage to  Infernal mobs.
+Deal 1.5x damage to  Skeletal mobs.
+Gain +30☯ Combat Wisdom against 
+Infernal mobs.
+Ability: Attunement  RIGHT CLICK
+Swap between Spirit and Crystal mode in order
+to attack through Hellion Shields.
+Attuned: Spirit
+Ability: Wraith Drain
+On hit, heal for 200 + 4%❤ after 6s
+if the Hellion Shield has switched
+attunement.
+This item can be reforged!
+☠ Requires Blaze Slayer 4.
+EPIC SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Mawdredge_Dagger,neu
+MERCENARY_AXE,MERCENARY_AXE,Mercenary Sword,item,Swords,foraging,1,RARE,minecraft:iron_sword,,NONE,"Damage: +70
+Strength: +20
+This item can be reforged!
+❣ Requires Combat Skill 4.
+RARE SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Mercenary_Sword,neu
+MIDAS_STAFF,MIDAS_STAFF,Midas Staff,item,Swords,,1,LEGENDARY,minecraft:golden_shovel,,NONE,"Damage: +130
+Strength: +150
+Intelligence: +50
+Ability: Molten Wave  RIGHT CLICK
+Cast a wave of molten gold in the direction
+you are facing! Deals up to 12,000 damage.
+Mana Cost: 500
+Cooldown: 1s
+Ability: Greed
+The ability damage bonus of this item
+is dependent on the price paid for it
+at the Dark Auction!
+The maximum bonus of this item is
+26,000 if the bid was 100,000,000
+Coins or higher!
+This item can be reforged!
+LEGENDARY SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Midas_Staff,neu
+MIDAS_SWORD,MIDAS_SWORD,Midas' Sword,item,Swords,mining,1,LEGENDARY,minecraft:golden_sword,,NONE,"Damage: +170
+Gemstones: [] [⚔]
+Ability: Greed
+The strength and damage bonus of
+this item is dependent on the price
+paid for it at the Dark Auction!
+The maximum bonus of this item is 120
+if the bid was 50,000,000 Coins or
+higher!
+This item can be reforged!
+❣ Requires Combat Skill 20.
+LEGENDARY SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Midas%27_Sword,neu
+NECROMANCER_SWORD,NECROMANCER_SWORD,Necromancer Sword,item,Swords,"dungeon,mining",1,LEGENDARY,minecraft:iron_sword,,NONE,"Gear Score: 675
+Defense: +125
+Damage: +250
+Strength: +125
+Ability: Raise Souls  RIGHT CLICK
+Monsters you kill using this item will drop their
+soul. You can click on their souls on the
+ground using this item to absorb them and
+then spawn them to fight by your side.
+Mana cost is based on the power of the
+monsters that you summon. Shift right-click to
+view and remove souls from this item. If your
+summoned monster dies the soul will be
+removed.
+Cooldown: 1s
+Max Souls: 2
+This item can be reforged!
+❣ Requires The Catacombs Floor VI Completion.
+LEGENDARY DUNGEON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Necromancer_Sword,neu
+NECRON_BLADE,NECRON_BLADE,Necron's Blade (Unrefined),item,Swords,"dungeon,mining",1,LEGENDARY,minecraft:iron_sword,,NONE,"Gear Score: 425
+Damage: +260
+Strength: +110
+Ferocity: +30
+Intelligence: +50
+Deals +50% damage to  Wither mobs.
+Right-click to use your class ability!
+This item can be reforged!
+❣ Requires The Catacombs Floor VII Completion.
+LEGENDARY DUNGEON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Necron%27s_Blade,neu
+ORNATE_ZOMBIE_SWORD,ORNATE_ZOMBIE_SWORD,Ornate Zombie Sword,item,Swords,mining,1,EPIC,minecraft:golden_sword,,NONE,"Damage: +110
+Strength: +60
+Intelligence: +50
+Gemstones: [] []
+Ability: Instant Heal  RIGHT CLICK
+Heal for 420❤ and heal players within 7
+blocks for 84❤.
+Vitality Cost: 25
+This item can be reforged!
+EPIC SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ornate_Zombie_Sword,neu
+PIGMAN_SWORD,PIGMAN_SWORD,Piglin Sword,item,Swords,,1,LEGENDARY,minecraft:golden_sword,,NONE,"Damage: +200
+Strength: +100
+Crit Chance: +5%
+Crit Damage: +30%
+Intelligence: +300
+Ability: Burning Souls  RIGHT CLICK
+Gain +75 Defense for 5s and cast vortex of
+flames towards enemies, dealing up to 30,000
+over 5 seconds.
+Mana Cost: 400
+Cooldown: 5s
+This item can be reforged!
+LEGENDARY SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Piglin_Sword,neu
+POLTERGEIST_PITCHFORK,POLTERGEIST_PITCHFORK,Poltergeist Pitchfork,item,Swords,"farming,mining",1,EPIC,minecraft:wooden_sword,,NONE,"Damage: +170
+Strength: +120
+Gemstones: [] []
+Deals +200%  Damage to Ghosts.
+Ability: Haymaker  RIGHT CLICK
+Thrust 3 prongs forward 6 blocks,
+which deals  Damage. Any Ghost or
+ Pest pierced gets stunned for 3s.
+Mana Cost: 180
+Cooldown: 1s
+This item can be reforged!
+EPIC SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Poltergeist_Pitchfork,neu
+POLYMORPH_WAND,POLYMORPH_WAND,Polymorph Wand,item,Swords,,1,RARE,STICK,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Polymorph_Wand,api
+POOCH_SWORD,POOCH_SWORD,Pooch Sword,item,Swords,"mining,slayer",1,LEGENDARY,minecraft:golden_sword,,NONE,"Damage: +160
+Strength: +80
+Attack Speed: +5%
+Speed: +10
+Gemstones: []
+Deal +20 Damage per Wolf Slayer level
+Deal +200%  Damage against Wolves
+Take -20% damage from  Animal mobs
+Gain +45☯ Combat Wisdom against  Animal mobs
+Ability: Pack Mentality
+Deal +100%  Damage against Wolves
+when wearing a full set of Armor of
+the Pack or Mastiff Armor.
+This item can be reforged!
+☠ Requires Wolf Slayer 6.
+LEGENDARY SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pooch_Sword,neu
+PRISMARINE_BLADE,PRISMARINE_BLADE,Prismarine Blade,item,Swords,,1,UNCOMMON,minecraft:prismarine_shard,,NONE,"Damage: +50
+Strength: +25
+Deals +200% damage while in water.
+This item can be reforged!
+UNCOMMON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Prismarine_Blade,neu
+HEARTFIRE_DAGGER,HEARTFIRE_DAGGER,Pyrochaos Dagger,item,Swords,"dungeon,mining,slayer",1,LEGENDARY,minecraft:stone_sword,,NONE,"Damage: +160
+Strength: +75
+Crit Chance: +10%
+Crit Damage: +25%
+Attack Speed: +20%
+Gemstones: [⚔] []
+Deal 2x damage to  Infernal mobs.
+Deal 1.5x damage to  Wither mobs.
+Gain +45☯ Combat Wisdom against 
+Infernal mobs.
+Ability: Attunement  RIGHT CLICK
+Swap between Ashen and Auric mode in order
+to attack through Hellion Shields.
+Attuned: Ashen
+Ability: Burning Vengeance ﬗ
+On hit, repeat the last 8 hits of dealt
+damage after 6s if the Hellion Shield
+has switched attunement.
+This item can be reforged!
+☠ Requires Blaze Slayer 6.
+LEGENDARY SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pyrochaos_Dagger,neu
+RAGNAROCK_AXE,RAGNAROCK_AXE,Ragnarock,item,Swords,"foraging,mining",1,RARE,minecraft:golden_sword,,NONE,"Damage: +200
+Strength: +100
+Gemstones: [⚔]
+Ability: Ragnarock  RIGHT CLICK
+Begin a channel.
+After not taking damage for 3s, gain 1.5x this
+weapon's  Strength for 10s.
+Mana Cost: 500
+Cooldown: 20s
+This item can be reforged!
+❣ Requires Combat Skill 22.
+RARE SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ragnarock,neu
+RAIDER_AXE,RAIDER_AXE,Raider Sword,item,Swords,foraging,1,RARE,minecraft:iron_sword,,NONE,"Damage: +80
+Strength: +50
+Earn +20 coins from monster kills (Level 10+ only)
++1 Damage per 500 kills
+Max +35
+Kills: 0
++1 Strength per 500 wood
+Sums wood collections, max +100
+Wood collections: 0
+This item can be reforged!
+RARE SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Raider_Sword,neu
+REAPER_SWORD,REAPER_SWORD,Reaper Falchion,item,Swords,"mining,slayer",1,EPIC,minecraft:diamond_sword,,NONE,"Damage: +120
+Strength: +100
+Intelligence: +200
+Gemstones: []
+Heal 10❤ per hit.
+Deal +200% damage to  Undead mobs.
+Gain +45☯ Combat Wisdom against 
+Undead mobs.
+This item can be reforged!
+☠ Requires Zombie Slayer 6.
+EPIC SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Reaper_Falchion,neu
+REAPER_SCYTHE,REAPER_SCYTHE,Reaper Scythe,item,Swords,slayer,1,LEGENDARY,minecraft:diamond_hoe,,NONE,"Damage: +333
+Speed: +10
+Ability: Raise Souls  RIGHT CLICK
+Monsters you kill using this item will drop their
+soul. You can click on their souls on the
+ground using this item to absorb them and
+then spawn them to fight by your side.
+Mana cost is based on the power of the
+monsters that you summon. Shift right-click to
+view and remove souls from this item. If your
+summoned monster dies the soul will be
+removed.
+Cooldown: 1s
+Max Souls: 3
+This item can be reforged!
+☠ Requires Zombie Slayer 7.
+LEGENDARY SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Reaper_Scythe,neu
+RECLUSE_FANG,RECLUSE_FANG,Recluse Fang,item,Swords,slayer,1,UNCOMMON,minecraft:iron_sword,,NONE,"Damage: +60
+Strength: +30
+Crit Damage: +10%
+Deal +150%  Damage to 
+Arthropod mobs.
+Ability: Webcutter
+This weapon can be used to clear
+webs left by the Tarantula
+Broodfather!
+This item can be reforged!
+☠ Requires Spider Slayer 2.
+UNCOMMON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Recluse_Fang,neu
+REVENANT_SWORD,REVENANT_SWORD,Revenant Falchion,item,Swords,slayer,1,RARE,minecraft:diamond_sword,,NONE,"Damage: +90
+Strength: +50
+Intelligence: +100
+Deals +150% damage to  Undead
+mobs.
+This item can be reforged!
+☠ Requires Zombie Slayer 3.
+RARE SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Revenant_Falchion,neu
+ROGUE_SWORD,ROGUE_SWORD,Rogue Sword,item,Swords,,1,,minecraft:golden_sword,,NONE,"Damage: +20
+Ability: Speed Boost  RIGHT CLICK
+Grants +100 Speed for 30s.
+Mana Cost: 41
+Cooldown: 5s
+This item can be reforged!
+* Co-op Soulbound *
+COMMON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rogue_Sword,neu
+DWARVEN_LAPIS_SWORD,DWARVEN_LAPIS_SWORD,Scavenged Lapis Sword,item,Swords,,1,SPECIAL,minecraft:diamond_sword,,NONE,"Quest Item
+Bring to the Keeper of Lapis in the
+Mines of Divan.
+SPECIAL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Scavenged_Lapis_Sword,neu
+SCORPION_FOIL,SCORPION_FOIL,Scorpion Foil,item,Swords,"mining,slayer",1,EPIC,minecraft:wooden_sword,,NONE,"Damage: +120
+Strength: +60
+Crit Damage: +30%
+Gemstones: [⚔]
+Deal +250%  Damage to and gain
++30☯ Combat Wisdom against 
+Arthropod mobs.
+Ability: Webcutter
+This weapon can be used to clear
+webs left by the Tarantula
+Broodfather!
+This item can be reforged!
+☠ Requires Spider Slayer 6.
+EPIC SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Scorpion_Foil,neu
+SCYLLA,SCYLLA,Scylla,item,Swords,"dungeon,mining",1,LEGENDARY,minecraft:iron_sword,,NONE,"Gear Score: 527
+Damage: +270
+Strength: +150
+Crit Chance: +12%
+Crit Damage: +35%
+Ferocity: +30
+Intelligence: +50
+Gemstones: [⚔] [⚔]
+Deals +50% damage to  Wither mobs.
+Grants +1  Damage and +1  Crit
+Damage per Catacombs level.
+Right-click to use your class ability!
+This item can be reforged!
+❣ Requires The Catacombs Floor VII Completion.
+LEGENDARY DUNGEON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Scylla,neu
+SEISMIC_WAVE_STICK,SEISMIC_WAVE_STICK,Seismic Wave,item,Swords,,1,RARE,STICK,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Seismic_Wave,api
+SHADOW_FURY,SHADOW_FURY,Shadow Fury,item,Swords,"dungeon,mining",1,LEGENDARY,minecraft:diamond_sword,Ярость теней,TRANSLATED,"Gear Score: 554
+Damage: +300
+Strength: +130
+Crit Damage: +30%
+Speed: +30
+Gemstones: []
+Ability: Shadow Fury  RIGHT CLICK
+Rapidly teleports you to up to 5 enemies within
+12 blocks, rooting each of them and allowing
+you to hit them.
+Cooldown: 15s
+This item can be reforged!
+❣ Requires The Catacombs Floor V Completion.
+LEGENDARY DUNGEON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Shadow_Fury,neu
+SHAMAN_SWORD,SHAMAN_SWORD,Shaman Sword,item,Swords,slayer,1,EPIC,minecraft:iron_sword,,NONE,"Damage: +100
+Strength: +20
+Speed: +5
+Deal +10 Damage per Wolf Slayer level
+Deal +100%  Damage against Wolves
+Take -20% damage from  Animal mobs
+Gain +30☯ Combat Wisdom against  Animal mobs
+This item can be reforged!
+☠ Requires Wolf Slayer 3.
+EPIC SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Shaman_Sword,neu
+SILENT_DEATH,SILENT_DEATH,Silent Death,item,Swords,"dungeon,mining",1,EPIC,minecraft:iron_sword,,NONE,"Gear Score: 165
+Damage: +85
+Strength: +31
+Crit Chance: +1%
+Crit Damage: +9%
+Ability: Shadowstep  RIGHT CLICK
+Teleport behind the enemy you are looking at,
+gaining +25 Strength for 10 seconds. Max
+range of 20 blocks. Cooldown resets on kills.
+Cooldown: 60s
+This item can be reforged!
+❣ Requires Catacombs Skill 20.
+RARE DUNGEON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Silent_Death,neu
+SILK_EDGE_SWORD,SILK_EDGE_SWORD,Silk-Edge Sword,item,Swords,,1,LEGENDARY,minecraft:golden_sword,,NONE,"Damage: +175
+Strength: +125
+Crit Damage: +25%
+Ability: Leap  RIGHT CLICK
+Leap into the air and deal 400 damage to
+nearby enemies upon landing on the ground.
+Damaged enemies will also be frozen for 1
+second.
+Mana Cost: 50
+Cooldown: 1s
+This item can be reforged!
+LEGENDARY SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Silk-Edge_Sword,neu
+SILVER_LACED_KARAMBIT,SILVER_LACED_KARAMBIT,Silver-Laced Karambit,item,Swords,"rift,slayer",1,EPIC,minecraft:iron_sword,,NONE,"Rift Damage: +5
+Speed: +10
+Regens 5 Mana and 0.5❤ on hit.
+Gain +3 Rift Damage against
+Vampires.
+☠ Requires Vampire Slayer 1.
+EPIC SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Silver-Laced_Karambit,neu
+SILVERTWIST_KARAMBIT,SILVERTWIST_KARAMBIT,Silver-Twist Karambit,item,Swords,"rift,slayer",1,EPIC,minecraft:iron_sword,,NONE,"Rift Damage: +6
+Speed: +15
+Regens 6 Mana and 0.5❤ on hit.
+Gain +5 Rift Damage against
+Vampires.
+☠ Requires Vampire Slayer 4.
+EPIC SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Silver-Twist_Karambit,neu
+SINSEEKER_SCYTHE,SINSEEKER_SCYTHE,§4Sin§5seeker Scythe,item,Swords,slayer,1,EPIC,minecraft:golden_hoe,,NONE,"Damage: +100
+Strength: +100
+Ability: Sinrecall Transmission  RIGHT CLICK
+Zap a line 4 blocks forward.
+Recast within 1s (1.5x mana) or warp
+back to starting point.
+Mobs crossing the line(s) receive a
+melee hit from what you're holding.
+Mana Cost: 260
+This item can be reforged!
+☠ Requires Enderman Slayer 6.
+EPIC SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/%C2%A74Sin%C2%A75seeker_Scythe,neu
+SOUL_WHIP,SOUL_WHIP,Soul Whip,item,Swords,"fishing,mining",1,EPIC,minecraft:fishing_rod,,NONE,"Damage: +145
+Strength: +175
+Gemstones: [⚔]
+Deals 2x damage to Sea Creatures.
+Ability: Flay  RIGHT CLICK
+Flay your whip in an arc, dealing your melee
+damage to all enemies in its path.
+This item can be reforged!
+❣ Requires Fishing Skill 26.
+EPIC SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Soul_Whip,neu
+SPIDER_SWORD,SPIDER_SWORD,Spider Sword,item,Swords,,1,,minecraft:iron_sword,,NONE,"Damage: +30
+Deals +100% damage to  Arthropod
+mobs.
+This item is Arachnal !
+This item can be reforged!
+COMMON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Spider_Sword,neu
+BAT_WAND,BAT_WAND,Spirit Sceptre,item,Swords,"dungeon,mining",1,LEGENDARY,minecraft:paper,,NONE,"Gear Score: 370
+Damage: +180
+Intelligence: +300
+Gemstones: []
+Ability: Guided Bat  RIGHT CLICK
+Shoots a guided spirit bat, following your aim
+and exploding for 2,000 damage.
+Mana Cost: 200
+This item can be reforged!
+❣ Requires The Catacombs Floor IV Completion.
+LEGENDARY DUNGEON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Spirit_Sceptre,neu
+SPIRIT_SWORD,SPIRIT_SWORD,Spirit Sword,item,Swords,"dungeon,mining",1,EPIC,minecraft:iron_sword,,NONE,"Gear Score: 300
+Damage: +210
+Strength: +50
+Deals +2% damage to  Undead Mobs
+for every 1% of your missing health.
+Spirit Item: When turned into a ghost,
+this item becomes a Ghost Ability.
+Spirit Ability: Spirit Bomb
+Shoots a spirit that deals 8000
+damage on impact.
+Cooldown: 10s
+This item can be reforged!
+❣ Requires The Catacombs Floor IV Completion.
+EPIC DUNGEON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Spirit_Sword,neu
+SQUIRE_SWORD,SQUIRE_SWORD,Squire Sword,item,Swords,,1,UNCOMMON,minecraft:iron_sword,,NONE,"Damage: +50
+Strength: +10
+This item can be reforged!
+❣ Requires Combat Skill 4.
+UNCOMMON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Squire_Sword,neu
+STEAK_STAKE,STEAK_STAKE,Steak Stake,item,Swords,slayer,1,RARE,minecraft:cooked_mutton,,NONE,"Ability: A bit of Impalement  LEFT CLICK
+Stab a Vampire at 20%❤ to instantly
+vanquish it.
+(Does not actually hurt the vampire)
+This item can be reforged!
+☠ Requires Vampire Slayer 2.
+RARE SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Steak_Stake,neu
+STING,STING,Sting,item,Swords,"mining,slayer",1,LEGENDARY,minecraft:iron_sword,,NONE,"Damage: +150
+Strength: +75
+Crit Damage: +40%
+Gemstones: [⚔] [⚔]
+Deal +300%  Damage to and gain
++45☯ Combat Wisdom against 
+Arthropod mobs!
+Ability: Webcutter
+This weapon can be used to clear
+webs left by the Tarantula
+Broodfather!
+Ability: Stinger
+Attacks from this sword will always
+critically strike!
+This item can be reforged!
+☠ Requires Spider Slayer 8.
+LEGENDARY SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Sting,neu
+STONE_SWORD,STONE_SWORD,Stone Sword,item,Swords,,1,,minecraft:stone_sword,,NONE,"Damage: +25
+This item can be reforged!
+COMMON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Stone_Sword,neu
+SUPER_CLEAVER,SUPER_CLEAVER,Super Cleaver,item,Swords,"dungeon,mining",1,RARE,minecraft:golden_sword,,NONE,"Gear Score: 141
+Damage: +105
+Strength: +20
+Crit Damage: +20%
+Ability: Cleave
+When hitting an entity, monsters in a 3 block
+range will be hit for a portion of that damage
+too.
+This item can be reforged!
+RARE DUNGEON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Super_Cleaver,neu
+SHARP_STEAK_STAKE,SHARP_STEAK_STAKE,Super Sharp 'n Stabby Steak Stake,item,Swords,slayer,1,EPIC,minecraft:cooked_mutton,,NONE,"Ability: A bit of Impalement  LEFT CLICK
+Stab a Vampire at 20%❤ to instantly
+vanquish it.
+(Does not actually hurt the vampire)
+Ability: Bloodcrave
+After vanquishing a Vampire, your
+next hit will deal 2x  Damage and
+your next Vampire kill will award 1.5x
+Combat Exp.
+This item can be reforged!
+☠ Requires Vampire Slayer 3.
+EPIC SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Super_Sharp_%27n_Stabby_Steak_Stake,neu
+SWORD_OF_BAD_HEALTH,SWORD_OF_BAD_HEALTH,Sword of Bad Health,item,Swords,,1,UNCOMMON,minecraft:wooden_sword,,NONE,"Damage: +200
+Strength: +50
+Crit Damage: +50%
+Ability: Bad Health  RIGHT CLICK
+Gain +5 Strength for every 5% of total HP
+you have for 5s. Capped at +100 Strength.
+Health Cost: 100
+Cooldown: 5s
+This item can be reforged!
+❣ Requires Combat Skill 22.
+UNCOMMON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Sword_of_Bad_Health,neu
+SWORD_OF_REVELATIONS,SWORD_OF_REVELATIONS,Sword of Revelations,item,Swords,"foraging,mining",1,EPIC,minecraft:wooden_sword,,NONE,"Damage: +180
+Strength: +50
+Gemstones: [⚔]
+Deals 1.5x damage to  Mythological
+mobs and grants +5 Magic Find on
+them.
+This item can be reforged!
+EPIC SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Sword_of_Revelations,neu
+STAR_SWORD,STAR_SWORD,Sword of the Stars,item,Swords,,1,UNOBTAINABLE,GOLD_SWORD,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Sword_of_the_Stars,api
+STAR_SWORD_3000,STAR_SWORD_3000,Sword of the Stars 3000,item,Swords,,1,UNOBTAINABLE,GOLD_SWORD,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Sword_of_the_Stars_3000,api
+STAR_SWORD_9000,STAR_SWORD_9000,Sword of the Stars 9000,item,Swords,,1,UNOBTAINABLE,GOLD_SWORD,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Sword_of_the_Stars_9000,api
+NOVA_SWORD,NOVA_SWORD,Sword of the Universe,item,Swords,,1,UNOBTAINABLE,GOLD_SWORD,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Sword_of_the_Universe,api
+TACTICIAN_MURDER_WEAPON,TACTICIAN_MURDER_WEAPON,Tactician's Murder Weapon,item,Swords,rift,1,RARE,minecraft:stone_sword,,NONE,"Rift Damage: +4
+Speed: +2
+Regens 4 Mana on hit.
+Gain +2 for every Ramero
+murdered with this sword.
+Rameros murdered: 1
+RARE SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Tactician%27s_Murder_Weapon,neu
+TACTICIAN_SWORD,TACTICIAN_SWORD,Tactician's Sword,item,Swords,,1,RARE,minecraft:wooden_sword,,NONE,"Damage: +50
+Crit Chance: +20%
+Gains +15 Damage for each
+Combat collection at Tier VII or
+higher.
+Your Collections: 0/11
+This item can be reforged!
+RARE SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Tactician%27s_Sword,neu
+TARANTULA_FANG,TARANTULA_FANG,Tarantula Fang,item,Swords,"mining,slayer",1,RARE,minecraft:stone_sword,,NONE,"Damage: +90
+Strength: +45
+Crit Damage: +20%
+Gemstones: [⚔]
+Deal +200%  Damage to and gain
++15☯ Combat Wisdom against 
+Arthropod mobs.
+Ability: Webcutter
+This weapon can be used to clear
+webs left by the Tarantula
+Broodfather!
+This item can be reforged!
+☠ Requires Spider Slayer 4.
+RARE SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Tarantula_Fang,neu
+TIME_KNIFE,TIME_KNIFE,Time Shuriken,item,Swords,,1,SPECIAL,minecraft:nether_star,,NONE,"Can be thrown at Sun Gecko to
+upkeep your combo.
+Why are you reading this? Go fight
+Sun Gecko!
+* Soulbound *
+SPECIAL SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Time_Shuriken,neu
+TORMENTOR,TORMENTOR,Tormentor,item,Swords,"kuudra,mining",1,LEGENDARY,minecraft:iron_sword,,NONE,"Damage: +525
+Strength: +30
+Crit Damage: +100%
+Gemstones: [⚔] [⚔]
+Ability: Angered
+You take +50% damage while holding
+this weapon.
+Ability: Chain of Agony  RIGHT CLICK
+Toggles On/Off on use
+Melee hits arc with cursed energy,
+chaining to up to 5 nearby enemies.
+Mana Cost: 200
+Cooldown: 0.5s
+This item can be reforged!
+❣ Requires Combat Skill 42.
+❣ Requires Kuudra Infernal Tier Completion.
+LEGENDARY SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Tormentor,neu
+TRIBAL_SPEAR,TRIBAL_SPEAR,Tribal Spear,item,Swords,,1,RARE,minecraft:stick,,NONE,"Strength: +100
+Ability: Thwack  RIGHT CLICK
+Throw the spear like an arrow which
+will return to you.
+This item can be reforged!
+RARE SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Tribal_Spear,neu
+MAWDUST_DAGGER,MAWDUST_DAGGER,Twilight Dagger,item,Swords,"mining,slayer",1,RARE,minecraft:iron_sword,,NONE,"Damage: +90
+Strength: +45
+Crit Damage: +15%
+Gemstones: [⚔]
+Deal 1.5x damage to  Infernal mobs.
+Deal 1.2x damage to  Skeletal mobs.
+Gain +15☯ Combat Wisdom against 
+Infernal mobs.
+Ability: Attunement  RIGHT CLICK
+Swap between Spirit and Crystal mode in order
+to attack through Hellion Shields.
+Attuned: Spirit
+Ability: Wraith Drain
+On hit, heal for 200 + 4%❤ after 6s
+if the Hellion Shield has switched
+attunement.
+This item can be reforged!
+☠ Requires Blaze Slayer 2.
+RARE SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Twilight_Dagger,neu
+UNDEAD_SWORD,UNDEAD_SWORD,Undead Sword,item,Swords,,1,,minecraft:iron_sword,,NONE,"Damage: +30
+Deals +100% damage to  Undead
+mobs.
+This item can be reforged!
+COMMON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Undead_Sword,neu
+VALKYRIE,VALKYRIE,Valkyrie,item,Swords,"dungeon,mining",1,LEGENDARY,minecraft:iron_sword,,NONE,"Gear Score: 505
+Damage: +270
+Strength: +145
+Ferocity: +60
+Intelligence: +60
+Gemstones: [] [⚔]
+Deals +50% damage to  Wither mobs.
+Grants +1  Damage and +1 
+Strength per Catacombs level.
+Right-click to use your class ability!
+This item can be reforged!
+❣ Requires The Catacombs Floor VII Completion.
+LEGENDARY DUNGEON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Valkyrie,neu
+VENOMOUS_SWORD,VENOMOUS_SWORD,Venomous Sword,item,Swords,,1,UNCOMMON,IRON_SWORD,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Venomous_Sword,api
+VOID_SWORD,VOID_SWORD,Void Sword,item,Swords,,1,EPIC,minecraft:diamond_sword,,NONE,"Damage: +125
+Gain +20 Strength per piece of
+Ender Armor worn.
+Current Bonus: 0
+This item can be reforged!
+* Co-op Soulbound *
+EPIC SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Void_Sword,neu
+VOIDEDGE_KATANA,VOIDEDGE_KATANA,Voidedge Katana,item,Swords,"mining,slayer",1,RARE,minecraft:blaze_rod,,NONE,"Damage: +155
+Strength: +60
+Crit Damage: +25%
+Intelligence: +50
+Gemstones: [] []
+Deal +200% damage to Endermen.
+Receive 6% less damage from
+Endermen when held.
+Gain +15☯ Combat Wisdom against
+Endermen.
+Ability: Soulcry  RIGHT CLICK
+Gain +200 Ferocity against Endermen for 4s
+Soulflow Cost: 1
+Mana Cost: 200
+Cooldown: 4s
+This item can be reforged!
+☠ Requires Enderman Slayer 3.
+RARE SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Voidedge_Katana,neu
+VOIDWALKER_KATANA,VOIDWALKER_KATANA,Voidwalker Katana,item,Swords,,1,UNCOMMON,minecraft:blaze_rod,,NONE,"Damage: +105
+Strength: +40
+Crit Damage: +15%
+Deal +150% damage to Endermen.
+Receive 3% less damage from
+Endermen when held.
+This item can be reforged!
+UNCOMMON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Voidwalker_Katana,neu
+VORPAL_KATANA,VORPAL_KATANA,Vorpal Katana,item,Swords,"mining,slayer",1,EPIC,minecraft:blaze_rod,,NONE,"Damage: +190
+Strength: +80
+Crit Damage: +30%
+Intelligence: +200
+Gemstones: [] []
+Deal +250% damage to Endermen.
+Receive 9% less damage from
+Endermen when held.
+Gain +30☯ Combat Wisdom against
+Endermen.
+Ability: Soulcry  RIGHT CLICK
+Gain +300 Ferocity against Endermen for 4s
+Soulflow Cost: 1
+Mana Cost: 200
+Cooldown: 4s
+This item can be reforged!
+☠ Requires Enderman Slayer 5.
+EPIC SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Vorpal_Katana,neu
+WITHER_CLOAK,WITHER_CLOAK,Wither Cloak Sword,item,Swords,"dungeon,mining",1,EPIC,minecraft:stone_sword,,NONE,"Gear Score: 875
+Defense: +250
+Damage: +190
+Strength: +135
+Ability: Creeper Veil  RIGHT CLICK
+Spawns a layered veil that negates
+damage for 10s, as follows:
+➤ Lose a layer on hit, consuming
+30 Vitality and block up to 1,000
+damage.
+➤ The damage blocked scales with
+your Dungeon Stat Boost while in The
+Catacombs.
+➤ When the damage exceeds a
+layer's limit, another layer is
+consumed, until all damage is
+accounted for.
+➤ When you run out of  Vitality,
+consume all  Vitality and take slight
+knockback.
+➤ You cannot attack or regenerate
+ Vitality while the veil is up.
+RIGHT CLICK while active to
+deactivate. Cooldown is halved on
+deactivation.
+Vitality Cost: 30
+Cooldown: 10s
+This item can be reforged!
+❣ Requires The Catacombs Floor VII Completion.
+EPIC DUNGEON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Wither_Cloak_Sword,neu
+WOOD_SWORD,WOOD_SWORD,Wooden Sword,item,Swords,foraging,1,,minecraft:wooden_sword,,NONE,"Damage: +20
+This item can be reforged!
+COMMON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Wooden_Sword,neu
+WYLD_SWORD,WYLD_SWORD,Wyld Sword,item,Swords,rift,1,UNCOMMON,minecraft:wooden_sword,,NONE,"Rift Damage: +2
+Could become anything.
+It's a wyldcard!
+UNCOMMON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Wyld_Sword,neu
+YETI_SWORD,YETI_SWORD,Yeti Sword,item,Swords,mining,1,LEGENDARY,minecraft:iron_sword,,NONE,"Damage: +150
+Strength: +170
+Intelligence: +50
+Gemstones: [] []
+Ability: Terrain Toss  RIGHT CLICK
+Throws a chunk of terrain in the direction you
+are facing! Deals up to 15,000 damage.
+Mana Cost: 250
+Cooldown: 1s
+This item can be reforged!
+LEGENDARY SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Yeti_Sword,neu
+ZOMBIE_COMMANDER_WHIP,ZOMBIE_COMMANDER_WHIP,Zombie Commander Whip,item,Swords,"dungeon,mining",1,LEGENDARY,minecraft:fishing_rod,,NONE,"Gear Score: 110
+Damage: +65
+Strength: +5
+Ability: Commander Whip
+Every 1 Zombies killed during a
+dungeon run by this weapon gives
+the wielder +1  Strength.
+Zombies Killed: 0
+Bonus Strength: 0
+This item can be reforged!
+❣ Requires Catacombs Skill 18.
+EPIC DUNGEON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Zombie_Commander_Whip,neu
+ZOMBIE_KNIGHT_SWORD,ZOMBIE_KNIGHT_SWORD,Zombie Knight Sword,item,Swords,"dungeon,mining",1,EPIC,minecraft:iron_sword,,NONE,"Gear Score: 123
+Damage: +82
+Strength: +21
+Full Set Bonus: Zombie Knight
+Gains +30 Strength when used with
+the Zombie Knight Armor
+This item can be reforged!
+❣ Requires Catacombs Skill 14.
+EPIC DUNGEON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Zombie_Knight_Sword,neu
+ZOMBIE_SOLDIER_CUTLASS,ZOMBIE_SOLDIER_CUTLASS,Zombie Soldier Cutlass,item,Swords,"dungeon,mining",1,EPIC,minecraft:iron_sword,,NONE,"Gear Score: 283
+Damage: +52
+Strength: +26
+Attack Speed: +100%
+Ability: Love Tap
+Heals you for +10 Health when you hit an
+entity while in Dungeons!
+This item can be reforged!
+❣ Requires Catacombs Skill 5.
+RARE DUNGEON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Zombie_Soldier_Cutlass,neu
+ZOMBIE_SWORD,ZOMBIE_SWORD,Zombie Sword,item,Swords,mining,1,RARE,minecraft:iron_sword,,NONE,"Damage: +100
+Strength: +50
+Intelligence: +50
+Gemstones: []
+Ability: Instant Heal  RIGHT CLICK
+Heal for 320❤ and heal players within 7
+blocks for 64❤.
+Vitality Cost: 25
+This item can be reforged!
+RARE SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Zombie_Sword,neu
+SWORD_OF_THE_MULTIVERSE,SWORD_OF_THE_MULTIVERSE,§4§lS§c§lw§6§lo§e§lr§a§ld §b§lo§3§lf §9§lt§d§lh§9§le §3§lM§b§lu§a§ll§e§lt§6§li§c§lv§4§le§c§lr§6§ls§e§le,item,Swords,,1,UNOBTAINABLE,IRON_SWORD,,NONE,┻━┻︵ \(°□°)/ ︵┻━┻,,TODO,https://hypixelskyblock.minecraft.wiki/w/%C2%A74%C2%A7lS%C2%A7c%C2%A7lw%C2%A76%C2%A7lo%C2%A7e%C2%A7lr%C2%A7a%C2%A7ld_%C2%A7b%C2%A7lo%C2%A73%C2%A7lf_%C2%A79%C2%A7lt%C2%A7d%C2%A7lh%C2%A79%C2%A7le_%C2%A73%C2%A7lM%C2%A7b%C2%A7lu%C2%A7a%C2%A7ll%C2%A7e%C2%A7lt%C2%A76%C2%A7li%C2%A7c%C2%A7lv%C2%A74%C2%A7le%C2%A7c%C2%A7lr%C2%A76%C2%A7ls%C2%A7e%C2%A7le,api
+STARRED_STONE_BLADE,STARRED_STONE_BLADE, Adaptive Blade,item,Swords,"dungeon,mining",1,EPIC,minecraft:stone_sword,,NONE,"Gear Score: 240
+Damage: +190
+Gemstones: [⚔]
+As a weapon created by Scarf, it automatically
+adapts to its user inside Dungeons.
+Berserk: +10 Damage, +75 Strength, +10
+Speed
+Healer: +10 Mending & tethered players and
+players within 10 blocks are healed for 33%
+of your Life Steal, Drain, and Vampirism healing.
+Mage: +100 Intelligence, +10 Damage &
+melee attacks restore 25% additional mana.
+Tank: +100 Defense, +5 Vitality, +5 True
+Defense
+Archer: Your melee attacks cause enemies to
+take 10% more damage from your arrows for
+5 seconds.
+Right-click to use your class ability!
+This item can be reforged!
+❣ Requires The Catacombs Floor II Completion.
+EPIC DUNGEON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Adaptive_Blade,neu
+STARRED_BONZO_STAFF,STARRED_BONZO_STAFF, Bonzo's Staff,item,Swords,"dungeon,mining",1,RARE,minecraft:blaze_rod,,NONE,"Gear Score: 310
+Damage: +160
+Intelligence: +300
+Gemstones: [] []
+Ability: Showtime  RIGHT CLICK
+Shoots balloons that create a large explosion
+on impact, dealing up to 1,100 damage.
+Mana Cost: 90
+This item can be reforged!
+❣ Requires The Catacombs Floor I Completion.
+RARE DUNGEON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bonzo%27s_Staff,neu
+STARRED_DAEDALUS_AXE,STARRED_DAEDALUS_AXE, Daedalus Blade,item,Swords,"foraging,mining,pet",1,LEGENDARY,minecraft:golden_sword,,NONE,"Gemstones: [⚔] [⚔]
+Gains +5 Damage per Taming level
+and copies the base Combat stats of
+your active pet.
+Grants +1.5%  Damage and +0.3
+Magic Find on  Mythological mobs
+per Bestiary tier you have across
+all of them.
+ Mythological Bestiary Tiers: 0
++0%  Damage
++0 Magic Find
+This item can be reforged!
+LEGENDARY SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Daedalus_Blade,neu
+STARRED_FELTHORN_REAPER,STARRED_FELTHORN_REAPER, Felthorn Reaper,item,Swords,"dungeon,mining",1,LEGENDARY,minecraft:iron_sword,,NONE,"Gear Score: 395
+Damage: +285
+Strength: +10
+Crit Damage: +125%
+Swing Range: +1.5
+Ability: Reaving Strike  RIGHT CLICK
+Slash in a huge arc, dealing 135% melee
+damage to all enemies hit!
+Deals +1% damage for every 1% of
+missing health on the target.
+This item can be reforged!
+❣ Requires The Catacombs Floor VI Completion.
+LEGENDARY DUNGEON LONGSWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Felthorn_Reaper,neu
+STARRED_GLACIAL_SCYTHE,STARRED_GLACIAL_SCYTHE, Glacial Scythe,item,Swords,mining,1,EPIC,minecraft:diamond_hoe,,NONE,"Damage: +130
+Intelligence: +40
+Gemstones: []
+Ability: Ice Bolt  RIGHT CLICK
+Shoots 1 Ice Bolt that deals 1,700 damage and
+slows enemies hit for 5 seconds! When hitting
+the ground, also creates an explosion of 3
+blocks, dealing the same damage.
+Mana Cost: 75
+This item can be reforged!
+EPIC SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Glacial_Scythe,neu
+STARRED_MIDAS_STAFF,STARRED_MIDAS_STAFF, Midas Staff,item,Swords,,1,LEGENDARY,minecraft:golden_shovel,,NONE,"Damage: +130
+Strength: +150
+Intelligence: +50
+Ability: Molten Wave  RIGHT CLICK
+Cast a wave of molten gold in the direction
+you are facing! Deals up to 12,096.2 damage.
+Mana Cost: 500
+Cooldown: 1s
+Ability: Greed
+The ability damage bonus of this item
+is dependent on the price paid for it
+at the Dark Auction!
+The maximum bonus of this item is
+34,000 if the bid was 500,000,000
+Coins or higher!
+This item can be reforged!
+LEGENDARY SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Midas_Staff,neu
+STARRED_MIDAS_SWORD,STARRED_MIDAS_SWORD, Midas' Sword,item,Swords,mining,1,LEGENDARY,minecraft:golden_sword,,NONE,"Damage: +170
+Gemstones: [] [⚔]
+Ability: Greed
+The strength and damage bonus of
+this item is dependent on the price
+paid for it at the Dark Auction!
+The maximum bonus of this item is 225
+if the bid was 250,000,000 Coins or
+higher!
+This item can be reforged!
+❣ Requires Combat Skill 20.
+LEGENDARY SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Midas%27_Sword,neu
+STARRED_SHADOW_FURY,STARRED_SHADOW_FURY, Shadow Fury,item,Swords,"dungeon,mining",1,LEGENDARY,minecraft:diamond_sword,,NONE,"Gear Score: 618
+Damage: +310
+Strength: +160
+Crit Damage: +60%
+Speed: +40
+Gemstones: [] [⚔]
+Ability: Shadow Fury  RIGHT CLICK
+Rapidly teleports you to up to 5 enemies within
+12 blocks, rooting each of them and allowing
+you to hit them.
+Cooldown: 15s
+This item can be reforged!
+❣ Requires The Catacombs Floor V Completion.
+LEGENDARY DUNGEON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Shadow_Fury,neu
+STARRED_BAT_WAND,STARRED_BAT_WAND, Spirit Sceptre,item,Swords,"dungeon,mining",1,LEGENDARY,minecraft:paper,,NONE,"Gear Score: 395
+Damage: +190
+Intelligence: +330
+Gemstones: []
+Ability: Guided Bat  RIGHT CLICK
+Shoots a guided spirit bat, following your aim
+and exploding for 2,250 damage.
+Mana Cost: 200
+This item can be reforged!
+❣ Requires The Catacombs Floor IV Completion.
+LEGENDARY DUNGEON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Spirit_Sceptre,neu
+STARRED_YETI_SWORD,STARRED_YETI_SWORD, Yeti Sword,item,Swords,mining,1,LEGENDARY,minecraft:iron_sword,,NONE,"Damage: +160
+Strength: +185
+Intelligence: +50
+Gemstones: [] []
+Ability: Terrain Toss  RIGHT CLICK
+Throws a chunk of terrain in the direction you
+are facing! Deals up to 17,000 damage.
+Mana Cost: 250
+Cooldown: 1s
+This item can be reforged!
+LEGENDARY SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Yeti_Sword,neu
+COPPER_SWORD,COPPER_SWORD,Copper Sword,item,Swords,new_2026_12_08,1,,minecraft:copper_sword,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Copper_Sword,api
+STARRED_HEARTFIRE_DAGGER,STARRED_HEARTFIRE_DAGGER,Pyrochaos Dagger,item,Swords,"new_2026_12_08,starred",1,LEGENDARY,minecraft:stone_sword,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Pyrochaos_Dagger,api
+STARRED_HEARTMAW_DAGGER,STARRED_HEARTMAW_DAGGER,Deathripper Dagger,item,Swords,"new_2026_12_08,starred",1,LEGENDARY,minecraft:iron_sword,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Deathripper_Dagger,api
+STARRED_ATOMSPLIT_KATANA,STARRED_ATOMSPLIT_KATANA,Atomsplit Katana,item,Swords,"new_2026_12_08,starred",1,LEGENDARY,minecraft:blaze_rod,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Atomsplit_Katana,api
+STARRED_STING,STARRED_STING,Sting,item,Swords,"new_2026_12_08,starred",1,LEGENDARY,minecraft:iron_sword,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Sting,api
+STARRED_AXE_OF_THE_SHREDDED,STARRED_AXE_OF_THE_SHREDDED,Halberd of the Shredded,item,Swords,"new_2026_12_08,starred",1,LEGENDARY,minecraft:diamond_sword,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Halberd_of_the_Shredded,api
+STARRED_POOCH_SWORD,STARRED_POOCH_SWORD,Pooch Sword,item,Swords,"new_2026_12_08,starred",1,LEGENDARY,minecraft:gold_sword,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Pooch_Sword,api

@@ -1,0 +1,599 @@
+id,base_id,name_en,kind,category,tags,variants,tier,itemid,ru_name,name_status,lore_en,ru_lore,lore_status,wiki_url,source
+HUNTER_TOBIAS_NPC,HUNTER_TOBIAS_NPC,"""Hunter"" Tobias (NPC)",npc,NPCs,,1,,minecraft:skull,,TODO,,,,,neu
+ADVENTURER_SAUL_NPC,ADVENTURER_SAUL_NPC,Adventurer Saul (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Adventurer_Saul,neu
+AGATHA_NPC,AGATHA_NPC,Agatha (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Agatha,neu
+AGNES_NPC,AGNES_NPC,Agnes (NPC),npc,NPCs,event,1,,minecraft:spawn_egg,,TODO,Only appears during the Year of the Witch event.,,TODO,https://hypixelskyblock.minecraft.wiki/w/Agnes,neu
+ALABASTER_RIFT_NPC,ALABASTER_RIFT_NPC,Alabaster (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,"An NPC that contributes to unlocking
+the Rift Transfer Chest.",,TODO,https://hypixelskyblock.minecraft.wiki/w/Alabaster,neu
+ALAN_NPC,ALAN_NPC,Alan (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Alan,neu
+ALATAR_RIFT_NPC,ALATAR_RIFT_NPC,Alatar (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,"An NPC that talks about how
+time flows in the Rift Dimension.",,TODO,https://hypixelskyblock.minecraft.wiki/w/Alatar,neu
+ALBERT_NPC,ALBERT_NPC,Albert (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Albert,neu
+ALCHEMAGE_NPC,ALCHEMAGE_NPC,Alchemage (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Alchemage,neu
+ALCHEMIST_NPC,ALCHEMIST_NPC,Alchemist (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Alchemist,neu
+ALCHEMIST_RIFT_NPC,ALCHEMIST_RIFT_NPC,Alchemist (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,"A Quest NPC that gives out
+the Anti-Morph Potion.",,TODO,https://hypixelskyblock.minecraft.wiki/w/Alchemist,neu
+ALCINA_NPC,ALCINA_NPC,Alcina (NPC),npc,NPCs,event,1,,minecraft:spawn_egg,,TODO,Only appears during the Year of the Witch event.,,TODO,https://hypixelskyblock.minecraft.wiki/w/Alcina,neu
+ALDA_NPC,ALDA_NPC,Alda (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Alda,neu
+ALIXER_NPC,ALIXER_NPC,Alixer (NPC),npc,NPCs,event,1,,minecraft:skull,,TODO,"Only appears during the Bingo Event
+in the first 7 days of each month.",,TODO,https://hypixelskyblock.minecraft.wiki/w/Alixer,neu
+ALWIN_NPC,ALWIN_NPC,Alwin (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Alwin,neu
+AMAURY_NPC,AMAURY_NPC,Amaury (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Amaury,neu
+AMELIA_NPC,AMELIA_NPC,Amelia (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Amelia,neu
+AN_NPC,AN_NPC,An (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/An,neu
+ANDREA_NPC,ANDREA_NPC,Andrea (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Andrea,neu
+ANDREW_NPC,ANDREW_NPC,Andrew (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Andrew,neu
+ANGLER_ANGUS_NPC,ANGLER_ANGUS_NPC,Angler Angus (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Angler_Angus,neu
+ANITA_NPC,ANITA_NPC,Anita (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Anita,neu
+ANT_NPC,ANT_NPC,Ant (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Ant,neu
+APPRENTICE_NPC,APPRENTICE_NPC,Apprentice (NPC),npc,NPCs,,1,,minecraft:spawn_egg,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Apprentice,neu
+ARANYA_NPC,ARANYA_NPC,Aranya (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Aranya,neu
+ARBA_NPC,ARBA_NPC,Arba (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Arba,neu
+ARBADAK_NPC,ARBADAK_NPC,Arbadak (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Arbadak,neu
+ARCH_NPC,ARCH_NPC,Arch (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Arch,neu
+ARCHAEOLOGIST_NPC,ARCHAEOLOGIST_NPC,Archaeologist (NPC),npc,NPCs,foraging,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Archaeologist,neu
+ARCHIE_NPC,ARCHIE_NPC,Archie (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Archie,neu
+ARGOFAY_BRANCHSTRUTTER_RIFT_NPC,ARGOFAY_BRANCHSTRUTTER_RIFT_NPC,Argofay Branchstrutter (Rift NPC),npc,NPCs,"foraging,rift",1,,minecraft:skull,,TODO,"A series of NPCs located in the trees
+of the Wyld Woods in the Rift Dimension.",,TODO,https://hypixelskyblock.minecraft.wiki/w/Argofay_Branchstrutter,neu
+ARGOFAY_BUGHUNTER_RIFT_NPC,ARGOFAY_BUGHUNTER_RIFT_NPC,Argofay Bughunter (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,"A quest NPC that sells the Silkwire Stick
+and the Silkrider Safety Belt",,TODO,https://hypixelskyblock.minecraft.wiki/w/Argofay_Bughunter,neu
+ARGOFAY_BUGSHOPPER_RIFT_NPC,ARGOFAY_BUGSHOPPER_RIFT_NPC,Argofay Bugshopper (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,"NPC that sells the Larva Hook,
+Empty Odonata Bottle, and the
+Harmonious Surgery Toolkit.",,TODO,https://hypixelskyblock.minecraft.wiki/w/Argofay_Bugshopper,neu
+ARGOFAY_DOORHOLDER_RIFT_NPC,ARGOFAY_DOORHOLDER_RIFT_NPC,Argofay Doorholder (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Argofay_Doorholder,neu
+ARGOFAY_SERIALBATHER_RIFT_NPC,ARGOFAY_SERIALBATHER_RIFT_NPC,Argofay Serialbather (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,Renowned Argofay Alchemist,,TODO,https://hypixelskyblock.minecraft.wiki/w/Argofay_Serialbather,neu
+ARGOFAY_SONFATHER_RIFT_NPC,ARGOFAY_SONFATHER_RIFT_NPC,Argofay Sonfather (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,An NPC that talks about their son.,,TODO,https://hypixelskyblock.minecraft.wiki/w/Argofay_Sonfather,neu
+ARGOFAY_TENCOUNTER_RIFT_NPC,ARGOFAY_TENCOUNTER_RIFT_NPC,Argofay Tencounter (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,An NPC that counts to 10.,,TODO,https://hypixelskyblock.minecraft.wiki/w/Argofay_Tencounter,neu
+ARGOFAY_THREEBROTHER_1_RIFT_NPC,ARGOFAY_THREEBROTHER_1_RIFT_NPC,Argofay Threebrother 1 (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,"Talk to all three brothers to unlock
+the Wyld Sword",,TODO,https://hypixelskyblock.minecraft.wiki/w/Argofay_Threebrother,neu
+ARGOFAY_THREEBROTHER_2_RIFT_NPC,ARGOFAY_THREEBROTHER_2_RIFT_NPC,Argofay Threebrother 2 (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,"Talk to all three brothers to unlock
+the Wyld Sword",,TODO,https://hypixelskyblock.minecraft.wiki/w/Argofay_Threebrother,neu
+ARGOFAY_THREEBROTHER_3_RIFT_NPC,ARGOFAY_THREEBROTHER_3_RIFT_NPC,Argofay Threebrother 3 (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,"Talk to all three brothers to unlock
+the Wyld Sword",,TODO,https://hypixelskyblock.minecraft.wiki/w/Argofay_Threebrother,neu
+ARGOFAY_TRAFFICKER_1_RIFT_NPC,ARGOFAY_TRAFFICKER_1_RIFT_NPC,Argofay Trafficker 1 (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,"A set of NPCs that sell
+the Wyld Armor set.",,TODO,https://hypixelskyblock.minecraft.wiki/w/Argofay_Trafficker,neu
+ARGOFAY_TRAFFICKER_2_RIFT_NPC,ARGOFAY_TRAFFICKER_2_RIFT_NPC,Argofay Trafficker 2 (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,"A set of NPCs that sell
+the Wyld Armor set.",,TODO,https://hypixelskyblock.minecraft.wiki/w/Argofay_Trafficker,neu
+ARGOFAY_TRAFFICKER_3_RIFT_NPC,ARGOFAY_TRAFFICKER_3_RIFT_NPC,Argofay Trafficker 3 (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,"A set of NPCs that sell
+the Wyld Armor set.",,TODO,https://hypixelskyblock.minecraft.wiki/w/Argofay_Trafficker,neu
+ARGOFAY_TRAFFICKER_4_RIFT_NPC,ARGOFAY_TRAFFICKER_4_RIFT_NPC,Argofay Trafficker 4 (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,"A set of NPCs that sell
+the Wyld Armor set.",,TODO,https://hypixelskyblock.minecraft.wiki/w/Argofay_Trafficker,neu
+ARGOFAY_TRAILBLAZER_RIFT_NPC,ARGOFAY_TRAILBLAZER_RIFT_NPC,Argofay Trailblazer (Rift NPC),npc,NPCs,"foraging,rift",1,,minecraft:skull,,TODO,"An NPC located in the Wyld Woods
+in the Rift Dimension.",,TODO,https://hypixelskyblock.minecraft.wiki/w/Argofay_Trailblazer,neu
+ARGOFAY_TREEMERGER_RIFT_NPC,ARGOFAY_TREEMERGER_RIFT_NPC,Argofay Treemerger (Rift NPC),npc,NPCs,"foraging,rift",1,,minecraft:skull,,TODO,An NPC partially stuck in a tree.,,TODO,https://hypixelskyblock.minecraft.wiki/w/Argofay_Treemerger,neu
+ARORA_RIFT_NPC,ARORA_RIFT_NPC,Arora (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,An NPC in the Shifted Tavern in the Rift Dimension,,TODO,https://hypixelskyblock.minecraft.wiki/w/Arora,neu
+ARTHUR_NPC,ARTHUR_NPC,Arthur (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Arthur,neu
+ASHERA_RIFT_NPC,ASHERA_RIFT_NPC,Ashera (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,"An NPC that contributes to unlocking
+the Rift Transfer Chest.",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ashera,neu
+AURYON_NPC,AURYON_NPC,Auryon (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Auryon,neu
+AVIAR_NPC,AVIAR_NPC,Aviar (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Aviar,neu
+AVORIUS_NPC,AVORIUS_NPC,Avorius (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Avorius,neu
+BAAR_NPC,BAAR_NPC,Baar (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Baar,neu
+BAKER_NPC,BAKER_NPC,Baker (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,"The Baker visits the SkyBlock Hub
+every year during the New Year Celebration
+to hand out New Year Cakes.",,TODO,https://hypixelskyblock.minecraft.wiki/w/Baker,neu
+BANKER_BARRY_NPC,BANKER_BARRY_NPC,Banker Barry (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Banker_Barry,neu
+BANKER_BONSAI_NPC,BANKER_BONSAI_NPC,Banker Bonsai (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Banker_Bonsai,neu
+BANKER_BROADJAW_NPC,BANKER_BROADJAW_NPC,Banker Broadjaw (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Banker_Broadjaw,neu
+BARBARIAN_EMISSARY_NPC,BARBARIAN_EMISSARY_NPC,Barbarian Emissary (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Barbarian_Emissary,neu
+BARRY_RIFT_NPC,BARRY_RIFT_NPC,Barry (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,"Chief Prime Minister
+Head of Cabinet
+Premier Leader of SkyBlock",,TODO,https://hypixelskyblock.minecraft.wiki/w/Barry,neu
+BARTENDER_NPC,BARTENDER_NPC,Bartender (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Bartender,neu
+BARTER_NPC,BARTER_NPC,Barter (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Barter,neu
+BEA_NPC,BEA_NPC,Bea (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Bea,neu
+BEDNOM_NPC,BEDNOM_NPC,Bednom (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Bednom,neu
+BEEKEEPER_BARTHOLOMEW_NPC,BEEKEEPER_BARTHOLOMEW_NPC,Beekeeper Bartholomew (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Beekeeper_Bartholomew,neu
+BELANOR_NPC,BELANOR_NPC,Belanor (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Belanor,neu
+BESTIARY_NPC,BESTIARY_NPC,Bestiary (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Bestiary,neu
+BETH_NPC,BETH_NPC,Beth (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Beth,neu
+BIBLIO_NPC,BIBLIO_NPC,Biblio (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Biblio,neu
+BILLY_JOE_NPC,BILLY_JOE_NPC,Billy Joe (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Billy_Joe,neu
+BINGO_NPC,BINGO_NPC,Bingo (NPC),npc,NPCs,event,1,,minecraft:skull,,TODO,"Only appears during the Bingo Event
+in the first 7 days of each month.",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bingo,neu
+BIRDWATCHER_TIM_NPC,BIRDWATCHER_TIM_NPC,Birdwatcher Tim (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Birdwatcher_Tim,neu
+BLACKSMITH_NPC,BLACKSMITH_NPC,Blacksmith (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Blacksmith,neu
+BLACKSMITH_RIFT_NPC,BLACKSMITH_RIFT_NPC,Blacksmith (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Blacksmith,neu
+BOBBY_JOE_NPC,BOBBY_JOE_NPC,Bobby Joe (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Bobby_Joe,neu
+BOMIN_NPC,BOMIN_NPC,Bomin (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Bomin,neu
+BORIS_NPC,BORIS_NPC,Boris (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Boris,neu
+BRAMASS_BEASTSLAYER_NPC,BRAMASS_BEASTSLAYER_NPC,Bramass Beastslayer (NPC),npc,NPCs,slayer,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Bramass_Beastslayer,neu
+BRARNAS_NPC,BRARNAS_NPC,Brarnas (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,"Only appears during Cult of the
+Fallen Star meetings.",,TODO,https://hypixelskyblock.minecraft.wiki/w/Brarnas,neu
+BRIAN_NPC,BRIAN_NPC,Brian (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Brian,neu
+BRIGETTE_NPC,BRIGETTE_NPC,Brigette (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Brigette,neu
+BROMM_NPC,BROMM_NPC,Bromm (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Bromm,neu
+BRUTO_NPC,BRUTO_NPC,Bruto (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Bruto,neu
+BRUUH_NPC,BRUUH_NPC,Bruuh (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Bruuh,neu
+BRYNMOR_NPC,BRYNMOR_NPC,Brynmor (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Brynmor,neu
+BUBU_NPC,BUBU_NPC,Bubu (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Bubu,neu
+BUILDER_NPC,BUILDER_NPC,Builder (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Builder,neu
+BULVAR_NPC,BULVAR_NPC,Bulvar (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Bulvar,neu
+BYLMA_NPC,BYLMA_NPC,Bylma (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Bylma,neu
+CALVIN_NPC,CALVIN_NPC,Calvin (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Calvin,neu
+CAPTAIN_BAHA_NPC,CAPTAIN_BAHA_NPC,Captain Baha (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Captain_Baha,neu
+CARLY_NPC,CARLY_NPC,Carly (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Carly,neu
+CARNIVAL_COWBOY_NPC,CARNIVAL_COWBOY_NPC,Carnival Cowboy (NPC),npc,NPCs,event,1,,minecraft:skull,,TODO,"Only appears during The Carnival Event
+when Foxy is Mayor.",,TODO,https://hypixelskyblock.minecraft.wiki/w/Carnival_Cowboy,neu
+CARNIVAL_FISHERMAN_NPC,CARNIVAL_FISHERMAN_NPC,Carnival Fisherman (NPC),npc,NPCs,"event,fishing",1,,minecraft:skull,,TODO,"Only appears during The Carnival Event
+when Foxy is Mayor.",,TODO,https://hypixelskyblock.minecraft.wiki/w/Carnival_Fisherman,neu
+CARNIVAL_LEADER_NPC,CARNIVAL_LEADER_NPC,Carnival Leader (NPC),npc,NPCs,event,1,,minecraft:skull,,TODO,"Only appears during The Carnival Event
+when Foxy is Mayor.",,TODO,https://hypixelskyblock.minecraft.wiki/w/Carnival_Leader,neu
+CARNIVAL_PIRATEMAN_NPC,CARNIVAL_PIRATEMAN_NPC,Carnival Pirateman (NPC),npc,NPCs,event,1,,minecraft:skull,,TODO,"Only appears during The Carnival Event
+when Foxy is Mayor.",,TODO,https://hypixelskyblock.minecraft.wiki/w/Carnival_Pirateman,neu
+CARPENTER_NPC,CARPENTER_NPC,Carpenter (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Carpenter,neu
+CARROLYN_NPC,CARROLYN_NPC,Carrolyn (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Carrolyn,neu
+CHANTELLE_NPC,CHANTELLE_NPC,Chantelle (NPC),npc,NPCs,event,1,,minecraft:skull,,TODO,"Only appears during The Carnival Event
+when Foxy is Mayor.",,TODO,https://hypixelskyblock.minecraft.wiki/w/Chantelle,neu
+CHARLIE_NPC,CHARLIE_NPC,Charlie (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Charlie,neu
+CHEF_RIFT_NPC,CHEF_RIFT_NPC,Chef (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Chef,neu
+CHESTER_RIFT_NPC,CHESTER_RIFT_NPC,Chester (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Chester,neu
+CHIEF_SCORN_NPC,CHIEF_SCORN_NPC,Chief Scorn (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Chief_Scorn,neu
+CHIHAI_NPC,CHIHAI_NPC,Chihai (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Chihai,neu
+CHIPPER_MCPICKAXE_RIFT_NPC,CHIPPER_MCPICKAXE_RIFT_NPC,Chipper McPickaxe (Rift NPC),npc,NPCs,"foraging,mining,rift",1,,minecraft:diamond_pickaxe,,TODO,,,,,neu
+CHRISTOPHER_NPC,CHRISTOPHER_NPC,Christopher (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Christopher,neu
+CHUNK_NPC,CHUNK_NPC,Chunk (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Chunk,neu
+CLERK_SERAPHINE_NPC,CLERK_SERAPHINE_NPC,Clerk Seraphine (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Clerk_Seraphine,neu
+COLD_ENJOYER_NPC,COLD_ENJOYER_NPC,Cold Enjoyer (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Cold_Enjoyer,neu
+COLORE_NPC,COLORE_NPC,Colore (NPC),npc,NPCs,mining,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Colore,neu
+ADVENTURER_NPC,ADVENTURER_NPC,Combat Merchant (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Combat_Merchant,neu
+CORAL_NPC,CORAL_NPC,Coral (NPC),npc,NPCs,,1,,minecraft:spawn_egg,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Coral,neu
+CORM_NPC,CORM_NPC,Corm (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Corm,neu
+COSMO_RIFT_NPC,COSMO_RIFT_NPC,Cosmo (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Cosmo,neu
+COWBOY_NICK_RIFT_NPC,COWBOY_NICK_RIFT_NPC,Cowboy Nick (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Cowboy_Nick,neu
+CRAG_NPC,CRAG_NPC,Crag (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Crag,neu
+CROESUS_NPC,CROESUS_NPC,Croesus (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Croesus,neu
+CRYPTOSIS_RIFT_NPC,CRYPTOSIS_RIFT_NPC,Cryptosis (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Cryptosis,neu
+CURATOR_NPC,CURATOR_NPC,Curator (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Curator,neu
+CYNDARIN_NPC,CYNDARIN_NPC,Cyndarin (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Cyndarin,neu
+DACKINORU_RIFT_NPC,DACKINORU_RIFT_NPC,Dackinoru (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Dackinoru,neu
+DALBREK_NPC,DALBREK_NPC,Dalbrek (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Dalbrek,neu
+DALIR_NPC,DALIR_NPC,Dalir (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,"Only appears during Cult of the
+Fallen Star meetings.",,TODO,https://hypixelskyblock.minecraft.wiki/w/Dalir,neu
+DAMIA_NPC,DAMIA_NPC,Damia (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Damia,neu
+DAMIA_RIFT_NPC,DAMIA_RIFT_NPC,Damia (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Damia,neu
+DAVID_HUNTERBOROUGH_NPC,DAVID_HUNTERBOROUGH_NPC,David Hunterborough (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/David_Hunterborough,neu
+DAX_NPC,DAX_NPC,Dax (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Dax,neu
+DEAN_NPC,DEAN_NPC,Dean (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Dean,neu
+DEER_RIFT_NPC,DEER_RIFT_NPC,Deer (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Deer,neu
+DEFUNCT_WIZARDMAN_RIFT_NPC,DEFUNCT_WIZARDMAN_RIFT_NPC,Defunct Wizardman (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Defunct_Wizardman,neu
+DESPERATE_ENGINEER_NPC,DESPERATE_ENGINEER_NPC,Desperate Engineer (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Desperate_Engineer,neu
+DETECTIVE_AMOG_RIFT_NPC,DETECTIVE_AMOG_RIFT_NPC,Detective Amog (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,Special Agent Thomas Amog,,TODO,https://hypixelskyblock.minecraft.wiki/w/Detective_Amog,neu
+DIRT_GUY_NPC,DIRT_GUY_NPC,Dirt Guy (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Dirt_Guy,neu
+DISINFESTOR_RIFT_NPC,DISINFESTOR_RIFT_NPC,Disinfestor (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,"Four NPCs located in the Infested
+House in the Rift Dimension",,TODO,https://hypixelskyblock.minecraft.wiki/w/Disinfestor,neu
+DORY_NPC,DORY_NPC,Dory (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Dory,neu
+DOUG_NPC,DOUG_NPC,Doug (NPC),npc,NPCs,event,1,,minecraft:skull,,TODO,"Only appears during The Carnival Event
+when Foxy is Mayor.",,TODO,https://hypixelskyblock.minecraft.wiki/w/Doug,neu
+DR_HIBBLE_RIFT_NPC,DR_HIBBLE_RIFT_NPC,Dr. Hibble (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,Also known as Dr. Edwin.,,TODO,https://hypixelskyblock.minecraft.wiki/w/Dr._Hibble,neu
+DR_PHEAR_RIFT_NPC,DR_PHEAR_RIFT_NPC,Dr. Phear (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Dr._Phear,neu
+DR_STONE_NPC,DR_STONE_NPC,Dr. Stone (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Dr._Stone,neu
+DRAKUU_NPC,DRAKUU_NPC,Drakuu (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Drakuu,neu
+DUKE_NPC,DUKE_NPC,Duke (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Duke,neu
+DULIN_NPC,DULIN_NPC,Dulin (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Dulin,neu
+DUNCAN_NPC,DUNCAN_NPC,Duncan (NPC),npc,NPCs,dungeon,1,,minecraft:skull,,TODO,Found in The Catacombs.,,TODO,https://hypixelskyblock.minecraft.wiki/w/Duncan,neu
+DUSK_NPC,DUSK_NPC,Dusk (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Dusk,neu
+EDELIS_NPC,EDELIS_NPC,Edelis (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Edelis,neu
+EINARY_NPC,EINARY_NPC,Einary (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Einary,neu
+ELECTION_WORKER_CREED_RIFT_NPC,ELECTION_WORKER_CREED_RIFT_NPC,Election Worker Creed (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,,neu
+ELECTION_WORKER_DUST_RIFT_NPC,ELECTION_WORKER_DUST_RIFT_NPC,Election Worker Dust (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,,neu
+ELECTION_WORKER_HARRIETTE_RIFT_NPC,ELECTION_WORKER_HARRIETTE_RIFT_NPC,Election Worker Harriette (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,,neu
+ELECTION_WORKER_SOMA_RIFT_NPC,ELECTION_WORKER_SOMA_RIFT_NPC,Election Worker Soma (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,,neu
+ELECTION_WORKER_STAIN_RIFT_NPC,ELECTION_WORKER_STAIN_RIFT_NPC,Election Worker Stain (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,,neu
+ELECTRION_WORKER_FRANKIE_RIFT_NPC,ELECTRION_WORKER_FRANKIE_RIFT_NPC,Electrion Worker Frankie (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,,neu
+ELECTRION_WORKER_VIOLETTA_RIFT_NPC,ELECTRION_WORKER_VIOLETTA_RIFT_NPC,Electrion Worker Violetta (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,,neu
+ELISE_NPC,ELISE_NPC,Elise (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Elise,neu
+ELISE_RIFT_NPC,ELISE_RIFT_NPC,Elise (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Elise,neu
+ELIZABETH_NPC,ELIZABETH_NPC,Elizabeth (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Elizabeth,neu
+ELLE_NPC,ELLE_NPC,Elle (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Elle,neu
+ELMAR_NPC,ELMAR_NPC,Elmar (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Elmar,neu
+EMISSARY_BRAUM_NPC,EMISSARY_BRAUM_NPC,Emissary Braum (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Emissary_Braum,neu
+EMISSARY_CARLTON_NPC,EMISSARY_CARLTON_NPC,Emissary Carlton (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Emissary_Carlton,neu
+EMISSARY_CEANNA_NPC,EMISSARY_CEANNA_NPC,Emissary Ceanna (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Emissary_Ceanna,neu
+EMISSARY_ELIZA_NPC,EMISSARY_ELIZA_NPC,Emissary Eliza (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Emissary_Eliza,neu
+EMISSARY_FRAISER_NPC,EMISSARY_FRAISER_NPC,Emissary Fraiser (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Emissary_Fraiser,neu
+EMISSARY_LILITH_NPC,EMISSARY_LILITH_NPC,Emissary Lilith (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Emissary_Lilith,neu
+EMISSARY_LISSANDRA_NPC,EMISSARY_LISSANDRA_NPC,Emissary Lissandra (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Emissary_Lissandra,neu
+EMISSARY_SISKO_NPC,EMISSARY_SISKO_NPC,Emissary Sisko (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Emissary_Sisko,neu
+EMISSARY_WILSON_NPC,EMISSARY_WILSON_NPC,Emissary Wilson (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Emissary_Wilson,neu
+ENCHANTMENT_NERD_NPC,ENCHANTMENT_NERD_NPC,Enchantment Nerd (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Enchantment_Nerd,neu
+ERIHANN_NPC,ERIHANN_NPC,Erihann (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Erihann,neu
+EZEKIEL_NPC,EZEKIEL_NPC,Ezekiel (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Ezekiel,neu
+FAFNIR_RIFT_NPC,FAFNIR_RIFT_NPC,Fafnir (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Fafnir,neu
+FAIRYLOSOPHER_NPC,FAIRYLOSOPHER_NPC,Fairylosopher (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Fairylosopher,neu
+FANN_NPC,FANN_NPC,Fann (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Fann,neu
+FARM_MERCHANT_NPC,FARM_MERCHANT_NPC,Farm Merchant (NPC),npc,NPCs,farming,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Farm_Merchant,neu
+FARMER_NPC,FARMER_NPC,Farmer (NPC),npc,NPCs,farming,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Farmer,neu
+FARMER_JON_NPC,FARMER_JON_NPC,Farmer Jon (NPC),npc,NPCs,farming,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Farmer_Jon,neu
+FARMER_RIGBY_NPC,FARMER_RIGBY_NPC,Farmer Rigby (NPC),npc,NPCs,farming,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Farmer_Rigby,neu
+FARMHAND_NPC,FARMHAND_NPC,Farmhand (NPC),npc,NPCs,farming,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Farmhand,neu
+FEAR_MONGERER_NPC,FEAR_MONGERER_NPC,Fear Mongerer (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Fear_Mongerer,neu
+FEAST_BAKER_SCOTT_NPC,FEAST_BAKER_SCOTT_NPC,Feast Baker Scott (NPC),npc,NPCs,event,1,,minecraft:skull,,TODO,Only appears during the Harvest Feast event!,,TODO,https://hypixelskyblock.minecraft.wiki/w/Feast_Baker_Scott,neu
+FEAST_CHEF_TED_NPC,FEAST_CHEF_TED_NPC,Feast Chef Ted (NPC),npc,NPCs,event,1,,minecraft:skull,,TODO,Only appears during the Harvest Feast event!,,TODO,https://hypixelskyblock.minecraft.wiki/w/Feast_Chef_Ted,neu
+FELIX_NPC,FELIX_NPC,Felix (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Felix,neu
+FETCHUR_NPC,FETCHUR_NPC,Fetchur (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Fetchur,neu
+FINPLEX_RIFT_NPC,FINPLEX_RIFT_NPC,Finplex (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Finplex,neu
+FISHERMAN_NPC,FISHERMAN_NPC,Fisherman (NPC),npc,NPCs,fishing,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Fisherman,neu
+FISHERMAN_GERALD_NPC,FISHERMAN_GERALD_NPC,Fisherman Gerald (NPC),npc,NPCs,fishing,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Fisherman_Gerald,neu
+FISHERWOMAN_ENID_NPC,FISHERWOMAN_ENID_NPC,Fisherwoman Enid (NPC),npc,NPCs,fishing,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Fisherwoman_Enid,neu
+FISH_MERCHANT_NPC,FISH_MERCHANT_NPC,Fishing Merchant (NPC),npc,NPCs,fishing,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Fishing_Merchant,neu
+FISHING_MERCHANT_NPC,FISHING_MERCHANT_NPC,Fishing Merchant (NPC),npc,NPCs,fishing,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Fishing_Merchant,neu
+FORAGER_DANIEL_NPC,FORAGER_DANIEL_NPC,Forager Daniel (NPC),npc,NPCs,foraging,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Forager_Daniel,neu
+FORAGER_ROWAN_NPC,FORAGER_ROWAN_NPC,Forager Rowan (NPC),npc,NPCs,foraging,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Forager_Rowan,neu
+FORGE_FOREMAN_NPC,FORGE_FOREMAN_NPC,Forge Foreman (NPC),npc,NPCs,mining,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Forge_Foreman,neu
+FOSSIL_EXCAVATOR_NPC,FOSSIL_EXCAVATOR_NPC,Fossil Excavator (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Fossil_Excavator,neu
+FOSSIL_MUNCHER_NPC,FOSSIL_MUNCHER_NPC,Fossil Muncher (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Fossil_Muncher,neu
+FRAGILIS_NPC,FRAGILIS_NPC,Fragilis (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Fragilis,neu
+FRED_NPC,FRED_NPC,Fred (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Fred,neu
+FREDDY_NPC,FREDDY_NPC,Freddy (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Freddy,neu
+FRIENDLY_HIKER_NPC,FRIENDLY_HIKER_NPC,Friendly Hiker (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Friendly_Hiker,neu
+FROSTY_NPC,FROSTY_NPC,Frosty (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Frosty,neu
+FROZEN_ALEX_NPC,FROZEN_ALEX_NPC,Frozen Alex (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Frozen_Alex,neu
+GARLACIUS_RIFT_NPC,GARLACIUS_RIFT_NPC,Garlacius (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Garlacius,neu
+GARY_NPC,GARY_NPC,Gary (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Gary,neu
+GAVIN_NPC,GAVIN_NPC,Gavin (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Gavin,neu
+GEMMA_NPC,GEMMA_NPC,Gemma (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Gemma,neu
+GEO_NPC,GEO_NPC,Geo (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Geo,neu
+GEONATHAN_GREATFORGE_NPC,GEONATHAN_GREATFORGE_NPC,Geonathan Greatforge (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Geonathan_Greatforge,neu
+GEORGE_NPC,GEORGE_NPC,George (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/George,neu
+GERALD_NPC,GERALD_NPC,Gerald (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Gerald,neu
+GHOST_OF_ARMORSMITH_NPC,GHOST_OF_ARMORSMITH_NPC,Ghost of Armorsmith (NPC),npc,NPCs,event,1,,minecraft:skull,,TODO,"Only spawns during the Spooky Festival.
+❣ Requires wearing Ghostly Boots!",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ghost_of_Armorsmith,neu
+GHOST_OF_BAKING_SPECIALIST_NPC,GHOST_OF_BAKING_SPECIALIST_NPC,Ghost of Baking Specialist (NPC),npc,NPCs,event,1,,minecraft:skull,,TODO,"Only spawns during the Spooky Festival.
+❣ Requires wearing Ghostly Boots!",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ghost_of_Baking_Specialist,neu
+GHOST_OF_GAME_AGENT_NPC,GHOST_OF_GAME_AGENT_NPC,Ghost of Game Agent (NPC),npc,NPCs,event,1,,minecraft:skull,,TODO,"Only spawns during the Spooky Festival.
+❣ Requires wearing Ghostly Boots!",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ghost_of_Game_Agent,neu
+GHOST_OF_GOON_NPC,GHOST_OF_GOON_NPC,Ghost of Goon (NPC),npc,NPCs,event,1,,minecraft:skull,,TODO,"Only spawns during the Spooky Festival.
+❣ Requires wearing Ghostly Boots!",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ghost_of_Goon,neu
+GHOST_OF_WARREN_NPC,GHOST_OF_WARREN_NPC,Ghost of Warren (NPC),npc,NPCs,event,1,,minecraft:skull,,TODO,"Only spawns during the Spooky Festival.
+❣ Requires wearing Ghostly Boots!",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ghost_of_Warren,neu
+GIMLEY_NPC,GIMLEY_NPC,Gimley (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Gimley,neu
+GLADIATOR_NPC,GLADIATOR_NPC,Gladiator (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Gladiator,neu
+GNYL_NPC,GNYL_NPC,Gnyl (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Gnyl,neu
+GOLD_FORGER_NPC,GOLD_FORGER_NPC,Gold Forger (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Gold_Forger,neu
+GOLDEN_DRAGON_EGG_NPC,GOLDEN_DRAGON_EGG_NPC,Golden Dragon Egg (NPC),npc,NPCs,pet,1,,minecraft:skull,,TODO,"The Golden Dragon Pet can be purchased
+in the Dragon's Lair within the Crystal Hollows.
+The pet starts out as an egg with no stats or perks,
+gaining them when it hatches at level 100.",,TODO,https://hypixelskyblock.minecraft.wiki/w/Golden_Dragon_Egg,neu
+GRANDMA_RIFT_NPC,GRANDMA_RIFT_NPC,Grandma (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Grandma,neu
+GRANDMA_WOLF_NPC,GRANDMA_WOLF_NPC,Grandma Wolf (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Grandma_Wolf,neu
+GREGORY_NPC,GREGORY_NPC,Gregory (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,"This NPC only appears during an
+Ender Dragon fight in The End.",,TODO,https://hypixelskyblock.minecraft.wiki/w/Gregory,neu
+GRELIUS_NPC,GRELIUS_NPC,Grelius (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Grelius,neu
+GRIS_NPC,GRIS_NPC,Gris (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Gris,neu
+GROG_NPC,GROG_NPC,Grog (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Grog,neu
+GRUMBLEFOOT_NPC,GRUMBLEFOOT_NPC,Grumblefoot (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Grumblefoot,neu
+GUARD_GORNUM_NPC,GUARD_GORNUM_NPC,Guard Gornum (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Guard_Gornum,neu
+GUBER_NPC,GUBER_NPC,Guber (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Guber,neu
+GUILDFORD_NPC,GUILDFORD_NPC,Guildford (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Guildford,neu
+GULLIVER_NPC,GULLIVER_NPC,Gulliver (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Gulliver,neu
+GUNTHER_RIFT_NPC,GUNTHER_RIFT_NPC,Gunther (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Gunther,neu
+GUSTAVE_NPC,GUSTAVE_NPC,Gustave (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Gustave,neu
+GUY_NPC,GUY_NPC,Guy (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Guy,neu
+GWENDOLYN_NPC,GWENDOLYN_NPC,Gwendolyn (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Gwendolyn,neu
+GWYNNIE_NPC,GWYNNIE_NPC,Gwynnie (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Gwynnie,neu
+HATTIE_NPC,HATTIE_NPC,Hattie (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Hattie,neu
+HAYMITCH_NPC,HAYMITCH_NPC,Haymitch (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Haymitch,neu
+HELIA_NPC,HELIA_NPC,Helia (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Helia,neu
+HENDRIK_NPC,HENDRIK_NPC,Hendrik (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Hendrik,neu
+HENDRICK_NPC,HENDRICK_NPC,Hendrik (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Hendrik,neu
+HILDA_NPC,HILDA_NPC,Hilda (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Hilda,neu
+HINA_NPC,HINA_NPC,Hina (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Hina,neu
+HONEY_NPC,HONEY_NPC,Honey (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Honey,neu
+HOODED_OCCULTIST_NPC,HOODED_OCCULTIST_NPC,Hooded Occultist (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Hooded_Occultist,neu
+HOOTIE_NPC,HOOTIE_NPC,Hootie (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Hootie,neu
+HOPPITY_NPC,HOPPITY_NPC,Hoppity (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Hoppity,neu
+HORNUM_NPC,HORNUM_NPC,Hornum (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Hornum,neu
+HOUND_RIFT_NPC,HOUND_RIFT_NPC,Hound (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Hound,neu
+HUB_SELECTOR_NPC,HUB_SELECTOR_NPC,Hub Selector (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Hub_Selector,neu
+HUNGRY_HIKER_NPC,HUNGRY_HIKER_NPC,Hungry Hiker (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Hungry_Hiker,neu
+HUNTER_AVA_NPC,HUNTER_AVA_NPC,Hunter Ava (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Hunter_Ava,neu
+HUNTER_BILLY_NPC,HUNTER_BILLY_NPC,Hunter Billy (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Hunter_Billy,neu
+HUNTER_DENNIS_NPC,HUNTER_DENNIS_NPC,Hunter Dennis (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Hunter_Dennis,neu
+HUNTER_HARRY_NPC,HUNTER_HARRY_NPC,Hunter Harry (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Hunter_Harry,neu
+HUNTER_JASPER_NPC,HUNTER_JASPER_NPC,Hunter Jasper (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Hunter_Jasper,neu
+HUNTER_JEAN_NPC,HUNTER_JEAN_NPC,Hunter Jean (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Hunter_Jean,neu
+HUNTER_LENNARD_NPC,HUNTER_LENNARD_NPC,Hunter Lennard (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Hunter_Lennard,neu
+HUNTER_LUIGI_NPC,HUNTER_LUIGI_NPC,Hunter Luigi (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Hunter_Luigi,neu
+HUNTER_MCNEIL_NPC,HUNTER_MCNEIL_NPC,Hunter McNeil (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,,neu
+HUNTER_REEVES_NPC,HUNTER_REEVES_NPC,Hunter Reeves (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Hunter_Reeves,neu
+HUNTRESS_ALISSA_NPC,HUNTRESS_ALISSA_NPC,Huntress Alissa (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Huntress_Alissa,neu
+HUNTRESS_MELISSA_NPC,HUNTRESS_MELISSA_NPC,Huntress Melissa (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Huntress_Melissa,neu
+HUSBANDRY_MERCHANT_NPC,HUSBANDRY_MERCHANT_NPC,Husbandry Merchant (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Husbandry_Merchant,neu
+HYPIXEL_DISCORD_NPC,HYPIXEL_DISCORD_NPC,HYPIXEL DISCORD (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Hypixel_Discord,neu
+IAN_NPC,IAN_NPC,Ian (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Ian,neu
+IGOR_NPC,IGOR_NPC,Igor (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Igor,neu
+IGRUPAN_NPC,IGRUPAN_NPC,Igrupan (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Igrupan,neu
+IKE_NPC,IKE_NPC,Ike (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Ike,neu
+INVERTED_SIRIUS_RIFT_NPC,INVERTED_SIRIUS_RIFT_NPC,Inverted Sirius (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Inverted_Sirius,neu
+IRON_FORGER_NPC,IRON_FORGER_NPC,Iron Forger (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Iron_Forger,neu
+ISLAND_NPC,ISLAND_NPC,Island NPC,npc,NPCs,foraging,1,RARE,minecraft:polar_bear_spawn_egg,,TODO,"Spawn island NPCs for your private
+world! Right-Click one to edit its
+settings and add dialogue.
+❣ Requires Social Skill 5.
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Island_NPC,neu
+IVAN_NPC,IVAN_NPC,Ivan (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Ivan,neu
+IVY_NPC,IVY_NPC,Ivy (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Ivy,neu
+JACK_NPC,JACK_NPC,Jack (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Jack,neu
+JACOB_NPC,JACOB_NPC,Jacob (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Jacob,neu
+JACOBUS_NPC,JACOBUS_NPC,Jacobus (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Jacobus,neu
+JACQUELLE_RIFT_NPC,JACQUELLE_RIFT_NPC,Jacquelle (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Jacquelle,neu
+JADE_DRAGON_NPC,JADE_DRAGON_NPC,Jade Dragon (NPC),npc,NPCs,pet,1,,minecraft:skull,,TODO,"The Jade Dragon Pet can be purchased
+in the Dragon's Lair on the Galatea island.
+The pet starts out as an egg with no stats or perks,
+gaining them when it hatches at level 100.",,TODO,https://hypixelskyblock.minecraft.wiki/w/Jade_Dragon,neu
+JAEGER_NPC,JAEGER_NPC,Jaeger (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Jaeger,neu
+JAKE_NPC,JAKE_NPC,Jake (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Jake,neu
+JAMIE_NPC,JAMIE_NPC,Jamie (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Jamie,neu
+JAX_NPC,JAX_NPC,Jax (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Jax,neu
+JERRY_RIFT_NPC,JERRY_RIFT_NPC,Jerry (Rift NPC),npc,NPCs,"event,rift",1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Jerry,neu
+JIM_BOB_NPC,JIM_BOB_NPC,Jim Bob (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Jim_Bob,neu
+JIMMY_NPC,JIMMY_NPC,Jimmy (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Jimmy,neu
+JINE_NPC,JINE_NPC,Jine (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Jine,neu
+JOEY_MCPIZZA_RIFT_NPC,JOEY_MCPIZZA_RIFT_NPC,Joey McPizza (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Joey_McPizza,neu
+JONESY_NPC,JONESY_NPC,Jonesy (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Jonesy,neu
+JOTRAELINE_GREATFORGE_NPC,JOTRAELINE_GREATFORGE_NPC,Jotraeline Greatforge (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Jotraeline_Greatforge,neu
+JOYFUL_VIKING_NPC,JOYFUL_VIKING_NPC,Joyful Viking (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Joyful_Viking,neu
+JUNKER_JOEL_NPC,JUNKER_JOEL_NPC,Junker Joel (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Junker_Joel,neu
+KARIS_NPC,KARIS_NPC,Karis (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Karis,neu
+KAT_NPC,KAT_NPC,Kat (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Kat,neu
+KAT_RIFT_NPC,KAT_RIFT_NPC,Kat (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Kat,neu
+KAUS_NPC,KAUS_NPC,Kaus (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Kaus,neu
+KAY_RIFT_NPC,KAY_RIFT_NPC,Kay (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Kay,neu
+KERAN_NPC,KERAN_NPC,Keran (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Keran,neu
+KHEHARAD_NPC,KHEHARAD_NPC,Kheharad (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Kheharad,neu
+KIARA_NPC,KIARA_NPC,Kiara (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Kiara,neu
+KREVIUS_NPC,KREVIUS_NPC,Krevius (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Krevius,neu
+KUTRAL_NPC,KUTRAL_NPC,Kutral (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Kutral,neu
+KUUDRA_ARCHEOLOGIST_NPC,KUUDRA_ARCHEOLOGIST_NPC,Kuudra Archaeologist (NPC),npc,NPCs,"foraging,kuudra",1,,minecraft:skull,,TODO,,,,,neu
+KUUDRA_BELIEVER_NPC,KUUDRA_BELIEVER_NPC,Kuudra Believer (NPC),npc,NPCs,kuudra,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Kuudra_Believer,neu
+KUUDRA_GATEKEEPER_NPC,KUUDRA_GATEKEEPER_NPC,Kuudra Gatekeeper (NPC),npc,NPCs,kuudra,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Kuudra_Gatekeeper,neu
+KUUDRA_LOREMASTER_NPC,KUUDRA_LOREMASTER_NPC,Kuudra Loremaster (NPC),npc,NPCs,"kuudra,mining",1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Kuudra_Loremaster,neu
+KYSHA_NPC,KYSHA_NPC,Kysha (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Kysha,neu
+LAPIS_MINER_NPC,LAPIS_MINER_NPC,Lapis Miner (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Lapis_Miner,neu
+LASEA_NPC,LASEA_NPC,Lasea (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Lasea,neu
+LAZARUS_RIFT_NPC,LAZARUS_RIFT_NPC,Lazarus (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Lazarus,neu
+LAZY_MINER_NPC,LAZY_MINER_NPC,Lazy Miner (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Lazy_Miner,neu
+LEO_NPC,LEO_NPC,Leo (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Leo,neu
+LIAM_NPC,LIAM_NPC,Liam (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Liam,neu
+LIBRARIAN_NPC,LIBRARIAN_NPC,Librarian (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Librarian,neu
+LIFT_OPERATOR_NPC,LIFT_OPERATOR_NPC,Lift Operator (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Lift_Operator,neu
+LIZ_NPC,LIZ_NPC,Liz (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Liz,neu
+LONE_ADVENTURER_NPC,LONE_ADVENTURER_NPC,Lone Adventurer (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Lone_Adventurer,neu
+LONELY_PHILOSOPHER_NPC,LONELY_PHILOSOPHER_NPC,Lonely Philosopher (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Lonely_Philosopher,neu
+LORAS_NPC,LORAS_NPC,Loras (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Loras,neu
+LUCIUS_NPC,LUCIUS_NPC,Lucius (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Lucius,neu
+LUDLETH_NPC,LUDLETH_NPC,Ludleth (NPC),npc,NPCs,farming,1,,minecraft:skull,,TODO,"Only appears after completing their
+offer in The Garden.
+Garden Requirements:
+- Garden XV (15)
+- 100 Visitors served",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ludleth,neu
+LUKAS_THE_AQUARIST_NPC,LUKAS_THE_AQUARIST_NPC,Lukas the Aquarist (NPC),npc,NPCs,event,1,,minecraft:skull,,TODO,Only appears during Year of the Seal event.,,TODO,https://hypixelskyblock.minecraft.wiki/w/Lukas_the_Aquarist,neu
+LUMBER_JACK_NPC,LUMBER_JACK_NPC,Lumber Jack (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Lumber_Jack,neu
+LUMBER_MERCHANT_NPC,LUMBER_MERCHANT_NPC,Lumber Merchant (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Lumber_Merchant,neu
+LUMINA_NPC,LUMINA_NPC,Lumina (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Lumina,neu
+LYNN_NPC,LYNN_NPC,Lynn (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Lynn,neu
+LYS_NPC,LYS_NPC,Lys (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Lys,neu
+MAAIKE_NPC,MAAIKE_NPC,Maaike (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Maaike,neu
+MAD_REDSTONE_ENGINEER_NPC,MAD_REDSTONE_ENGINEER_NPC,Mad Redstone Engineer (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Mad_Redstone_Engineer,neu
+MADAME_ELEANOR_Q_GOLDSWORTH_I_RIFT_NPC,MADAME_ELEANOR_Q_GOLDSWORTH_I_RIFT_NPC,Madame Eleanor Q. Goldsworth I (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Madame_Eleanor_Q._Goldsworth_I,neu
+MADAME_ELEANOR_Q_GOLDSWORTH_II_RIFT_NPC,MADAME_ELEANOR_Q_GOLDSWORTH_II_RIFT_NPC,Madame Eleanor Q. Goldsworth II (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,,neu
+MADAME_ELEANOR_Q_GOLDSWORTH_III_NPC,MADAME_ELEANOR_Q_GOLDSWORTH_III_NPC,Madame Eleanor Q. Goldsworth III (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Madame_Eleanor_Q._Goldsworth_III,neu
+MADAME_ELEANOR_Q_GOLDSWORTH_IX_RIFT_NPC,MADAME_ELEANOR_Q_GOLDSWORTH_IX_RIFT_NPC,Madame Eleanor Q. Goldsworth IX (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,,neu
+MADAME_ELEANOR_Q_GOLDSWORTH_V_RIFT_NPC,MADAME_ELEANOR_Q_GOLDSWORTH_V_RIFT_NPC,Madame Eleanor Q. Goldsworth V (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Madame_Eleanor_Q._Goldsworth_V,neu
+MADAME_ELEANOR_Q_GOLDSWORTH_VII_RIFT_NPC,MADAME_ELEANOR_Q_GOLDSWORTH_VII_RIFT_NPC,Madame Eleanor Q. Goldsworth VII (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,,neu
+MADAME_ELEANOR_Q_GOLDSWORTH_X_RIFT_NPC,MADAME_ELEANOR_Q_GOLDSWORTH_X_RIFT_NPC,Madame Eleanor Q. Goldsworth X (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Madame_Eleanor_Q._Goldsworth_X,neu
+MADDOX_THE_SLAYER_NPC,MADDOX_THE_SLAYER_NPC,Maddox the Slayer (NPC),npc,NPCs,slayer,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Maddox_the_Slayer,neu
+MADDOX_THE_SLAYER_RIFT_NPC,MADDOX_THE_SLAYER_RIFT_NPC,Maddox the Slayer (Rift NPC),npc,NPCs,"rift,slayer",1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Maddox_the_Slayer,neu
+MAGE_EMISSARY_NPC,MAGE_EMISSARY_NPC,Mage Emissary (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Mage_Emissary,neu
+MALIK_NPC,MALIK_NPC,Malik (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Malik,neu
+MARCO_NPC,MARCO_NPC,Marco (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Marco,neu
+MARIGOLD_NPC,MARIGOLD_NPC,Marigold (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Marigold,neu
+MARTHOS_NPC,MARTHOS_NPC,Marthos (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Marthos,neu
+MARTIN_NPC,MARTIN_NPC,Martin (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Martin,neu
+MASON_NPC,MASON_NPC,Mason (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Mason,neu
+MASTER_TACTICIAN_NPC,MASTER_TACTICIAN_NPC,Master Tactician (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Master_Tactician,neu
+MASTER_TACTICIAN_FINK_RIFT_NPC,MASTER_TACTICIAN_FINK_RIFT_NPC,Master Tactician Fink (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Master_Tactician_Fink,neu
+MASTER_TACTICIAN_FUNK_NPC,MASTER_TACTICIAN_FUNK_NPC,Master Tactician Funk (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Master_Tactician_Funk,neu
+MASTER_TAO_NPC,MASTER_TAO_NPC,Master Tao (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Master_Tao,neu
+MATHS_ENJOYER_NPC,MATHS_ENJOYER_NPC,Maths Enjoyer (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Maths_Enjoyer,neu
+MAXIM_NPC,MAXIM_NPC,Maxim (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Maxim,neu
+MAXWELL_NPC,MAXWELL_NPC,Maxwell (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Maxwell,neu
+MAZAKALA_NPC,MAZAKALA_NPC,Mazakala (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Mazakala,neu
+MELANCHOLIC_VIKING_NPC,MELANCHOLIC_VIKING_NPC,Melancholic Viking (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Melancholic_Viking,neu
+MELODY_NPC,MELODY_NPC,Melody (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Melody,neu
+MICHAEL_NPC,MICHAEL_NPC,Michael (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Michael,neu
+MINE_MERCHANT_NPC,MINE_MERCHANT_NPC,Mine Merchant (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Mine_Merchant,neu
+MINIKLOON_NPC,MINIKLOON_NPC,Minikloon (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Minikloon,neu
+MIRIA_NPC,MIRIA_NPC,Miria (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Miria,neu
+MOBY_NPC,MOBY_NPC,Moby (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Moby,neu
+MOLE_RIFT_NPC,MOLE_RIFT_NPC,Mole (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Mole,neu
+MOLLIM_NPC,MOLLIM_NPC,Mollim (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Mollim,neu
+MORT_NPC,MORT_NPC,Mort (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Mort,neu
+MOTES_GRUBBER_RIFT_NPC,MOTES_GRUBBER_RIFT_NPC,Motes Grubber (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Motes_Grubber,neu
+MUSHROOM_GUY_NPC,MUSHROOM_GUY_NPC,Mushroom Guy (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Mushroom_Guy,neu
+NALL_NPC,NALL_NPC,Nall (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Nall,neu
+NEMO_NPC,NEMO_NPC,Nemo (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Nemo,neu
+NENE_RIFT_NPC,NENE_RIFT_NPC,Nene (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Nene,neu
+NICOLE_NPC,NICOLE_NPC,Nicole (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Nicole,neu
+ODAWA_NPC,ODAWA_NPC,Odawa (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Odawa,neu
+ODEN_NPC,ODEN_NPC,Oden (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Oden,neu
+ODEXAR_NPC,ODEXAR_NPC,Odexar (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Odexar,neu
+ODGER_NPC,ODGER_NPC,Odger (NPC),npc,NPCs,fishing,1,,minecraft:skull,,TODO,"He who keeps track of your unlocked Trophy Fish,
+allows you to filet them, and offers rewards.",,TODO,https://hypixelskyblock.minecraft.wiki/w/Odger,neu
+OEN_NPC,OEN_NPC,Oen (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Oen,neu
+OFFEA_NPC,OFFEA_NPC,Offea (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Offea,neu
+OLD_ELECTION_BOX_RIFT_NPC,OLD_ELECTION_BOX_RIFT_NPC,Old Election Box (Rift NPC),npc,NPCs,rift,1,,minecraft:noteblock,,TODO,,,,,neu
+OLD_MAN_GARRY_NPC,OLD_MAN_GARRY_NPC,Old Man Garry (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Old_Man_Garry,neu
+OLD_SHAMAN_NYKO_NPC,OLD_SHAMAN_NYKO_NPC,Old Shaman Nyko (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Old_Shaman_Nyko,neu
+OLD_TIMER_RIFT_NPC,OLD_TIMER_RIFT_NPC,Old Timer (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Old_Timer,neu
+OPHELIA_NPC,OPHELIA_NPC,Ophelia (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Ophelia,neu
+ORINGO_NPC,ORINGO_NPC,Oringo (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Oringo,neu
+OZANNE_NPC,OZANNE_NPC,Ozanne (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Ozanne,neu
+PABLO_NPC,PABLO_NPC,Pablo (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Pablo,neu
+PAM_NPC,PAM_NPC,Pam (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Pam,neu
+PAT_NPC,PAT_NPC,Pat (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Pat,neu
+PEARL_DEALER_NPC,PEARL_DEALER_NPC,Pearl Dealer (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Pearl_Dealer,neu
+PESTHUNTER_PHILLIP_NPC,PESTHUNTER_PHILLIP_NPC,Pesthunter Phillip (NPC),npc,NPCs,farming,1,,minecraft:skull,,TODO,"Using Pests as currency, purchase
+a variety of bits 'n bobs that Phillip
+has held onto over the years!",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pesthunter_Phillip,neu
+PHASER_RIFT_NPC,PHASER_RIFT_NPC,Phaser (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Phaser,neu
+PIG_SHOP_NPC,PIG_SHOP_NPC,Pig Shop (NPC),npc,NPCs,event,1,,minecraft:skull,,TODO,Only appears during Year of the Pig event.,,TODO,https://hypixelskyblock.minecraft.wiki/w/Pig_Shop,neu
+PLENK_NPC,PLENK_NPC,Plenk (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Plenk,neu
+PLUMBER_JOE_NPC,PLUMBER_JOE_NPC,Plumber Joe (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Plumber_Joe,neu
+PLUMBER_JOE_RIFT_NPC,PLUMBER_JOE_RIFT_NPC,Plumber Joe (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Plumber_Joe,neu
+POMTAIR_NPC,POMTAIR_NPC,Pomtair (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Pomtair,neu
+PORC_NPC,PORC_NPC,Porc (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Porc,neu
+PORHTAL_RIFT_NPC,PORHTAL_RIFT_NPC,Porhtal (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Porhtal,neu
+POUNCE_NPC,POUNCE_NPC,Pounce (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Pounce,neu
+PRIE_NPC,PRIE_NPC,Prie (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Prie,neu
+PROFESSOR_WYND_NPC,PROFESSOR_WYND_NPC,Professor Wynd (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Professor_Wynd,neu
+PROTESTER_CREED_RIFT_NPC,PROTESTER_CREED_RIFT_NPC,Protester Creed (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,,neu
+PROTESTER_DUST_RIFT_NPC,PROTESTER_DUST_RIFT_NPC,Protester Dust (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,,neu
+PROTESTER_FRANKIE_RIFT_NPC,PROTESTER_FRANKIE_RIFT_NPC,Protester Frankie (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,,neu
+PROTESTER_HARRIETTE_RIFT_NPC,PROTESTER_HARRIETTE_RIFT_NPC,Protester Harriette (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,,neu
+PROTESTER_SOMA_RIFT_NPC,PROTESTER_SOMA_RIFT_NPC,Protester Soma (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,,neu
+PROTESTER_STAIN_RIFT_NPC,PROTESTER_STAIN_RIFT_NPC,Protester Stain (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,,neu
+PROTESTER_VIOLETTA_RIFT_NPC,PROTESTER_VIOLETTA_RIFT_NPC,Protester Violetta (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,,neu
+PUZZLER_NPC,PUZZLER_NPC,Puzzler (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Puzzler,neu
+QUEEN_MISMYLA_NPC,QUEEN_MISMYLA_NPC,Queen Mismyla (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Queen_Mismyla,neu
+QUEEN_NYX_NPC,QUEEN_NYX_NPC,Queen Nyx (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Queen_Nyx,neu
+REDSTONE_MINER_NPC,REDSTONE_MINER_NPC,Redstone Miner (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Redstone_Miner,neu
+REED_RIFT_NPC,REED_RIFT_NPC,Reed (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Reed,neu
+RESEARCHER_BERYL_NPC,RESEARCHER_BERYL_NPC,Researcher Beryl (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Researcher_Beryl,neu
+RESEARCHER_BETTY_NPC,RESEARCHER_BETTY_NPC,Researcher Betty (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Researcher_Betty,neu
+RESEARCHER_GILBERT_NPC,RESEARCHER_GILBERT_NPC,Researcher Gilbert (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Researcher_Gilbert,neu
+RESEARCHER_JESSICA_NPC,RESEARCHER_JESSICA_NPC,Researcher Jessica (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Researcher_Jessica,neu
+RESEARCHER_KAY_NPC,RESEARCHER_KAY_NPC,Researcher Kay (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Researcher_Kay,neu
+RESEARCHER_LILY_NPC,RESEARCHER_LILY_NPC,Researcher Lily (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Researcher_Lily,neu
+RESEARCHER_RIBERY_NPC,RESEARCHER_RIBERY_NPC,Researcher Ribery (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Researcher_Ribery,neu
+RESEARCHER_TAY_NPC,RESEARCHER_TAY_NPC,Researcher Tay (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Researcher_Tay,neu
+RESEARCHER_TIMMY_NPC,RESEARCHER_TIMMY_NPC,Researcher Timmy (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Researcher_Timmy,neu
+RESEARCHER_TINA_NPC,RESEARCHER_TINA_NPC,Researcher Tina (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Researcher_Tina,neu
+ROYAL_RESIDENT_NEIGHBOR_NPC,ROYAL_RESIDENT_NEIGHBOR_NPC,Resident Neighbor (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Resident_Neighbor,neu
+ROYAL_RESIDENT_SNOOTY_NPC,ROYAL_RESIDENT_SNOOTY_NPC,Resident Snooty (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Resident_Snooty,neu
+RHANORA_NPC,RHANORA_NPC,Rhanora (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Rhanora,neu
+RHYS_NPC,RHYS_NPC,Rhys (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Rhys,neu
+RICHARD_NPC,RICHARD_NPC,Richard (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Richard,neu
+RICK_NPC,RICK_NPC,Rick (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Rick,neu
+RODDY_NPC,RODDY_NPC,Roddy (NPC),npc,NPCs,fishing,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Roddy,neu
+ROGER_RIFT_NPC,ROGER_RIFT_NPC,Roger (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Roger,neu
+ROLLIM_NPC,ROLLIM_NPC,Rollim (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Rollim,neu
+RORNORA_NPC,RORNORA_NPC,Rornora (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,,neu
+ROSEMARY_NPC,ROSEMARY_NPC,Rosemary (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Rosemary,neu
+ROSETTA_NPC,ROSETTA_NPC,Rosetta (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Rosetta,neu
+ROY_RIFT_NPC,ROY_RIFT_NPC,Roy (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Roy,neu
+ROYAL_RESIDENT_NPC,ROYAL_RESIDENT_NPC,Royal Resident (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Royal_Resident,neu
+RULENOR_NPC,RULENOR_NPC,Rulenor (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Rulenor,neu
+RUSTY_NPC,RUSTY_NPC,Rusty (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Rusty,neu
+RYAN_NPC,RYAN_NPC,Ryan (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Ryan,neu
+RYU_NPC,RYU_NPC,Ryu (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Ryu,neu
+SAD_JACQUELLE_RIFT_NPC,SAD_JACQUELLE_RIFT_NPC,Sad Jacquelle (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Sad_Jacquelle,neu
+SAFARI_MANAGER_NPC,SAFARI_MANAGER_NPC,Safari Manager (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Safari_Manager,neu
+SAFARI_RECEPTIONIST_NPC,SAFARI_RECEPTIONIST_NPC,Safari Receptionist (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Safari_Receptionist,neu
+SAFARI_SHILL_NPC,SAFARI_SHILL_NPC,Safari Shill (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Safari_Shill,neu
+SALESMAN_NPC,SALESMAN_NPC,Salesman (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Salesman,neu
+SALVAGE_OLD_ATTRIBUTES_NPC,SALVAGE_OLD_ATTRIBUTES_NPC,Salvage Old Attributes (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Salvage_Old_Attributes,neu
+SANGER_NPC,SANGER_NPC,Sanger (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Sanger,neu
+SARGWYN_NPC,SARGWYN_NPC,Sargwyn (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Sargwyn,neu
+SAWYER_NPC,SAWYER_NPC,Sawyer (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Sawyer,neu
+SCOOP_NPC,SCOOP_NPC,Scoop (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Scoop,neu
+SCOUT_PLINIUS_NPC,SCOUT_PLINIUS_NPC,Scout Plinius (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Scout_Plinius,neu
+SCOUT_SCARDIUS_NPC,SCOUT_SCARDIUS_NPC,Scout Scardius (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Scout_Scardius,neu
+SECURITY_CLERK_NPC,SECURITY_CLERK_NPC,Security Clerk (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Security_Clerk,neu
+SEFFEA_NPC,SEFFEA_NPC,Seffea (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Seffea,neu
+SELENAR_NPC,SELENAR_NPC,Selenar (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Selenar,neu
+SERAPHINE_RIFT_NPC,SERAPHINE_RIFT_NPC,Seraphine (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Seraphine,neu
+SEYMOUR_NPC,SEYMOUR_NPC,Seymour (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Seymour,neu
+SEYMOUR_RIFT_NPC,SEYMOUR_RIFT_NPC,Seymour (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Seymour,neu
+SHAGGY_NPC,SHAGGY_NPC,Shaggy (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Shaggy,neu
+SHANIA_NPC,SHANIA_NPC,Shania (NPC),npc,NPCs,,1,,minecraft:spawn_egg,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Shania,neu
+SHANIA_RIFT_NPC,SHANIA_RIFT_NPC,Shania (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Shania,neu
+SHENS_AGENT_NPC,SHENS_AGENT_NPC,Shen's Agent (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Shen%27s_Agent,neu
+SHEPHERD_NPC,SHEPHERD_NPC,Shepherd (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Shepherd,neu
+SHERRY_NPC,SHERRY_NPC,Sherry (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Sherry,neu
+SHIFTED_RIFT_NPC,SHIFTED_RIFT_NPC,Shifted (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Shifted,neu
+SHIFTY_NPC,SHIFTY_NPC,Shifty (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Shifty,neu
+SILNAR_NPC,SILNAR_NPC,Silnar (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Silnar,neu
+SIRIH_NPC,SIRIH_NPC,Sirih (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Sirih,neu
+SIRIUS_NPC,SIRIUS_NPC,Sirius (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,"Only appears every 3 SkyBlock
+Days in the Wilderness.
+(Every hour, at XX:55)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Sirius,neu
+SKYBLOCK_ANIMATION_NPC,SKYBLOCK_ANIMATION_NPC,Skyblock Animation (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,,neu
+SKYMART_NPC,SKYMART_NPC,SkyMart (NPC),npc,NPCs,fishing,1,,minecraft:emerald,,TODO,"Browse the wide variety of
+products SkyMart has to offer.
+We are not responsible for any
+injuries, accidents, headaches,
+paper-cuts or sudden outburst of
+tears. SkyMart wishes you happy
+shopping.",,TODO,https://hypixelskyblock.minecraft.wiki/w/Skymart,neu
+SMITHMONGER_NPC,SMITHMONGER_NPC,Smithmonger (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Smithmonger,neu
+SORCERER_OKRON_RIFT_NPC,SORCERER_OKRON_RIFT_NPC,Sorcerer Okron (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Sorcerer_Okron,neu
+SPACEMAN_NPC,SPACEMAN_NPC,Spaceman (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Spaceman,neu
+SPIDER_TAMER_NPC,SPIDER_TAMER_NPC,Spider Tamer (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Spider_Tamer,neu
+ST_JERRY_NPC,ST_JERRY_NPC,St. Jerry (NPC),npc,NPCs,event,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/St._Jerry,neu
+STELLA_NPC,STELLA_NPC,Stella (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Stella,neu
+STRUX_NPC,STRUX_NPC,Strux (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Strux,neu
+SUN_GECKO_ESSENCE_SHOP_NPC,SUN_GECKO_ESSENCE_SHOP_NPC,Sun Gecko Essence Shop (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Sun_Gecko_Essence_Shop,neu
+SUSAN_NPC,SUSAN_NPC,Susan (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Susan,neu
+SUUS_NPC,SUUS_NPC,Suus (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Suus,neu
+SWOOP_NPC,SWOOP_NPC,Swoop (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Swoop,neu
+TAL_KER_NPC,TAL_KER_NPC,Tal Ker (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Tal_Ker,neu
+TALBOT_NPC,TALBOT_NPC,Talbot (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Talbot,neu
+TALIA_NPC,TALIA_NPC,Talia (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Talia,neu
+TAMMY_NPC,TAMMY_NPC,Tammy (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Tammy,neu
+TARWEN_NPC,TARWEN_NPC,Tarwen (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Tarwen,neu
+TAYLOR_NPC,TAYLOR_NPC,Taylor (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Taylor,neu
+TAYLOR_RIFT_NPC,TAYLOR_RIFT_NPC,Taylor (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Taylor,neu
+TEDDY_NPC,TEDDY_NPC,Teddy (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Teddy,neu
+TEL_KAR_RIFT_NPC,TEL_KAR_RIFT_NPC,Tel Kar (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Tel_Kar,neu
+TERRY_NPC,TERRY_NPC,Terry (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Terry,neu
+THE_HANDLER_NPC,THE_HANDLER_NPC,The Handler (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/The_Handler,neu
+LOTUS_EATER_NPC,LOTUS_EATER_NPC,The Lotus Eater (NPC),npc,NPCs,,1,,minecraft:paper,,TODO,"Appears after throwing 4 Frogcoin in
+to the water in the Lotus Eater's Cave.
+Ribbit!",,TODO,https://hypixelskyblock.minecraft.wiki/w/The_Lotus_Eater,neu
+THONDIN_NPC,THONDIN_NPC,Thondin (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,"Only appears during Cult of the
+Fallen Star meetings.",,TODO,https://hypixelskyblock.minecraft.wiki/w/Thondin,neu
+TIA_THE_FAIRY_NPC,TIA_THE_FAIRY_NPC,Tia the Fairy (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Tia_the_Fairy,neu
+TILUS_NPC,TILUS_NPC,Tilus (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Tilus,neu
+TOM_NPC,TOM_NPC,Tom (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Tom,neu
+TOMIOKA_NPC,TOMIOKA_NPC,Tomioka (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Tomioka,neu
+TONY_SHOP_NPC,TONY_SHOP_NPC,Tony (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Tony,neu
+TREASURE_HUNTER_NPC,TREASURE_HUNTER_NPC,Treasure Hunter (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Treasure_Hunter,neu
+TREEHUGGER_TIMOTHY_NPC,TREEHUGGER_TIMOTHY_NPC,Treehugger Timothy (NPC),npc,NPCs,foraging,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Treehugger_Timothy,neu
+TREVOR_NPC,TREVOR_NPC,Trevor (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Trevor,neu
+TRINITY_NPC,TRINITY_NPC,Trinity (NPC),npc,NPCs,dungeon,1,,minecraft:skull,,TODO,Found in The Catacombs.,,TODO,https://hypixelskyblock.minecraft.wiki/w/Trinity,neu
+TRUU_NPC,TRUU_NPC,Truu (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Truu,neu
+TTEMME_RD_RIFT_NPC,TTEMME_RD_RIFT_NPC,ttemme .rD (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,,neu
+TYASHOI_ALCHEMIST_NPC,TYASHOI_ALCHEMIST_NPC,Tyashoi Alchemist (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,"Only appears during The Great Spook
+in October.",,TODO,https://hypixelskyblock.minecraft.wiki/w/Tyashoi_Alchemist,neu
+TYBALT_RIFT_NPC,TYBALT_RIFT_NPC,Tybalt (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Tybalt,neu
+TYZZO_NPC,TYZZO_NPC,Tyzzo (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Tyzzo,neu
+UBIK_VON_NEUMANN_RIFT_NPC,UBIK_VON_NEUMANN_RIFT_NPC,Ubik Von Neumann (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Ubik_Von_Neumann,neu
+UDEL_NPC,UDEL_NPC,Udel (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Udel,neu
+UDIUM_NPC,UDIUM_NPC,Udium (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Udium,neu
+ULYN_NPC,ULYN_NPC,Ulyn (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Ulyn,neu
+VAERI_NPC,VAERI_NPC,Vaeri (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Vaeri,neu
+VANESSA_NPC,VANESSA_NPC,Vanessa (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Vanessa,neu
+VARGUL_NPC,VARGUL_NPC,Vargul (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,"Only appears during The Great Spook
+in October.",,TODO,https://hypixelskyblock.minecraft.wiki/w/Vargul,neu
+VELYNA_NPC,VELYNA_NPC,Velyna (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Velyna,neu
+VESUVIUS_NPC,VESUVIUS_NPC,Vesuvius (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Vesuvius,neu
+VEX_NPC,VEX_NPC,Vex (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Vex,neu
+VINCENT_NPC,VINCENT_NPC,Vincent (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Vincent,neu
+VREIKE_RIFT_NPC,VREIKE_RIFT_NPC,Vreike (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Vreike,neu
+VULCAN_NPC,VULCAN_NPC,Vulcan (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Vulcan,neu
+WALTER_NPC,WALTER_NPC,Walter (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Walter,neu
+WEAPONSMITH_NPC,WEAPONSMITH_NPC,Weaponsmith (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Weaponsmith,neu
+WEIRD_WIZARD_RIFT_NPC,WEIRD_WIZARD_RIFT_NPC,Weird Wizard (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,,neu
+WINDMILL_OPERATOR_NPC,WINDMILL_OPERATOR_NPC,Windmill Operator (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Windmill_Operator,neu
+WINONA_NPC,WINONA_NPC,Winona (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Winona,neu
+WIZARD_NPC,WIZARD_NPC,Wizard (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Wizard,neu
+WIZARDS_ASSISTANT_NPC,WIZARDS_ASSISTANT_NPC,Wizard's Assistant (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Wizard%27s_Assistant,neu
+WOOL_WEAVER_NPC,WOOL_WEAVER_NPC,Wool Weaver (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Wool_Weaver,neu
+YOINK_NPC,YOINK_NPC,Yoink (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Yoink,neu
+YOSHUA_RIFT_NPC,YOSHUA_RIFT_NPC,Yoshua (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Yoshua,neu
+ZARINA_NPC,ZARINA_NPC,Zarina (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Zarina,neu
+ZIRI_NPC,ZIRI_NPC,Ziri (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Ziri,neu
+ZODD_NPC,ZODD_NPC,Zodd (NPC),npc,NPCs,dungeon,1,,minecraft:skull,,TODO,Found in The Catacombs.,,TODO,https://hypixelskyblock.minecraft.wiki/w/Zodd,neu
+ZOG_NPC,ZOG_NPC,Zog (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Zog,neu

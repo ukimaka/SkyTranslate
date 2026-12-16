@@ -1,0 +1,2770 @@
+id,base_id,name_en,kind,category,tags,variants,tier,itemid,ru_name,name_status,lore_en,ru_lore,lore_status,wiki_url,source
+ATTRIBUTE_SHARD_PICKAXE_COOLDOWN;1,ATTRIBUTE_SHARD_PICKAXE_COOLDOWN,Abyssal Miner Shard,item,Attribute Shards,"foraging,mining",1,,minecraft:skull,,NONE,"Pickaxe Cooldown I
+Reduces the cooldown of your
+Pickaxe Ability by +1%.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 15.
+EPIC WATER SHARD (ID E8)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Abyssal_Miner_Shard,neu
+ATTRIBUTE_SHARD_WIND_ELEMENTAL;1,ATTRIBUTE_SHARD_WIND_ELEMENTAL,Aero Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Wind Elemental I
+Grants +1  Strength.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 15.
+EPIC COMBAT SHARD (ID E3)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Aero_Shard,neu
+ATTRIBUTE_SHARD_ECHO_OF_RESISTANCE;1,ATTRIBUTE_SHARD_ECHO_OF_RESISTANCE,Alligator Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Echo of Resistance I
+Your Resistance Attributes are +2%
+stronger.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 15.
+EPIC COMBAT SHARD (ID E6)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Alligator_Shard,neu
+ATTRIBUTE_SHARD_WINGS_OF_DESTINY;1,ATTRIBUTE_SHARD_WINGS_OF_DESTINY,Ananke Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Wings of Destiny I
+Increases the odds of finding
+Ananke Feathers by +2%.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 20.
+LEGENDARY COMBAT SHARD (ID L24)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ananke_Shard,neu
+ATTRIBUTE_SHARD_QUEEN_TRACKER;1,ATTRIBUTE_SHARD_QUEEN_TRACKER,Ant Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Queen Tracker I
+Grants +0.5  Tracking towards
+Queen Ants.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON FOREST SHARD (ID C40)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ant_Shard,neu
+ATTRIBUTE_SHARD_FLOOR_FORTUNE;1,ATTRIBUTE_SHARD_FLOOR_FORTUNE,Anteater Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Floor Fortune I
+Grants a +0.1% chance to gain
+double loot from Floor Drops.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE FOREST SHARD (ID R70)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Anteater_Shard,neu
+ATTRIBUTE_SHARD_VETERAN;1,ATTRIBUTE_SHARD_VETERAN,Apex Dragon Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Veteran I
+Grants +1 ☯ Combat Wisdom.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+LEGENDARY COMBAT SHARD (ID L33)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Apex_Dragon_Shard,neu
+ATTRIBUTE_SHARD_SPIDER_ESSENCE;1,ATTRIBUTE_SHARD_SPIDER_ESSENCE,Arachne Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Essence of Arthropods I
+Gain +1% more Spider Essence.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE COMBAT SHARD (ID R24)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Arachne_Shard,neu
+ATTRIBUTE_SHARD_BATTLE_ARACHNID;1,ATTRIBUTE_SHARD_BATTLE_ARACHNID,Areita Shard,item,Attribute Shards,"pet,slayer",1,,minecraft:skull,,NONE,"Battle Arachnid I
+Your Spider Pet and Tarantula Pet
+gain +2  Crit Damage.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON COMBAT SHARD (ID U45)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Areita_Shard,neu
+ATTRIBUTE_SHARD_FOREST_STRENGTH;1,ATTRIBUTE_SHARD_FOREST_STRENGTH,Azure Shard,item,Attribute Shards,"foraging,mining",1,,minecraft:skull,,NONE,"Forest Strength I
+Grants +5  Strength while on
+Foraging Islands.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON WATER SHARD (ID C29)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Azure_Shard,neu
+ATTRIBUTE_SHARD_BATTLE_TRACKER;1,ATTRIBUTE_SHARD_BATTLE_TRACKER,Badger Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Battle Tracker I
+Grants +0.5  Tracking while on
+Combat Islands.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE FOREST SHARD (ID R40)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Badger_Shard,neu
+ATTRIBUTE_SHARD_DEEP_TECHNIQUE;1,ATTRIBUTE_SHARD_DEEP_TECHNIQUE,Bal Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Deep Technique I
+Each block you mine has a +1%
+chance to grant 1 extra  Pristine
+for that block.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 15.
+EPIC COMBAT SHARD (ID E15)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bal_Shard,neu
+ATTRIBUTE_SHARD_ANIMAL_EXPERTISE;1,ATTRIBUTE_SHARD_ANIMAL_EXPERTISE,Bambloom Shard,item,Attribute Shards,"foraging,mining",1,,minecraft:skull,,NONE,"Animal Expertise I
+Grants +10  Foraging Fortune.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE FOREST SHARD (ID R4)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bambloom_Shard,neu
+ATTRIBUTE_SHARD_STRONG_ARMS;1,ATTRIBUTE_SHARD_STRONG_ARMS,Bambuleaf Shard,item,Attribute Shards,"foraging,mining",1,,minecraft:skull,,NONE,"Strong Arms I
+Your Axe gains +3  Sweep on
+throws.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON FOREST SHARD (ID U25)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bambuleaf_Shard,neu
+ATTRIBUTE_SHARD_WARRIOR;1,ATTRIBUTE_SHARD_WARRIOR,Barbarian Duke X Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Warrior I
+Increases melee damage dealt by
++2.5%.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+EPIC COMBAT SHARD (ID E27)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Barbarian_Duke_X_Shard,neu
+ATTRIBUTE_SHARD_HUNTERS_SUPPRESS;1,ATTRIBUTE_SHARD_HUNTERS_SUPPRESS,Basilisk Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Hunter's Suppress I
+Lassos deplete Stamina +2% faster.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 15.
+EPIC COMBAT SHARD (ID E9)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Basilisk_Shard,neu
+ATTRIBUTE_SHARD_COMPOST_SPEED;1,ATTRIBUTE_SHARD_COMPOST_SPEED,Bayou Sludge Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Compost Speed I
+Your Composter works +1% faster.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON WATER SHARD (ID U44)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bayou_Sludge_Shard,neu
+ATTRIBUTE_SHARD_LATHERING_GREED;1,ATTRIBUTE_SHARD_LATHERING_GREED,Beeheemoth Shard,item,Attribute Shards,"foraging,mining",1,,minecraft:skull,,NONE,"Lathering Greed I
+Gain +10% more Honeycomb from
+hunting mobs spawned from Trees
+lathered with Honeycomb.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 15.
+EPIC FOREST SHARD (ID E52)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Beeheemoth_Shard,neu
+ATTRIBUTE_SHARD_CROP_BUG;1,ATTRIBUTE_SHARD_CROP_BUG,Beetle Shard,item,Attribute Shards,"farming,mining",1,,minecraft:skull,,NONE,"Crop Bug I
+Grants +1  Overbloom which
+increases your chances of dropping
+RARE CROPS.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE FOREST SHARD (ID R16)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Beetle_Shard,neu
+ATTRIBUTE_SHARD_BLAZING_RESISTANCE;1,ATTRIBUTE_SHARD_BLAZING_RESISTANCE,Bezal Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Blazing Resistance I
+Grants +4  Defense against 
+Infernal mobs.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON COMBAT SHARD (ID C30)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bezal_Shard,neu
+ATTRIBUTE_SHARD_FROZEN_FORTUNE;1,ATTRIBUTE_SHARD_FROZEN_FORTUNE,Billygoat Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Frozen Fortune I
+Grants +0.5  Magic Find on 
+Frozen mobs.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE COMBAT SHARD (ID R78)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Billygoat_Shard,neu
+ATTRIBUTE_SHARD_YUMMY;1,ATTRIBUTE_SHARD_YUMMY,Birries Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Yummy I
+Grants a +10% chance to drop
+double Berries and Sea Lumies.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON WATER SHARD (ID C17)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Birries_Shard,neu
+ATTRIBUTE_SHARD_COOKIE_EATER;1,ATTRIBUTE_SHARD_COOKIE_EATER,Bitbug Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Cookie Eater I
+5% of your Booster Cookie Bits are
+gained up front.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE FOREST SHARD (ID R25)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bitbug_Shard,neu
+ATTRIBUTE_SHARD_ARTHROPOD_FORTUNE;1,ATTRIBUTE_SHARD_ARTHROPOD_FORTUNE,Black Widow Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Arthropod Fortune I
+Grants +0.5  Magic Find against 
+Arthropod mobs.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE COMBAT SHARD (ID R87)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Black_Widow_Shard,neu
+ATTRIBUTE_SHARD_SNOW_ELEMENTAL;1,ATTRIBUTE_SHARD_SNOW_ELEMENTAL,Blizzard Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Snow Elemental I
+Grants +1  Intelligence.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+LEGENDARY WATER SHARD (ID L2)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Blizzard_Shard,neu
+ATTRIBUTE_SHARD_BARTENDER_DISCOUNT;1,ATTRIBUTE_SHARD_BARTENDER_DISCOUNT,Bloodbat Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Bartender Discount I
+Reduces the cost of items in the
+Bartender's Shop by +1%.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON FOREST SHARD (ID U64)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bloodbat_Shard,neu
+ATTRIBUTE_SHARD_OUTSTANDING_FISHER;1,ATTRIBUTE_SHARD_OUTSTANDING_FISHER,Blue Crab Shard,item,Attribute Shards,"fishing,mining",1,,minecraft:skull,,NONE,"Outstanding Fisher I
+Treasure catches are +1% more
+likely to be OUTSTANDING.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 15.
+EPIC WATER SHARD (ID E23)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Blue_Crab_Shard,neu
+ATTRIBUTE_SHARD_AIRBORNE_RESISTANCE;1,ATTRIBUTE_SHARD_AIRBORNE_RESISTANCE,Blue Jay Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Airborne Resistance I
+Grants +4  Defense against 
+Airborne mobs.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON FOREST SHARD (ID C58)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Blue_Jay_Shard,neu
+ATTRIBUTE_SHARD_AIRBORNE_RULER;1,ATTRIBUTE_SHARD_AIRBORNE_RULER,Bluebird Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Airborne Ruler I
+Grants +3% more  Damage against
+ Airborne mobs.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+UNCOMMON FOREST SHARD (ID U46)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bluebird_Shard,neu
+ATTRIBUTE_SHARD_HUNTER;1,ATTRIBUTE_SHARD_HUNTER,Bogged Shard,item,Attribute Shards,fishing,1,,minecraft:skull,,NONE,"Creature Fisher I
+Grants +0.5  Sea Creature Chance.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON WATER SHARD (ID C14)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bogged_Shard,neu
+ATTRIBUTE_SHARD_LIGHTNING_ELEMENTAL;1,ATTRIBUTE_SHARD_LIGHTNING_ELEMENTAL,Bolt Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Lightning Elemental I
+Grants +1  Strength.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE COMBAT SHARD (ID R3)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bolt_Shard,neu
+ATTRIBUTE_SHARD_CATACOMBS_EXPLORER;1,ATTRIBUTE_SHARD_CATACOMBS_EXPLORER,Bonzo Shard,item,Attribute Shards,"dungeon,mining",1,,minecraft:skull,,NONE,"Catacombs Explorer I
+Grants +1% more Catacombs XP.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 15.
+EPIC COMBAT SHARD (ID E51)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bonzo_Shard,neu
+ATTRIBUTE_SHARD_OWL_FRIEND;1,ATTRIBUTE_SHARD_OWL_FRIEND,Boreal Owl Shard,item,Attribute Shards,"mining,pet",1,,minecraft:skull,,NONE,"Owl Friend I
+Your pets gain +2% more Pet EXP
+from Fann.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON FOREST SHARD (ID C34)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Boreal_Owl_Shard,neu
+ATTRIBUTE_SHARD_WOOD_ELEMENTAL;1,ATTRIBUTE_SHARD_WOOD_ELEMENTAL,Bramble Shard,item,Attribute Shards,"foraging,mining",1,,minecraft:skull,,NONE,"Wood Elemental I
+Grants +2  Health.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON FOREST SHARD (ID U1)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bramble_Shard,neu
+ATTRIBUTE_SHARD_ARCANE_RESISTANCE;1,ATTRIBUTE_SHARD_ARCANE_RESISTANCE,Brineling Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Arcane Resistance I
+Grants +4  Defense against 
+Arcane mobs.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON WATER SHARD (ID C47)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Brineling_Shard,neu
+ATTRIBUTE_SHARD_BERRY_ENJOYER;1,ATTRIBUTE_SHARD_BERRY_ENJOYER,Bullfrog Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Berry Enjoyer I
+Berries have a +10% chance to
+grant you double points in Starlyn
+Contests.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE WATER SHARD (ID R47)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bullfrog_Shard,neu
+ATTRIBUTE_SHARD_CHOCOLATE_SPEED;1,ATTRIBUTE_SHARD_CHOCOLATE_SPEED,Bunbun Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Chocolate Speed I
+Increases your Chocolate Factory
+speed by +0.25%.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON FOREST SHARD (ID C61)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bunbun_Shard,neu
+ATTRIBUTE_SHARD_ECHO_OF_RULER;1,ATTRIBUTE_SHARD_ECHO_OF_RULER,Caiman Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Echo of Ruler I
+Your Ruler Attributes are +2%
+stronger.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 15.
+EPIC COMBAT SHARD (ID E30)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Caiman_Shard,neu
+ATTRIBUTE_SHARD_RABBIT_CREW;1,ATTRIBUTE_SHARD_RABBIT_CREW,Carrot King Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Rabbit Crew I
+Your Chocolate Factory gains +5
+more Chocolate per second.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE WATER SHARD (ID R38)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Carrot_King_Shard,neu
+ATTRIBUTE_SHARD_TORRENT_ELEMENTAL;1,ATTRIBUTE_SHARD_TORRENT_ELEMENTAL,Cascade Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Torrent Elemental I
+Grants +1  Intelligence.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+RARE WATER SHARD (ID R2)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Cascade_Shard,neu
+ATTRIBUTE_SHARD_CAVE_FISHING;1,ATTRIBUTE_SHARD_CAVE_FISHING,Cavernfish Shard,item,Attribute Shards,"fishing,mining",1,,minecraft:skull,,NONE,"Cave Fishing I
+Grants +3  Fishing Speed while on
+Mining Islands.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON WATER SHARD (ID C41)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Cavernfish_Shard,neu
+ATTRIBUTE_SHARD_CAVERN_WISDOM;1,ATTRIBUTE_SHARD_CAVERN_WISDOM,Cavernshade Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Cavern Wisdom I
+Grants +0.5 ☯ Mining Wisdom.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 15.
+EPIC COMBAT SHARD (ID E36)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Cavernshade_Shard,neu
+ATTRIBUTE_SHARD_REPTILOID;1,ATTRIBUTE_SHARD_REPTILOID,Chameleon Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Reptiloid I
+Fusing a Chameleon with a Shard
+grants the next 3 Shards from that
+Shard's ID line as a result.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+LEGENDARY FOREST SHARD (ID L4)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Chameleon_Shard,neu
+ATTRIBUTE_SHARD_BAYOU_TREASURE;1,ATTRIBUTE_SHARD_BAYOU_TREASURE,Cheeky Tiki Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Bayou Treasure I
+Grants +0.1  Treasure Chance
+while in the Backwater Bayou.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON COMBAT SHARD (ID U69)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Cheeky_Tiki_Shard,neu
+ATTRIBUTE_SHARD_SKELETAL_RULER;1,ATTRIBUTE_SHARD_SKELETAL_RULER,Chill Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Skeletal Ruler I
+Increase damage to  Skeletal mobs
+by +3%.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON COMBAT SHARD (ID C12)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Chill_Shard,neu
+ATTRIBUTE_SHARD_RABBIT_YOUTH;1,ATTRIBUTE_SHARD_RABBIT_YOUTH,Chocobun Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Rabbit Youth I
+Rabbit Bro, Cousin, and Sis can have
++1 extra levels.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON FOREST SHARD (ID C48)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Chocobun_Shard,neu
+ATTRIBUTE_SHARD_SUBTERRANEAN_FORTUNE;1,ATTRIBUTE_SHARD_SUBTERRANEAN_FORTUNE,Chuckwalla Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Subterranean Fortune I
+Grants +0.5  Magic Find on 
+Subterranean mobs.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE COMBAT SHARD (ID R75)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Chuckwalla_Shard,neu
+ATTRIBUTE_SHARD_MAGIC_FIND;1,ATTRIBUTE_SHARD_MAGIC_FIND,Cinderbat Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Magic Find I
+Grants +0.5  Magic Find.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+LEGENDARY FOREST SHARD (ID L28)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Cinderbat_Shard,neu
+ATTRIBUTE_SHARD_GROOVY_RADAR;1,ATTRIBUTE_SHARD_GROOVY_RADAR,Cocoaleech Shard,item,Attribute Shards,"farming,mining",1,,minecraft:skull,,NONE,"Groovy Radar I
+ Pests have a +2.5% chance to
+drop a second Vinyl.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 20.
+LEGENDARY FOREST SHARD (ID L46)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Cocoaleech_Shard,neu
+ATTRIBUTE_SHARD_CHEAPSTAKE;1,ATTRIBUTE_SHARD_CHEAPSTAKE,Cod Shard,item,Attribute Shards,"fishing,mining",1,,minecraft:skull,,NONE,"Cheapstake I
+Gain +1% more Coins from fishing
+treasures.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON WATER SHARD (ID C5)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Cod_Shard,neu
+ATTRIBUTE_SHARD_PET_WISDOM;1,ATTRIBUTE_SHARD_PET_WISDOM,Condor Shard,item,Attribute Shards,"mining,pet",1,,minecraft:skull,,NONE,"Pet Wisdom I
+Grants +0.5 ☯ Taming Wisdom.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 20.
+LEGENDARY FOREST SHARD (ID L31)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Condor_Shard,neu
+ATTRIBUTE_SHARD_BUCKET_LOVER;1,ATTRIBUTE_SHARD_BUCKET_LOVER,Coralot Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Bucket Lover I
+You have a +5% chance to gain extra
+Chums.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON WATER SHARD (ID C23)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Coralot_Shard,neu
+ATTRIBUTE_SHARD_MYTHOLOGICAL_RESISTANCE;1,ATTRIBUTE_SHARD_MYTHOLOGICAL_RESISTANCE,Cretan Bull Shard,item,Attribute Shards,foraging,1,,minecraft:skull,,NONE,"Mythological Resistance I
+Grants +4  Defense against ✿
+Mythological mobs.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON COMBAT SHARD (ID C39)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Cretan_Bull_Shard,neu
+ATTRIBUTE_SHARD_PEST_FORTUNE;1,ATTRIBUTE_SHARD_PEST_FORTUNE,Cricket Shard,item,Attribute Shards,"farming,mining",1,,minecraft:skull,,NONE,"Pest Fortune I
+Grants +5  Farming Fortune on 
+Pests.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON FOREST SHARD (ID U19)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Cricket_Shard,neu
+ATTRIBUTE_SHARD_PURE_REPTILE;1,ATTRIBUTE_SHARD_PURE_REPTILE,Crocodile Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Pure Reptile I
+Grants a +2% chance to double
+shards from a Reptile Fusion.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE COMBAT SHARD (ID R45)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Crocodile_Shard,neu
+ATTRIBUTE_SHARD_FIG_SHARPENING;1,ATTRIBUTE_SHARD_FIG_SHARPENING,Crow Shard,item,Attribute Shards,"foraging,mining",1,,minecraft:skull,,NONE,"Fig Sharpening I
+Grants +5  Sweep towards Fig
+Trees.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON FOREST SHARD (ID C19)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Crow_Shard,neu
+ATTRIBUTE_SHARD_FROST_ELEMENTAL;1,ATTRIBUTE_SHARD_FROST_ELEMENTAL,Cryo Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Frost Elemental I
+Grants +1  Intelligence.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+EPIC WATER SHARD (ID E2)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Cryo_Shard,neu
+ATTRIBUTE_SHARD_ECHO_OF_BOXES;1,ATTRIBUTE_SHARD_ECHO_OF_BOXES,Cuboa Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Echo of Boxes I
+Your ""Box"" Attributes are +2%
+stronger.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON COMBAT SHARD (ID U9)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Cuboa_Shard,neu
+ATTRIBUTE_SHARD_PITY;1,ATTRIBUTE_SHARD_PITY,Daemon Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Pity I
+Your RNG Meter fills +1% faster.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 20.
+LEGENDARY COMBAT SHARD (ID L18)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Daemon_Shard,neu
+ATTRIBUTE_SHARD_GHASTLY_DISTRACTION;1,ATTRIBUTE_SHARD_GHASTLY_DISTRACTION,Dive Ghast Shard,item,Attribute Shards,"mining,slayer",1,,minecraft:skull,,NONE,"Ghastly Distraction I
+Pacifies enemies for +1s after mining
+Opal Gemstones in the Smoldering
+Tomb.
+Does not work on Slayer Bosses,
+Slayer Minibosses. Attacking an
+enemy ends effect early.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 15.
+EPIC FOREST SHARD (ID E43)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Dive_Ghast_Shard,neu
+ATTRIBUTE_SHARD_RARE_BIRD;1,ATTRIBUTE_SHARD_RARE_BIRD,Dodo Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Tracking I
+Grants +0.5  Tracking.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 20.
+LEGENDARY FOREST SHARD (ID L34)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Dodo_Shard,neu
+ATTRIBUTE_SHARD_ECHO_OF_TRACKING;1,ATTRIBUTE_SHARD_ECHO_OF_TRACKING,Doomspiral Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Echo of Tracking I
+Your ""Tracker"" Attributes are +2%
+stronger.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 20.
+LEGENDARY COMBAT SHARD (ID L21)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Doomspiral_Shard,neu
+ATTRIBUTE_SHARD_DRAGON_ESSENCE;1,ATTRIBUTE_SHARD_DRAGON_ESSENCE,Draconic Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Essence of Dragons I
+Gain +1% more Dragon Essence.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE COMBAT SHARD (ID R57)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Draconic_Shard,neu
+ATTRIBUTE_SHARD_GARDEN_WISDOM;1,ATTRIBUTE_SHARD_GARDEN_WISDOM,Dragonfly Shard,item,Attribute Shards,"farming,mining",1,,minecraft:skull,,NONE,"Garden Wisdom I
+Grants +0.5 ☯ Farming Wisdom.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 15.
+EPIC FOREST SHARD (ID E37)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Dragonfly_Shard,neu
+ATTRIBUTE_SHARD_FOREST_ESSENCE;1,ATTRIBUTE_SHARD_FOREST_ESSENCE,Dreadwing Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Essence of the Forest I
+Gain +1% more Forest Essence.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE FOREST SHARD (ID R49)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Dreadwing_Shard,neu
+ATTRIBUTE_SHARD_SUBTERRANEAN_RULER;1,ATTRIBUTE_SHARD_SUBTERRANEAN_RULER,Driftling Shard,item,Attribute Shards,"mining,rift",1,,minecraft:skull,,NONE,"Subterranean Ruler I
+Grants +3% more  Damage against
+ Subterranean mobs.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON FOREST SHARD (ID U58)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Driftling_Shard,neu
+ATTRIBUTE_SHARD_HUMANOID_RULER;1,ATTRIBUTE_SHARD_HUMANOID_RULER,Drowned Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Undead Fortune I
+Grants +0.5  Magic Find against 
+Undead mobs.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE COMBAT SHARD (ID R18)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Drowned_Shard,neu
+ATTRIBUTE_SHARD_AXE_COOLDOWN;1,ATTRIBUTE_SHARD_AXE_COOLDOWN,Drybark Shard,item,Attribute Shards,"foraging,mining",1,,minecraft:skull,,NONE,"Axe Cooldown I
+Reduces the cooldown of throwing
+your Axe by +1%.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE FOREST SHARD (ID R97)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Drybark_Shard,neu
+ATTRIBUTE_SHARD_AQUATIC_RESISTANCE;1,ATTRIBUTE_SHARD_AQUATIC_RESISTANCE,Dumpster Diver Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Aquatic Resistance I
+Grants +4  Defense against 
+Aquatic mobs.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON WATER SHARD (ID C8)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Dumpster_Diver_Shard,neu
+ATTRIBUTE_SHARD_VISITOR_DUNG;1,ATTRIBUTE_SHARD_VISITOR_DUNG,Dung Beetle Shard,item,Attribute Shards,"farming,mining",1,,minecraft:skull,,NONE,"Visitor Dung I
+Garden Visitors have a +0.25%
+chance to bring Dung.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON FOREST SHARD (ID U88)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Dung_Beetle_Shard,neu
+ATTRIBUTE_SHARD_ARCANE_RULER;1,ATTRIBUTE_SHARD_ARCANE_RULER,Duplico Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Arcane Ruler I
+Grants +3% more  Damage against
+ Arcane mobs.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON COMBAT SHARD (ID U48)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Duplico_Shard,neu
+ATTRIBUTE_SHARD_COMBAT_TRAP;1,ATTRIBUTE_SHARD_COMBAT_TRAP,Dustybit Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Combat Trap I
+Combat Shards get caught by Traps
++1% faster.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON WATER SHARD (ID U65)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Dustybit_Shard,neu
+ATTRIBUTE_SHARD_INFILTRATION;1,ATTRIBUTE_SHARD_INFILTRATION,Earthworm Shard,item,Attribute Shards,"farming,mining",1,,minecraft:skull,,NONE,"Infiltration I
+Grants +3  Farming Fortune if
+your Garden Plot currently has a 
+Pest in it.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON FOREST SHARD (ID U40)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Earthworm_Shard,neu
+ATTRIBUTE_SHARD_EELASTIC;1,ATTRIBUTE_SHARD_EELASTIC,Eel Shard,item,Attribute Shards,fishing,1,,minecraft:skull,,NONE,"Eelastic I
+Increase Pull by +1 when using your
+Fishing Nets.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE WATER SHARD (ID R53)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Eel_Shard,neu
+ATTRIBUTE_SHARD_GALATEA_TRAINING;1,ATTRIBUTE_SHARD_GALATEA_TRAINING,Ember Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Galatea Training I
+Gain +1% more Heart of the Forest
+Exp.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON WATER SHARD (ID U68)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ember_Shard,neu
+ENCHANTED_PRISMARINE_SHARD,ENCHANTED_PRISMARINE_SHARD,Enchanted Prismarine Shard,item,Attribute Shards,,1,UNCOMMON,minecraft:prismarine_shard,,NONE,"Collection Item
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Enchanted_Prismarine_Shard,neu
+ATTRIBUTE_SHARD_FORTITUDE;1,ATTRIBUTE_SHARD_FORTITUDE,End Stone Protector Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Unlimited Fortitude I
+Your  Defense is increased by
++0.2%.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+LEGENDARY COMBAT SHARD (ID L9)",,TODO,https://hypixelskyblock.minecraft.wiki/w/End_Stone_Protector_Shard,neu
+ATTRIBUTE_SHARD_SPIRIT_AXE;1,ATTRIBUTE_SHARD_SPIRIT_AXE,Ent Shard,item,Attribute Shards,"foraging,mining",1,,minecraft:skull,,NONE,"Woodland Ruler I
+Grants +3% more  Damage against
+ Woodland mobs.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON WATER SHARD (ID U29)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ent_Shard,neu
+ATTRIBUTE_SHARD_UNLIMITED_ENERGY;1,ATTRIBUTE_SHARD_UNLIMITED_ENERGY,Etherdrake Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Unlimited Energy I
+Your  Crit Damage is increased by
++0.1%.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 20.
+LEGENDARY COMBAT SHARD (ID L39)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Etherdrake_Shard,neu
+ATTRIBUTE_SHARD_BATTLE_EXPERIENCE;1,ATTRIBUTE_SHARD_BATTLE_EXPERIENCE,Falcon Shard,item,Attribute Shards,"mining,pet",1,,minecraft:skull,,NONE,"Battle Experience I
+Pets gain +1% more EXP from Combat.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE FOREST SHARD (ID R58)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Falcon_Shard,neu
+ATTRIBUTE_SHARD_BERRY_MOGUL;1,ATTRIBUTE_SHARD_BERRY_MOGUL,Fenlord Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Berry Mogul I
+Your Salts last +1% longer.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 15.
+EPIC FOREST SHARD (ID E7)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fenlord_Shard,neu
+ATTRIBUTE_SHARD_PEST_LUCK;1,ATTRIBUTE_SHARD_PEST_LUCK,Field Mouse Shard,item,Attribute Shards,"farming,mining",1,,minecraft:skull,,NONE,"Pest Luck I
+Grants +0.5  Overbloom on  Pests.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON FOREST SHARD (ID U10)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Field_Mouse_Shard,neu
+ATTRIBUTE_SHARD_TROPHY_HUNTER;1,ATTRIBUTE_SHARD_TROPHY_HUNTER,Fire Eel Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Trophy Hunter I
+Grants +2  Trophy Chance.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+EPIC WATER SHARD (ID E14)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fire_Eel_Shard,neu
+ATTRIBUTE_SHARD_SOLAR_POWER;1,ATTRIBUTE_SHARD_SOLAR_POWER,Firefly Shard,item,Attribute Shards,"farming,mining",1,,minecraft:skull,,NONE,"Solar Power I
+Grants +5  Farming Fortune during
+the day.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 15.
+EPIC FOREST SHARD (ID E31)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Firefly_Shard,neu
+ATTRIBUTE_SHARD_TORRHUS_MASTERY;1,ATTRIBUTE_SHARD_TORRHUS_MASTERY,Firefox Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Torrhus Mastery I
+Grants +10  Helix Fortune.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON FOREST SHARD (ID C52)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Firefox_Shard,neu
+ATTRIBUTE_SHARD_ARACHNO;1,ATTRIBUTE_SHARD_ARACHNO,Flaming Spider Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Arthropod Ruler I
+Grants +3% more  Damage against
+ Arthropod mobs.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+UNCOMMON COMBAT SHARD (ID U33)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Flaming_Spider_Shard,neu
+ATTRIBUTE_SHARD_LIGHT_ELEMENTAL;1,ATTRIBUTE_SHARD_LIGHT_ELEMENTAL,Flash Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Light Elemental I
+Grants +1  Strength.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON COMBAT SHARD (ID C3)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Flash_Shard,neu
+ATTRIBUTE_SHARD_GOLDEN_FROG;1,ATTRIBUTE_SHARD_GOLDEN_FROG,Flipflopper Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Golden Frog I
+Trophy Frogs are +0.5% more likely
+to be GOLD.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON WATER SHARD (ID U41)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Flipflopper_Shard,neu
+ATTRIBUTE_SHARD_FORTUNATE_MINER;1,ATTRIBUTE_SHARD_FORTUNATE_MINER,Flitter Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Fortunate Miner I
+Grants +2.5  Mining Fortune.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON FOREST SHARD (ID C37)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Flitter_Shard,neu
+ATTRIBUTE_SHARD_FLORA;1,ATTRIBUTE_SHARD_FLORA,Flora Shard,item,Attribute Shards,"farming,mining",1,,minecraft:double_plant,,NONE,"Unique Bonus I
+Counts as +1 towards the Unique
+Crop Bonus in your Greenhouse.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 20.
+LEGENDARY FOREST SHARD (ID L52)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Flora_Shard,neu
+ATTRIBUTE_SHARD_FORAGING_TRACKER;1,ATTRIBUTE_SHARD_FORAGING_TRACKER,Fluffling Shard,item,Attribute Shards,"foraging,mining",1,,minecraft:skull,,NONE,"Foraging Tracker I
+Grants +0.5  Tracking while on
+Foraging Islands.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE FOREST SHARD (ID R82)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fluffling_Shard,neu
+ATTRIBUTE_SHARD_FORTUNATE_FARMER;1,ATTRIBUTE_SHARD_FORTUNATE_FARMER,Fly Shard,item,Attribute Shards,"farming,mining",1,,minecraft:skull,,NONE,"Fortunate Farmer I
+Grants +2.5  Farming Fortune.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON FOREST SHARD (ID C13)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fly_Shard,neu
+ATTRIBUTE_SHARD_CATACOMBS_CAP;1,ATTRIBUTE_SHARD_CATACOMBS_CAP,Folf Shard,item,Attribute Shards,dungeon,1,,minecraft:skull,,NONE,"Catacombs Cap I
+Increases your  Speed Cap by +5
+while in The Catacombs.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE COMBAT SHARD (ID R28)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Folf_Shard,neu
+ATTRIBUTE_SHARD_FORAGING_SPEED;1,ATTRIBUTE_SHARD_FORAGING_SPEED,Foxtrot Shard,item,Attribute Shards,"foraging,mining",1,,minecraft:skull,,NONE,"Foraging Speed I
+Grants +3  Speed while on
+Foraging Islands.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON FOREST SHARD (ID C49)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Foxtrot_Shard,neu
+ATTRIBUTE_SHARD_FUNGY_LUCK;1,ATTRIBUTE_SHARD_FUNGY_LUCK,Fungloom Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Fungy Luck I
+Gain a +10% chance to gain an
+additional Chisel charge upon
+starting the Fossil Excavator.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE FOREST SHARD (ID R52)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fungloom_Shard,neu
+ATTRIBUTE_SHARD_ULTIMATE_DNA;1,ATTRIBUTE_SHARD_ULTIMATE_DNA,Galaxy Fish Shard,item,Attribute Shards,"farming,fishing,foraging,mining",1,,minecraft:skull,,NONE,"Ultimate DNA I
+Grants +1  Mining Fortune, 
+Farming Fortune, and  Foraging
+Fortune.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 20.
+LEGENDARY WATER SHARD (ID L41)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Galaxy_Fish_Shard,neu
+ATTRIBUTE_SHARD_ZEALOT_TRACKER;1,ATTRIBUTE_SHARD_ZEALOT_TRACKER,Gazer Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Zealot Tracker I
+Grants +0.5  Tracking towards
+Special Zealots.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON COMBAT SHARD (ID U51)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Gazer_Shard,neu
+ATTRIBUTE_SHARD_ECHO_OF_SHARPENING;1,ATTRIBUTE_SHARD_ECHO_OF_SHARPENING,Gecko Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Echo of Sharpening I
+Your Sharpening Attributes are +2%
+stronger.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE FOREST SHARD (ID R61)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Gecko_Shard,neu
+ATTRIBUTE_SHARD_DEVOURING_SPREAD;1,ATTRIBUTE_SHARD_DEVOURING_SPREAD,Gemzie Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Devouring Spread I
+Grants +0.25  Gemstone Spread.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 15.
+EPIC COMBAT SHARD (ID E45)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Gemzie_Shard,neu
+ATTRIBUTE_SHARD_TREASURE_FISHER;1,ATTRIBUTE_SHARD_TREASURE_FISHER,Ghost Crab Shard,item,Attribute Shards,fishing,1,,minecraft:skull,,NONE,"Treasure Fisher I
+Grants +0.1  Treasure Chance.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 20.
+LEGENDARY WATER SHARD (ID L38)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ghost_Crab_Shard,neu
+ATTRIBUTE_SHARD_VEIL;1,ATTRIBUTE_SHARD_VEIL,Ghost Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Veil I
+Grants +1  True Defense.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 15.
+EPIC COMBAT SHARD (ID E33)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ghost_Shard,neu
+ATTRIBUTE_SHARD_FISHERS_FORTUNE;1,ATTRIBUTE_SHARD_FISHERS_FORTUNE,Giant Isopod Shard,item,Attribute Shards,fishing,1,,minecraft:skull,,NONE,"Fisher's Fortune I
+Grants +0.5  Magic Find while on
+Fishing Islands.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 15.
+EPIC WATER SHARD (ID E47)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Giant_Isopod_Shard,neu
+ATTRIBUTE_SHARD_AQUATIC_FORTUNE;1,ATTRIBUTE_SHARD_AQUATIC_FORTUNE,Giant Water Bug Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Aquatic Fortune I
+Grants +0.5  Magic Find against 
+Aquatic mobs.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE WATER SHARD (ID R89)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Giant_Water_Bug_Shard,neu
+ATTRIBUTE_SHARD_GREEDY_GOBLIN;1,ATTRIBUTE_SHARD_GREEDY_GOBLIN,Gimmiegold Shard,item,Attribute Shards,"mining,pet",1,,minecraft:skull,,NONE,"Greedy Goblin I
+Your Goblin Pet gains +1  Ore
+Fortune.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE WATER SHARD (ID R77)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Gimmiegold_Shard,neu
+ATTRIBUTE_SHARD_ICE_ESSENCE;1,ATTRIBUTE_SHARD_ICE_ESSENCE,Glacite Walker Shard,item,Attribute Shards,mining,1,,minecraft:packed_ice,,NONE,"Essence of Ice I
+Gain +1% more Ice Essence.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE COMBAT SHARD (ID R6)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Glacite_Walker_Shard,neu
+ATTRIBUTE_SHARD_MIDAS_TOUCH;1,ATTRIBUTE_SHARD_MIDAS_TOUCH,Golden Ghoul Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Midas Touch I
+Grants +1 Coin per kill.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON COMBAT SHARD (ID C27)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Golden_Ghoul_Shard,neu
+ATTRIBUTE_SHARD_GOLD_BAIT;1,ATTRIBUTE_SHARD_GOLD_BAIT,Goldfin Shard,item,Attribute Shards,fishing,1,,minecraft:skull,,NONE,"Gold Bait I
+The cooldown of Golden Fish is
+reduced by +30s.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON WATER SHARD (ID U5)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Goldfin_Shard,neu
+ATTRIBUTE_SHARD_ECHO_OF_BUCKETS;1,ATTRIBUTE_SHARD_ECHO_OF_BUCKETS,Goldolot Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Echo of Buckets I
+Your ""Bucket"" Attributes are +2%
+stronger.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE WATER SHARD (ID R92)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Goldolot_Shard,neu
+ATTRIBUTE_SHARD_TOUGH_CLAWS;1,ATTRIBUTE_SHARD_TOUGH_CLAWS,Grizzly Bear Shard,item,Attribute Shards,"foraging,mining",1,,minecraft:skull,,NONE,"Tough Claws I
+Whenever you cut a Tree with an
+Axe, reduce its Toughness by +0.1.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 20.
+LEGENDARY FOREST SHARD (ID L40)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Grizzly_Bear_Shard,neu
+ATTRIBUTE_SHARD_DIURNAL_ANIMAL;1,ATTRIBUTE_SHARD_DIURNAL_ANIMAL,Groundhog Shard,item,Attribute Shards,"foraging,mining",1,,minecraft:skull,,NONE,"Diurnal Animal I
+Grants +1  Sweep during the day.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON FOREST SHARD (ID C55)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Groundhog_Shard,neu
+ATTRIBUTE_SHARD_NATURE_ELEMENTAL;1,ATTRIBUTE_SHARD_NATURE_ELEMENTAL,Grove Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Nature Elemental I
+Grants +2  Health.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON FOREST SHARD (ID C1)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Grove_Shard,neu
+ATTRIBUTE_SHARD_SKELETAL_RESISTANCE;1,ATTRIBUTE_SHARD_SKELETAL_RESISTANCE,Haggard Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Skeletal Resistance I
+Grants +4  Defense against 
+Skeletal mobs.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON WATER SHARD (ID C44)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Haggard_Shard,neu
+ATTRIBUTE_SHARD_TREE_LURKER;1,ATTRIBUTE_SHARD_TREE_LURKER,Harpy Shard,item,Attribute Shards,foraging,1,,minecraft:skull,,NONE,"Tree Lurker I
+Increases the odds of finding
+monsters from Tree Gifts by +5%.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON COMBAT SHARD (ID C24)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Harpy_Shard,neu
+ATTRIBUTE_SHARD_HELIX_COLLECTOR;1,ATTRIBUTE_SHARD_HELIX_COLLECTOR,Hawk Shard,item,Attribute Shards,"foraging,mining",1,,minecraft:skull,,NONE,"Helix Collector I
+Grants +1  Helix Fortune for
+every digit in your Helix Log
+collection. (Max 10M collection)
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON FOREST SHARD (ID U82)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hawk_Shard,neu
+ATTRIBUTE_SHARD_MATRIARCH_CUBS;1,ATTRIBUTE_SHARD_MATRIARCH_CUBS,Hellwisp Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Matriarch Cubs I
+Grants a +2% chance to get a
+second Heavy Pearl.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 20.
+LEGENDARY COMBAT SHARD (ID L27)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hellwisp_Shard,neu
+ATTRIBUTE_SHARD_MANGROVE_SHARPENING;1,ATTRIBUTE_SHARD_MANGROVE_SHARPENING,Heron Shard,item,Attribute Shards,"foraging,mining",1,,minecraft:skull,,NONE,"Mangrove Sharpening I
+Grants +10  Sweep towards
+Mangrove Trees.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON FOREST SHARD (ID U16)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Heron_Shard,neu
+ATTRIBUTE_SHARD_CRITTER_FORTUNE;1,ATTRIBUTE_SHARD_CRITTER_FORTUNE,Hewver Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Critter Fortune I
+Grants +0.5  Magic Find against 
+Critter mobs.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE FOREST SHARD (ID R55)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hewver_Shard,neu
+ATTRIBUTE_SHARD_TUNING_BOX;1,ATTRIBUTE_SHARD_TUNING_BOX,Hideonbox Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Tuning Box I
+Grants +1 Tuning Points.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 20.
+LEGENDARY FOREST SHARD (ID L25)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hideonbox_Shard,neu
+ATTRIBUTE_SHARD_BIGGER_BOX;1,ATTRIBUTE_SHARD_BIGGER_BOX,Hideoncave Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Bigger Box I
+Grants a +5% chance to find an
+extra item in Treasure Chests and
+the Crystal Nucleus.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON FOREST SHARD (ID U7)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hideoncave_Shard,neu
+ATTRIBUTE_SHARD_KUUDRA_BOX;1,ATTRIBUTE_SHARD_KUUDRA_BOX,Hideondra Shard,item,Attribute Shards,"kuudra,mining",1,,minecraft:skull,,NONE,"Kuudra's Box I
+Gives +5% chance to have an extra
+Kuudra Teeth in the Paid Reward
+Chest.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE FOREST SHARD (ID R22)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hideondra_Shard,neu
+ATTRIBUTE_SHARD_WOODLAND_FORTUNE;1,ATTRIBUTE_SHARD_WOODLAND_FORTUNE,Hideonfloor Shard,item,Attribute Shards,"foraging,mining",1,,minecraft:skull,,NONE,"Woodland Fortune I
+Grants +0.5  Magic Find on 
+Woodland mobs.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE FOREST SHARD (ID R76)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hideonfloor_Shard,neu
+ATTRIBUTE_SHARD_CATACOMB_BOX;1,ATTRIBUTE_SHARD_CATACOMB_BOX,Hideongeon Shard,item,Attribute Shards,"dungeon,mining",1,,minecraft:skull,,NONE,"Catacombs Box I
+Increases the quality of boss
+rewards in The Catacombs by +1.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE FOREST SHARD (ID R13)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hideongeon_Shard,neu
+ATTRIBUTE_SHARD_HAPPY_BOX;1,ATTRIBUTE_SHARD_HAPPY_BOX,Hideongift Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Happy Box I
+Grants a +2% chance to obtain an
+extra Winter Gift when finding one.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON FOREST SHARD (ID C16)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hideongift_Shard,neu
+ATTRIBUTE_SHARD_MOSSY_BOX;1,ATTRIBUTE_SHARD_MOSSY_BOX,Hideonleaf Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Mossy Box I
+Grants +5  Block Fortune.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON FOREST SHARD (ID C10)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hideonleaf_Shard,neu
+ATTRIBUTE_SHARD_ACCESSORY_SIZE;1,ATTRIBUTE_SHARD_ACCESSORY_SIZE,Hideonring Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Accessory Size I
+Grants +1 extra Accessory Bag
+slots.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE FOREST SHARD (ID R34)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hideonring_Shard,neu
+ATTRIBUTE_SHARD_SACK_SIZE;1,ATTRIBUTE_SHARD_SACK_SIZE,Hideonsack Shard,item,Attribute Shards,"mining,sack",1,,minecraft:skull,,NONE,"Sack Size I
+Your sacks can hold +1% more items.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 15.
+EPIC FOREST SHARD (ID E16)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hideonsack_Shard,neu
+ATTRIBUTE_SHARD_GOLD_BOX;1,ATTRIBUTE_SHARD_GOLD_BOX,Hideonsun Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Gold Box I
+Grants +5  Ore Fortune.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON FOREST SHARD (ID C43)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hideonsun_Shard,neu
+ATTRIBUTE_SHARD_ARCANE_FORTUNE;1,ATTRIBUTE_SHARD_ARCANE_FORTUNE,Hideonwall Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Arcane Fortune I
+Grants +0.5  Magic Find on 
+Arcane mobs.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE FOREST SHARD (ID R79)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hideonwall_Shard,neu
+ATTRIBUTE_SHARD_ELUSIVE_FORTUNE;1,ATTRIBUTE_SHARD_ELUSIVE_FORTUNE,Hideyho Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Elusive Fortune I
+Grants +0.5  Magic Find on 
+Elusive mobs.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE FOREST SHARD (ID R73)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hideyho_Shard,neu
+ATTRIBUTE_SHARD_CUBIC_FORTUNE;1,ATTRIBUTE_SHARD_CUBIC_FORTUNE,Hivethief Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Cubic Fortune I
+Grants +0.5  Magic Find against 
+Cubic mobs.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE FOREST SHARD (ID R64)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hivethief_Shard,neu
+ATTRIBUTE_SHARD_HONEY_SERENDIPITY;1,ATTRIBUTE_SHARD_HONEY_SERENDIPITY,Honey Badger Shard,item,Attribute Shards,foraging,1,,minecraft:skull,,NONE,"Honey Serendipity I
+Grants a +0.5% chance to instantly
+attract a mob when lathering a Tree
+with Honeycomb.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON COMBAT SHARD (ID U57)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Honey_Badger_Shard,neu
+ATTRIBUTE_SHARD_VISITOR_HONEY;1,ATTRIBUTE_SHARD_VISITOR_HONEY,Honeybug Shard,item,Attribute Shards,"farming,mining",1,,minecraft:skull,,NONE,"Visitor Honey I
+Garden Visitors have a +0.25%
+chance to bring Honey Jar.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON FOREST SHARD (ID U52)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Honeybug_Shard,neu
+ATTRIBUTE_SHARD_HONEY_HAUL;1,ATTRIBUTE_SHARD_HONEY_HAUL,Honeybuzz Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Honey Haul I
+Honeyhives have a +2.5% chance to
+contain double the Honeycomb.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON FOREST SHARD (ID C64)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Honeybuzz_Shard,neu
+ATTRIBUTE_SHARD_HONEY_SPEED;1,ATTRIBUTE_SHARD_HONEY_SPEED,Honeyhog Shard,item,Attribute Shards,foraging,1,,minecraft:skull,,NONE,"Honey Speed I
+Trees lathered with Honeycomb
+attract mobs +1% faster.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON COMBAT SHARD (ID C45)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Honeyhog_Shard,neu
+ATTRIBUTE_SHARD_MITE_SPAWNER;1,ATTRIBUTE_SHARD_MITE_SPAWNER,Honeymite Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Mite Spawner I
+Grants a +2.5% chance to spawn an
+additional Nest Endermite when mining
+Ender Nodes.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON COMBAT SHARD (ID U78)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Honeymite_Shard,neu
+ATTRIBUTE_SHARD_ANIMAL_RESISTANCE;1,ATTRIBUTE_SHARD_ANIMAL_RESISTANCE,Howling Spirit Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Animal Resistance I
+Grants +4  Defense against 
+Animal mobs.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON COMBAT SHARD (ID C6)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Howling_Spirit_Shard,neu
+ATTRIBUTE_SHARD_CHOP;1,ATTRIBUTE_SHARD_CHOP,Hummingbird Shard,item,Attribute Shards,"foraging,mining",1,,minecraft:skull,,NONE,"Chop I
+Grants a +10% chance to Chop an
+extra log, on top of the ones you
+swept.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE FOREST SHARD (ID R37)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hummingbird_Shard,neu
+ATTRIBUTE_SHARD_ECHO_OF_ATOMIZED;1,ATTRIBUTE_SHARD_ECHO_OF_ATOMIZED,Iguana Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Echo of Atomized I
+Your Atomized Attributes are +2%
+stronger.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 15.
+EPIC FOREST SHARD (ID E10)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Iguana_Shard,neu
+ATTRIBUTE_SHARD_ATTACK_SPEED;1,ATTRIBUTE_SHARD_ATTACK_SPEED,Inferno Demonlord Shard,item,Attribute Shards,slayer,1,,minecraft:skull,,NONE,"Attack Speed I
+Grants +1  Attack Speed.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 15.
+EPIC COMBAT SHARD (ID E48)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Inferno_Demonlord_Shard,neu
+ATTRIBUTE_SHARD_CRIMSON_SERENDIPITY;1,ATTRIBUTE_SHARD_CRIMSON_SERENDIPITY,Inferno Koi Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Crimson Serendipity I
+Increase the odds of finding a
+Vanquisher by +2%.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE WATER SHARD (ID R59)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Inferno_Koi_Shard,neu
+ATTRIBUTE_SHARD_FISHERMAN;1,ATTRIBUTE_SHARD_FISHERMAN,Inkling Shard,item,Attribute Shards,fishing,1,,minecraft:skull,,NONE,"Fisherman I
+Has a +1% chance not to consume
+any bait.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON WATER SHARD (ID C32)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Inkling_Shard,neu
+ATTRIBUTE_SHARD_FANCY_VISIT;1,ATTRIBUTE_SHARD_FANCY_VISIT,Invisibug Shard,item,Attribute Shards,"farming,mining",1,,minecraft:skull,,NONE,"Fancy Visit I
+RARE and above Garden Visitors
+have a +1% higher chance to arrive.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE FOREST SHARD (ID R10)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Invisibug_Shard,neu
+ATTRIBUTE_SHARD_UNLIMITED_POWER;1,ATTRIBUTE_SHARD_UNLIMITED_POWER,Jormung Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Unlimited Power I
+Your  Strength is increased by
++0.1%.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 20.
+LEGENDARY COMBAT SHARD (ID L36)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Jormung_Shard,neu
+ATTRIBUTE_SHARD_DEEP_DIVING;1,ATTRIBUTE_SHARD_DEEP_DIVING,Joydive Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Deep Diving I
+Grants +1  Respiration.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE WATER SHARD (ID R50)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Joydive_Shard,neu
+ATTRIBUTE_SHARD_TICKET_DISCOUNT;1,ATTRIBUTE_SHARD_TICKET_DISCOUNT,June Bug Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Ticket Discount I
+Upgrading Safari Tickets at the
+Safari Manager costs +1% less
+Forest Essence.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON FOREST SHARD (ID U85)",,TODO,https://hypixelskyblock.minecraft.wiki/w/June_Bug_Shard,neu
+ATTRIBUTE_SHARD_LIFELINE;1,ATTRIBUTE_SHARD_LIFELINE,Kada Knight Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Lifeline I
+When under 20% maximum HP, your 
+Damage and  Defense increase by
++2.5%.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+RARE COMBAT SHARD (ID R36)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Kada_Knight_Shard,neu
+ATTRIBUTE_SHARD_BONUS_PEST_CHANCE;1,ATTRIBUTE_SHARD_BONUS_PEST_CHANCE,Keeled Slug Shard,item,Attribute Shards,"farming,mining",1,,minecraft:skull,,NONE,"Bonus Pest Chance I
+Grants +1  Bonus Pest Chance.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON FOREST SHARD (ID U94)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Keeled_Slug_Shard,neu
+ATTRIBUTE_SHARD_HUNTERS_GRASP;1,ATTRIBUTE_SHARD_HUNTERS_GRASP,King Cobra Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Hunter's Grasp I
+Your Black Holes gain +1%  Hunting
+Fortune.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE COMBAT SHARD (ID R54)",,TODO,https://hypixelskyblock.minecraft.wiki/w/King_Cobra_Shard,neu
+ATTRIBUTE_SHARD_KING_OF_GREED;1,ATTRIBUTE_SHARD_KING_OF_GREED,King Minos Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"King of Greed I
+Increases Coin gain from Griffin
+Burrows by +2.5%.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 15.
+EPIC COMBAT SHARD (ID E42)",,TODO,https://hypixelskyblock.minecraft.wiki/w/King_Minos_Shard,neu
+ATTRIBUTE_SHARD_KAT_FAVORITE;1,ATTRIBUTE_SHARD_KAT_FAVORITE,Kiwi Shard,item,Attribute Shards,"mining,pet",1,,minecraft:skull,,NONE,"Kat's Favorite I
+Kat takes +1% less time to upgrade a
+Pet.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON FOREST SHARD (ID U34)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Kiwi_Shard,neu
+ATTRIBUTE_SHARD_ECHO_OF_ESSENCE;1,ATTRIBUTE_SHARD_ECHO_OF_ESSENCE,Komodo Dragon Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Echo of Essence I
+Your Essence Attributes are +2%
+stronger.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 15.
+EPIC FOREST SHARD (ID E22)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Komodo_Dragon_Shard,neu
+ATTRIBUTE_SHARD_MENDING;1,ATTRIBUTE_SHARD_MENDING,Kraken Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Vitality I
+Grants +1  Vitality.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+LEGENDARY COMBAT SHARD (ID L15)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Kraken_Shard,neu
+ATTRIBUTE_SHARD_PRETTY_CLOTHES;1,ATTRIBUTE_SHARD_PRETTY_CLOTHES,Ladybug Shard,item,Attribute Shards,"farming,mining",1,,minecraft:skull,,NONE,"Visitor Copper I
+Gain +1% more Copper from Garden
+Visitors.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE FOREST SHARD (ID R43)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ladybug_Shard,neu
+ATTRIBUTE_SHARD_BOOK_WISDOM;1,ATTRIBUTE_SHARD_BOOK_WISDOM,Lapis Creeper Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Book Wisdom I
+Grants +0.5 ☯ Enchanting Wisdom.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 20.
+LEGENDARY COMBAT SHARD (ID L12)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Lapis_Creeper_Shard,neu
+ATTRIBUTE_SHARD_BONE_FONT;1,ATTRIBUTE_SHARD_BONE_FONT,Lapis Skeleton Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Bone Font I
+Grants a +2% extra chance of
+finding Level 6+ books or higher in
+Superpairs.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE COMBAT SHARD (ID R15)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Lapis_Skeleton_Shard,neu
+ATTRIBUTE_SHARD_BLAZING_FORTUNE;1,ATTRIBUTE_SHARD_BLAZING_FORTUNE,Lava Flame Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Blazing Fortune I
+Grants +1  Magic Find on 
+Magmatic mobs.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+RARE WATER SHARD (ID R56)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Lava_Flame_Shard,neu
+ATTRIBUTE_SHARD_CRIMSON_ESSENCE;1,ATTRIBUTE_SHARD_CRIMSON_ESSENCE,Lava Leech Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Essence of Crimson I
+Gain +1% more Crimson Essence.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE WATER SHARD (ID R26)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Lava_Leech_Shard,neu
+ATTRIBUTE_SHARD_HUNT_WISDOM;1,ATTRIBUTE_SHARD_HUNT_WISDOM,Leatherback Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Hunt Wisdom I
+Grants +0.5 ☯ Hunting Wisdom.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 15.
+EPIC WATER SHARD (ID E35)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Leatherback_Shard,neu
+ATTRIBUTE_SHARD_EXCELLENT_KARMA;1,ATTRIBUTE_SHARD_EXCELLENT_KARMA,Leviathan Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Excellent Karma I
+Grants +1  Hunting Fortune
+towards EPIC Attributes.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 15.
+EPIC WATER SHARD (ID E5)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Leviathan_Shard,neu
+ATTRIBUTE_SHARD_BUCKLE_FISHER;1,ATTRIBUTE_SHARD_BUCKLE_FISHER,Litterbug Shard,item,Attribute Shards,"fishing,mining",1,,minecraft:skull,,NONE,"Buckle Fisher I
+Junk catches are +1% more likely to
+be GREAT.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON FOREST SHARD (ID U49)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Litterbug_Shard,neu
+ATTRIBUTE_SHARD_FREEZING_SPREAD;1,ATTRIBUTE_SHARD_FREEZING_SPREAD,Littlefoot Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Freezing Spread I
+Grants +0.5  Gemstone Spread for
+every +29  Cold Resistance you
+have while in the Glacite Mineshafts.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 15.
+EPIC COMBAT SHARD (ID E66)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Littlefoot_Shard,neu
+ATTRIBUTE_SHARD_GREAT_KARMA;1,ATTRIBUTE_SHARD_GREAT_KARMA,Lizard King Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Great Karma I
+Grants +1  Hunting Fortune
+towards RARE Attributes.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE WATER SHARD (ID R8)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Lizard_King_Shard,neu
+ATTRIBUTE_SHARD_FISHING_EXPERIENCE;1,ATTRIBUTE_SHARD_FISHING_EXPERIENCE,Loch Emperor Shard,item,Attribute Shards,fishing,1,,minecraft:skull,,NONE,"Sea Wisdom I
+Grants +0.5 ☯ Fishing Wisdom.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+EPIC WATER SHARD (ID E20)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Loch_Emperor_Shard,neu
+ATTRIBUTE_SHARD_CROP_SPEED;1,ATTRIBUTE_SHARD_CROP_SPEED,Locust Shard,item,Attribute Shards,"farming,mining",1,,minecraft:skull,,NONE,"Crop Speed I
+Grants +1 Crop Growth while in The
+Garden.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON FOREST SHARD (ID C28)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Locust_Shard,neu
+ATTRIBUTE_SHARD_DOUBLE_HOOK;1,ATTRIBUTE_SHARD_DOUBLE_HOOK,Lord Jawbus Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Crimson Hook I
+Grants +0.5  Double Hook Chance
+while on Combat Islands.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+LEGENDARY WATER SHARD (ID L26)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Lord_Jawbus_Shard,neu
+ATTRIBUTE_SHARD_LILY_TRACKER;1,ATTRIBUTE_SHARD_LILY_TRACKER,Lotum Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Lily Tracker I
+Grants +1  Tracking on Exploding
+Lily Pads.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON WATER SHARD (ID U23)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Lotum_Shard,neu
+ATTRIBUTE_SHARD_LOTUS_TROPHY;1,ATTRIBUTE_SHARD_LOTUS_TROPHY,Lotusfish Shard,item,Attribute Shards,fishing,1,,minecraft:skull,,NONE,"Lotus Trophy I
+Grants +1  Trophy Chance while in
+the Lotus Atoll.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON WATER SHARD (ID C26)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Lotusfish_Shard,neu
+ATTRIBUTE_SHARD_EXTREME_PRESSURE;1,ATTRIBUTE_SHARD_EXTREME_PRESSURE,Lumisquid Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Extreme Pressure I
+Grants +1  Pressure Resistance.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE WATER SHARD (ID R44)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Lumisquid_Shard,neu
+ATTRIBUTE_SHARD_LUNAR_POWER;1,ATTRIBUTE_SHARD_LUNAR_POWER,Lunar Moth Shard,item,Attribute Shards,"farming,mining",1,,minecraft:skull,,NONE,"Lunar Power I
+Grants +5  Farming Fortune during
+the night.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 15.
+EPIC FOREST SHARD (ID E13)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Lunar_Moth_Shard,neu
+ATTRIBUTE_SHARD_SPLENDOR;1,ATTRIBUTE_SHARD_SPLENDOR,Macaw Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Splendor I
+Grants a +2.5% chance to get a
+bonus Rainbow Feather when hunting
+a SPARKLING  Critter in the
+Critter Safari.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 20.
+LEGENDARY FOREST SHARD (ID L22)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Macaw_Shard,neu
+ATTRIBUTE_SHARD_BOOT_FISHER;1,ATTRIBUTE_SHARD_BOOT_FISHER,Maggot Shard,item,Attribute Shards,"fishing,mining",1,,minecraft:skull,,NONE,"Boot Fisher I
+Junk catches are +1% more likely to
+be OUTSTANDING.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE WATER SHARD (ID R65)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Maggot_Shard,neu
+ATTRIBUTE_SHARD_INFECTION;1,ATTRIBUTE_SHARD_INFECTION,Magma Slug Shard,item,Attribute Shards,fishing,1,,minecraft:skull,,NONE,"Infection I
+Increases the chance of catching
+corrupted Sea Creatures by +0.2%.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+UNCOMMON WATER SHARD (ID U32)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Magma_Slug_Shard,neu
+ATTRIBUTE_SHARD_GREAT_TREASURE;1,ATTRIBUTE_SHARD_GREAT_TREASURE,Mantis Shrimp Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Great Treasure I
+Treasure catches are +1% more
+likely to be GREAT.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE WATER SHARD (ID R74)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Mantis_Shrimp_Shard,neu
+ATTRIBUTE_SHARD_IGNITION;1,ATTRIBUTE_SHARD_IGNITION,Matcho Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Ignition I
+Increases the duration of fire
+damage that you inflict on enemies by
++30%.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+RARE COMBAT SHARD (ID R42)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Matcho_Shard,neu
+ATTRIBUTE_SHARD_HUNTER_KARMA;1,ATTRIBUTE_SHARD_HUNTER_KARMA,Megalith Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Hunter's Karma I
+Grants +1  Hunting Fortune.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 20.
+LEGENDARY WATER SHARD (ID L29)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Megalith_Shard,neu
+ATTRIBUTE_SHARD_FAKER;1,ATTRIBUTE_SHARD_FAKER,Mimic Shard,item,Attribute Shards,dungeon,1,,minecraft:skull,,NONE,"Faker I
+Dungeon Blessings are +1% stronger
+on you.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 15.
+EPIC COMBAT SHARD (ID E24)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Mimic_Shard,neu
+ATTRIBUTE_SHARD_ROTTEN_PICKAXE;1,ATTRIBUTE_SHARD_ROTTEN_PICKAXE,Miner Zombie Shard,item,Attribute Shards,"foraging,mining",1,,minecraft:diamond_block,,NONE,"Rotten Pickaxe I
+Grants +3  Mining Speed.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON COMBAT SHARD (ID C36)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Miner_Zombie_Shard,neu
+ATTRIBUTE_SHARD_MYTHOLOGICAL_RULER;1,ATTRIBUTE_SHARD_MYTHOLOGICAL_RULER,Minos Hunter Shard,item,Attribute Shards,"foraging,mining",1,,minecraft:skull,,NONE,"Mythological Ruler I
+Grants +3% more  Damage against
+ Mythological mobs.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON COMBAT SHARD (ID U60)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Minos_Hunter_Shard,neu
+ATTRIBUTE_SHARD_MYTHOLOGICAL_FORTUNE;1,ATTRIBUTE_SHARD_MYTHOLOGICAL_FORTUNE,Minotaur Shard,item,Attribute Shards,foraging,1,,minecraft:skull,,NONE,"Mythological Fortune I
+Grants +0.5  Magic Find against 
+Mythological mobs.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE COMBAT SHARD (ID R63)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Minotaur_Shard,neu
+ATTRIBUTE_SHARD_FOG_ELEMENTAL;1,ATTRIBUTE_SHARD_FOG_ELEMENTAL,Mist Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Fog Elemental I
+Grants +1  Intelligence.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON WATER SHARD (ID C2)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Mist_Shard,neu
+ATTRIBUTE_SHARD_FILTER_UPGRADE;1,ATTRIBUTE_SHARD_FILTER_UPGRADE,Mite Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Filter Upgrade I
+Increases the effects of your
+Atmospheric Filter by +2%.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON FOREST SHARD (ID U97)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Mite_Shard,neu
+ATTRIBUTE_SHARD_STRONG_LEGS;1,ATTRIBUTE_SHARD_STRONG_LEGS,Mochibear Shard,item,Attribute Shards,"foraging,mining",1,,minecraft:skull,,NONE,"Strong Legs I
+Your Axe gains +3  Sweep on melee.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON FOREST SHARD (ID U31)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Mochibear_Shard,neu
+ATTRIBUTE_SHARD_STAR_BAIT;1,ATTRIBUTE_SHARD_STAR_BAIT,Moltenfish Shard,item,Attribute Shards,fishing,1,,minecraft:skull,,NONE,"Star Bait I
+Grants a +0.1% chance to fish a
+Shinyfish.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 20.
+LEGENDARY WATER SHARD (ID L20)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Moltenfish_Shard,neu
+ATTRIBUTE_SHARD_ALMIGHTY;1,ATTRIBUTE_SHARD_ALMIGHTY,Molthorn Shard,item,Attribute Shards,dungeon,1,,minecraft:skull,,NONE,"Almighty Echo I
+Your ""Unlimited"" Attributes are +5%
+stronger.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 20.
+LEGENDARY COMBAT SHARD (ID L42)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Molthorn_Shard,neu
+ATTRIBUTE_SHARD_LUCKY_ROD;1,ATTRIBUTE_SHARD_LUCKY_ROD,Moray Eel Shard,item,Attribute Shards,fishing,1,,minecraft:skull,,NONE,"Lucky Rod I
+Fish Treasure Shards are +1%
+easier to find.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 15.
+EPIC WATER SHARD (ID E11)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Moray_Eel_Shard,neu
+ATTRIBUTE_SHARD_ENCHANTED_FARMER;1,ATTRIBUTE_SHARD_ENCHANTED_FARMER,Mosquito Shard,item,Attribute Shards,"farming,mining",1,,minecraft:skull,,NONE,"Enchanted Farmer I
+Grants a +0.001% chance to find an
+Enchanted Crop while Farming.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON FOREST SHARD (ID U103)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Mosquito_Shard,neu
+ATTRIBUTE_SHARD_FOREST_TRAP;1,ATTRIBUTE_SHARD_FOREST_TRAP,Mossybit Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Forest Trap I
+Forest Shards get caught by Traps
++1% faster.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON WATER SHARD (ID U11)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Mossybit_Shard,neu
+ATTRIBUTE_SHARD_PEST_COOLDOWN;1,ATTRIBUTE_SHARD_PEST_COOLDOWN,Moth Shard,item,Attribute Shards,"farming,mining",1,,minecraft:skull,,NONE,"Pest Cooldown I
+Reduces the spawn cooldown of 
+Pests by 0.5s.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON FOREST SHARD (ID U100)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Moth_Shard,neu
+ATTRIBUTE_SHARD_SOCIAL_WISDOM;1,ATTRIBUTE_SHARD_SOCIAL_WISDOM,Mountain Goat Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Social Wisdom I
+Grants +0.5 ☯ Social Wisdom.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 15.
+EPIC FOREST SHARD (ID E58)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Mountain_Goat_Shard,neu
+ATTRIBUTE_SHARD_VISITOR_BAIT;1,ATTRIBUTE_SHARD_VISITOR_BAIT,Mudworm Shard,item,Attribute Shards,"farming,fishing,mining",1,,minecraft:skull,,NONE,"Visitor Speed I
+Garden Visitors arrive +1% faster.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON FOREST SHARD (ID C25)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Mudworm_Shard,neu
+ATTRIBUTE_SHARD_SKY_HIGH;1,ATTRIBUTE_SHARD_SKY_HIGH,Murderwing Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Sky High I
+Increases the distance you can fall
+before taking fall damage by +0.5
+blocks.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 15.
+EPIC FOREST SHARD (ID E19)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Murderwing_Shard,neu
+ATTRIBUTE_SHARD_REKINDLE;1,ATTRIBUTE_SHARD_REKINDLE,Murkbat Shard,item,Attribute Shards,"dungeon,mining",1,,minecraft:skull,,NONE,"Rekindle I
+Killing a Bat has a +10% chance to
+add 1 Bonus Score to your Dungeon
+Run.
+Limit of +1 Score per run
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE FOREST SHARD (ID R91)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Murkbat_Shard,neu
+ATTRIBUTE_SHARD_CHARMED;1,ATTRIBUTE_SHARD_CHARMED,Naga Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Charmed I
+Grants +0.05 ❣ Charm Chance.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 20.
+LEGENDARY WATER SHARD (ID L11)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Naga_Shard,neu
+ATTRIBUTE_SHARD_LOCH_HOOK;1,ATTRIBUTE_SHARD_LOCH_HOOK,Nessie Shard,item,Attribute Shards,foraging,1,,minecraft:skull,,NONE,"Loch Hook I
+Grants +0.5  Double Hook Chance
+while on Foraging Islands.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 20.
+LEGENDARY WATER SHARD (ID L5)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Nessie_Shard,neu
+ATTRIBUTE_SHARD_DECENT_KARMA;1,ATTRIBUTE_SHARD_DECENT_KARMA,Newt Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Decent Karma I
+Grants +2  Hunting Fortune
+towards COMMON Attributes.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON WATER SHARD (ID C35)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Newt_Shard,neu
+ATTRIBUTE_SHARD_ROYAL_RICHES;1,ATTRIBUTE_SHARD_ROYAL_RICHES,Nilbog Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Royal Riches I
+Grants +5  Mining Speed and +2.5
+ Ore Fortune while in the Mines of
+Divan.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 15.
+EPIC COMBAT SHARD (ID E63)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Nilbog_Shard,neu
+ATTRIBUTE_SHARD_UNDERWATER_TRACKER;1,ATTRIBUTE_SHARD_UNDERWATER_TRACKER,Nozzlenose Shard,item,Attribute Shards,fishing,1,,minecraft:skull,,NONE,"Underwater Tracker I
+Grants +0.5  Tracking while on
+Fishing Islands.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE WATER SHARD (ID R80)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Nozzlenose_Shard,neu
+ATTRIBUTE_SHARD_SPEED;1,ATTRIBUTE_SHARD_SPEED,Obsidian Defender Shard,item,Attribute Shards,,1,,minecraft:obsidian,,NONE,"Speed I
+Grants +1  Speed.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+UNCOMMON COMBAT SHARD (ID U18)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Obsidian_Defender_Shard,neu
+ATTRIBUTE_SHARD_FLEXIBLE_FISHER;1,ATTRIBUTE_SHARD_FLEXIBLE_FISHER,Osedax Shard,item,Attribute Shards,fishing,1,,minecraft:skull,,NONE,"Flexible Fisher I
+Increases your chance of catching
+Flexbones by +2.5% while in the Tomb
+Floodway.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON WATER SHARD (ID U47)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Osedax_Shard,neu
+ATTRIBUTE_SHARD_FIESTA_FORTUNE;1,ATTRIBUTE_SHARD_FIESTA_FORTUNE,Packrat Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Fiesta Fortune I
+Grants +5  Gemstone Fortune while
+Mayor Cole's Mining Fiesta perk is
+active.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON FOREST SHARD (ID U73)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Packrat_Shard,neu
+ATTRIBUTE_SHARD_FORAGING_WISDOM;1,ATTRIBUTE_SHARD_FORAGING_WISDOM,Pandarai Shard,item,Attribute Shards,"foraging,mining",1,,minecraft:skull,,NONE,"Foraging Wisdom I
+Grants +0.5 ☯ Foraging Wisdom.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 15.
+EPIC FOREST SHARD (ID E4)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pandarai_Shard,neu
+ATTRIBUTE_SHARD_ATOMIZED_WHISPERS;1,ATTRIBUTE_SHARD_ATOMIZED_WHISPERS,Pangolin Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Atomized Whispers I
+Gain +1% extra Whispers.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE FOREST SHARD (ID R88)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pangolin_Shard,neu
+ATTRIBUTE_SHARD_SLAYER_DISCOUNT;1,ATTRIBUTE_SHARD_SLAYER_DISCOUNT,Paragon Shard,item,Attribute Shards,slayer,1,,minecraft:skull,,NONE,"Slayer Discount I
+Grants a +0.5% discount on starting
+Slayer Quests.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 20.
+LEGENDARY COMBAT SHARD (ID L54)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Paragon_Shard,neu
+ATTRIBUTE_SHARD_FLYING_FORTUNE;1,ATTRIBUTE_SHARD_FLYING_FORTUNE,Parakeet Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Flying Fortune I
+Grants +0.5  Magic Find on 
+Airborne mobs.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE FOREST SHARD (ID R67)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Parakeet_Shard,neu
+ATTRIBUTE_SHARD_VISITOR_COMPOST;1,ATTRIBUTE_SHARD_VISITOR_COMPOST,Parched Shard,item,Attribute Shards,farming,1,,minecraft:skull,,NONE,"Visitor Compost I
+Garden Visitors have a +0.25%
+chance to bring Compost.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON COMBAT SHARD (ID U63)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Parched_Shard,neu
+ATTRIBUTE_SHARD_MOONGLADE_MASTERY;1,ATTRIBUTE_SHARD_MOONGLADE_MASTERY,Phanflare Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Moonglade Mastery I
+Grants +10  Fig Fortune and +10
+ Mangrove Fortune.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON FOREST SHARD (ID C7)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Phanflare_Shard,neu
+ATTRIBUTE_SHARD_NOCTURNAL_ANIMAL;1,ATTRIBUTE_SHARD_NOCTURNAL_ANIMAL,Phanpyre Shard,item,Attribute Shards,"foraging,mining",1,,minecraft:skull,,NONE,"Nocturnal Animal I
+Grants +1  Sweep during the night.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON FOREST SHARD (ID C4)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Phanpyre_Shard,neu
+ATTRIBUTE_SHARD_MOONGLADE_SERENDIPITY;1,ATTRIBUTE_SHARD_MOONGLADE_SERENDIPITY,Piranha Shard,item,Attribute Shards,foraging,1,,minecraft:skull,,NONE,"Moonglade Serendipity I
+Increases the odds of finding rare
+items in Tree Gifts at Moonglade
+Marsh by +2%.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE WATER SHARD (ID R11)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Piranha_Shard,neu
+ATTRIBUTE_SHARD_FROZEN_RULER;1,ATTRIBUTE_SHARD_FROZEN_RULER,Polaris Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Frozen Ruler I
+Grants +3% more  Damage against
+ Frozen mobs.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON COMBAT SHARD (ID U42)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Polaris_Shard,neu
+ATTRIBUTE_SHARD_HONEY_LUCK;1,ATTRIBUTE_SHARD_HONEY_LUCK,Pollendart Shard,item,Attribute Shards,"foraging,mining",1,,minecraft:skull,,NONE,"Honey Luck I
+Trees lathered with Honeycomb have
+a +5% chance to attract a second
+mob.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON FOREST SHARD (ID C67)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pollendart_Shard,neu
+ATTRIBUTE_SHARD_ELITE;1,ATTRIBUTE_SHARD_ELITE,Power Dragon Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Elite I
+Grants +3% more  Damage against
+bosses and mini-bosses.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+LEGENDARY COMBAT SHARD (ID L30)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Power_Dragon_Shard,neu
+ATTRIBUTE_SHARD_INSECT_POWER;1,ATTRIBUTE_SHARD_INSECT_POWER,Praying Mantis Shard,item,Attribute Shards,"farming,mining",1,,minecraft:skull,,NONE,"Pest Ruler I
+Grants +3% more  Damage against
+ Pest mobs.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON FOREST SHARD (ID U22)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Praying_Mantis_Shard,neu
+ATTRIBUTE_SHARD_COCOON_CHANCE;1,ATTRIBUTE_SHARD_COCOON_CHANCE,Primordial Shard,item,Attribute Shards,slayer,1,,minecraft:skull,,NONE,"Cocoon Chance I
+Increases the chance of The
+Primordial cocooning Slayer Bosses
+and Slayer Minibosses by +0.5%.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 20.
+LEGENDARY COMBAT SHARD (ID L45)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Primordial_Shard,neu
+ATTRIBUTE_SHARD_REBORN;1,ATTRIBUTE_SHARD_REBORN,Prince Shard,item,Attribute Shards,"dungeon,mining",1,,minecraft:skull,,NONE,"Reborn I
+Killing a Prince has a +10% chance to
+add 1 Bonus Score to your Dungeon
+Run.
+Limit of +1 Score per run
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 15.
+EPIC COMBAT SHARD (ID E21)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Prince_Shard,neu
+PRISMARINE_SHARD,PRISMARINE_SHARD,Prismarine Shard,item,Attribute Shards,,1,,minecraft:prismarine_shard,,NONE,"Collection Item
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Prismarine_Shard,neu
+ATTRIBUTE_SHARD_FOREST_SERENDIPITY;1,ATTRIBUTE_SHARD_FOREST_SERENDIPITY,Puck Shard,item,Attribute Shards,"foraging,mining",1,,minecraft:skull,,NONE,"Forest Serendipity I
+Grants a +0.1% chance for Tree
+Gifts to contain double loot.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE FOREST SHARD (ID R85)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Puck_Shard,neu
+ATTRIBUTE_SHARD_HUNTERS_PRESSURE;1,ATTRIBUTE_SHARD_HUNTERS_PRESSURE,Python Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Hunter's Pressure I
+Your Black Holes capture creatures
++5% faster.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE COMBAT SHARD (ID R9)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Python_Shard,neu
+ATTRIBUTE_SHARD_STONE_ELEMENTAL;1,ATTRIBUTE_SHARD_STONE_ELEMENTAL,Quake Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Stone Elemental I
+Grants +1  Strength.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON COMBAT SHARD (ID U3)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Quake_Shard,neu
+ATTRIBUTE_SHARD_ELUSIVE_RULER;1,ATTRIBUTE_SHARD_ELUSIVE_RULER,Queen Ant Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Elusive Ruler I
+Grants +3% more  Damage against
+ Elusive mobs.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON FOREST SHARD (ID U79)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Queen_Ant_Shard,neu
+ATTRIBUTE_SHARD_HONEY_REFILL;1,ATTRIBUTE_SHARD_HONEY_REFILL,Queen Bee Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Honey Refill I
+Honeyhives have a +0.5% chance to
+refill instantly.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 15.
+EPIC FOREST SHARD (ID E49)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Queen_Bee_Shard,neu
+ATTRIBUTE_SHARD_QUEENLY_ECHO;1,ATTRIBUTE_SHARD_QUEENLY_ECHO,Queen Snake Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Queenly Echo I
+Your ""Visitor"" Attributes are +5%
+stronger.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 20.
+LEGENDARY WATER SHARD (ID L35)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Queen_Snake_Shard,neu
+ATTRIBUTE_SHARD_LEGENDARY_RABBIT_LUCK;1,ATTRIBUTE_SHARD_LEGENDARY_RABBIT_LUCK,Rabbit Cat Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Legendary Rabbit Luck I
+Increases your chance of finding
+LEGENDARY Rabbits during
+Hoppity's Hunt by +1%.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON FOREST SHARD (ID U106)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rabbit_Cat_Shard,neu
+ATTRIBUTE_SHARD_EGG_FINDER;1,ATTRIBUTE_SHARD_EGG_FINDER,Rabbit Godfather Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Egg Finder I
+Finds a Hitman Egg every 750s
+during Hoppity's Hunt.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 20.
+LEGENDARY FOREST SHARD (ID L10)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rabbit_Godfather_Shard,neu
+ATTRIBUTE_SHARD_DIVINE_RABBIT_LUCK;1,ATTRIBUTE_SHARD_DIVINE_RABBIT_LUCK,Rabbit Godmother Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Divine Rabbit Luck I
+Increases your chance of finding
+DIVINE Rabbits during Hoppity's
+Hunt by +1%.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 15.
+EPIC FOREST SHARD (ID E46)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rabbit_Godmother_Shard,neu
+ATTRIBUTE_SHARD_HITMAN_COOLDOWN;1,ATTRIBUTE_SHARD_HITMAN_COOLDOWN,Rabbit Mafioso Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Hitman Cooldown I
+The cooldown of the Rabbit Hitman is
+reduced by +2.5%.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON FOREST SHARD (ID C22)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rabbit_Mafioso_Shard,neu
+ATTRIBUTE_SHARD_MYTHIC_RABBIT_LUCK;1,ATTRIBUTE_SHARD_MYTHIC_RABBIT_LUCK,Rabbit Neighbor Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Mythic Rabbit Luck I
+Increases your chance of finding
+MYTHIC Rabbits during Hoppity's
+Hunt by +1%.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE FOREST SHARD (ID R94)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rabbit_Neighbor_Shard,neu
+ATTRIBUTE_SHARD_MANA_STEAL;1,ATTRIBUTE_SHARD_MANA_STEAL,Rain Slime Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Mana Steal I
+Regain +0.5 Mana every time you hit a
+monster.
+Cooldown: 0.5s
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+UNCOMMON COMBAT SHARD (ID U12)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rain_Slime_Shard,neu
+ATTRIBUTE_SHARD_MIRACLE_CHANCE;1,ATTRIBUTE_SHARD_MIRACLE_CHANCE,Rainbug Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Miracle Chance I
+Increases your chance of finding
+Dyes by +0.1%.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 20.
+LEGENDARY FOREST SHARD (ID L49)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rainbug_Shard,neu
+ATTRIBUTE_SHARD_BATTLE_FROG;1,ATTRIBUTE_SHARD_BATTLE_FROG,Rana Shard,item,Attribute Shards,pet,1,,minecraft:skull,,NONE,"Battle Frog I
+Your Frog Pet gains +3  Strength.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON COMBAT SHARD (ID U39)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rana_Shard,neu
+ATTRIBUTE_SHARD_SPRAYONATOR_SERENDIPITY;1,ATTRIBUTE_SHARD_SPRAYONATOR_SERENDIPITY,Rat Shard,item,Attribute Shards,"farming,mining",1,,minecraft:skull,,NONE,"Sprayonator Serendipity I
+Grants a +1% chance for  Pests to
+drop an extra Sprayonator Material.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON FOREST SHARD (ID U91)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rat_Shard,neu
+ATTRIBUTE_SHARD_VISITOR_PLANT;1,ATTRIBUTE_SHARD_VISITOR_PLANT,Red Panda Shard,item,Attribute Shards,"farming,mining",1,,minecraft:skull,,NONE,"Visitor Plant I
+Garden Visitors have a +0.25%
+chance to bring Plant Matter.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON FOREST SHARD (ID U70)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Red_Panda_Shard,neu
+ATTRIBUTE_SHARD_UNDEAD_ESSENCE;1,ATTRIBUTE_SHARD_UNDEAD_ESSENCE,Revenant Shard,item,Attribute Shards,"mining,slayer",1,,minecraft:skull,,NONE,"Essence of Unliving I
+Gain +1% more Undead Essence.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE COMBAT SHARD (ID R27)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Revenant_Shard,neu
+ATTRIBUTE_SHARD_CAVERNOUS_TRACKER;1,ATTRIBUTE_SHARD_CAVERNOUS_TRACKER,Rockmite Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Cavernous Tracker I
+Grants +0.5  Tracking while on
+Mining Islands.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE COMBAT SHARD (ID R69)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rockmite_Shard,neu
+ATTRIBUTE_SHARD_GOOD_KARMA;1,ATTRIBUTE_SHARD_GOOD_KARMA,Salamander Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Good Karma I
+Grants +2  Hunting Fortune
+towards UNCOMMON Attributes.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON WATER SHARD (ID U8)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Salamander_Shard,neu
+ATTRIBUTE_SHARD_LOST_AND_FOUND;1,ATTRIBUTE_SHARD_LOST_AND_FOUND,Salmon Shard,item,Attribute Shards,fishing,1,,minecraft:skull,,NONE,"Lost and Found I
+Grants a +0.1% chance to find a Wet
+Book when fishing a Treasure.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON WATER SHARD (ID U20)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Salmon_Shard,neu
+ATTRIBUTE_SHARD_CATACOMBS_GRADUATE;1,ATTRIBUTE_SHARD_CATACOMBS_GRADUATE,Scarf Shard,item,Attribute Shards,"dungeon,mining",1,,minecraft:skull,,NONE,"Catacombs Graduate I
+Gain +2% more Dungeons class
+experience.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 15.
+EPIC COMBAT SHARD (ID E54)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Scarf_Shard,neu
+ATTRIBUTE_SHARD_GLOSSY_FORTUNE;1,ATTRIBUTE_SHARD_GLOSSY_FORTUNE,Scatha Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Glossy Fortune I
+Increases your chance of finding
+Glossy Gemstones during Mining
+Fiestas by +1%. Effects are doubled
+if you have a Fiesta Flask active!
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 15.
+EPIC COMBAT SHARD (ID E60)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Scatha_Shard,neu
+ATTRIBUTE_SHARD_SCRAP_CHANCE;1,ATTRIBUTE_SHARD_SCRAP_CHANCE,Scrappy Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Scrap Chance I
+Increases your chance of finding a
+Suspicious Scrap while mining in the
+Glacite Mineshafts by +1%.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE COMBAT SHARD (ID R72)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Scrappy_Shard,neu
+ATTRIBUTE_SHARD_ECHO_OF_HUNTER;1,ATTRIBUTE_SHARD_ECHO_OF_HUNTER,Sea Serpent Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Echo of Hunter I
+Your Hunter Attributes are +2%
+stronger.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 15.
+EPIC WATER SHARD (ID E32)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Sea_Serpent_Shard,neu
+ATTRIBUTE_SHARD_WITCHS_FORTUNE;1,ATTRIBUTE_SHARD_WITCHS_FORTUNE,Sea Witch Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Witch's Fortune I
+Increases your chance of dropping
+Ingredients during the Year of the
+Witch by +1%.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON WATER SHARD (ID U17)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Sea_Witch_Shard,neu
+ATTRIBUTE_SHARD_MANGROVE_COLLECTOR;1,ATTRIBUTE_SHARD_MANGROVE_COLLECTOR,Seagull Shard,item,Attribute Shards,"foraging,mining",1,,minecraft:skull,,NONE,"Mangrove Collector I
+Grants +1  Mangrove Fortune for
+every digit in your Mangrove Log
+collection. (Max 10M collection)
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON FOREST SHARD (ID U28)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Seagull_Shard,neu
+ATTRIBUTE_SHARD_DIAMOND_FROG;1,ATTRIBUTE_SHARD_DIAMOND_FROG,Seashine Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Diamond Frog I
+Trophy Frogs are +0.5% more likely
+to be DIAMOND.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE WATER SHARD (ID R32)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Seashine_Shard,neu
+ATTRIBUTE_SHARD_DRAGON_SHORTBOW_IMPROVEMENT;1,ATTRIBUTE_SHARD_DRAGON_SHORTBOW_IMPROVEMENT,Seer Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Dragon Shortbow Improvement I
+Your Dragon Shortbow gains +2%
+more  Damage while in The End.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON COMBAT SHARD (ID U15)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Seer_Shard,neu
+ATTRIBUTE_SHARD_BUCKET_GREED;1,ATTRIBUTE_SHARD_BUCKET_GREED,Sepialot Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Bucket Greed I
+Your Chums give +10% extra Coins
+when deposited into any bucket.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON WATER SHARD (ID U56)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Sepialot_Shard,neu
+ATTRIBUTE_SHARD_SHELL;1,ATTRIBUTE_SHARD_SHELL,Shellwise Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Shell I
+Gain a +10% chance to negate
+knockback.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 15.
+EPIC WATER SHARD (ID E26)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Shellwise_Shard,neu
+ATTRIBUTE_SHARD_LIFE_REGENERATION;1,ATTRIBUTE_SHARD_LIFE_REGENERATION,Shinyfish Shard,item,Attribute Shards,fishing,1,,minecraft:skull,,NONE,"Help From Above I
+Grants +1.25  Health Regen.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+LEGENDARY WATER SHARD (ID L23)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Shinyfish_Shard,neu
+ATTRIBUTE_SHARD_CONSTRUCT_RULER;1,ATTRIBUTE_SHARD_CONSTRUCT_RULER,Shrieky Tiki Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Construct Ruler I
+Grants +3% more  Damage against
+ Construct mobs.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON COMBAT SHARD (ID U75)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Shrieky_Tiki_Shard,neu
+ATTRIBUTE_SHARD_YETI_TRACKER;1,ATTRIBUTE_SHARD_YETI_TRACKER,Shuddersquid Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Yeti Tracker I
+Grants +0.5  Tracking towards Yeti.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON WATER SHARD (ID U53)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Shuddersquid_Shard,neu
+ATTRIBUTE_SHARD_SUBTERRANEAN_RESISTANCE;1,ATTRIBUTE_SHARD_SUBTERRANEAN_RESISTANCE,Shyworm Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Subterranean Resistance I
+Grants +4  Defense against 
+Subterranean mobs.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON FOREST SHARD (ID C46)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Shyworm_Shard,neu
+ATTRIBUTE_SHARD_CRYSTAL_SERENDIPITY;1,ATTRIBUTE_SHARD_CRYSTAL_SERENDIPITY,Silentdepth Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Crystal Serendipity I
+Treasure Chests you find in the
+Crystal Hollows have a +1% chance
+to double their loot.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE WATER SHARD (ID R29)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Silentdepth_Shard,neu
+ATTRIBUTE_SHARD_FORAGERS_FORTUNE;1,ATTRIBUTE_SHARD_FORAGERS_FORTUNE,Silkbreeze Shard,item,Attribute Shards,foraging,1,,minecraft:skull,,NONE,"Forager's Fortune I
+Grants +0.5  Magic Find while on
+Foraging Islands.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 15.
+EPIC WATER SHARD (ID E44)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Silkbreeze_Shard,neu
+ATTRIBUTE_SHARD_DEADEYE;1,ATTRIBUTE_SHARD_DEADEYE,Skeletor Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Deadeye I
+Increases damage from ranged
+weapons by +2.5%.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+RARE COMBAT SHARD (ID R30)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Skeletor_Shard,neu
+ATTRIBUTE_SHARD_TIKI_TRACKER;1,ATTRIBUTE_SHARD_TIKI_TRACKER,Sneaky Tiki Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Tiki Tracker I
+Grants +0.5  Tracking towards Wiki
+Tiki.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON COMBAT SHARD (ID U72)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Sneaky_Tiki_Shard,neu
+ATTRIBUTE_SHARD_SLEEPY_SPREAD;1,ATTRIBUTE_SHARD_SLEEPY_SPREAD,Snoozle Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Sleepy Spread I
+Grants +1  Mining Spread.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE COMBAT SHARD (ID R66)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Snoozle_Shard,neu
+ATTRIBUTE_SHARD_WINTER_SERENDIPITY;1,ATTRIBUTE_SHARD_WINTER_SERENDIPITY,Snowfin Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Winter's Serendipity I
+Increases the odds of finding rare
+items in Winter Gifts by +2%.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE WATER SHARD (ID R35)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Snowfin_Shard,neu
+ATTRIBUTE_SHARD_STARLYN_TRAINING;1,ATTRIBUTE_SHARD_STARLYN_TRAINING,Solar Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Starlyn Training I
+Gain +0.5% more points in Starlyn
+Contests.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON WATER SHARD (ID U62)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Solar_Shard,neu
+ATTRIBUTE_SHARD_SOUL_SNATCHER;1,ATTRIBUTE_SHARD_SOUL_SNATCHER,Solsnatcher Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Soul Snatcher I
+Mobs are +1% more likely to drop
+their soul when killed.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON FOREST SHARD (ID U55)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Solsnatcher_Shard,neu
+ATTRIBUTE_SHARD_COMBO;1,ATTRIBUTE_SHARD_COMBO,Soul of the Alpha Shard,item,Attribute Shards,"mining,pet",1,,minecraft:skull,,NONE,"Combo I
+Deal +0.1% more  Damage per
+Grandma Wolf pet combo. (Max 50
+combo)
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+UNCOMMON COMBAT SHARD (ID U30)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Soul_of_the_Alpha_Shard,neu
+ATTRIBUTE_SHARD_FIG_COLLECTOR;1,ATTRIBUTE_SHARD_FIG_COLLECTOR,Sparrow Shard,item,Attribute Shards,"foraging,mining",1,,minecraft:skull,,NONE,"Fig Collector I
+Grants +1  Fig Fortune for every
+digit in your Fig Log collection. (Max
+10M collection)
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON FOREST SHARD (ID U4)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Sparrow_Shard,neu
+ATTRIBUTE_SHARD_SPECIAL_UPGRADES;1,ATTRIBUTE_SHARD_SPECIAL_UPGRADES,Special Zealot Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Special Upgrades I
+Summoning Eyes you drop have a
++0.5% chance to be recombobulated.
+Placing recombobulated Summoning
+Eyes increases your chance of
+spawning a Superior Dragon.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 15.
+EPIC COMBAT SHARD (ID E12)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Special_Zealot_Shard,neu
+ATTRIBUTE_SHARD_BIG_GAME_HUNTER;1,ATTRIBUTE_SHARD_BIG_GAME_HUNTER,Sphinx Shard,item,Attribute Shards,foraging,1,,minecraft:skull,,NONE,"Mythological Tracker I
+Grants +0.5  Tracking on Griffin
+Burrows.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 15.
+EPIC COMBAT SHARD (ID E39)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Sphinx_Shard,neu
+ATTRIBUTE_SHARD_PAYBACK;1,ATTRIBUTE_SHARD_PAYBACK,Spike Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Payback I
+When hit, your next hit deals +2%
+damage
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 20.
+LEGENDARY WATER SHARD (ID L14)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Spike_Shard,neu
+ATTRIBUTE_SHARD_ANIMAL_RULER;1,ATTRIBUTE_SHARD_ANIMAL_RULER,Sprawl Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Animal Ruler I
+Grants +3% more  Damage against
+ Animal mobs.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON WATER SHARD (ID U71)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Sprawl_Shard,neu
+ATTRIBUTE_SHARD_WOODLAND_RESISTANCE;1,ATTRIBUTE_SHARD_WOODLAND_RESISTANCE,Stag Beetle Shard,item,Attribute Shards,"foraging,mining",1,,minecraft:skull,,NONE,"Woodland Resistance I
+Grants +4  Defense against 
+Woodland mobs.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON FOREST SHARD (ID C31)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Stag_Beetle_Shard,neu
+ATTRIBUTE_SHARD_ATOMIZED_GLACITE;1,ATTRIBUTE_SHARD_ATOMIZED_GLACITE,Stalagmight Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Atomized Glacite I
+Gain +1% extra Glacite Powder.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE COMBAT SHARD (ID R51)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Stalagmight_Shard,neu
+ATTRIBUTE_SHARD_ATOMIZED_MITHRIL;1,ATTRIBUTE_SHARD_ATOMIZED_MITHRIL,Star Sentry Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Atomized Mithril I
+Gain +1% extra Mithril Powder.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE COMBAT SHARD (ID R21)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Star_Sentry_Shard,neu
+ATTRIBUTE_SHARD_ECHO_OF_ELEMENTAL;1,ATTRIBUTE_SHARD_ECHO_OF_ELEMENTAL,Starborn Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Echo of Elemental I
+Buffs all other shards in the
+Elemental Family by +2%.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 20.
+LEGENDARY WATER SHARD (ID L44)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Starborn_Shard,neu
+ATTRIBUTE_SHARD_TORRHUS_SERENDIPITY;1,ATTRIBUTE_SHARD_TORRHUS_SERENDIPITY,Stingray Shard,item,Attribute Shards,foraging,1,,minecraft:skull,,NONE,"Torrhus Serendipity I
+Increases the odds of finding rare
+items in Tree Gifts at Torrhus
+Canyon by +2%.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE WATER SHARD (ID R83)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Stingray_Shard,neu
+ATTRIBUTE_SHARD_REFINED_LUCK;1,ATTRIBUTE_SHARD_REFINED_LUCK,Stoneworm Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Refined Luck I
+Increases your chance of finding
+Refined Minerals during Mining
+Fiestas by +1%. Effects are doubled
+if you have a Fiesta Flask active!
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE COMBAT SHARD (ID R81)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Stoneworm_Shard,neu
+ATTRIBUTE_SHARD_MAGMATIC_RULER;1,ATTRIBUTE_SHARD_MAGMATIC_RULER,Stridersurfer Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Magmatic Ruler I
+Grants +3% more  Damage against
+ Magmatic mobs.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON WATER SHARD (ID U38)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Stridersurfer_Shard,neu
+ATTRIBUTE_SHARD_FROZEN_RESISTANCE;1,ATTRIBUTE_SHARD_FROZEN_RESISTANCE,Strongarm Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Frozen Resistance I
+Grants +4  Defense against 
+Frozen mobs.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON COMBAT SHARD (ID C42)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Strongarm_Shard,neu
+ATTRIBUTE_SHARD_STARBORN;1,ATTRIBUTE_SHARD_STARBORN,Sun Fish Shard,item,Attribute Shards,fishing,1,,minecraft:skull,,NONE,"Starborn I
+The effect of Starborn Temples is
++1% stronger on you.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 20.
+LEGENDARY WATER SHARD (ID L32)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Sun_Fish_Shard,neu
+ATTRIBUTE_SHARD_LIFE_RECOVERY;1,ATTRIBUTE_SHARD_LIFE_RECOVERY,Sycophant Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Life Recovery I
+Heals for +0.1% of your max health
+each time you kill a mob.
+Cooldown: 0.5s
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+UNCOMMON COMBAT SHARD (ID U27)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Sycophant_Shard,neu
+ATTRIBUTE_SHARD_FOREST_ELEMENTAL;1,ATTRIBUTE_SHARD_FOREST_ELEMENTAL,Sylvan Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Forest Elemental I
+Grants +2  Health.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE FOREST SHARD (ID R1)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Sylvan_Shard,neu
+ATTRIBUTE_SHARD_UNITY_IS_STRENGTH;1,ATTRIBUTE_SHARD_UNITY_IS_STRENGTH,Tadgang Shard,item,Attribute Shards,foraging,1,,minecraft:skull,,NONE,"Unity is Strength I
+Grants +0.02  Sweep for each
+unique Common Attribute you own.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON WATER SHARD (ID C20)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Tadgang_Shard,neu
+ATTRIBUTE_SHARD_UNDEAD_RESISTANCE;1,ATTRIBUTE_SHARD_UNDEAD_RESISTANCE,Tank Zombie Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Undead Resistance I
+Grants +4  Defense against 
+Undead mobs.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON COMBAT SHARD (ID C18)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Tank_Zombie_Shard,neu
+ATTRIBUTE_SHARD_MAXIMAL_TORMENT;1,ATTRIBUTE_SHARD_MAXIMAL_TORMENT,Taurus Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Unlimited Torment I
+Your  Intelligence is increased by
++0.1%.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 20.
+LEGENDARY WATER SHARD (ID L17)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Taurus_Shard,neu
+ATTRIBUTE_SHARD_STORM_ELEMENTAL;1,ATTRIBUTE_SHARD_STORM_ELEMENTAL,Tempest Shard,item,Attribute Shards,"dungeon,farming",1,,minecraft:skull,,NONE,"Storm Elemental I
+Grants +1  Strength.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+LEGENDARY COMBAT SHARD (ID L3)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Tempest_Shard,neu
+ATTRIBUTE_SHARD_SHADOW_ELEMENTAL;1,ATTRIBUTE_SHARD_SHADOW_ELEMENTAL,Tenebris Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Shadow Elemental I
+Grants +2  Health.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 20.
+LEGENDARY FOREST SHARD (ID L1)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Tenebris_Shard,neu
+ATTRIBUTE_SHARD_LAKE_FISHING;1,ATTRIBUTE_SHARD_LAKE_FISHING,Tepid Shard,item,Attribute Shards,fishing,1,,minecraft:skull,,NONE,"Lake Fishing I
+Grants +3  Fishing Speed while on
+Fishing Islands.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON WATER SHARD (ID C38)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Tepid_Shard,neu
+ATTRIBUTE_SHARD_EARTH_ELEMENTAL;1,ATTRIBUTE_SHARD_EARTH_ELEMENTAL,Terra Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Earth Elemental I
+Grants +2  Health.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 15.
+EPIC FOREST SHARD (ID E1)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Terra_Shard,neu
+ATTRIBUTE_SHARD_LILY_PUNCHER;1,ATTRIBUTE_SHARD_LILY_PUNCHER,Tewtil Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Lily Puncher I
+Punching Exploding Lily Pads applies
++5% more force.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON WATER SHARD (ID U59)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Tewtil_Shard,neu
+ATTRIBUTE_SHARD_DOMINANCE;1,ATTRIBUTE_SHARD_DOMINANCE,Thorn Shard,item,Attribute Shards,"dungeon,mining",1,,minecraft:skull,,NONE,"Dominance I
+Gain +1.5% more  Damage when at
+full health.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+EPIC COMBAT SHARD (ID E57)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Thorn_Shard,neu
+ATTRIBUTE_SHARD_THUNDER_SPEED;1,ATTRIBUTE_SHARD_THUNDER_SPEED,Thunder Shard,item,Attribute Shards,dungeon,1,,minecraft:skull,,NONE,"Thunder Speed I
+Your Thunder, Storm, and Hurricane
+Bottles fill +1% faster.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE WATER SHARD (ID R68)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Thunder_Shard,neu
+ATTRIBUTE_SHARD_ATOMIZED_CRYSTALS;1,ATTRIBUTE_SHARD_ATOMIZED_CRYSTALS,Thyst Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Atomized Crystals I
+Gain +1% extra Gemstone Powder.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE FOREST SHARD (ID R31)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Thyst_Shard,neu
+ATTRIBUTE_SHARD_ECHO_OF_ECHOES;1,ATTRIBUTE_SHARD_ECHO_OF_ECHOES,Tiamat Shard,item,Attribute Shards,farming,1,,minecraft:skull,,NONE,"Echo of Echoes I
+Your ""Echo"" Attributes are +5%
+stronger.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 20.
+LEGENDARY COMBAT SHARD (ID L6)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Tiamat_Shard,neu
+ATTRIBUTE_SHARD_WATER_ELEMENTAL;1,ATTRIBUTE_SHARD_WATER_ELEMENTAL,Tide Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Water Elemental I
+Grants +1  Intelligence.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON WATER SHARD (ID U2)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Tide_Shard,neu
+ATTRIBUTE_SHARD_GREENHOUSE_SPEED;1,ATTRIBUTE_SHARD_GREENHOUSE_SPEED,Timestalk Clone Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Greenhouse Speed I
+Grants +0.1% Growth Speed in your
+Greenhouse.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 20.
+LEGENDARY COMBAT SHARD (ID L57)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Timestalk_Clone_Shard,neu
+ATTRIBUTE_SHARD_TORRHUS_DIVER;1,ATTRIBUTE_SHARD_TORRHUS_DIVER,Timil Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Torrhus Diver I
+Grants +0.5  Pressure Resistance
+while on Torrhus Canyon.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON WATER SHARD (ID C56)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Timil_Shard,neu
+ATTRIBUTE_SHARD_BAYOU_BITER;1,ATTRIBUTE_SHARD_BAYOU_BITER,Titanoboa Shard,item,Attribute Shards,fishing,1,,minecraft:skull,,NONE,"Bayou Hook I
+Grants +0.5  Double Hook Chance
+while on Fishing Islands.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+LEGENDARY WATER SHARD (ID L47)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Titanoboa_Shard,neu
+ATTRIBUTE_SHARD_FROG_LEGS;1,ATTRIBUTE_SHARD_FROG_LEGS,Toad Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Frog Legs I
+Frogs have a +10% chance to jump 1
+less time.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE WATER SHARD (ID R5)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Toad_Shard,neu
+ATTRIBUTE_SHARD_FIRST_SWEEP;1,ATTRIBUTE_SHARD_FIRST_SWEEP,Torrid Shard,item,Attribute Shards,"foraging,mining",1,,minecraft:skull,,NONE,"First Sweep I
+Your first  Sweep on each Tree is
++1% more effective.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE WATER SHARD (ID R95)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Torrid_Shard,neu
+ATTRIBUTE_SHARD_CLOAK_IMPROVEMENT;1,ATTRIBUTE_SHARD_CLOAK_IMPROVEMENT,Tortoise Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Cloak Improvement I
+Your David's Cloak gains +1  True
+Defense.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 20.
+LEGENDARY WATER SHARD (ID L8)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Tortoise_Shard,neu
+ATTRIBUTE_SHARD_WHY_NOT_MORE;1,ATTRIBUTE_SHARD_WHY_NOT_MORE,Toucan Shard,item,Attribute Shards,"mining,pet",1,,minecraft:skull,,NONE,"Why Not More I
+Your pet's EXP Share grants +1%
+more EXP.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 15.
+EPIC FOREST SHARD (ID E28)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Toucan_Shard,neu
+ATTRIBUTE_SHARD_DWARVEN_TRAINING;1,ATTRIBUTE_SHARD_DWARVEN_TRAINING,Treasure Hoarder Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Dwarven Training I
+Gain +1% more Heart of the Mountain
+Exp.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON WATER SHARD (ID U26)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Treasure_Hoarder_Shard,neu
+ATTRIBUTE_SHARD_FORAGING_FROG;1,ATTRIBUTE_SHARD_FORAGING_FROG,Treefrog Shard,item,Attribute Shards,"foraging,mining,pet",1,,minecraft:skull,,NONE,"Foraging Frog I
+Your Frog Pet gains +1  Foraging
+Fortune.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON FOREST SHARD (ID U43)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Treefrog_Shard,neu
+ATTRIBUTE_SHARD_MOUNTAIN_CLIMBER;1,ATTRIBUTE_SHARD_MOUNTAIN_CLIMBER,Troglobyte Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Mountain Climber I
+Commissions grant +1% more HOTM Exp.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON COMBAT SHARD (ID U6)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Troglobyte_Shard,neu
+ATTRIBUTE_SHARD_ESSENCE_OF_FOSSILS;1,ATTRIBUTE_SHARD_ESSENCE_OF_FOSSILS,Troodon Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Essence of Fossils I
+Gain +1% more Fossil Essence.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE WATER SHARD (ID R86)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Troodon_Shard,neu
+ATTRIBUTE_SHARD_FOREST_FISHING;1,ATTRIBUTE_SHARD_FOREST_FISHING,Verdant Shard,item,Attribute Shards,"fishing,foraging,mining",1,,minecraft:skull,,NONE,"Forest Fishing I
+Grants +3  Fishing Speed while on
+Foraging Islands.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON WATER SHARD (ID C11)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Verdant_Shard,neu
+ATTRIBUTE_SHARD_HUNTERS_FANGS;1,ATTRIBUTE_SHARD_HUNTERS_FANGS,Viper Shard,item,Attribute Shards,"foraging,mining",1,,minecraft:skull,,NONE,"Hunter's Fang I
+Your Hunting Axes gain +1% more
+stats from the weapon they hold.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON COMBAT SHARD (ID U21)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Viper_Shard,neu
+ATTRIBUTE_SHARD_ARACHNO_RESISTANCE;1,ATTRIBUTE_SHARD_ARACHNO_RESISTANCE,Voracious Spider Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Arthropod Resistance I
+Grants +4  Defense against 
+Arthropod mobs.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON COMBAT SHARD (ID C15)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Voracious_Spider_Shard,neu
+ATTRIBUTE_SHARD_HELIX_SHARPENING;1,ATTRIBUTE_SHARD_HELIX_SHARPENING,Vulture Shard,item,Attribute Shards,"foraging,mining",1,,minecraft:skull,,NONE,"Helix Sharpening I
+Grants +15  Sweep towards Helix
+Trees.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE FOREST SHARD (ID R19)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Vulture_Shard,neu
+ATTRIBUTE_SHARD_WART_EATER;1,ATTRIBUTE_SHARD_WART_EATER,Wartybug Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Wart Eater I
+Grants a +0.01% chance to obtain a
+Warty when breaking Nether Warts.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 20.
+LEGENDARY FOREST SHARD (ID L13)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Wartybug_Shard,neu
+ATTRIBUTE_SHARD_FISHING_SPEED;1,ATTRIBUTE_SHARD_FISHING_SPEED,Water Hydra Shard,item,Attribute Shards,fishing,1,,minecraft:skull,,NONE,"Fishing Speed I
+Grants +3  Fishing Speed.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+EPIC WATER SHARD (ID E17)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Water_Hydra_Shard,neu
+ATTRIBUTE_SHARD_TITANOBOA_TRACKER;1,ATTRIBUTE_SHARD_TITANOBOA_TRACKER,Water Snake Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Titanoboa Tracker I
+Grants +0.5  Tracking towards
+Titanoboa.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON WATER SHARD (ID U50)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Water_Snake_Shard,neu
+ATTRIBUTE_SHARD_HUMANOID_RULER_NEW;1,ATTRIBUTE_SHARD_HUMANOID_RULER_NEW,Wetwing Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Humanoid Ruler I
+Grants +3% more  Damage against
+ Humanoid mobs.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON WATER SHARD (ID U14)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Wetwing_Shard,neu
+ATTRIBUTE_SHARD_CONSTRUCT_FORTUNE;1,ATTRIBUTE_SHARD_CONSTRUCT_FORTUNE,Wiki Tiki Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Construct Fortune I
+Grants +0.5  Magic Find against 
+Construct mobs.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE WATER SHARD (ID R62)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Wiki_Tiki_Shard,neu
+ATTRIBUTE_SHARD_ANIMAL_FORTUNE;1,ATTRIBUTE_SHARD_ANIMAL_FORTUNE,Wild Hog Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Animal Fortune I
+Grants +0.5  Magic Find against 
+Animal mobs.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE FOREST SHARD (ID R46)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Wild_Hog_Shard,neu
+ATTRIBUTE_SHARD_WITHER_ESSENCE;1,ATTRIBUTE_SHARD_WITHER_ESSENCE,Wither Shard,item,Attribute Shards,"dungeon,mining",1,,minecraft:skull,,NONE,"Essence of Wither I
+Gain +1% more Wither Essence.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE COMBAT SHARD (ID R60)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Wither_Shard,neu
+ATTRIBUTE_SHARD_BREEZE;1,ATTRIBUTE_SHARD_BREEZE,Wither Spectre Shard,item,Attribute Shards,"dungeon,mining",1,,minecraft:skull,,NONE,"Breeze I
+When you haven't been damaged in
+the last 5s or more, your mana
+costs are decreased by +1%.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+RARE COMBAT SHARD (ID R39)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Wither_Spectre_Shard,neu
+ATTRIBUTE_SHARD_SLAYER_PROGRESS;1,ATTRIBUTE_SHARD_SLAYER_PROGRESS,Wolverine Shard,item,Attribute Shards,"mining,slayer",1,,minecraft:skull,,NONE,"Slayer Progress I
+Slayer Quests start +1% complete.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 15.
+EPIC FOREST SHARD (ID E25)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Wolverine_Shard,neu
+ATTRIBUTE_SHARD_BUILDER_DISCOUNT;1,ATTRIBUTE_SHARD_BUILDER_DISCOUNT,Woodchucker Shard,item,Attribute Shards,"foraging,mining",1,,minecraft:skull,,NONE,"Builder Discount I
+Reduces the cost of items in the
+Builder's Shop by +1%.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON FOREST SHARD (ID U61)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Woodchucker_Shard,neu
+ATTRIBUTE_SHARD_VISITOR_CHEESE;1,ATTRIBUTE_SHARD_VISITOR_CHEESE,Woodlouse Shard,item,Attribute Shards,"farming,foraging,mining",1,,minecraft:skull,,NONE,"Visitor Cheese I
+Garden Visitors have a +0.25%
+chance to bring Tasty Cheese.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON FOREST SHARD (ID U67)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Woodlouse_Shard,neu
+ATTRIBUTE_SHARD_FOREST_FELLING;1,ATTRIBUTE_SHARD_FOREST_FELLING,Woodpecker Shard,item,Attribute Shards,"foraging,mining",1,,minecraft:skull,,NONE,"Helix Timber I
+Grants +0.1  Timber on Helix Trees.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 5.
+UNCOMMON FOREST SHARD (ID U76)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Woodpecker_Shard,neu
+ATTRIBUTE_SHARD_COLD_RESISTANCE;1,ATTRIBUTE_SHARD_COLD_RESISTANCE,Wumpa Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Cold Resistance I
+Grants +0.5  Cold Resistance.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 20.
+LEGENDARY COMBAT SHARD (ID L60)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Wumpa_Shard,neu
+ATTRIBUTE_SHARD_ECHO_OF_WISDOM;1,ATTRIBUTE_SHARD_ECHO_OF_WISDOM,Wyvern Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Echo of Wisdom I
+Your Wisdom Attributes are +2%
+stronger.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 20.
+LEGENDARY FOREST SHARD (ID L7)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Wyvern_Shard,neu
+ATTRIBUTE_SHARD_MANA_REGENERATION;1,ATTRIBUTE_SHARD_MANA_REGENERATION,XYZ Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Mana Regeneration I
+Increases your Mana regeneration
+by +1%.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+EPIC FOREST SHARD (ID E34)",,TODO,,neu
+ATTRIBUTE_SHARD_YOG_MEMBRANE;1,ATTRIBUTE_SHARD_YOG_MEMBRANE,Yog Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Yog Membrane I
+Grants +1  Heat Resistance.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON COMBAT SHARD (ID C33)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Yog_Shard,neu
+ATTRIBUTE_SHARD_ENDER;1,ATTRIBUTE_SHARD_ENDER,Zealot Bruiser Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Ender Ruler I
+Grants +3% more  Damage against
+ Ender mobs.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+UNCOMMON COMBAT SHARD (ID U36)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Zealot_Bruiser_Shard,neu
+ATTRIBUTE_SHARD_ENDER_RESISTANCE;1,ATTRIBUTE_SHARD_ENDER_RESISTANCE,Zealot Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Ender Resistance I
+Grants +4  Defense against 
+Ender mobs.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+COMMON COMBAT SHARD (ID C21)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Zealot_Shard,neu
+ATTRIBUTE_SHARD_UNDEAD;1,ATTRIBUTE_SHARD_UNDEAD,Zombie Soldier Shard,item,Attribute Shards,mining,1,,minecraft:skull,,NONE,"Undead Ruler I
+Grants +3% more  Damage against
+ Undead mobs.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+UNCOMMON COMBAT SHARD (ID U24)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Zombie_Soldier_Shard,neu
+ATTRIBUTE_SHARD_MUTATION_SERENDIPITY;1,ATTRIBUTE_SHARD_MUTATION_SERENDIPITY,Zombuddy Shard,item,Attribute Shards,,1,,minecraft:skull,,NONE,"Mutation Serendipity I
+Mutations have a +0.1% chance to
+instantly re-mutate at their first
+growth phase when harvested.
+You can Syphon this shard from
+your Hunting Box.
+Right-click to send to Hunting Box!
+Shift Right-click to move all!
+❣ Requires Hunting Skill 10.
+RARE COMBAT SHARD (ID R84)",,TODO,https://hypixelskyblock.minecraft.wiki/w/Zombuddy_Shard,neu

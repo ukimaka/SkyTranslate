@@ -1,0 +1,467 @@
+id,base_id,name_en,kind,category,tags,variants,tier,itemid,ru_name,name_status,lore_en,ru_lore,lore_status,wiki_url,source
+RUNEBOOK,RUNEBOOK,Runebook,item,Runes,,1,,minecraft:skull,,NONE,"Accessory Power: +3
+Tracks a counter for each Runic
+mob killed while in your accessory
+bag or inventory.
+Increase rarity and gain +1☯
+Runecrafting Wisdom for each digit
+on the counter. (Max 4 digits)
+Counter: None yet!
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Runebook,neu
+ANTLERS_RUNE;3,ANTLERS_RUNE,◆ Antlers Rune III,item,Runes,,1,,minecraft:skull,,NONE,"Requires level 0
+Helmet
+A set of beautiful antlers adorn
+your head. Obtained from the Taylor
+2025 Winter Bundle.
+Apply this rune to helmet at the
+Runic Pedestal!
+LEGENDARY COSMETIC",,TODO,,neu
+BARK_TUNES_RUNE;3,BARK_TUNES_RUNE,◆ Bark Tunes Rune III,item,Runes,,1,,minecraft:skull,,NONE,"Requires level 0
+Weapons
+Plays aggresive barks when slaying
+an enemy. Obtained from Fire Sales.
+Apply this rune to weapons at the
+Runic Pedestal!
+LEGENDARY COSMETIC",,TODO,,neu
+AXE_SHATTER_RUNE;3,AXE_SHATTER_RUNE,◆ Barkshatter Rune III,item,Runes,foraging,1,,minecraft:skull,,NONE,"Requires level 0
+Axes
+Your axe throws bark all over the
+place! Obtained from Fire Sales.
+Apply this rune to axes at the Runic
+Pedestal!
+LEGENDARY COSMETIC",,TODO,,neu
+BITE_RUNE;3,BITE_RUNE,◆ Bite Rune III,item,Runes,slayer,3,,minecraft:skull,,NONE,"Requires level 15
+Bows
+Obtained rarely from slaying the
+Tarantula Broodfather.
+Apply this rune to bows at the Runic
+Pedestal!
+EPIC COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bite_Rune,neu
+BLAZING_SUN_RUNE;3,BLAZING_SUN_RUNE,◆ Blazing Sun Rune III,item,Runes,,1,,minecraft:skull,,NONE,"Requires level 0
+Helmet
+The Blazing Sun conquers all.
+Obtained from the Taylor 2025
+Summer Bundle.
+Apply this rune to helmet at the
+Runic Pedestal!
+LEGENDARY COSMETIC",,TODO,,neu
+BLOOD_2_RUNE;3,BLOOD_2_RUNE,◆ Blood Rune III,item,Runes,,3,,minecraft:skull,,NONE,"Requires level 1
+Weapons
+Create a blood effect when you kill
+mobs!
+Apply this rune to weapons at the
+Runic Pedestal!
+COMMON COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Blood_Rune,neu
+BLOOMING_RUNE;3,BLOOMING_RUNE,◆ Blooming Rune III,item,Runes,,1,,minecraft:skull,,NONE,"Requires level 0
+Chestplates
+A wonderful circle of flowers
+consumes you! Obtained from the
+Taylor Spring Bundle.
+Apply this rune to chestplates at the
+Runic Pedestal!
+LEGENDARY COSMETIC",,TODO,,neu
+CLOUDS_RUNE;3,CLOUDS_RUNE,◆ Clouds Rune III,item,Runes,,3,,minecraft:skull,,NONE,"Requires level 16
+Boots
+Feels like you're walking in the
+clouds!
+Apply this rune to boots at the Runic
+Pedestal!
+EPIC COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Clouds_Rune,neu
+COUTURE_RUNE;3,COUTURE_RUNE,◆ Couture Rune III,item,Runes,slayer,3,,minecraft:skull,,NONE,"Requires level 24
+Boots
+Obtained very rarely from slaying
+Sven Packmaster.
+Apply this rune to boots at the Runic
+Pedestal!
+LEGENDARY COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Couture_Rune,neu
+CROWNED_RUNE;3,CROWNED_RUNE,◆ Crowned Rune III,item,Runes,,1,,minecraft:skull,,NONE,"Requires level 0
+Helmet
+Only befit for a ruler of this world.
+Obtained from Fire Sales.
+Apply this rune to helmet at the
+Runic Pedestal!
+LEGENDARY COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Crowned_Rune,neu
+DARKNESS_WITHIN_RUNE;3,DARKNESS_WITHIN_RUNE,◆ Darkness Within Rune III,item,Runes,slayer,3,,minecraft:skull,,NONE,"Requires level 17
+Boots
+Obtained very rarely from slaying
+the Tarantula Broodfather.
+Apply this rune to boots at the Runic
+Pedestal!
+LEGENDARY COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Darkness_Within_Rune,neu
+ENCHANT_RUNE;3,ENCHANT_RUNE,◆ Enchant Rune III,item,Runes,slayer,3,,minecraft:skull,,NONE,"Requires level 25
+Chestplates
+Obtained very rarely from slaying
+Voidgloom Seraph.
+Apply this rune to chestplates at the
+Runic Pedestal!
+LEGENDARY COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Enchant_Rune,neu
+DRAGON_RUNE;3,DRAGON_RUNE,◆ End Rune III,item,Runes,slayer,3,,minecraft:skull,,NONE,"Requires level 1
+Bows
+Obtained very rarely from slaying
+Voidgloom Seraph.
+Apply this rune to bows at the Runic
+Pedestal!
+EPIC COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/End_Rune,neu
+ENDERSNAKE_RUNE;3,ENDERSNAKE_RUNE,◆ Endersnake Rune III,item,Runes,slayer,3,,minecraft:skull,,NONE,"Requires level 23
+Boots
+Obtained very rarely from slaying
+Voidgloom Seraph.
+Apply this rune to boots at the Runic
+Pedestal!
+LEGENDARY COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Endersnake_Rune,neu
+EXPLOSIFALL_RUNE;3,EXPLOSIFALL_RUNE,◆ Explosifall Rune III,item,Runes,,1,,minecraft:skull,,NONE,"Requires level 0
+Weapons
+Let the slain be one with nature.
+Changes color based on the current
+SkyBlock season. Obtained from the
+Taylor Fall Bundle.
+Apply this rune to weapons at the
+Runic Pedestal!
+LEGENDARY COSMETIC",,TODO,,neu
+AXE_FADING_BLUE_RUNE;3,AXE_FADING_BLUE_RUNE,◆ Fading Blue Rune III,item,Runes,foraging,3,,minecraft:skull,,NONE,"Requires level 7
+Axes
+Your axe fades into beautiful blue
+particles!
+Apply this rune to axes at the Runic
+Pedestal!
+RARE COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fading_Blue_Rune,neu
+AXE_FADING_GREEN_RUNE;3,AXE_FADING_GREEN_RUNE,◆ Fading Green Rune III,item,Runes,foraging,3,,minecraft:skull,,NONE,"Requires level 5
+Axes
+Your axe fades into groovy green
+particles!
+Apply this rune to axes at the Runic
+Pedestal!
+UNCOMMON COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fading_Green_Rune,neu
+AXE_RAINBOW_RUNE;3,AXE_RAINBOW_RUNE,◆ Fading Rainbow Rune III,item,Runes,foraging,1,,minecraft:skull,,NONE,"Requires level 0
+Axes
+Your axe fades into every color of
+the rainbow! Obtained from Fire Sales.
+Apply this rune to axes at the Runic
+Pedestal!
+LEGENDARY COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fading_Rainbow_Rune,neu
+AXE_FADING_WHITE_RUNE;3,AXE_FADING_WHITE_RUNE,◆ Fading White Rune III,item,Runes,foraging,3,,minecraft:skull,,NONE,"Requires level 3
+Axes
+Your axe fades into wonderful white
+particles!
+Apply this rune to axes at the Runic
+Pedestal!
+COMMON COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fading_White_Rune,neu
+FIERY_BURST_RUNE;3,FIERY_BURST_RUNE,◆ Fiery Burst Rune III,item,Runes,"farming,slayer",3,,minecraft:skull,,NONE,"Requires level 25
+Farming Tools
+Obtained very rarely from slaying
+Inferno Demonlord.
+Apply this rune to farming tools at
+the Runic Pedestal!
+LEGENDARY COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fiery_Burst_Rune,neu
+FIRE_SPIRAL_RUNE;3,FIRE_SPIRAL_RUNE,◆ Fire Spiral Rune III,item,Runes,,3,,minecraft:skull,,NONE,"Requires level 13
+Bows
+Inferno arrows!
+Apply this rune to bows at the Runic
+Pedestal!
+RARE COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fire_Spiral_Rune,neu
+FLOWING_FALL_RUNE;3,FLOWING_FALL_RUNE,◆ Flowing Fall Rune III,item,Runes,,1,,minecraft:skull,,NONE,"Requires level 0
+Boots
+Let the flowers hit the floor.
+Obtained from the Taylor Fall Bundle.
+Apply this rune to boots at the Runic
+Pedestal!
+LEGENDARY COSMETIC",,TODO,,neu
+GEM_RUNE;3,GEM_RUNE,◆ Gem Rune III,item,Runes,,3,,minecraft:skull,,NONE,"Requires level 4
+Bows
+Create a gem effect behind your
+arrows!
+Apply this rune to bows at the Runic
+Pedestal!
+COMMON COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Gem_Rune,neu
+GOLDEN_RUNE;3,GOLDEN_RUNE,◆ Golden Rune III,item,Runes,,3,,minecraft:skull,,NONE,"Requires level 14
+Bows
+Flaunt your wealth with golden
+arrows!
+Apply this rune to bows at the Runic
+Pedestal!
+EPIC COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Golden_Rune,neu
+GRAND_FREEZING_RUNE;3,GRAND_FREEZING_RUNE,◆ Grand Freezing Rune III,item,Runes,event,1,,minecraft:skull,,NONE,"Requires level 0
+Chestplates
+Special look on Jerry's Workshop!
+Obtained from Fire Sales.
+Apply this rune to chestplates at the
+Runic Pedestal!
+LEGENDARY COSMETIC",,TODO,,neu
+GRAND_GARDENING_RUNE;3,GRAND_GARDENING_RUNE,◆ Grand Gardening Rune III,item,Runes,farming,1,,minecraft:skull,,NONE,"Requires level 0
+Chestplates
+Special look on Farming Islands &
+Garden! Obtained from the Taylor
+Spring Bundle.
+Apply this rune to chestplates at the
+Runic Pedestal!
+LEGENDARY COSMETIC",,TODO,,neu
+GRAND_LEAFING_RUNE;3,GRAND_LEAFING_RUNE,◆ Grand Leaf-ing Rune III,item,Runes,foraging,1,,minecraft:skull,,NONE,"Requires level 0
+Chestplates
+Special Cherry Blossom effect on
+Foraging Islands! Obtained from the
+Taylor Fall Bundle.
+Apply this rune to chestplates at the
+Runic Pedestal!
+LEGENDARY COSMETIC",,TODO,,neu
+GRAND_SEARING_RUNE;3,GRAND_SEARING_RUNE,◆ Grand Searing Rune III,item,Runes,,1,,minecraft:skull,,NONE,"Requires level 0
+Chestplates
+Special look on the Crimson Isle!
+Obtained from Fire Sales.
+Apply this rune to chestplates at the
+Runic Pedestal!
+LEGENDARY COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Grand_Searing_Rune,neu
+HARMONY_RUNE;3,HARMONY_RUNE,◆ Harmony Rune III,item,Runes,,1,,minecraft:skull,,NONE,"Requires level 0
+Chestplates
+Less controversial than Stereo
+Pants. Obtained from Fire Sales.
+Apply this rune to chestplates at the
+Runic Pedestal!
+LEGENDARY COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Harmony_Rune,neu
+HEARTS_RUNE;3,HEARTS_RUNE,◆ Hearts Rune III,item,Runes,,3,,minecraft:skull,,NONE,"Requires level 10
+Weapons
+Shower your enemies in love!
+Apply this rune to weapons at the
+Runic Pedestal!
+RARE COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hearts_Rune,neu
+HEARTSPLOSION_RUNE;3,HEARTSPLOSION_RUNE,◆ Heartsplosion Rune III,item,Runes,,1,,minecraft:skull,,NONE,"Requires level 0
+Weapons
+Explode your enemies... with love.
+Obtained from the Taylor Valentine's
+Bundle.
+Apply this rune to weapons at the
+Runic Pedestal!
+LEGENDARY COSMETIC",,TODO,,neu
+HOT_RUNE;3,HOT_RUNE,◆ Hot Rune III,item,Runes,farming,3,,minecraft:skull,,NONE,"Requires level 8
+Boots
+Your shoes must be burning!
+Apply this rune to boots at the Runic
+Pedestal!
+UNCOMMON COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hot_Rune,neu
+ICE_RUNE;3,ICE_RUNE,◆ Ice Rune III,item,Runes,,3,,minecraft:skull,,NONE,"Requires level 8
+Bows
+Your arrows are icy cold!
+Apply this rune to bows at the Runic
+Pedestal!
+RARE COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ice_Rune,neu
+ICE_SKATES_RUNE;3,ICE_SKATES_RUNE,◆ Ice Skates Rune III,item,Runes,,1,,minecraft:skull,,NONE,"Requires level 0
+Boots
+Shred that ice! Obtained from the
+Taylor Winter 2023 Bundle.
+Apply this rune to boots at the Runic
+Pedestal!
+LEGENDARY COSMETIC",,TODO,,neu
+LAVA_RUNE;3,LAVA_RUNE,◆ Lava Rune III,item,Runes,,3,,minecraft:skull,,NONE,"Requires level 3
+Bows
+Shoot magma arrows!
+Apply this rune to bows at the Runic
+Pedestal!
+COMMON COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Lava_Rune,neu
+LAVATEARS_RUNE;3,LAVATEARS_RUNE,◆ Lavatears Rune III,item,Runes,slayer,3,,minecraft:skull,,NONE,"Requires level 25
+Bows
+Obtained very rarely from slaying
+Inferno Demonlord.
+Apply this rune to bows at the Runic
+Pedestal!
+LEGENDARY COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Lavatears_Rune,neu
+LIGHTNING_RUNE;3,LIGHTNING_RUNE,◆ Lightning Rune III,item,Runes,,3,,minecraft:skull,,NONE,"Requires level 19
+Weapons
+Chance to strike lightning on the
+enemies you defeat!
+Apply this rune to weapons at the
+Runic Pedestal!
+LEGENDARY COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Lightning_Rune,neu
+MAGIC_RUNE;3,MAGIC_RUNE,◆ Magical Rune III,item,Runes,,3,,minecraft:skull,,NONE,"Requires level 12
+Bows
+Your arrows have a magical shine!
+Apply this rune to bows or fuse two
+together at the Runic Pedestal!
+RARE COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Magical_Rune,neu
+MEOW_MUSIC_RUNE;3,MEOW_MUSIC_RUNE,◆ Meow Music Rune III,item,Runes,,1,,minecraft:skull,,NONE,"Requires level 0
+Weapons
+Plays captivating meows when slaying
+an enemy. Obtained from Fire Sales.
+Apply this rune to weapons at the
+Runic Pedestal!
+LEGENDARY COSMETIC",,TODO,,neu
+MUSIC_RUNE;3,MUSIC_RUNE,◆ Music Rune III,item,Runes,,3,,minecraft:skull,,NONE,"Requires level 15
+Weapons
+Put monsters out of their misery with
+sweet tunes!
+Apply this rune to weapons at the
+Runic Pedestal!
+EPIC COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Music_Rune,neu
+ORNAMENTAL_RUNE;3,ORNAMENTAL_RUNE,◆ Ornamental Rune III,item,Runes,,1,,minecraft:skull,,NONE,"Requires level 0
+Chestplates
+Display wonderful ornaments all
+around your person! Obtained from
+Fire Sales.
+Apply this rune to chestplates at the
+Runic Pedestal!
+LEGENDARY COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ornamental_Rune,neu
+PEAFOWL_RUNE;3,PEAFOWL_RUNE,◆ Peafowl Rune III,item,Runes,,1,,minecraft:skull,,NONE,"Requires level 0
+Chestplates
+Show off some colorful blue
+feathers! Obtained from Fire Sales.
+Apply this rune to chestplates at the
+Runic Pedestal!
+LEGENDARY COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Peafowl_Rune,neu
+ZOMBIE_SLAYER_RUNE;3,ZOMBIE_SLAYER_RUNE,◆ Pestilence Rune III,item,Runes,"farming,slayer",3,,minecraft:skull,,NONE,"Requires level 10
+Weapons
+Obtained rarely from slaying the
+Revenant Horror.
+Apply this rune to weapons at the
+Runic Pedestal!
+RARE COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pestilence_Rune,neu
+PRANCING_PUMPKIN_RUNE;3,PRANCING_PUMPKIN_RUNE,◆ Prancin' Pumpkin Rune III,item,Runes,,1,,minecraft:skull,,NONE,"Requires level 0
+Chestplates
+See those pumpkins twirl! Obtained
+from Fire Sales.
+Apply this rune to chestplates at the
+Runic Pedestal!
+LEGENDARY COSMETIC",,TODO,,neu
+PRIMAL_FEAR_RUNE;3,PRIMAL_FEAR_RUNE,◆ Primal Fear Rune III,item,Runes,,1,,minecraft:skull,,NONE,"Requires level 0
+Chestplates
+What are you scared of? Obtained
+from Fire Sales.
+Apply this rune to chestplates at the
+Runic Pedestal!
+LEGENDARY COSMETIC",,TODO,,neu
+RAINBOW_RUNE;3,RAINBOW_RUNE,◆ Rainbow Rune III,item,Runes,,3,,minecraft:skull,,NONE,"Requires level 20
+Boots
+Walkin' on rainbows!
+Apply this rune to boots at the Runic
+Pedestal!
+LEGENDARY COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rainbow_Rune,neu
+RAINY_DAY_RUNE;3,RAINY_DAY_RUNE,◆ Rainy Day Rune III,item,Runes,,1,,minecraft:skull,,NONE,"Requires level 0
+Helmet
+Nothin' like a rainy summer day.
+Lightning included. Obtained from the
+Taylor 2024 Summer Bundle.
+Apply this rune to helmet at the
+Runic Pedestal!
+LEGENDARY COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rainy_Day_Rune,neu
+REDSTONE_RUNE;3,REDSTONE_RUNE,◆ Redstone Rune III,item,Runes,,3,,minecraft:skull,,NONE,"Requires level 9
+Boots
+Walk like an engineer!
+Apply this rune to boots at the Runic
+Pedestal!
+RARE COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Redstone_Rune,neu
+SLIMY_RUNE;3,SLIMY_RUNE,◆ Slimy Rune III,item,Runes,,3,,minecraft:skull,,NONE,"Requires level 5
+Bows
+A squishy trail to follow your arrows!
+Apply this rune to bows at the Runic
+Pedestal!
+COMMON COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Slimy_Rune,neu
+SMITTEN_RUNE;3,SMITTEN_RUNE,◆ Smitten Rune III,item,Runes,,1,,minecraft:skull,,NONE,"Requires level 0
+Helmet
+Do you want to be my lover?
+Obtained from the Taylor Valentine's
+2024 Bundle.
+Apply this rune to helmet at the
+Runic Pedestal!
+LEGENDARY COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Smitten_Rune,neu
+SMOKEY_RUNE;3,SMOKEY_RUNE,◆ Smokey Rune III,item,Runes,,3,,minecraft:skull,,NONE,"Requires level 7
+Bows
+Creates a burnt trail behind your
+arrows!
+Apply this rune to bows at the Runic
+Pedestal!
+COMMON COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Smokey_Rune,neu
+SNAKE_RUNE;3,SNAKE_RUNE,◆ Snake Rune III,item,Runes,slayer,3,,minecraft:skull,,NONE,"Requires level 21
+Boots
+Obtained very rarely from slaying
+the Revenant Horror.
+Apply this rune to boots at the Runic
+Pedestal!
+LEGENDARY COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Snake_Rune,neu
+SNOW_RUNE;3,SNOW_RUNE,◆ Snow Rune III,item,Runes,,3,,minecraft:skull,,NONE,"Requires level 2
+Weapons
+Freeze monsters to death!
+Apply this rune to weapons at the
+Runic Pedestal!
+COMMON COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Snow_Rune,neu
+AXE_SOUL_SLICE_RUNE;3,AXE_SOUL_SLICE_RUNE,◆ Soul Slice Rune III,item,Runes,foraging,1,,minecraft:skull,,NONE,"Requires level 0
+Axes
+Your axe slices the very threads of
+this reality. Obtained from Fire Sales.
+Apply this rune to axes at the Runic
+Pedestal!
+LEGENDARY COSMETIC",,TODO,,neu
+SOULTWIST_RUNE;3,SOULTWIST_RUNE,◆ Soultwist Rune III,item,Runes,"rift,slayer",3,,minecraft:skull,,NONE,"Requires level 10
+Weapons
+Obtained rarely from slaying a
+Vampire slayer boss.
+Apply this rune to weapons at the
+Runic Pedestal!
+X Rift-Transferable X
+EPIC COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Soultwist_Rune,neu
+SPARKLING_RUNE;3,SPARKLING_RUNE,◆ Sparkling Rune III,item,Runes,farming,3,,minecraft:skull,,NONE,"Requires level 11
+Boots
+Your shoes are sparkling!
+Apply this rune to boots at the Runic
+Pedestal!
+RARE COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Sparkling_Rune,neu
+SPELLBOUND_RUNE;3,SPELLBOUND_RUNE,◆ Spellbound Rune III,item,Runes,,1,,minecraft:skull,,NONE,"Requires level 0
+Helmet
+Creates a captivating Enchanting
+Halo! Obtained from Fire Sales.
+Apply this rune to helmet at the
+Runic Pedestal!
+LEGENDARY COSMETIC",,TODO,,neu
+SPIRIT_RUNE;3,SPIRIT_RUNE,◆ Spirit Rune III,item,Runes,slayer,3,,minecraft:skull,,NONE,"Requires level 12
+Weapons
+Obtained rarely from slaying Sven
+Packmaster.
+Apply this rune to weapons at the
+Runic Pedestal!
+RARE COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Spirit_Rune,neu
+SUNNY_SPIRAL_RUNE;3,SUNNY_SPIRAL_RUNE,◆ Sunny Spiral Rune III,item,Runes,,1,,minecraft:skull,,NONE,"Requires level 0
+Chestplates
+The heat of the sun orbits you!
+Obtained from the Taylor Summer
+Bundle.
+Apply this rune to chestplates at the
+Runic Pedestal!
+LEGENDARY COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Sunny_Spiral_Rune,neu
+SUPER_PUMPKIN_RUNE;3,SUPER_PUMPKIN_RUNE,◆ Super Pumpkin Rune III,item,Runes,,1,,minecraft:skull,,NONE,"Requires level 0
+Chestplates
+YEAH BABY? GIANT PUMPKIN?
+WOOOOOOO!!! Obtained from the Taylor
+Fall 2024 Bundle.
+Apply this rune to chestplates at the
+Runic Pedestal!
+LEGENDARY COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Super_Pumpkin_Rune,neu
+TIDAL_RUNE;3,TIDAL_RUNE,◆ Tidal Rune III,item,Runes,"event,fishing",3,,minecraft:skull,,NONE,"Requires level 20
+Boots
+Obtained from Phantom Fisher during
+Spooky Festival.
+Apply this rune to boots at the Runic
+Pedestal!
+LEGENDARY COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Tidal_Rune,neu
+TURKEY_RUNE;3,TURKEY_RUNE,◆ Turkey Rune III,item,Runes,,1,,minecraft:skull,,NONE,"Requires level 0
+Chestplates
+Show off some gobbly brown
+feathers! Obtained from Fire Sales.
+Apply this rune to chestplates at the
+Runic Pedestal!
+LEGENDARY COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Turkey_Rune,neu
+WAKE_RUNE;3,WAKE_RUNE,◆ Wake Rune III,item,Runes,,3,,minecraft:skull,,NONE,"Requires level 18
+Bows
+Your arrows are calming waves!
+Apply this rune to bows at the Runic
+Pedestal!
+LEGENDARY COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Wake_Rune,neu
+WHITE_SPIRAL_RUNE;3,WHITE_SPIRAL_RUNE,◆ White Spiral Rune III,item,Runes,,3,,minecraft:skull,,NONE,"Requires level 6
+Bows
+Show your elegance with white
+spiraling arrows!
+Apply this rune to bows at the Runic
+Pedestal!
+UNCOMMON COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/White_Spiral_Rune,neu
+ZAP_RUNE;3,ZAP_RUNE,◆ Zap Rune III,item,Runes,,3,,minecraft:skull,,NONE,"Requires level 5
+Boots
+Zap across the lands!
+Apply this rune to boots at the Runic
+Pedestal!
+UNCOMMON COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Zap_Rune,neu

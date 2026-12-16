@@ -1,0 +1,39 @@
+id,base_id,name_en,kind,category,tags,variants,tier,itemid,ru_name,name_status,lore_en,ru_lore,lore_status,wiki_url,source
+AMBER_POWER_SCROLL,AMBER_POWER_SCROLL,Amber Power Scroll,item,Power Stones,mining,1,EPIC,minecraft:paper,,NONE,"Combinable in Anvil
+Gain +30 Mining Speed for 5s when using
+your RIGHT CLICK Item Ability.
+Can be combined with any item with a RIGHT
+CLICK Item Ability at an anvil.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Amber_Power_Scroll,neu
+AMETHYST_POWER_SCROLL,AMETHYST_POWER_SCROLL,Amethyst Power Scroll,item,Power Stones,,1,EPIC,minecraft:paper,,NONE,"Combinable in Anvil
+Gain +10 Defense for 5s when using your
+RIGHT CLICK Item Ability.
+Can be combined with any item with a RIGHT
+CLICK Item Ability at an anvil.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Amethyst_Power_Scroll,neu
+JASPER_POWER_SCROLL,JASPER_POWER_SCROLL,Jasper Power Scroll,item,Power Stones,,1,EPIC,minecraft:paper,,NONE,"Combinable in Anvil
+Gain +10 Strength for 5s when using your
+RIGHT CLICK Item Ability.
+Can be combined with any item with a RIGHT
+CLICK Item Ability at an anvil.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Jasper_Power_Scroll,neu
+OPAL_POWER_SCROLL,OPAL_POWER_SCROLL,Opal Power Scroll,item,Power Stones,,1,EPIC,minecraft:paper,,NONE,"Combinable in Anvil
+Gain +10 True Defense for 5s when using
+your RIGHT CLICK Item Ability.
+Can be combined with any item with a RIGHT
+CLICK Item Ability at an anvil.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Opal_Power_Scroll,neu
+RUBY_POWER_SCROLL,RUBY_POWER_SCROLL,Ruby Power Scroll,item,Power Stones,,1,EPIC,minecraft:paper,,NONE,"Combinable in Anvil
+Gain +10 Health Regen for 5s when
+using your RIGHT CLICK Item
+Ability. Has a 5s cooldown.
+Can be combined with any item with a RIGHT
+CLICK Item Ability at an anvil.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ruby_Power_Scroll,neu
+SAPPHIRE_POWER_SCROLL,SAPPHIRE_POWER_SCROLL,Sapphire Power Scroll,item,Power Stones,,1,EPIC,minecraft:paper,,NONE,"Combinable in Anvil
+Gain +5 Mana when using your
+RIGHT CLICK Item Ability. Has a 5s
+cooldown.
+Can be combined with any item with a RIGHT
+CLICK Item Ability at an anvil.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Sapphire_Power_Scroll,neu

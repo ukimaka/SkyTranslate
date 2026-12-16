@@ -1,0 +1,94 @@
+category,english,russian,alt_russian,icon,base,cap,note
+Combat,Health,Здоровье,,,100,,
+Combat,Defense,Защита,,,0,,
+Combat,True Defense,Истинная защита,,,0,,
+Combat,Strength,Сила,,,0,,
+Combat,Crit Chance,Шанс крита,Крит. шанс,,30%,,
+Combat,Crit Damage,Крит. урон,Урон крита,,50%,,
+Combat,Attack Speed,Скорость атаки,,,0,100,
+Combat,Swing Range,Дальность удара,,,3,15,
+Combat,Intelligence,Интеллект,,,0,,
+Combat,Ferocity,Свирепость,Неистовство,,0,500,каждые 100 = гарантированный доп. удар
+Combat,Ability Damage,Урон способностей,,,0,,
+Combat,Health Regen,Регенерация здоровья,Восстановление здоровья,,100,,
+Combat,Vitality,Целебная энергия,Жизненная сила,,100,,добавлен в 2022
+Combat,Mending,Лечебная мощь,Врачевание,,100,,усиливает лечение других; не путать с зачарованием «Починка»
+Mining,Breaking Power,Класс добычи,Мощность добычи,,0,,какие блоки можно копать
+Mining,Mining Speed,Скорость добычи,,,,,
+Mining,Mining Spread,Разброс добычи,,,0,"10,000",каждые 100 = доп. блок; не для самоцветов
+Mining,Gemstone Spread,Разброс добычи самоцветов,,,,"10,000",
+Mining,Pristine,Безупречность,,,,,ЧИСТАЯ РАБОТА! - должно высвечиваться в чате вместо надписи PRISTINE!
+Mining,Mining Fortune,Удача шахтёра,,,,,
+Mining,Ore Fortune,Удача руды,,,,,
+Mining,Block Fortune,Удача блоков,,,,,
+Mining,Dwarven Metal Fortune,Удача дварфийских металлов,,,,,
+Mining,Gemstone Fortune,Удача самоцветов,,,,,
+Farming,Bonus Pest Chance,Шанс доп. вредителей,,,0,,
+Farming,Overbloom,Буйное цветение,,,,,
+Farming,Farming Fortune,Удача фермера,,,,,
+Farming,Wheat Fortune,Удача пшеницы,,,,,
+Farming,Carrot Fortune,Удача моркови,,,,,
+Farming,Potato Fortune,Удача картофеля,,,,,
+Farming,Pumpkin Fortune,Удача тыквы,,,,,
+Farming,Sugar Cane Fortune,Удача сахарного тростника,,,,,
+Farming,Melon Slice Fortune,Удача арбуза,,,,,
+Farming,Cactus Fortune,Удача кактуса,,,,,
+Farming,Cocoa Beans Fortune,Удача какао-бобов,,,,,
+Farming,Mushroom Fortune,Удача грибов,,,,,
+Farming,Nether Wart Fortune,Удача адского нароста,,,,,
+Farming,Sunflower Fortune,Удача подсолнуха,,,,,
+Farming,Moonflower Fortune,Удача лунного цветка,,,,,
+Farming,Wild Rose Fortune,Удача дикой розы,,,,,
+Farming,Crop Fortune,Удача урожая,,,,,только в таблице иконок; описания нет
+Foraging,Sweep,Охват,Широкий замах,,0,,сколько брёвен срубается за раз
+Foraging,Foraging Fortune,Удача лесоруба,,,,,
+Foraging,Fig Fortune,Удача инжира,,,,,
+Foraging,Mangrove Fortune,Удача мангрового дерева,,,,,
+Foraging,Helix Fortune,Удача хеликса,,,,,Helix — вид древесины; название проверить в игре
+Foraging,Timber,Лесоповал,,,,,шанс срубить дерево целиком
+Fishing,Fishing Speed,Скорость рыбалки,,,0,300,"350 на Crimson Isle, 200 на Backwater Bayou, 250 на Lotus Atoll"
+Fishing,Sea Creature Chance,Шанс морского существа,,,20,,
+Fishing,Double Hook Chance,Шанс двойного улова,,,0,100,
+Fishing,Treasure Chance,Шанс сокровища,,,,,
+Fishing,Trophy Chance,Шанс трофея,,,,150,раньше Trophy Fish Chance
+Hunting,Pull,Тяга,,,0,,для рыболовных сетей
+Hunting,Hunting Fortune,Удача охотника,,,0,,раньше Hunter Fortune
+Hunting,Charm Chance,Шанс очарования,,❣,0,,шанс выпадения осколков-атрибутов
+Miscellaneous,Speed,Скорость,,,100,400,
+Miscellaneous,Magic Find,Магическое везение,,,0,500,
+Miscellaneous,Pet Growth,Рост питомцев,,,,,больше опыта питомцам; в старых источниках Pet Luck
+Miscellaneous,Heat Resistance,Жаростойкость,,,,,
+Miscellaneous,Cold Resistance,Морозостойкость,,,,,
+Miscellaneous,Respiration,Подводное дыхание,,,30,,как в ванильном Minecraft
+Miscellaneous,Pressure Resistance,Стойкость к давлению,,,0,,
+Miscellaneous,Fear,Страх,,,,,Great Spook
+Miscellaneous,Tracking,Выслеживание,,,0,,
+Wisdom,Combat Wisdom,Обучаемость бою,,☯,0,,
+Wisdom,Farming Wisdom,Обучаемость фермерству,,☯,,,
+Wisdom,Fishing Wisdom,Обучаемость рыбалке,,☯,,,
+Wisdom,Mining Wisdom,Обучаемость добыче,,☯,,,
+Wisdom,Foraging Wisdom,Обучаемость лесозаготовке,,☯,,,
+Wisdom,Enchanting Wisdom,Обучаемость зачарованию,,☯,,,
+Wisdom,Alchemy Wisdom,Обучаемость алхимии,,☯,,,
+Wisdom,Hunting Wisdom,Обучаемость охоте,,☯,,,
+Wisdom,Carpentry Wisdom,Обучаемость столярному делу,,☯,,,
+Wisdom,Runecrafting Wisdom,Обучаемость созданию рун,,☯,,,
+Wisdom,Taming Wisdom,Обучаемость приручению,,☯,,,
+Wisdom,Social Wisdom,Обучаемость общению,,☯,,,
+Wisdom,Global Wisdom,Общая обучаемость,,☯,,,только в таблице иконок
+Rift,Rift Time,Время в Рифте,,,480,,
+Rift,Rift Damage,Урон в Рифте,,,20,,
+Rift,Rift Intelligence,Интеллект в Рифте,,,0,,
+Rift,Mana Regen,Восстановление маны,,,0,,только в Рифте
+Rift,Rift Speed,Скорость в Рифте,,,100,,
+Rift,Hearts,Сердца,,,10,,
+Other,Effective Health,Эффективное здоровье,,,,,считается по формуле
+Other,Mana,Мана,,,100,,
+Other,Absorption,Поглощение,,,,,
+Other,True Damage,Истинный урон,,✷,,,игнорирует защиту
+Other,Heat,Жар,,,,,на 90 начинаешь гореть
+Other,Cold,Холод,,,,,на 100 смерть
+Other,Soulflow,Эфир,,⸎,,,только в таблице иконок
+Other,Overflow Mana,Избыточная мана,,,,,только в таблице иконок
+Other,Pressure,Давление,,,,,только в таблице иконок
+Other,Crux Fortune,Удача краксов,,☘,,,только в таблице иконок; название «Crux» уточнить

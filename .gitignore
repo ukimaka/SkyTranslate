@@ -10,6 +10,8 @@
 # Сборка
 /.gradle/
 /build/
+*.class
+core/build/
 /run/
 /dist/
 *.log

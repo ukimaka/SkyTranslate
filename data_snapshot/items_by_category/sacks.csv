@@ -1,0 +1,482 @@
+id,base_id,name_en,kind,category,tags,variants,tier,itemid,ru_name,name_status,lore_en,ru_lore,lore_status,wiki_url,source
+BEGINNER_AGRONOMY_SACK,BEGINNER_AGRONOMY_SACK,Beginner Agronomy Sack,item,Sacks,"farming,sack",1,COMMON,minecraft:skull,,NONE,"Holds various items obtained from
+Farming! Items you pickup go directly
+into your sacks.
+Capacity: 640 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+COMMON SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Beginner_Agronomy_Sack,neu
+BEGINNER_COMBAT_SACK,BEGINNER_COMBAT_SACK,Beginner Combat Sack,item,Sacks,sack,1,COMMON,minecraft:skull,,NONE,"Holds various items obtained from
+Combat! Items you pickup go directly
+into your sacks.
+Capacity: 640 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+COMMON SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Beginner_Combat_Sack,neu
+BEGINNER_FISHING_SACK,BEGINNER_FISHING_SACK,Beginner Fishing Sack,item,Sacks,"fishing,sack",1,COMMON,minecraft:skull,,NONE,"Holds various items obtained from
+Fishing! Items you pickup go directly
+into your sacks.
+Capacity: 640 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+COMMON SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Beginner_Fishing_Sack,neu
+BEGINNER_FORAGING_SACK,BEGINNER_FORAGING_SACK,Beginner Foraging Sack,item,Sacks,"foraging,sack",1,COMMON,minecraft:skull,,NONE,"Holds various items obtained from
+Foraging! Items you pickup go
+directly into your sacks.
+Capacity: 640 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+COMMON SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Beginner_Foraging_Sack,neu
+BEGINNER_HUSBANDRY_SACK,BEGINNER_HUSBANDRY_SACK,Beginner Husbandry Sack,item,Sacks,sack,1,COMMON,minecraft:skull,,NONE,"Holds various items obtained from
+Husbandry! Items you pickup go
+directly into your sacks.
+Capacity: 640 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+COMMON SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Beginner_Husbandry_Sack,neu
+BEGINNER_MINING_SACK,BEGINNER_MINING_SACK,Beginner Mining Sack,item,Sacks,"mining,sack",1,COMMON,minecraft:skull,,NONE,"Holds various items obtained from
+Mining! Items you pickup go directly
+into your sacks.
+Capacity: 640 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+COMMON SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Beginner_Mining_Sack,neu
+BRONZE_TROPHY_FISHING_SACK,BRONZE_TROPHY_FISHING_SACK,Bronze Trophy Fishing Sack,item,Sacks,"fishing,sack",1,UNCOMMON,minecraft:skull,,NONE,"Trophy Fish pickups of BRONZE
+quality go directly into your sacks.
+Capacity: 512 per trophy
+Sacks sum their capacity.
+Right Click to open sack!
+❣ Requires Novice Frog Collector.
+* Soulbound *
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bronze_Trophy_Fishing_Sack,neu
+BRONZE_TROPHY_FROG_SACK,BRONZE_TROPHY_FROG_SACK,Bronze Trophy Frog Sack,item,Sacks,sack,1,UNCOMMON,minecraft:skull,,NONE,"Trophy Frog pickups of BRONZE
+quality go directly into your sacks.
+Capacity: 512 per trophy
+Sacks sum their capacity.
+Right Click to open sack!
+❣ Requires Novice Frog Collector.
+* Soulbound *
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bronze_Trophy_Frog_Sack,neu
+CRYSTAL_HOLLOWS_SACK,CRYSTAL_HOLLOWS_SACK,Crystal Hollows Sack,item,Sacks,sack,1,EPIC,minecraft:skull,,NONE,"Holds items commonly found in the
+Crystal Hollows! Items you pickup go
+directly into your sacks.
+Capacity: 20,160 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+EPIC SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Crystal_Hollows_Sack,neu
+DIAMOND_TROPHY_FISHING_SACK,DIAMOND_TROPHY_FISHING_SACK,Diamond Trophy Sack,item,Sacks,,1,LEGENDARY,SKULL_ITEM,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Diamond_Trophy_Sack,api
+LARGE_DUNGEON_SACK,LARGE_DUNGEON_SACK,Dungeon Sack,item,Sacks,"dungeon,sack",1,LEGENDARY,minecraft:skull,,NONE,"Holds items commonly found in The
+Catacombs! Items you pickup go
+directly into your sacks.
+Capacity: 20,160 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+LEGENDARY SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Dungeon_Sack,neu
+DWARVEN_MINES_SACK,DWARVEN_MINES_SACK,Dwarven Sack,item,Sacks,sack,1,EPIC,minecraft:skull,,NONE,"Holds items commonly found in the
+Dwarven Mines! Items you pickup go
+directly into your sacks.
+Capacity: 20,160 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+EPIC SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Dwarven_Sack,neu
+LARGE_EVENTS_SACK,LARGE_EVENTS_SACK,Events Sack,item,Sacks,"event,sack",1,EPIC,minecraft:skull,,NONE,"Holds items commonly found in
+various Events! Items you pickup go
+directly into your sacks.
+Capacity: 20,160 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+EPIC SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Events_Sack,neu
+EXTRA_LARGE_GEMSTONE_SACK,EXTRA_LARGE_GEMSTONE_SACK,Extra Large Gemstone Sack,item,Sacks,"mining,sack",1,EPIC,minecraft:skull,,NONE,"* Co-op Soulbound *
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Extra_Large_Gemstone_Sack,neu
+FLOWER_SACK,FLOWER_SACK,Flower Sack,item,Sacks,sack,1,EPIC,minecraft:skull,,NONE,"Holds most commonly found Flowers!
+Items you pickup go directly into
+your sacks.
+Capacity: 20,160 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+EPIC SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Flower_Sack,neu
+GARDEN_SACK,GARDEN_SACK,Garden Sack,item,Sacks,"farming,sack",1,EPIC,minecraft:skull,,NONE,"Holds items commonly found in the
+Garden! Items you pickup go directly
+into your sacks.
+Capacity: 20,160 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+EPIC SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Garden_Sack,neu
+GOLD_TROPHY_FISHING_SACK,GOLD_TROPHY_FISHING_SACK,Gold Trophy Sack,item,Sacks,,1,EPIC,SKULL_ITEM,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Gold_Trophy_Sack,api
+LARGE_AGRONOMY_SACK,LARGE_AGRONOMY_SACK,Large Agronomy Sack,item,Sacks,"farming,sack",1,EPIC,minecraft:skull,,NONE,"Holds various items obtained from
+Farming! Items you pickup go directly
+into your sacks.
+Capacity: 20,160 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+EPIC SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Large_Agronomy_Sack,neu
+LARGE_BAIT_SACK,LARGE_BAIT_SACK,Large Bait Sack,item,Sacks,"fishing,sack",1,EPIC,minecraft:skull,,NONE,"Holds various Baits for Fishing! Items
+you pickup go directly into your
+sacks.
+Capacity: 20,160 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+EPIC SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Large_Bait_Sack,neu
+LARGE_COMBAT_SACK,LARGE_COMBAT_SACK,Large Combat Sack,item,Sacks,sack,1,EPIC,minecraft:skull,,NONE,"Holds various items obtained from
+Combat! Items you pickup go directly
+into your sacks.
+Capacity: 20,160 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+EPIC SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Large_Combat_Sack,neu
+LARGE_DRAGON_SACK,LARGE_DRAGON_SACK,Large Dragon Sack,item,Sacks,sack,1,EPIC,minecraft:skull,,NONE,"Holds items commonly found on The
+End! Items you pickup go directly into
+your sacks.
+Capacity: 20,160 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+EPIC SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Large_Dragon_Sack,neu
+LARGE_ENCHANTED_AGRONOMY_SACK,LARGE_ENCHANTED_AGRONOMY_SACK,Large Enchanted Agronomy Sack,item,Sacks,"farming,sack",1,EPIC,minecraft:skull,,NONE,"Holds various enchanted items
+obtained from Farming! Items you
+pickup go directly into your sacks.
+Capacity: 20,160 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+EPIC SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Large_Enchanted_Agronomy_Sack,neu
+LARGE_ENCHANTED_COMBAT_SACK,LARGE_ENCHANTED_COMBAT_SACK,Large Enchanted Combat Sack,item,Sacks,sack,1,EPIC,minecraft:skull,,NONE,"Holds various enchanted items
+obtained from Combat! Items you
+pickup go directly into your sacks.
+Capacity: 20,160 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+EPIC SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Large_Enchanted_Combat_Sack,neu
+LARGE_ENCHANTED_FISHING_SACK,LARGE_ENCHANTED_FISHING_SACK,Large Enchanted Fishing Sack,item,Sacks,"fishing,sack",1,EPIC,minecraft:skull,,NONE,"Holds various enchanted items
+obtained from Fishing! Items you
+pickup go directly into your sacks.
+Capacity: 20,160 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+EPIC SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Large_Enchanted_Fishing_Sack,neu
+LARGE_ENCHANTED_FORAGING_SACK,LARGE_ENCHANTED_FORAGING_SACK,Large Enchanted Foraging Sack,item,Sacks,"foraging,sack",1,EPIC,minecraft:skull,,NONE,"Holds various enchanted items
+obtained from Foraging! Items you
+pickup go directly into your sacks.
+Capacity: 20,160 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+EPIC SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Large_Enchanted_Foraging_Sack,neu
+LARGE_ENCHANTED_HUSBANDRY_SACK,LARGE_ENCHANTED_HUSBANDRY_SACK,Large Enchanted Husbandry Sack,item,Sacks,sack,1,EPIC,minecraft:skull,,NONE,"Holds various enchanted items
+obtained from Husbandry! Items you
+pickup go directly into your sacks.
+Capacity: 20,160 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+EPIC SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Large_Enchanted_Husbandry_Sack,neu
+LARGE_ENCHANTED_MINING_SACK,LARGE_ENCHANTED_MINING_SACK,Large Enchanted Mining Sack,item,Sacks,"mining,sack",1,EPIC,minecraft:skull,,NONE,"Holds various enchanted items
+obtained from Mining! Items you
+pickup go directly into your sacks.
+Capacity: 20,160 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+EPIC SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Large_Enchanted_Mining_Sack,neu
+LARGE_FISHING_SACK,LARGE_FISHING_SACK,Large Fishing Sack,item,Sacks,"fishing,sack",1,EPIC,minecraft:skull,,NONE,"Holds various items obtained from
+Fishing! Items you pickup go directly
+into your sacks.
+Capacity: 20,160 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+EPIC SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Large_Fishing_Sack,neu
+LARGE_FORAGING_SACK,LARGE_FORAGING_SACK,Large Foraging Sack,item,Sacks,"foraging,sack",1,EPIC,minecraft:skull,,NONE,"Holds various items obtained from
+Foraging! Items you pickup go
+directly into your sacks.
+Capacity: 20,160 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+EPIC SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Large_Foraging_Sack,neu
+LARGE_GEMSTONE_SACK,LARGE_GEMSTONE_SACK,Large Gemstone Sack,item,Sacks,"mining,sack",1,EPIC,minecraft:skull,,NONE,"Holds Gemstones of all types and
+tiers! Items you pickup go directly
+into your sacks.
+Capacity: 2,560,000 of each gemstone type
+Multiple sacks sum their capacity!
+Right Click to open!
+EPIC SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Large_Gemstone_Sack,neu
+LARGE_HUSBANDRY_SACK,LARGE_HUSBANDRY_SACK,Large Husbandry Sack,item,Sacks,sack,1,EPIC,minecraft:skull,,NONE,"Holds various items obtained from
+Husbandry! Items you pickup go
+directly into your sacks.
+Capacity: 20,160 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+EPIC SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Large_Husbandry_Sack,neu
+LARGE_LAVA_FISHING_SACK,LARGE_LAVA_FISHING_SACK,Large Lava Fishing Sack,item,Sacks,"fishing,sack",1,EPIC,minecraft:skull,,NONE,"Holds Lava Fishing items commonly
+found in the Crimson Isle! Items you
+pickup go directly into your sacks.
+Capacity: 20,160 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+EPIC SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Large_Lava_Fishing_Sack,neu
+LARGE_MINING_SACK,LARGE_MINING_SACK,Large Mining Sack,item,Sacks,"mining,sack",1,EPIC,minecraft:skull,,NONE,"Holds various items obtained from
+Mining! Items you pickup go directly
+into your sacks.
+Capacity: 20,160 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+EPIC SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Large_Mining_Sack,neu
+LARGE_MUTATIONS_SACK,LARGE_MUTATIONS_SACK,Large Mutations Sack,item,Sacks,sack,1,EPIC,minecraft:skull,,NONE,"Holds Mutations found in the
+Greenhouse! Items you pickup go
+directly into your sacks.
+Capacity: 1,024 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+EPIC SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Large_Mutations_Sack,neu
+LARGE_NETHER_SACK,LARGE_NETHER_SACK,Large Nether Sack,item,Sacks,sack,1,EPIC,minecraft:skull,,NONE,"Holds items commonly found on the
+Crimson Isle! Items you pickup go
+directly into your sacks.
+Capacity: 20,160 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+EPIC SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Large_Nether_Sack,neu
+LARGE_RUNES_SACK,LARGE_RUNES_SACK,Large Runes Sack,item,Sacks,,1,EPIC,SKULL_ITEM,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Large_Runes_Sack,api
+LARGE_SLAYER_SACK,LARGE_SLAYER_SACK,Large Slayer Sack,item,Sacks,"sack,slayer",1,EPIC,minecraft:skull,,NONE,"Holds items commonly dropped by
+Slayers! Items you pickup go directly
+into your sacks.
+Capacity: 20,160 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+EPIC SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Large_Slayer_Sack,neu
+MEDIUM_AGRONOMY_SACK,MEDIUM_AGRONOMY_SACK,Medium Agronomy Sack,item,Sacks,"farming,sack",1,RARE,minecraft:skull,,NONE,"Holds various items obtained from
+Farming! Items you pickup go directly
+into your sacks.
+Capacity: 6,720 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+RARE SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Medium_Agronomy_Sack,neu
+MEDIUM_BAIT_SACK,MEDIUM_BAIT_SACK,Medium Bait Sack,item,Sacks,"fishing,sack",1,RARE,minecraft:skull,,NONE,"Holds various Baits for Fishing! Items
+you pickup go directly into your
+sacks.
+Capacity: 6,720 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+RARE SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Medium_Bait_Sack,neu
+MEDIUM_COMBAT_SACK,MEDIUM_COMBAT_SACK,Medium Combat Sack,item,Sacks,sack,1,RARE,minecraft:skull,,NONE,"Holds various items obtained from
+Combat! Items you pickup go directly
+into your sacks.
+Capacity: 6,720 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+RARE SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Medium_Combat_Sack,neu
+MEDIUM_DRAGON_SACK,MEDIUM_DRAGON_SACK,Medium Dragon Sack,item,Sacks,sack,1,RARE,minecraft:skull,,NONE,"Holds items commonly found on The
+End! Items you pickup go directly into
+your sacks.
+Capacity: 6,720 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+RARE SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Medium_Dragon_Sack,neu
+MEDIUM_FISHING_SACK,MEDIUM_FISHING_SACK,Medium Fishing Sack,item,Sacks,"fishing,sack",1,RARE,minecraft:skull,,NONE,"Holds various items obtained from
+Fishing! Items you pickup go directly
+into your sacks.
+Capacity: 6,720 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+RARE SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Medium_Fishing_Sack,neu
+MEDIUM_FORAGING_SACK,MEDIUM_FORAGING_SACK,Medium Foraging Sack,item,Sacks,"foraging,sack",1,RARE,minecraft:skull,,NONE,"Holds various items obtained from
+Foraging! Items you pickup go
+directly into your sacks.
+Capacity: 6,720 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+RARE SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Medium_Foraging_Sack,neu
+MEDIUM_GEMSTONE_SACK,MEDIUM_GEMSTONE_SACK,Medium Gemstone Sack,item,Sacks,"mining,sack",1,RARE,minecraft:skull,,NONE,"Holds Gemstones of all types and
+tiers! Items you pickup go directly
+into your sacks.
+Capacity: 512,000 of each gemstone type
+Multiple sacks sum their capacity!
+Right Click to open!
+RARE SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Medium_Gemstone_Sack,neu
+MEDIUM_HUSBANDRY_SACK,MEDIUM_HUSBANDRY_SACK,Medium Husbandry Sack,item,Sacks,sack,1,RARE,minecraft:skull,,NONE,"Holds various items obtained from
+Husbandry! Items you pickup go
+directly into your sacks.
+Capacity: 6,720 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+RARE SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Medium_Husbandry_Sack,neu
+MEDIUM_LAVA_FISHING_SACK,MEDIUM_LAVA_FISHING_SACK,Medium Lava Fishing Sack,item,Sacks,"fishing,sack",1,RARE,minecraft:skull,,NONE,"Holds Lava Fishing items commonly
+found in the Crimson Isle! Items you
+pickup go directly into your sacks.
+Capacity: 6,720 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+RARE SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Medium_Lava_Fishing_Sack,neu
+MEDIUM_MINING_SACK,MEDIUM_MINING_SACK,Medium Mining Sack,item,Sacks,"mining,sack",1,RARE,minecraft:skull,,NONE,"Holds various items obtained from
+Mining! Items you pickup go directly
+into your sacks.
+Capacity: 6,720 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+RARE SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Medium_Mining_Sack,neu
+MEDIUM_MUTATIONS_SACK,MEDIUM_MUTATIONS_SACK,Medium Mutations Sack,item,Sacks,sack,1,RARE,minecraft:skull,,NONE,"Holds Mutations found in the
+Greenhouse! Items you pickup go
+directly into your sacks.
+Capacity: 256 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+RARE SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Medium_Mutations_Sack,neu
+MEDIUM_NETHER_SACK,MEDIUM_NETHER_SACK,Medium Nether Sack,item,Sacks,sack,1,RARE,minecraft:skull,,NONE,"Holds items commonly found on the
+Crimson Isle! Items you pickup go
+directly into your sacks.
+Capacity: 6,720 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+RARE SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Medium_Nether_Sack,neu
+MEDIUM_RUNES_SACK,MEDIUM_RUNES_SACK,Medium Runes Sack,item,Sacks,,1,RARE,SKULL_ITEM,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Medium_Runes_Sack,api
+MEDIUM_SLAYER_SACK,MEDIUM_SLAYER_SACK,Medium Slayer Sack,item,Sacks,"sack,slayer",1,RARE,minecraft:skull,,NONE,"Holds items commonly dropped by
+Slayers! Items you pickup go directly
+into your sacks.
+Capacity: 6,720 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+RARE SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Medium_Slayer_Sack,neu
+POCKET_SACK_IN_A_SACK,POCKET_SACK_IN_A_SACK,Pocket Sack-in-a-Sack,item,Sacks,sack,1,SPECIAL,minecraft:skull,,NONE,"Combine this item in an anvil with any
+sack to increase its capacity by
++200% its original capacity.
+This item can be combined with a sack
+up to three times!
+It's a pocket sack, to be stitched
+inside another sack!
+SPECIAL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pocket_Sack-in-a-Sack,neu
+RUNE_SACK,RUNE_SACK,Rune Sack,item,Sacks,sack,1,EPIC,minecraft:skull,,NONE,"Holds most commonly dropped Runes
+and their tiers! Items you pickup go
+directly into your sacks
+Capacity: 64 of each rune tier
+Sacks sum their capacity.
+Right Click to open!
+EPIC SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rune_Sack,neu
+SILVER_TROPHY_FISHING_SACK,SILVER_TROPHY_FISHING_SACK,Silver Trophy Fishing Sack,item,Sacks,"fishing,sack",1,RARE,minecraft:skull,,NONE,"Trophy Fish pickups of SILVER
+quality go directly into your sacks.
+Capacity: 512 per trophy
+Sacks sum their capacity.
+Right Click to open sack!
+❣ Requires Adept Frog Collector.
+* Soulbound *
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Silver_Trophy_Fishing_Sack,neu
+SILVER_TROPHY_FROG_SACK,SILVER_TROPHY_FROG_SACK,Silver Trophy Frog Sack,item,Sacks,sack,1,RARE,minecraft:skull,,NONE,"Trophy Frog pickups of SILVER
+quality go directly into your sacks.
+Capacity: 512 per trophy
+Sacks sum their capacity.
+Right Click to open sack!
+❣ Requires Adept Frog Collector.
+* Soulbound *
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Silver_Trophy_Frog_Sack,neu
+SMALL_AGRONOMY_SACK,SMALL_AGRONOMY_SACK,Small Agronomy Sack,item,Sacks,"farming,sack",1,UNCOMMON,minecraft:skull,,NONE,"Holds various items obtained from
+Farming! Items you pickup go directly
+into your sacks.
+Capacity: 2,240 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+UNCOMMON SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Small_Agronomy_Sack,neu
+SMALL_BAIT_SACK,SMALL_BAIT_SACK,Small Bait Sack,item,Sacks,"fishing,sack",1,UNCOMMON,minecraft:skull,,NONE,"Holds various Baits for Fishing! Items
+you pickup go directly into your
+sacks.
+Capacity: 2,240 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+UNCOMMON SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Small_Bait_Sack,neu
+SMALL_COMBAT_SACK,SMALL_COMBAT_SACK,Small Combat Sack,item,Sacks,sack,1,UNCOMMON,minecraft:skull,,NONE,"Holds various items obtained from
+Combat! Items you pickup go directly
+into your sacks.
+Capacity: 2,240 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+UNCOMMON SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Small_Combat_Sack,neu
+SMALL_DRAGON_SACK,SMALL_DRAGON_SACK,Small Dragon Sack,item,Sacks,sack,1,UNCOMMON,minecraft:skull,,NONE,"Holds items commonly found on The
+End! Items you pickup go directly into
+your sacks.
+Capacity: 2,240 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+UNCOMMON SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Small_Dragon_Sack,neu
+SMALL_FISHING_SACK,SMALL_FISHING_SACK,Small Fishing Sack,item,Sacks,"fishing,sack",1,UNCOMMON,minecraft:skull,,NONE,"Holds various items obtained from
+Fishing! Items you pickup go directly
+into your sacks.
+Capacity: 2,240 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+UNCOMMON SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Small_Fishing_Sack,neu
+SMALL_FORAGING_SACK,SMALL_FORAGING_SACK,Small Foraging Sack,item,Sacks,"foraging,sack",1,UNCOMMON,minecraft:skull,,NONE,"Holds various items obtained from
+Foraging! Items you pickup go
+directly into your sacks.
+Capacity: 2,240 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+UNCOMMON SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Small_Foraging_Sack,neu
+SMALL_GEMSTONE_SACK,SMALL_GEMSTONE_SACK,Small Gemstone Sack,item,Sacks,"mining,sack",1,UNCOMMON,minecraft:skull,,NONE,"Holds Gemstones of all types and
+tiers! Items you pickup go directly
+into your sacks.
+Capacity: 128,000 of each gemstone type
+Multiple sacks sum their capacity!
+Right Click to open!
+UNCOMMON SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Small_Gemstone_Sack,neu
+SMALL_HUSBANDRY_SACK,SMALL_HUSBANDRY_SACK,Small Husbandry Sack,item,Sacks,sack,1,UNCOMMON,minecraft:skull,,NONE,"Holds various items obtained from
+Husbandry! Items you pickup go
+directly into your sacks.
+Capacity: 2,240 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+UNCOMMON SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Small_Husbandry_Sack,neu
+SMALL_LAVA_FISHING_SACK,SMALL_LAVA_FISHING_SACK,Small Lava Fishing Sack,item,Sacks,"fishing,sack",1,UNCOMMON,minecraft:skull,,NONE,"Holds Lava Fishing items commonly
+found in the Crimson Isle! Items you
+pickup go directly into your sacks.
+Capacity: 2,240 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+UNCOMMON SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Small_Lava_Fishing_Sack,neu
+SMALL_MINING_SACK,SMALL_MINING_SACK,Small Mining Sack,item,Sacks,"mining,sack",1,UNCOMMON,minecraft:skull,,NONE,"Holds various items obtained from
+Mining! Items you pickup go directly
+into your sacks.
+Capacity: 2,240 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+UNCOMMON SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Small_Mining_Sack,neu
+SMALL_MUTATIONS_SACK,SMALL_MUTATIONS_SACK,Small Mutations Sack,item,Sacks,sack,1,UNCOMMON,minecraft:skull,,NONE,"Holds Mutations found in the
+Greenhouse! Items you pickup go
+directly into your sacks.
+Capacity: 64 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+UNCOMMON SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Small_Mutations_Sack,neu
+SMALL_NETHER_SACK,SMALL_NETHER_SACK,Small Nether Sack,item,Sacks,sack,1,UNCOMMON,minecraft:skull,,NONE,"Holds items commonly found on the
+Crimson Isle! Items you pickup go
+directly into your sacks.
+Capacity: 2,240 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+UNCOMMON SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Small_Nether_Sack,neu
+SMALL_RUNES_SACK,SMALL_RUNES_SACK,Small Runes Sack,item,Sacks,,1,UNCOMMON,SKULL_ITEM,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Small_Runes_Sack,api
+SMALL_SLAYER_SACK,SMALL_SLAYER_SACK,Small Slayer Sack,item,Sacks,"sack,slayer",1,UNCOMMON,minecraft:skull,,NONE,"Holds items commonly dropped by
+Slayers! Items you pickup go directly
+into your sacks.
+Capacity: 2,240 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+UNCOMMON SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Small_Slayer_Sack,neu
+LARGE_CANDY_SACK,LARGE_CANDY_SACK,Spooky Sack,item,Sacks,"event,sack",1,EPIC,minecraft:skull,,NONE,"Holds items commonly found during
+the Spooky Festival! Items you pickup
+go directly into your sacks.
+Capacity: 20,160 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+EPIC SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Spooky_Sack,neu
+VINYL_SACK,VINYL_SACK,Vinyl Sack,item,Sacks,"farming,sack",1,EPIC,minecraft:skull,,NONE,"Holds Vinyls dropped by  Pests!
+Items you pickup go directly into
+your sacks.
+Capacity: 20,160 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+EPIC SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Vinyl_Sack,neu
+LARGE_WINTER_SACK,LARGE_WINTER_SACK,Winter Sack,item,Sacks,"event,sack",1,RARE,minecraft:skull,,NONE,"Holds items commonly found on
+Jerry's Workshop! Items you pickup
+go directly into your sacks.
+Capacity: 20,160 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+RARE SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Winter_Sack,neu
+WITCH_SACK,WITCH_SACK,Witch's Sack,item,Sacks,sack,1,EPIC,minecraft:skull,,NONE,"Holds items found during the Year of
+the Witch! Items you pickup go
+directly into your sacks.
+Capacity: 20,160 of each item
+Multiple sacks sum their capacity!
+Right Click to open!
+EPIC SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Witch%27s_Sack,neu

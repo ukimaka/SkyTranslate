@@ -1,0 +1,55 @@
+id,base_id,name_en,kind,category,tags,variants,tier,itemid,ru_name,name_status,lore_en,ru_lore,lore_status,wiki_url,source
+AXOLOTL_ANIMAL,AXOLOTL_ANIMAL,Axolotl (Animal),item,Animals,,1,,minecraft:skull,,NONE,The Axolotl is a passive mob that can be found on Galatea.,,TODO,https://hypixelskyblock.minecraft.wiki/w/Axolotl,neu
+BAMBULEAF_PANDA_ANIMAL,BAMBULEAF_PANDA_ANIMAL,Bambuleaf Panda (Animal),item,Animals,,1,,minecraft:skull,,NONE,"The Bambuleaf Panda is a passive mob that can be found on Galatea.
+They only appear while it is Spring or Summer.",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bambuleaf,neu
+CHICKEN_ANIMAL,CHICKEN_ANIMAL,Chicken (Animal),item,Animals,,1,,minecraft:skull,,NONE,"Chickens can be found at the Barn and drop
+feathers, raw chicken and experience. They
+are required to unlock the Raw Chicken and
+Feather collection.
+❤ Health: 50",,TODO,https://hypixelskyblock.minecraft.wiki/w/Chicken,neu
+COD_ANIMAL,COD_ANIMAL,Cod (Animal),item,Animals,foraging,1,,minecraft:skull,,NONE,"Mob Types:  Woodland,  Aquatic,  Animal",,TODO,https://hypixelskyblock.minecraft.wiki/w/Cod,neu
+COW_ANIMAL,COW_ANIMAL,Cow (Animal),item,Animals,minion,1,,minecraft:skull,,NONE,"Cows are an animal in Hypixel Skyblock. Cows can
+be found at the Barn and are required to unlock
+the Leather Collection. Cows can also be spawned
+with the use of a Cow Minion.
+❤ Health: 50",,TODO,https://hypixelskyblock.minecraft.wiki/w/Cow,neu
+FLIPFLOPPER_ANIMAL,FLIPFLOPPER_ANIMAL,Flipflopper (Animal),item,Animals,,1,,minecraft:skull,,NONE,"Tends to swim back and forth,
+unsure of which way to go.
+Mob Types:  Aquatic,  Animal,  Elusive
+❤ Health: 500",,TODO,https://hypixelskyblock.minecraft.wiki/w/Flipflopper,neu
+JOYDIVE_ANIMAL,JOYDIVE_ANIMAL,Joydive (Animal),item,Animals,foraging,1,,minecraft:skull,,NONE,"The Joydive has a 16% chance to spawn every Skyblock Hour.
+Mob Types:  Woodland,  Aquatic,  Animal
+❤ Health: 200",,TODO,https://hypixelskyblock.minecraft.wiki/w/Joydive,neu
+LOTUM_ANIMAL,LOTUM_ANIMAL,Lotum (Animal),item,Animals,pet,1,,minecraft:skull,,NONE,"Perpetual sunbather and all-round
+proprietor of good vibes.
+Mob Types:  Aquatic,  Animal
+❤ Health: 4",,TODO,https://hypixelskyblock.minecraft.wiki/w/Lotum,neu
+LOTUSFISH_ANIMAL,LOTUSFISH_ANIMAL,Lotusfish (Animal),item,Animals,fishing,1,,minecraft:skull,,NONE,"Named by the first man to discover
+the island, this species is endemic to
+the Atoll.
+Mob Types:  Aquatic,  Animal
+❤ Health: 250",,TODO,https://hypixelskyblock.minecraft.wiki/w/Lotusfish,neu
+MOCHIBEAR_PANDA_ANIMAL,MOCHIBEAR_PANDA_ANIMAL,Mochibear Panda (Animal),item,Animals,,1,,minecraft:skull,,NONE,"The Mochibear Panda is a passive mob that can be found on Galatea.
+They only appear while it is Autumn or Winter.",,TODO,,neu
+FROG_ANIMAL,FROG_ANIMAL,Mossybit (Animal),item,Animals,,1,,minecraft:skull,,NONE,The Mossybit is a passive mob that can be found on Galatea.,,TODO,https://hypixelskyblock.minecraft.wiki/w/Mossybit,neu
+MUSHROOM_COW_ANIMAL,MUSHROOM_COW_ANIMAL,Mushroom Cow (Animal),item,Animals,farming,1,,minecraft:skull,,NONE,"Mushroom Cows in Hypixel Skyblock are just the classic
+peaceful animal like in vanilla. They can be found
+on The Farming Islands.
+❤ Health: 50",,TODO,https://hypixelskyblock.minecraft.wiki/w/Mushroom_Cow,neu
+PIG_ANIMAL,PIG_ANIMAL,Pig (Animal),item,Animals,,1,,minecraft:skull,,NONE,"Pigs are passive mobs that can be found at the
+Barn and they drop raw porkchops and experience.
+❤ Health: 50",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pig,neu
+SALMON_ANIMAL,SALMON_ANIMAL,Salmon (Animal),item,Animals,foraging,1,,minecraft:skull,,NONE,"Mob Types:  Woodland,  Aquatic,  Animal",,TODO,https://hypixelskyblock.minecraft.wiki/w/Salmon,neu
+SEASHINE_ANIMAL,SEASHINE_ANIMAL,Seashine (Animal),item,Animals,,1,,minecraft:skull,,NONE,"Shines brightly no matter the
+weather.
+Mob Types:  Aquatic,  Animal,  Elusive
+❤ Health: 1,000",,TODO,https://hypixelskyblock.minecraft.wiki/w/Seashine,neu
+SHEEP_ANIMAL,SHEEP_ANIMAL,Sheep (Animal),item,Animals,farming,1,,minecraft:skull,,NONE,"Sheep in Hypixel Skyblock are just the classic
+peaceful animal like in vanilla. They can be found
+on The Farming Islands.
+❤ Health: 50",,TODO,https://hypixelskyblock.minecraft.wiki/w/Sheep,neu
+SHELLWISE_ANIMAL,SHELLWISE_ANIMAL,Shellwise (Animal),item,Animals,foraging,1,,minecraft:skull,,NONE,"Mob Types:  Woodland,  Aquatic,  Animal
+❤ Health: 1,000 - 1,500",,TODO,https://hypixelskyblock.minecraft.wiki/w/Shellwise,neu
+SPIKE_PUFFERFISH_ANIMAL,SPIKE_PUFFERFISH_ANIMAL,Spike (Animal),item,Animals,"fishing,foraging",1,,minecraft:skull,,NONE,"Mob Types:  Woodland,  Aquatic,  Animal
+❤ Health: 5,000
+❁ Damage: 1",,TODO,https://hypixelskyblock.minecraft.wiki/w/Spike,neu

@@ -1,0 +1,238 @@
+id,base_id,name_en,kind,category,tags,variants,tier,itemid,ru_name,name_status,lore_en,ru_lore,lore_status,wiki_url,source
+NETHER_FORTRESS_BOSS_TRAVEL_SCROLL,NETHER_FORTRESS_BOSS_TRAVEL_SCROLL,Dusty Travel Scroll to the Kuudra Skull,item,Travel Scrolls,kuudra,1,EPIC,minecraft:map,,NONE,"Consume this item to add its
+destination to your Fast Travel
+options.
+Requires MVP+ to consume!
+Island: Crimson Isle
+Teleport: Forgotten Skull
+EPIC TRAVEL SCROLL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Dusty_Travel_Scroll_to_the_Kuudra_Skull,neu
+ARACHNE_SANCTUARY_TRAVEL_SCROLL,ARACHNE_SANCTUARY_TRAVEL_SCROLL,Travel Scroll to Arachne's Sanctuary,item,Travel Scrolls,,1,EPIC,minecraft:map,,NONE,"Consume this item to add its
+destination to your Fast Travel
+options.
+Requires MVP+ to consume!
+Island: Spider's Den
+Teleport: Arachne's Sanctuary
+EPIC TRAVEL SCROLL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_Arachne%27s_Sanctuary,neu
+TORRHUS_SAFARI_ENTRANCE_TRAVEL_SCROLL,TORRHUS_SAFARI_ENTRANCE_TRAVEL_SCROLL,Travel Scroll to Critter Safari Entrance,item,Travel Scrolls,,1,RARE,minecraft:map,,NONE,"Consume this item to add its
+destination to your Fast Travel
+options.
+Island: Torrhus Canyon
+Teleport: Critter Safari Entrance
+RARE TRAVEL SCROLL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_Critter_Safari_Entrance,neu
+HUB_DA_TRAVEL_SCROLL,HUB_DA_TRAVEL_SCROLL,Travel Scroll to Dark Auction,item,Travel Scrolls,,1,EPIC,minecraft:map,,NONE,"Consume this item to add its
+destination to your Fast Travel
+options.
+Requires MVP+ to consume!
+Island: SkyBlock Hub
+Teleport: Sirius' Shack
+EPIC TRAVEL SCROLL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_Dark_Auction,neu
+MINING_2_TRAVEL_SCROLL,MINING_2_TRAVEL_SCROLL,Travel Scroll to Deep Caverns,item,Travel Scrolls,mining,1,RARE,minecraft:map,,NONE,"Consume this item to add its
+destination to your Fast Travel
+options.
+Island: Deep Caverns
+Teleport: Spawn
+RARE TRAVEL SCROLL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_Deep_Caverns,neu
+DRAGON_NEST_TRAVEL_SCROLL,DRAGON_NEST_TRAVEL_SCROLL,Travel Scroll to Dragon's Nest,item,Travel Scrolls,,1,EPIC,minecraft:map,,NONE,"Consume this item to add its
+destination to your Fast Travel
+options.
+Requires MVP+ to consume!
+Island: The End
+Teleport: Dragon's Nest
+EPIC TRAVEL SCROLL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_Dragon%27s_Nest,neu
+DRAGONTAIL_TRAVEL_SCROLL,DRAGONTAIL_TRAVEL_SCROLL,Travel Scroll to Dragontail,item,Travel Scrolls,,1,EPIC,EMPTY_MAP,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_Dragontail,api
+MINING_3_TRAVEL_SCROLL,MINING_3_TRAVEL_SCROLL,Travel Scroll to Dwarven Mines,item,Travel Scrolls,mining,1,RARE,minecraft:map,,NONE,"Consume this item to add its
+destination to your Fast Travel
+options.
+Island: Dwarven Mines
+Teleport: Spawn
+* Co-op Soulbound *
+RARE TRAVEL SCROLL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_Dwarven_Mines,neu
+PARK_CAVE_TRAVEL_SCROLL,PARK_CAVE_TRAVEL_SCROLL,Travel Scroll to Howling Cave,item,Travel Scrolls,,1,RARE,minecraft:map,,NONE,"Consume this item to add its
+destination to your Fast Travel
+options.
+Requires MVP+ to consume!
+Island: The Park
+Teleport: Howling Cave
+EPIC TRAVEL SCROLL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_Howling_Cave,neu
+HUB_CASTLE_TRAVEL_SCROLL,HUB_CASTLE_TRAVEL_SCROLL,Travel Scroll to Hub Castle,item,Travel Scrolls,,1,EPIC,minecraft:map,,NONE,"Consume this item to add its
+destination to your Fast Travel
+options.
+Requires MVP+ to consume!
+Island: Hub
+Teleport: Castle
+EPIC TRAVEL SCROLL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_Hub_Castle,neu
+HUB_CRYPTS_TRAVEL_SCROLL,HUB_CRYPTS_TRAVEL_SCROLL,Travel Scroll to Hub Crypts,item,Travel Scrolls,,1,EPIC,minecraft:map,,NONE,"Consume this item to add its
+destination to your Fast Travel
+options.
+Requires MVP+ to consume!
+Island: SkyBlock Hub
+Teleport: Crypts
+EPIC TRAVEL SCROLL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_Hub_Crypts,neu
+PARK_JUNGLE_TRAVEL_SCROLL,PARK_JUNGLE_TRAVEL_SCROLL,Travel Scroll to Jungle Island,item,Travel Scrolls,,1,EPIC,minecraft:map,,NONE,"Consume this item to add its
+destination to your Fast Travel
+options.
+Requires MVP+ to consume!
+Island: The Park
+Teleport: Jungle
+EPIC TRAVEL SCROLL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_Jungle_Island,neu
+MURKWATER_TRAVEL_SCROLL,MURKWATER_TRAVEL_SCROLL,Travel Scroll to Murkwater Loch,item,Travel Scrolls,,1,RARE,minecraft:map,,NONE,"Consume this item to add its
+destination to your Fast Travel
+options.
+Island: Moonglade Marsh
+Teleport: Murkwater Loch
+RARE TRAVEL SCROLL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_Murkwater_Loch,neu
+MUSEUM_TRAVEL_SCROLL,MUSEUM_TRAVEL_SCROLL,Travel Scroll to Museum,item,Travel Scrolls,,1,RARE,minecraft:map,,NONE,"Consume this item to add its
+destination to your Fast Travel
+options.
+Island: SkyBlock Hub
+Teleport: Museum
+RARE TRAVEL SCROLL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_Museum,neu
+FARMING_2_TRAVEL_SCROLL,FARMING_2_TRAVEL_SCROLL,Travel Scroll to Mushroom Island,item,Travel Scrolls,farming,1,RARE,minecraft:map,,NONE,"Consume this item to add its
+destination to your Fast Travel
+options.
+Island: Mushroom Desert
+Teleport: Spawn
+RARE TRAVEL SCROLL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_Mushroom_Island,neu
+SCARLETON_TRAVEL_SCROLL,SCARLETON_TRAVEL_SCROLL,Travel Scroll to Scarleton,item,Travel Scrolls,,1,EPIC,EMPTY_MAP,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_Scarleton,api
+DANGER_1_TRAVEL_SCROLL,DANGER_1_TRAVEL_SCROLL,Travel Scroll to Spider's Den,item,Travel Scrolls,,1,RARE,minecraft:map,,NONE,"Consume this item to add its
+destination to your Fast Travel
+options.
+Island: Spider's Den
+Teleport: Spawn
+RARE TRAVEL SCROLL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_Spider%27s_Den,neu
+SPIDERS_DEN_TOP_TRAVEL_SCROLL,SPIDERS_DEN_TOP_TRAVEL_SCROLL,Travel Scroll to Spider's Den Top of Nest,item,Travel Scrolls,,1,EPIC,minecraft:map,,NONE,"Consume this item to add its
+destination to your Fast Travel
+options.
+Requires MVP+ to consume!
+Island: Spider's Den
+Teleport: Top of Nest
+EPIC TRAVEL SCROLL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_Spider%27s_Den_Top_of_Nest,neu
+FARMING_1_TRAVEL_SCROLL,FARMING_1_TRAVEL_SCROLL,Travel Scroll to The Barn,item,Travel Scrolls,farming,1,RARE,minecraft:map,,NONE,"Consume this item to add its
+destination to your Fast Travel
+options.
+Island: The Barn
+Teleport: Spawn
+RARE TRAVEL SCROLL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_The_Barn,neu
+BAYOU_TRAVEL_SCROLL,BAYOU_TRAVEL_SCROLL,Travel Scroll to the Bayou,item,Travel Scrolls,fishing,1,RARE,minecraft:map,,NONE,"Consume this item to add its
+destination to your Fast Travel
+options.
+Island: Backwater Bayou
+Teleport: Spawn
+❣ Requires Fishing Skill 5.
+RARE TRAVEL SCROLL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_the_Bayou,neu
+BLAZE_FARM_TRAVEL_SCROLL,BLAZE_FARM_TRAVEL_SCROLL,Travel Scroll to the Blaze Farm,item,Travel Scrolls,,1,EPIC,EMPTY_MAP,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_the_Blaze_Farm,api
+DANGER_2_TRAVEL_SCROLL,DANGER_2_TRAVEL_SCROLL,Travel Scroll to the Crimson Isle,item,Travel Scrolls,,1,RARE,minecraft:map,,NONE,"Consume this item to add its
+destination to your Fast Travel
+options.
+Island: Crimson Isle
+Teleport: Spawn
+RARE TRAVEL SCROLL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_the_Crimson_Isle,neu
+CRYSTAL_HOLLOWS_TRAVEL_SCROLL,CRYSTAL_HOLLOWS_TRAVEL_SCROLL,Travel Scroll to the Crystal Hollows,item,Travel Scrolls,,1,RARE,minecraft:map,,NONE,"Consume this item to add its
+destination to your fast travel
+options.
+Island: Crystal Hollows
+Teleport: Entrance
+RARE TRAVEL SCROLL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_the_Crystal_Hollows,neu
+CRYSTAL_NUCLEUS_TRAVEL_SCROLL,CRYSTAL_NUCLEUS_TRAVEL_SCROLL,Travel Scroll to the Crystal Nucleus,item,Travel Scrolls,,1,RARE,minecraft:map,,NONE,"Consume this item to add its
+destination to your Fast Travel
+options.
+Island: Crystal Hollows
+Teleport: Crystal Nucleus
+* Soulbound *
+RARE TRAVEL SCROLL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_the_Crystal_Nucleus,neu
+BASE_CAMP_TRAVEL_SCROLL,BASE_CAMP_TRAVEL_SCROLL,Travel Scroll to the Dwarven Base Camp,item,Travel Scrolls,,1,RARE,minecraft:map,,NONE,"Consume this item to add its
+destination to your Fast Travel
+options.
+Island: Dwarven Mines
+Teleport: Base Camp
+RARE TRAVEL SCROLL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_the_Dwarven_Base_Camp,neu
+FORGE_TRAVEL_SCROLL,FORGE_TRAVEL_SCROLL,Travel Scroll to the Dwarven Forge,item,Travel Scrolls,,1,RARE,minecraft:map,,NONE,"Consume this item to add its
+destination to your Fast Travel
+options.
+Island: Dwarven Mines
+Teleport: Forge
+RARE TRAVEL SCROLL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_the_Dwarven_Forge,neu
+DANGER_3_TRAVEL_SCROLL,DANGER_3_TRAVEL_SCROLL,Travel Scroll to the End,item,Travel Scrolls,,1,RARE,minecraft:map,,NONE,"Consume this item to add its
+destination to your Fast Travel
+options.
+Island: The End
+Teleport: Spawn
+RARE TRAVEL SCROLL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_the_End,neu
+FORAGING_2_TRAVEL_SCROLL,FORAGING_2_TRAVEL_SCROLL,Travel Scroll to the Foraging Islands,item,Travel Scrolls,,1,RARE,EMPTY_MAP,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_the_Foraging_Islands,api
+GLOWING_MUSHROOM_CAVE_TRAVEL_SCROLL,GLOWING_MUSHROOM_CAVE_TRAVEL_SCROLL,Travel Scroll to the Glowing Mushroom Cave,item,Travel Scrolls,,1,RARE,minecraft:map,,NONE,"Consume this item to add its
+destination to your Fast Travel
+options.
+Island: Mushroom Desert
+Teleport: Glowing Mushroom Cave
+RARE TRAVEL SCROLL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_the_Glowing_Mushroom_Cave,neu
+MINING_1_TRAVEL_SCROLL,MINING_1_TRAVEL_SCROLL,Travel Scroll to the Golemforge,item,Travel Scrolls,mining,1,RARE,minecraft:map,,NONE,"Consume this item to add its
+destination to your Fast Travel
+options.
+Island: Gold Mine
+Teleport: Spawn
+RARE TRAVEL SCROLL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_the_Golemforge,neu
+WASTELAND_TRAVEL_SCROLL,WASTELAND_TRAVEL_SCROLL,Travel Scroll to the Kuudra Passage,item,Travel Scrolls,,1,EPIC,EMPTY_MAP,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_the_Kuudra_Passage,api
+LOTUS_ATOLL_TRAVEL_SCROLL,LOTUS_ATOLL_TRAVEL_SCROLL,Travel Scroll to the Lotus Atoll,item,Travel Scrolls,,1,RARE,minecraft:map,,NONE,"Consume this item to add its
+destination to your Fast Travel
+options.
+Island: Lotus Atoll
+Teleport: Spawn
+❣ Requires Adept Frog Collector.
+* Soulbound *
+RARE TRAVEL SCROLL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_the_Lotus_Atoll,neu
+FORAGING_1_TRAVEL_SCROLL,FORAGING_1_TRAVEL_SCROLL,Travel Scroll to The Park,item,Travel Scrolls,foraging,1,RARE,minecraft:map,,NONE,"Consume this item to add its
+destination to your Fast Travel
+options.
+Island: The Park
+Teleport: Spawn
+* Co-op Soulbound *
+RARE TRAVEL SCROLL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_The_Park,neu
+RIFT_WIZARD_TOWER_TRAVEL_SCROLL,RIFT_WIZARD_TOWER_TRAVEL_SCROLL,Travel Scroll to The Rift,item,Travel Scrolls,rift,1,RARE,minecraft:map,,NONE,"Consume this item to add its
+destination to your Fast Travel
+options.
+Island: The Rift
+Teleport: Wizard Tower
+X Rift-Transferable X
+RARE TRAVEL SCROLL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_The_Rift,neu
+SMOLDERING_CHAMBERS_TRAVEL_SCROLL,SMOLDERING_CHAMBERS_TRAVEL_SCROLL,Travel Scroll to the Smoldering Tomb,item,Travel Scrolls,slayer,1,EPIC,minecraft:map,,NONE,"Consume this item to add its
+destination to your Fast Travel
+options.
+Requires MVP+ to consume!
+Island: Crimson Isle
+Teleport: Smoldering Tomb
+☠ Requires Blaze Slayer 4.
+EPIC TRAVEL SCROLL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_the_Smoldering_Tomb,neu
+TRAPPER_DEN_TRAVEL_SCROLL,TRAPPER_DEN_TRAVEL_SCROLL,Travel Scroll to the Trapper's Den,item,Travel Scrolls,,1,RARE,minecraft:map,,NONE,"Consume this item to add its
+destination to your Fast Travel
+options.
+Island: Mushroom Desert
+Teleport: Trapper's Den
+RARE TRAVEL SCROLL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_the_Trapper%27s_Den,neu
+VOID_SEPULTURE_TRAVEL_SCROLL,VOID_SEPULTURE_TRAVEL_SCROLL,Travel Scroll to the Void Sepulture,item,Travel Scrolls,,1,EPIC,minecraft:map,,NONE,"Consume this item to add its
+destination to your Fast Travel
+options.
+Requires MVP+ to consume!
+Island: The End
+Teleport: Void Sepulture
+EPIC TRAVEL SCROLL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_the_Void_Sepulture,neu
+HUB_WIZARD_TOWER_TRAVEL_SCROLL,HUB_WIZARD_TOWER_TRAVEL_SCROLL,Travel Scroll to the Wizard Tower,item,Travel Scrolls,,1,RARE,minecraft:map,,NONE,"Consume this item to add its
+destination to your Fast Travel
+options.
+Island: SkyBlock Hub
+Teleport: Wizard Tower
+RARE TRAVEL SCROLL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_the_Wizard_Tower,neu
+TORRHUS_CANYON_TRAVEL_SCROLL,TORRHUS_CANYON_TRAVEL_SCROLL,Travel Scroll to Torrhus Canyon,item,Travel Scrolls,,1,RARE,minecraft:map,,NONE,"Consume this item to add its
+destination to your Fast Travel
+options.
+Island: Torrhus Canyon
+Teleport: Spawn
+RARE TRAVEL SCROLL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_Torrhus_Canyon,neu
+TORRHUS_SPRINGS_TRAVEL_SCROLL,TORRHUS_SPRINGS_TRAVEL_SCROLL,Travel Scroll to Torrhus Springs,item,Travel Scrolls,,1,RARE,minecraft:map,,NONE,"Consume this item to add its
+destination to your Fast Travel
+options.
+Island: Torrhus Canyon
+Teleport: Torrhus Springs
+RARE TRAVEL SCROLL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_Torrhus_Springs,neu
+PARK_SPIRIT_CAVE_TRAVEL_SCROLL,PARK_SPIRIT_CAVE_TRAVEL_SCROLL,Travel Scroll to Spirit Cave,item,Travel Scrolls,new_2026_12_08,1,RARE,minecraft:empty_map,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_Spirit_Cave,api
+PARK_SOUL_CAVE_TRAVEL_SCROLL,PARK_SOUL_CAVE_TRAVEL_SCROLL,Travel Scroll to Soul Cave,item,Travel Scrolls,new_2026_12_08,1,RARE,minecraft:empty_map,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_Soul_Cave,api
+RESTLESS_CAVE_TRAVEL_SCROLL,RESTLESS_CAVE_TRAVEL_SCROLL,Travel Scroll to Restless Cave,item,Travel Scrolls,new_2026_12_08,1,RARE,minecraft:empty_map,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_Restless_Cave,api

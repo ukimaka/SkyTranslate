@@ -1,0 +1,2368 @@
+id,base_id,name_en,kind,category,tags,variants,tier,itemid,ru_name,name_status,lore_en,ru_lore,lore_status,wiki_url,source
+TWO_IQ_POINT,TWO_IQ_POINT,Two IQ Points,item,Accessories,rift,1,UNCOMMON,minecraft:skull,,NONE,"Accessory Power: +5
+Increases your total  Intelligence
+by 2%.
+* Soulbound *
+X Rift-Transferable X
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Two_IQ_Points,neu
+ABICASE,ABICASE,Abicase,item,Accessories,,1,RARE,SKULL_ITEM,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Abicase,api
+TALISMAN_ENRICHMENT_SWAPPER,TALISMAN_ENRICHMENT_SWAPPER,Accessory Enrichment Swapper,item,Accessories,,1,SPECIAL,minecraft:comparator,,NONE,"Consumed on use
+Swaps all enriched accessories in
+your accessory bag to another
+enrichment.
+Right-click to open menu!
+* Co-op Soulbound *
+SPECIAL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Accessory_Enrichment_Swapper,neu
+ACCRETION_ARTIFACT,ACCRETION_ARTIFACT,Accretion Artifact,item,Accessories,,1,RARE,minecraft:paper,,NONE,"Accessory Power: +8
+Increases the speed of your Pocket
+Black Holes by 15%.
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Accretion_Artifact,neu
+ACCRETION_RING,ACCRETION_RING,Accretion Ring,item,Accessories,,1,UNCOMMON,minecraft:paper,,NONE,"Accessory Power: +5
+Increases the speed of your Pocket
+Black Holes by 10%.
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Accretion_Ring,neu
+ACCRETION_TALISMAN,ACCRETION_TALISMAN,Accretion Talisman,item,Accessories,,1,COMMON,minecraft:paper,,NONE,"Accessory Power: +3
+Increases the speed of your Pocket
+Black Holes by 5%.
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Accretion_Talisman,neu
+AGARIMOO_ARTIFACT,AGARIMOO_ARTIFACT,Agarimoo Artifact,item,Accessories,"farming,fishing",1,RARE,minecraft:skull,,NONE,"Fishing Speed: +3
+Farming Wisdom: +1
+Fishing Wisdom: +1
+Accessory Power: +8
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Agarimoo_Artifact,neu
+AGARIMOO_RING,AGARIMOO_RING,Agarimoo Ring,item,Accessories,fishing,1,UNCOMMON,minecraft:skull,,NONE,"Fishing Speed: +2
+Fishing Wisdom: +1
+Accessory Power: +5
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Agarimoo_Ring,neu
+AGARIMOO_TALISMAN,AGARIMOO_TALISMAN,Agarimoo Talisman,item,Accessories,fishing,1,COMMON,minecraft:skull,,NONE,"Fishing Speed: +1
+Accessory Power: +3
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Agarimoo_Talisman,neu
+ANGUISH_ARTIFACT,ANGUISH_ARTIFACT,Anguish Artifact,item,Accessories,,1,LEGENDARY,minecraft:skull,,NONE,"True Defense: +1.5
+Magic Find: +3
+Accessory Power: +16
+Why are we still here? Just to
+suffer?
+Works while in Accessory Bag!
+LEGENDARY ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Anguish_Artifact,neu
+ANGUISH_RING,ANGUISH_RING,Anguish Ring,item,Accessories,,1,EPIC,minecraft:skull,,NONE,"True Defense: +1
+Magic Find: +2
+Accessory Power: +12
+Why are we still here? Just to
+suffer?
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Anguish_Ring,neu
+ANGUISH_TALISMAN,ANGUISH_TALISMAN,Anguish Talisman,item,Accessories,,1,RARE,minecraft:skull,,NONE,"True Defense: +0.5
+Magic Find: +1
+Accessory Power: +8
+Why are we still here? Just to
+suffer?
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Anguish_Talisman,neu
+ANITA_ARTIFACT,ANITA_ARTIFACT,Anita's Artifact,item,Accessories,farming,1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+Grants a random +25 Farming
+Fortune stat during Jacob's Farming
+Contest.
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Anita%27s_Artifact,neu
+ANITA_RING,ANITA_RING,Anita's Ring,item,Accessories,farming,1,UNCOMMON,minecraft:skull,,NONE,"Accessory Power: +5
+Grants a random +15 Farming
+Fortune stat during Jacob's Farming
+Contest.
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Anita%27s_Ring,neu
+ANITA_TALISMAN,ANITA_TALISMAN,Anita's Talisman,item,Accessories,farming,1,COMMON,minecraft:skull,,NONE,"Accessory Power: +3
+Grants a random +5 Farming
+Fortune stat during Jacob's Farming
+Contest.
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Anita%27s_Talisman,neu
+APPLICANT_STATEMENT,APPLICANT_STATEMENT,Applicant's Statement,item,Accessories,,1,COMMON,minecraft:skull,,NONE,"Trophy Chance: +1%
+Accessory Power: +3
+A single-page printout outlining why
+the candidate's application should be
+accepted. Why are these a thing?
+Just read the application itself...
+❣ Requires Novice Frog Collector.
+* Soulbound *
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Applicant%27s_Statement,neu
+ARCHAEOLOGIST_COMPASS,ARCHAEOLOGIST_COMPASS,Archaeologist's Compass,item,Accessories,foraging,1,COMMON,minecraft:compass,,NONE,"Accessory Power: +3
+Right-click to point towards the
+nearest Relic!
+Relics Found: 28/28
+* Soulbound *
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Archaeologist%27s_Compass,neu
+ARGOFAY_TRINKET,ARGOFAY_TRINKET,Argofay Trinket,item,Accessories,,1,EPIC,SKULL_ITEM,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Argofay_Trinket,api
+ARROW_SWAPPER,ARROW_SWAPPER,Arrow Swapper,item,Accessories,,1,UNCOMMON,minecraft:paper,,NONE,"Select the arrow type you want to
+take priority in your quiver.
+Selected: None
+Left-click: Previous arrow
+Right-click: Next arrow
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Arrow_Swapper,neu
+ARTIFACT_OF_COINS,ARTIFACT_OF_COINS,Artifact of Coins,item,Accessories,mining,1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+Even more coins start appearing
+around you occasionally on public
+islands. Lucky!
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Artifact_of_Coins,neu
+ARTIFACT_OF_CONTROL,ARTIFACT_OF_CONTROL,Artifact of Control,item,Accessories,,1,LEGENDARY,minecraft:skull,,NONE,"Accessory Power: +16
+Holding this artifact will grant you 2x
+voting power in Mayor Elections!
+Works while in Accessory Bag!
+LEGENDARY ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Artifact_of_Control,neu
+POWER_ARTIFACT,POWER_ARTIFACT,Artifact of Power,item,Accessories,mining,1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+Gemstones:
+[] [] [] [] [] [] []
+Allows you to harness the power of
+7 Gemstones, although only half of
+the normal power can be harnessed!
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Artifact_of_Power,neu
+ARTIFACT_OF_SPACE,ARTIFACT_OF_SPACE,Artifact of Space,item,Accessories,,1,EPIC,SKULL_ITEM,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Artifact_of_Space,api
+CENTURY_ARTIFACT,CENTURY_ARTIFACT,Artifact of the Century,item,Accessories,,1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+Increases your chances of finding
+Cake Souls when eating Century
+Cakes by 3%.
+What's better than a party? A party
+with free goodies and two accessory
+upgrades!
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Artifact_of_the_Century,neu
+ATMOSPHERIC_FILTER,ATMOSPHERIC_FILTER,Atmospheric Filter,item,Accessories,"farming,mining",1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+While on your Garden, grants a buff
+depending on the current SkyBlock
+season.
+✧ Spring
+Grants +25 Farming Fortune.
+✧ Summer
+Grants +20☯ Farming Wisdom.
+✧ Autumn
+ Pests spawn 15% more often.
+✦ Winter
+Gain 5% more Copper from Garden Visitors.
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Atmospheric_Filter,neu
+TALISMAN_ENRICHMENT_ATTACK_SPEED,TALISMAN_ENRICHMENT_ATTACK_SPEED,Attack Speed Enrichment,item,Accessories,,1,SPECIAL,minecraft:skull,,NONE,"Combinable in Anvil
+Enriches an accessory with the
+power of +0.5 Attack Speed when
+applied to a Legendary or Mythic
+accessory.
+Only ONE enrichment can be applied
+to a given accessory.
+SPECIAL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Attack_Speed_Enrichment,neu
+AUTO_RECOMBOBULATOR,AUTO_RECOMBOBULATOR,Auto Recombobulator 3000,item,Accessories,dungeon,1,LEGENDARY,minecraft:skull,,NONE,"Accessory Power: +16
+Grants a 1% chance to automatically
+recombobulate drops you get from
+enemies.
+Works while in Accessory Bag!
+LEGENDARY DUNGEON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Auto_Recombobulator_3000,neu
+BAIT_RING,BAIT_RING,Bait Ring,item,Accessories,fishing,1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+5% chance not to consume bait.
+Right-click to view recipes!
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bait_Ring,neu
+BAT_ARTIFACT,BAT_ARTIFACT,Bat Artifact,item,Accessories,,1,LEGENDARY,minecraft:skull,,NONE,"Health: +5
+Intelligence: +3
+Speed: +3
+Accessory Power: +16
+Works while in Accessory Bag!
+LEGENDARY ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bat_Artifact,neu
+BAT_PERSON_ARTIFACT,BAT_PERSON_ARTIFACT,Bat Person Artifact,item,Accessories,pet,1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+Gain +10  Defense,  Strength,
+and  Intelligence for each bat you
+have summoned.
+Works with Spirit Sceptre, Witch Mask,
+and the Bat Pet!
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bat_Person_Artifact,neu
+BAT_PERSON_RING,BAT_PERSON_RING,Bat Person Ring,item,Accessories,pet,1,UNCOMMON,minecraft:skull,,NONE,"Accessory Power: +5
+Gain +5  Defense,  Strength, and
+ Intelligence for each bat you
+have summoned.
+Works with Spirit Sceptre, Witch Mask,
+and the Bat Pet!
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bat_Person_Ring,neu
+BAT_PERSON_TALISMAN,BAT_PERSON_TALISMAN,Bat Person Talisman,item,Accessories,pet,1,,minecraft:skull,,NONE,"Accessory Power: +3
+Gain +2  Defense,  Strength, and
+ Intelligence for each bat you
+have summoned.
+Works with Spirit Sceptre, Witch Mask,
+and the Bat Pet!
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bat_Person_Talisman,neu
+BAT_RING,BAT_RING,Bat Ring,item,Accessories,,1,EPIC,minecraft:skull,,NONE,"Health: +3
+Intelligence: +2
+Speed: +2
+Accessory Power: +12
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bat_Ring,neu
+BAT_TALISMAN,BAT_TALISMAN,Bat Talisman,item,Accessories,,1,RARE,minecraft:skull,,NONE,"Health: +1
+Intelligence: +1
+Speed: +1
+Accessory Power: +8
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bat_Talisman,neu
+BEASTMASTER_CREST_UNCOMMON,BEASTMASTER_CREST_UNCOMMON,Blessed Beastmaster Crest,item,Accessories,"foraging,pet",1,UNCOMMON,minecraft:skull,,NONE,"Intelligence: +0.1
+Accessory Power: +5
+Pet Exp Boost: +0.2%
+Gains stats based on how many 
+Mythological mobs and Minos
+followers you've slain.
+Your kills: 0/25
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Blessed_Beastmaster_Crest,neu
+BEASTMASTER_CREST_RARE,BEASTMASTER_CREST_RARE,Stalwart Beastmaster Crest,item,Accessories,"foraging,pet",1,RARE,minecraft:skull,,NONE,"Intelligence: +0.2
+Accessory Power: +8
+Pet Exp Boost: +0.3%
+Gains stats based on how many 
+Mythological mobs and Minos
+followers you've slain.
+Your kills: 0/25
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Stalwart_Beastmaster_Crest,neu
+BEASTMASTER_CREST_LEGENDARY,BEASTMASTER_CREST_LEGENDARY,Exalted Beastmaster Crest,item,Accessories,"foraging,pet",1,LEGENDARY,minecraft:skull,,NONE,"Health: +0.3
+Intelligence: +0.3
+Accessory Power: +16
+Pet Exp Boost: +0.5%
+Gains stats based on how many 
+Mythological mobs and Minos
+followers you've slain.
+Your kills: 0/25
+Works while in Accessory Bag!
+LEGENDARY ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Exalted_Beastmaster_Crest,neu
+BEASTMASTER_CREST_EPIC,BEASTMASTER_CREST_EPIC,Venerable Beastmaster Crest,item,Accessories,"foraging,pet",1,EPIC,minecraft:skull,,NONE,"Health: +0.2
+Intelligence: +0.2
+Accessory Power: +12
+Pet Exp Boost: +0.4%
+Gains stats based on how many 
+Mythological mobs and Minos
+followers you've slain.
+Your kills: 0/25
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Venerable_Beastmaster_Crest,neu
+BEASTMASTER_CREST_COMMON,BEASTMASTER_CREST_COMMON,Beastmaster Crest,item,Accessories,"foraging,pet",1,,minecraft:skull,,NONE,"Accessory Power: +3
+Pet Exp Boost: +0.1%
+Gains stats based on how many 
+Mythological mobs and Minos
+followers you've slain.
+Your kills: 0/25
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Beastmaster_Crest,neu
+BEASTSLAYERS_CODEX,BEASTSLAYERS_CODEX,Beastslayer's Codex,item,Accessories,slayer,1,COMMON,minecraft:paper,,NONE,"Strength: +1
+Accessory Power: +3
+The rarity and stats of this
+accessory increases every 50
+Bestiary Milestones!
+“Within these pages lie the memories
+of every creature you've
+conquered... and those still waiting to
+meet you.”
+* Soulbound *
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Beastslayer%27s_Codex,neu
+BIG_BRAIN_TALISMAN,BIG_BRAIN_TALISMAN,Big Brain Talisman,item,Accessories,rift,1,COMMON,minecraft:skull,,NONE,"Intelligence: +1
+* Soulbound *
+X Rift-Transferable X
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Big_Brain_Talisman,neu
+BINGO_HEIRLOOM,BINGO_HEIRLOOM,Bingo Heirloom,item,Accessories,,1,LEGENDARY,SKULL_ITEM,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Bingo_Heirloom,api
+BIOANALYSIS_ARTIFACT,BIOANALYSIS_ARTIFACT,Bioanalysis Artifact,item,Accessories,farming,1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+Increases the chance for crops to
+mutate by 15%.
+* Soulbound *
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bioanalysis_Artifact,neu
+BIOANALYSIS_RING,BIOANALYSIS_RING,Bioanalysis Ring,item,Accessories,farming,1,UNCOMMON,minecraft:skull,,NONE,"Accessory Power: +5
+Increases the chance for crops to
+mutate by 10%.
+* Soulbound *
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bioanalysis_Ring,neu
+BIOANALYSIS_TALISMAN,BIOANALYSIS_TALISMAN,Bioanalysis Talisman,item,Accessories,farming,1,COMMON,minecraft:skull,,NONE,"Accessory Power: +3
+Increases the chance for crops to
+mutate by 5%.
+* Soulbound *
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bioanalysis_Talisman,neu
+BITS_TALISMAN,BITS_TALISMAN,Bits Talisman,item,Accessories,,1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+Whenever you gain bits, grants a 10%
+chance to gain double!
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bits_Talisman,neu
+BLAZE_TALISMAN,BLAZE_TALISMAN,Blaze Talisman,item,Accessories,,1,RARE,minecraft:skull,,NONE,"True Defense: +3
+Accessory Power: +8
+Reduces the damage taken from 
+Infernal mobs by 5%.
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Blaze_Talisman,neu
+BLOOD_DONOR_ARTIFACT,BLOOD_DONOR_ARTIFACT,Blood Donor Artifact,item,Accessories,"fishing,rift",1,RARE,minecraft:skull,,NONE,"Health Regen: +3
+Accessory Power: +8
+The human body produces 2-3 million
+red blood cells per SECOND.
+X Rift-Transferable X
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Blood_Donor_Artifact,neu
+BLOOD_DONOR_RING,BLOOD_DONOR_RING,Blood Donor Ring,item,Accessories,rift,1,UNCOMMON,minecraft:skull,,NONE,"Health Regen: +2
+Accessory Power: +5
+There's like 5 liters in you.
+X Rift-Transferable X
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Blood_Donor_Ring,neu
+BLOOD_DONOR_TALISMAN,BLOOD_DONOR_TALISMAN,Blood Donor Talisman,item,Accessories,rift,1,COMMON,minecraft:skull,,NONE,"Health Regen: +1
+Accessory Power: +3
+Do your part bro.
+X Rift-Transferable X
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Blood_Donor_Talisman,neu
+BLOOD_GOD_CREST,BLOOD_GOD_CREST,Blood God Crest,item,Accessories,,1,,minecraft:skull,,NONE,"Accessory Power: +3
+Tracks a counter for each mob
+killed while worn.
+Gain +1 Strength for each digit
+on the counter. (Max 7)
+Counter: None yet!
+Right-click to view recipes!
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Blood_God_Crest,neu
+BLOOD_GOD_SIGIL,BLOOD_GOD_SIGIL,Blood God Sigil,item,Accessories,,1,UNCOMMON,minecraft:skull,,NONE,"Accessory Power: +5
+Tracks a counter for each mob
+killed while worn.
+Gain +2 Strength for each digit
+on the counter. (Max 7)
+Counter: None yet!
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Blood_God_Sigil,neu
+BLUE_GIFT_TALISMAN,BLUE_GIFT_TALISMAN,Blue Gift Talisman,item,Accessories,mining,1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+Gain +15% more Coins and Skill XP
+from gifts.
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Blue_Gift_Talisman,neu
+BLUE_RING,BLUE_RING,Blue Ring,item,Accessories,,1,RARE,minecraft:paper,,NONE,"As the Octopus makes its great
+escape, it accidentally leaves
+something behind...
+Right-click to view recipes!
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Blue_Ring,neu
+BLUE_RINGED_OCTOPUS_SC,BLUE_RINGED_OCTOPUS_SC,Blue Ringed Octopus (Sea Creature),item,Accessories,fishing,1,,minecraft:skull,,NONE,"Mob Types:  Aquatic,  Animal,  Elusive
+❤ Health: 4,000,000
+LEGENDARY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Blue_Ringed_Octopus,neu
+BLUERTOOTH_RING,BLUERTOOTH_RING,Bluertooth Ring,item,Accessories,mining,1,EPIC,minecraft:skull,,NONE,"Intelligence: -2
+Speed: -3
+Accessory Power: +12
+Deal +2 Damage if there are at
+least 6 players on the island you're
+on.
+But wait! There's more...
+Adds +4 Damage bonus to the
+Blazetekk™ Ham Radio.
+Though it may not be bluer visually,
+it is in spirit.
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bluertooth_Ring,neu
+BLUETOOTH_RING,BLUETOOTH_RING,Bluetooth Ring,item,Accessories,"mining,rift",1,RARE,minecraft:skull,,NONE,"Intelligence: -1
+Speed: -2
+Accessory Power: +8
+Deal +1 Damage if there are at
+least 6 players on the island you're
+on.
+But wait! There's more...
+Adds +3 Damage bonus to the
+Blazetekk™ Ham Radio.
+X Rift-Transferable X
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bluetooth_Ring,neu
+BOOK_OF_PROGRESSION,BOOK_OF_PROGRESSION,Book of Progression,item,Accessories,,1,COMMON,minecraft:book,,NONE,"Accessory Power: +3
+This book, imbued with great power,
+upgrades as you do.
+A wise novel once thought to be the
+cure to all problems.
+Click to select modifiers!
+* Soulbound *
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Book_of_Progression,neu
+BROKEN_PIGGY_BANK,BROKEN_PIGGY_BANK,Broken Piggy Bank,item,Accessories,,1,UNCOMMON,minecraft:skull,,NONE,"Accessory Power: +5
+It broke!
+Right-click to view recipes!
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Broken_Piggy_Bank,neu
+BURNING_KUUDRA_CORE,BURNING_KUUDRA_CORE,Burning Kuudra Core,item,Accessories,"kuudra,mining",1,RARE,minecraft:skull,,NONE,"Hunting Fortune: +1
+Accessory Power: +8
+Grants +1 Hunting Fortune.
+A remnant of the core of Kuudra!
+Right-click to view recipes!
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Burning_Kuudra_Core,neu
+BURSTSTOPPER_ARTIFACT,BURSTSTOPPER_ARTIFACT,Burststopper Artifact,item,Accessories,slayer,1,EPIC,minecraft:skull,,NONE,"True Defense: +3
+Strength: +2
+Accessory Power: +12
+If an incoming hit would deal at least
+50% of your ❤, multiply its damage
+by 0.9.
+☠ Requires Blaze Slayer 7.
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Burststopper_Artifact,neu
+BURSTSTOPPER_TALISMAN,BURSTSTOPPER_TALISMAN,Burststopper Talisman,item,Accessories,slayer,1,RARE,minecraft:skull,,NONE,"True Defense: +2
+Strength: +1
+Accessory Power: +8
+If an incoming hit would deal at least
+50% of your ❤, multiply its damage
+by 0.95.
+☠ Requires Blaze Slayer 3.
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Burststopper_Talisman,neu
+CANDY_ARTIFACT,CANDY_ARTIFACT,Candy Artifact,item,Accessories,event,1,EPIC,minecraft:skull,,NONE,"Accessory Power: +12
+Increases the drop chance of
+candies from mobs by 15% during the
+Spooky Festival.
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Candy_Artifact,neu
+CANDY_RELIC,CANDY_RELIC,Candy Relic,item,Accessories,event,1,LEGENDARY,minecraft:skull,,NONE,"Accessory Power: +16
+Increases the drop chance of
+candies from mobs by 20% during the
+Spooky Festival.
+Works while in Accessory Bag!
+LEGENDARY ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Candy_Relic,neu
+CANDY_RING,CANDY_RING,Candy Ring,item,Accessories,event,1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+Increases the drop chance of
+candies from mobs by 10% during the
+Spooky Festival.
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Candy_Ring,neu
+CANDY_TALISMAN,CANDY_TALISMAN,Candy Talisman,item,Accessories,event,1,UNCOMMON,minecraft:skull,,NONE,"Accessory Power: +5
+Increases the drop chance of
+candies from mobs by 5% during the
+Spooky Festival.
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Candy_Talisman,neu
+CAT_TALISMAN,CAT_TALISMAN,Cat Talisman,item,Accessories,,1,UNCOMMON,minecraft:skull,,NONE,"Speed: +1
+Accessory Power: +5
+* Soulbound *
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Cat_Talisman,neu
+CATACOMBS_EXPERT_RING,CATACOMBS_EXPERT_RING,Catacombs Expert Ring,item,Accessories,dungeon,1,EPIC,minecraft:skull,,NONE,"Accessory Power: +12
+Increases Catacombs dungeon
+experience by +10%.
+Works while in Accessory Bag!
+EPIC DUNGEON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Catacombs_Expert_Ring,neu
+CRUX_TALISMAN_7,CRUX_TALISMAN_7,Celestial Starstone,item,Accessories,rift,1,SUPREME,minecraft:skull,,NONE,"Intelligence: +20
+Speed: +3
+Accessory Power: +28
+Defeat crux mobs to gain +5 Rift Time and
++5 Crux Fortune per kill milestone.
+Crux Fortune boosts the chance for
+bonus crux drops.
+Kill Milestones
+- Shy: 0/10 kills
+Works while in Accessory Bag!
+DIVINE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Celestial_Starstone,neu
+CHEETAH_TALISMAN,CHEETAH_TALISMAN,Cheetah Talisman,item,Accessories,,1,EPIC,minecraft:skull,,NONE,"Speed: +3
+Accessory Power: +12
+* Soulbound *
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Cheetah_Talisman,neu
+CHUMMING_TALISMAN,CHUMMING_TALISMAN,Chumming Talisman,item,Accessories,fishing,1,UNCOMMON,minecraft:skull,,NONE,"Fishing Speed: +1
+Fishing Wisdom: +1
+Accessory Power: +5
+Listen, it's for real chums of Moby,
+ok?
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Chumming_Talisman,neu
+WEDDING_RING_6,WEDDING_RING_6,Classy Ring of Love,item,Accessories,,1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+Grants a 1 in 100,000 chance to
+deal +100% damage.
+True love is tough to find, but
+finding it hits you hard!
+Requires quest progress!
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Classy_Ring_of_Love,neu
+COMBO_MANIA_TALISMAN,COMBO_MANIA_TALISMAN,Combo Mania,item,Accessories,,1,UNCOMMON,minecraft:skull,,NONE,"Ability: Combo Mania
+Combos in the Time Chamber take +0.5
+seconds to expire.
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Combo_Mania,neu
+COMPASS_TALISMAN,COMPASS_TALISMAN,Compass Talisman,item,Accessories,,1,,COMPASS,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Compass_Talisman,api
+COPPER_ARTIFACT,COPPER_ARTIFACT,Brass Artifact,item,Accessories,farming,1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+RARE and above Garden Visitors
+have a 12% higher chance to arrive.
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Brass_Artifact,neu
+COPPER_RING,COPPER_RING,Brass Ring,item,Accessories,farming,1,UNCOMMON,minecraft:skull,,NONE,"Accessory Power: +5
+RARE and above Garden Visitors
+have a 8% higher chance to arrive.
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Brass_Ring,neu
+COPPER_TALISMAN,COPPER_TALISMAN,Brass Talisman,item,Accessories,farming,1,COMMON,minecraft:skull,,NONE,"Accessory Power: +3
+RARE and above Garden Visitors
+have a 4% higher chance to arrive.
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Brass_Talisman,neu
+PARTY_HAT_CRAB,PARTY_HAT_CRAB,1st Anniversary Crab Hat,item,Accessories,,1,SPECIAL,SKULL_ITEM,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/1st_Anniversary_Crab_Hat,api
+PARTY_HAT_CRAB_ANIMATED,PARTY_HAT_CRAB_ANIMATED,3rd Anniversary Animated Crab Hat,item,Accessories,,1,SPECIAL,SKULL_ITEM,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/3rd_Anniversary_Animated_Crab_Hat,api
+CRACKED_PIGGY_BANK,CRACKED_PIGGY_BANK,Cracked Piggy Bank,item,Accessories,,1,UNCOMMON,minecraft:skull,,NONE,"Accessory Power: +5
+Saves 75% of your coins on death.
+Only when in inventory or Accessory Bag.
+Very fragile!
+Triggers when losing 20k+ coins.
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Cracked_Piggy_Bank,neu
+TALISMAN_ENRICHMENT_CRITICAL_CHANCE,TALISMAN_ENRICHMENT_CRITICAL_CHANCE,Critical Chance Enrichment,item,Accessories,,1,SPECIAL,minecraft:skull,,NONE,"Combinable in Anvil
+Enriches an accessory with the
+power of +1 Crit Chance when
+applied to a Legendary or Mythic
+accessory.
+Only ONE enrichment can be applied
+to a given accessory.
+SPECIAL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Critical_Chance_Enrichment,neu
+TALISMAN_ENRICHMENT_CRITICAL_DAMAGE,TALISMAN_ENRICHMENT_CRITICAL_DAMAGE,Critical Damage Enrichment,item,Accessories,,1,SPECIAL,minecraft:skull,,NONE,"Combinable in Anvil
+Enriches an accessory with the
+power of +1 Crit Damage when
+applied to a Legendary or Mythic
+accessory.
+Only ONE enrichment can be applied
+to a given accessory.
+SPECIAL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Critical_Damage_Enrichment,neu
+CROOKED_ARTIFACT,CROOKED_ARTIFACT,Crooked Artifact,item,Accessories,,1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+Get 2% off on most shops.
+* Soulbound *
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Crooked_Artifact,neu
+CROPIE_TALISMAN,CROPIE_TALISMAN,Cropie Talisman,item,Accessories,farming,1,COMMON,minecraft:skull,,NONE,"Wheat Fortune: +10
+Carrot Fortune: +10
+Potato Fortune: +10
+Accessory Power: +3
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Cropie_Talisman,neu
+CRUX_TALISMAN_3,CRUX_TALISMAN_3,Crux Artifact,item,Accessories,rift,1,RARE,minecraft:skull,,NONE,"Rift Time: +35s
+Intelligence: +5
+Defeat crux mobs to gain +5 Rift Time and
++5 Crux Fortune per kill milestone.
+Crux Fortune boosts the chance for
+bonus crux drops.
+Kill Milestones
+- Shy: 0/10 kills
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Crux_Artifact,neu
+CRUX_TALISMAN_6,CRUX_TALISMAN_6,Crux Chronomicon,item,Accessories,rift,1,MYTHIC,minecraft:skull,,NONE,"Rift Time: +100s
+Intelligence: +15
+Speed: +2
+Defeat crux mobs to gain +5 Rift Time and
++5 Crux Fortune per kill milestone.
+Crux Fortune boosts the chance for
+bonus crux drops.
+Kill Milestones
+- Shy: 0/10 kills
+Works while in Accessory Bag!
+MYTHIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Crux_Chronomicon,neu
+CRUX_TALISMAN_5,CRUX_TALISMAN_5,Crux Heirloom,item,Accessories,rift,1,LEGENDARY,minecraft:skull,,NONE,"Rift Time: +70s
+Intelligence: +10
+Speed: +1
+Defeat crux mobs to gain +5 Rift Time and
++5 Crux Fortune per kill milestone.
+Crux Fortune boosts the chance for
+bonus crux drops.
+Kill Milestones
+- Shy: 0/10 kills
+Works while in Accessory Bag!
+LEGENDARY ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Crux_Heirloom,neu
+CRUX_TALISMAN_4,CRUX_TALISMAN_4,Crux Relic,item,Accessories,rift,1,EPIC,minecraft:skull,,NONE,"Rift Time: +55s
+Intelligence: +7
+Defeat crux mobs to gain +5 Rift Time and
++5 Crux Fortune per kill milestone.
+Crux Fortune boosts the chance for
+bonus crux drops.
+Kill Milestones
+- Shy: 0/10 kills
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Crux_Relic,neu
+CRUX_TALISMAN_2,CRUX_TALISMAN_2,Crux Ring,item,Accessories,rift,1,UNCOMMON,minecraft:skull,,NONE,"Rift Time: +20s
+Intelligence: +2
+Defeat crux mobs to gain +5 Rift Time and
++5 Crux Fortune per kill milestone.
+Crux Fortune boosts the chance for
+bonus crux drops.
+Kill Milestones
+- Shy: 0/10 kills
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Crux_Ring,neu
+CRUX_TALISMAN_1,CRUX_TALISMAN_1,Crux Talisman,item,Accessories,rift,1,COMMON,minecraft:skull,,NONE,"Rift Time: +10s
+Defeat shies to gain +5 Rift Time and +5
+Crux Fortune per kill milestone.
+Crux Fortune boosts the chance for
+bonus crux drops.
+Kill Milestones
+- Shy: 0/10 kills
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Crux_Talisman,neu
+DANTE_RING,DANTE_RING,Dante's Ring,item,Accessories,,1,,minecraft:skull,,NONE,"Accessory Power: +3
+Found in a hidden warehouse. Not
+very useful but still pretty nice to
+wear.
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Dante%27s_Ring,neu
+DANTE_TALISMAN,DANTE_TALISMAN,Dante's Talisman,item,Accessories,,1,,minecraft:skull,,NONE,"Accessory Power: +3
+Official medal proving your eternal
+support for Dante.
+Can be shown to goons in place of a
+Happy Mask for entry into official
+buildings.
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Dante%27s_Talisman,neu
+DAY_CRYSTAL,DAY_CRYSTAL,Day Crystal,item,Accessories,,1,RARE,minecraft:paper,,NONE,"Accessory Power: +8
+Increases your  Strength and 
+Defense by +5 during the Day.
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Day_Crystal,neu
+DEFECTIVE_MONITOR,DEFECTIVE_MONITOR,Defective Monitor,item,Accessories,rift,1,EPIC,minecraft:skull,,NONE,"Rift Time: +60s
+Intelligence: +6
+Obtained from a Kloon who doesn't
+seem too stable.
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Defective_Monitor,neu
+TALISMAN_ENRICHMENT_DEFENSE,TALISMAN_ENRICHMENT_DEFENSE,Defense Enrichment,item,Accessories,,1,SPECIAL,minecraft:skull,,NONE,"Combinable in Anvil
+Enriches an accessory with the
+power of +1 Defense when applied
+to a Legendary or Mythic accessory.
+Only ONE enrichment can be applied
+to a given accessory.
+SPECIAL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Defense_Enrichment,neu
+DEVOUR_RING,DEVOUR_RING,Devour Ring,item,Accessories,slayer,1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+Heal 10❤ when killing  Undead mobs.
+Cooldown: 0.5s
+☠ Requires Zombie Slayer 5.
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Devour_Ring,neu
+DRACONIC_ARTIFACT,DRACONIC_ARTIFACT,Draconic Artifact,item,Accessories,,1,EPIC,minecraft:skull,,NONE,"Health: +3
+Accessory Power: +12
+Increases damage dealt to Dragons
+by 5%.
+Created from ripping The End of its
+fauna.
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Draconic_Artifact,neu
+DRACONIC_RING,DRACONIC_RING,Draconic Ring,item,Accessories,,1,RARE,minecraft:skull,,NONE,"Health: +2
+Accessory Power: +8
+Increases damage dealt to Dragons
+by 3%.
+Created from ripping The End of its
+fauna.
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Draconic_Ring,neu
+DRACONIC_TALISMAN,DRACONIC_TALISMAN,Draconic Talisman,item,Accessories,,1,UNCOMMON,minecraft:skull,,NONE,"Health: +1
+Accessory Power: +5
+Increases damage dealt to Dragons
+by 2%.
+Created from ripping The End of its
+fauna.
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Draconic_Talisman,neu
+DWARVEN_METAL,DWARVEN_METAL,Dwarven Metal Talisman,item,Accessories,,1,UNCOMMON,minecraft:skull,,NONE,"Dwarven Metal Fortune: +15
+Accessory Power: +5
+❣ Requires Heart of the Mountain Tier 8.
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Dwarven_Metal_Talisman,neu
+EMERALD_ARTIFACT,EMERALD_ARTIFACT,Emerald Artifact,item,Accessories,,1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+Get +20 coins every minute!
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Emerald_Artifact,neu
+EMERALD_RING,EMERALD_RING,Emerald Ring,item,Accessories,,1,UNCOMMON,minecraft:skull,,NONE,"Accessory Power: +5
+Get +5 coins every minute!
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Emerald_Ring,neu
+EMPEROR_ARTIFACT,EMPEROR_ARTIFACT,Emperor's Artifact,item,Accessories,fishing,1,EPIC,minecraft:skull,,NONE,"Sea Creature Chance: +1.5%
+Accessory Power: +12
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Emperor%27s_Artifact,neu
+EMPEROR_RING,EMPEROR_RING,Emperor's Ring,item,Accessories,fishing,1,RARE,minecraft:skull,,NONE,"Sea Creature Chance: +1%
+Accessory Power: +8
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Emperor%27s_Ring,neu
+EMPEROR_TALISMAN,EMPEROR_TALISMAN,Emperor's Talisman,item,Accessories,fishing,1,UNCOMMON,minecraft:skull,,NONE,"Sea Creature Chance: +0.5%
+Accessory Power: +5
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Emperor%27s_Talisman,neu
+ENDER_ARTIFACT,ENDER_ARTIFACT,Ender Artifact,item,Accessories,,1,EPIC,minecraft:skull,,NONE,"Accessory Power: +12
+Reduces the damage taken from 
+Ender mobs by 20%.
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ender_Artifact,neu
+ENDER_RELIC,ENDER_RELIC,Ender Relic,item,Accessories,slayer,1,LEGENDARY,minecraft:skull,,NONE,"Accessory Power: +16
+Reduces the damage taken from 
+Ender mobs by 25%.
+☠ Requires Enderman Slayer 7.
+Works while in Accessory Bag!
+LEGENDARY ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ender_Relic,neu
+ETERNAL_CRYSTAL,ETERNAL_CRYSTAL,Eternal Crystal,item,Accessories,,1,EPIC,NETHER_STAR,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Eternal_Crystal,api
+ETERNAL_FLAME_RING,ETERNAL_FLAME_RING,Eternal Flame Ring,item,Accessories,,1,UNCOMMON,minecraft:skull,,NONE,"A ring that calls you towards the
+eternal flame of the pits of lava.
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Eternal_Flame_Ring,neu
+ETERNAL_HOOF,ETERNAL_HOOF,Eternal Hoof,item,Accessories,,1,RARE,minecraft:golden_horse_armor,,NONE,"Accessory Power: +8
+Gain 2% chance to find Trick or
+Treat Chests.
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Eternal_Hoof,neu
+EXCEEDINGLY_RARE_ENDER_ARTIFACT_UPGRADER,EXCEEDINGLY_RARE_ENDER_ARTIFACT_UPGRADER,Exceedingly Rare Ender Artifact Upgrade,item,Accessories,mining,1,LEGENDARY,minecraft:skull,,NONE,"Never before has an item name been
+so creative, yet so fitting.
+Right-click to view recipes!
+LEGENDARY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Exceedingly_Rare_Ender_Artifact_Upgrade,neu
+EXPERIENCE_ARTIFACT,EXPERIENCE_ARTIFACT,Experience Artifact,item,Accessories,,1,EPIC,minecraft:enchanted_book,,NONE,"Accessory Power: +12
+Increase the experience orbs you
+gain by 25% while this item is in your
+inventory or accessory bag.
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Experience_Artifact,neu
+WEDDING_RING_7,WEDDING_RING_7,Exquisite Ring of Love,item,Accessories,,1,EPIC,minecraft:skull,,NONE,"Accessory Power: +12
+Grants a 1 in 10,000 chance to
+deal +100% damage.
+True love is tough to find, but
+finding it hits you hard!
+Requires quest progress!
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Exquisite_Ring_of_Love,neu
+FARMER_ORB,FARMER_ORB,Farmer Orb,item,Accessories,farming,1,COMMON,minecraft:skull,,NONE,"Accessory Power: +3
+Increases the regrowth rate of
+nearby crops on the public islands,
+regrowing an extra crop every 3
+seconds.
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Farmer_Orb,neu
+FARMING_TALISMAN,FARMING_TALISMAN,Farming Talisman,item,Accessories,farming,1,UNCOMMON,minecraft:skull,,NONE,"Farming Fortune: +3
+Accessory Power: +5
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Farming_Talisman,neu
+FEATHER_ARTIFACT,FEATHER_ARTIFACT,Feather Artifact,item,Accessories,mining,1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+Increases how high you can fall
+before taking fall damage by 10
+blocks. Fall damage is also reduced
+by 15%.
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Feather_Artifact,neu
+FEATHER_RING,FEATHER_RING,Feather Ring,item,Accessories,mining,1,UNCOMMON,minecraft:skull,,NONE,"Accessory Power: +5
+Increases how high you can fall
+before taking fall damage by 7
+blocks. Fall damage is also reduced
+by 5%.
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Feather_Ring,neu
+FEATHER_TALISMAN,FEATHER_TALISMAN,Feather Talisman,item,Accessories,mining,1,,minecraft:skull,,NONE,"Accessory Power: +3
+Increases how high you can fall
+before taking fall damage by 5
+blocks.
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Feather_Talisman,neu
+FERMENTO_ARTIFACT,FERMENTO_ARTIFACT,Fermento Artifact,item,Accessories,,1,RARE,minecraft:skull,,NONE,"Wheat Fortune: +30
+Carrot Fortune: +30
+Potato Fortune: +30
+Pumpkin Fortune: +30
+Sugar Cane Fortune: +30
+Melon Slice Fortune: +30
+Cactus Fortune: +30
+Cocoa Beans Fortune: +30
+Mushroom Fortune: +30
+Nether Wart Fortune: +30
+Accessory Power: +8
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fermento_Artifact,neu
+TALISMAN_ENRICHMENT_FEROCITY,TALISMAN_ENRICHMENT_FEROCITY,Ferocity Enrichment,item,Accessories,,1,SPECIAL,minecraft:skull,,NONE,"Combinable in Anvil
+Enriches an accessory with the
+power of +0.3 Ferocity when
+applied to a Legendary or Mythic
+accessory.
+Only ONE enrichment can be applied
+to a given accessory.
+SPECIAL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ferocity_Enrichment,neu
+FIERY_KUUDRA_CORE,FIERY_KUUDRA_CORE,Fiery Kuudra Core,item,Accessories,"kuudra,mining",1,EPIC,minecraft:skull,,NONE,"Hunting Fortune: +2
+Accessory Power: +12
+Grants +2 Hunting Fortune.
+A fragment of the core of Kuudra.
+Right-click to view recipes!
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fiery_Kuudra_Core,neu
+FIRE_TALISMAN,FIRE_TALISMAN,Fire Talisman,item,Accessories,,1,,minecraft:skull,,NONE,"Accessory Power: +3
+Provides immunity against damage
+from Fire.
+While in the Crimson Isle, grants a 20%
+damage reduction instead.
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fire_Talisman,neu
+FISH_AFFINITY_TALISMAN,FISH_AFFINITY_TALISMAN,Fish Affinity Talisman,item,Accessories,fishing,1,COMMON,minecraft:skull,,NONE,"Fishing Speed: +10
+Accessory Power: +8
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fish_Affinity_Talisman,neu
+FRESHLY_BAKED_ARTIFACT,FRESHLY_BAKED_ARTIFACT,Freshly Baked Artifact,item,Accessories,event,1,RARE,minecraft:skull,,NONE,"Overbloom: +3
+Accessory Power: +8
+This item has x2  Overbloom during
+Feast events.
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Freshly_Baked_Artifact,neu
+FRESHLY_BAKED_HEIRLOOM,FRESHLY_BAKED_HEIRLOOM,Freshly Baked Heirloom,item,Accessories,event,1,LEGENDARY,minecraft:skull,,NONE,"Overbloom: +5
+Accessory Power: +16
+This item has x2  Overbloom during
+Feast events.
+Works while in Accessory Bag!
+LEGENDARY ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Freshly_Baked_Heirloom,neu
+FRESHLY_BAKED_RELIC,FRESHLY_BAKED_RELIC,Freshly Baked Relic,item,Accessories,event,1,EPIC,minecraft:skull,,NONE,"Overbloom: +4
+Accessory Power: +12
+This item has x2  Overbloom during
+Feast events.
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Freshly_Baked_Relic,neu
+FRESHLY_BAKED_RING,FRESHLY_BAKED_RING,Freshly Baked Ring,item,Accessories,event,1,UNCOMMON,minecraft:skull,,NONE,"Overbloom: +2
+Accessory Power: +5
+This item has x2  Overbloom during
+Feast events.
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Freshly_Baked_Ring,neu
+FRESHLY_BAKED_TALISMAN,FRESHLY_BAKED_TALISMAN,Freshly Baked Talisman,item,Accessories,event,1,COMMON,minecraft:skull,,NONE,"Overbloom: +1
+Accessory Power: +3
+This item has x2  Overbloom during
+Feast events.
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Freshly_Baked_Talisman,neu
+FRIED_FROZEN_CHICKEN,FRIED_FROZEN_CHICKEN,Fried Frozen Chicken,item,Accessories,,1,EPIC,minecraft:skull,,NONE,"Speed: +1
+Heat Resistance: +1
+Cold Resistance: +1
+Accessory Power: +12
+Fried Frozen?! There is no such
+thing!
+* Soulbound *
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fried_Frozen_Chicken,neu
+FROZEN_CHICKEN,FROZEN_CHICKEN,Frozen Chicken,item,Accessories,,1,RARE,minecraft:skull,,NONE,"Speed: +1
+Accessory Power: +8
+* Soulbound *
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Frozen_Chicken,neu
+FUTURE_CALORIES,FUTURE_CALORIES,Future Calories Talisman,item,Accessories,rift,1,COMMON,minecraft:skull,,NONE,"Tracking: +0.5
+Accessory Power: +3
+X Rift-Transferable X
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Future_Calories_Talisman,neu
+GLACIAL_ARTIFACT,GLACIAL_ARTIFACT,Glacial Artifact,item,Accessories,"event,mining",1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+Grants +15☯ Mining Wisdom on
+Jerry's Workshop.
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Glacial_Artifact,neu
+GLACIAL_RING,GLACIAL_RING,Glacial Ring,item,Accessories,"event,mining",1,UNCOMMON,minecraft:skull,,NONE,"Accessory Power: +5
+Grants +10☯ Mining Wisdom on
+Jerry's Workshop.
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Glacial_Ring,neu
+GLACIAL_TALISMAN,GLACIAL_TALISMAN,Glacial Talisman,item,Accessories,"event,mining",1,COMMON,minecraft:skull,,NONE,"Accessory Power: +3
+Grants +5☯ Mining Wisdom on Jerry's
+Workshop.
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Glacial_Talisman,neu
+GLOSSY_MINERAL_TALISMAN,GLOSSY_MINERAL_TALISMAN,Glossy Mineral Talisman,item,Accessories,mining,1,EPIC,minecraft:skull,,NONE,"Mining Fortune: +6
+Accessory Power: +12
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Glossy_Mineral_Talisman,neu
+GOLD_GIFT_TALISMAN,GOLD_GIFT_TALISMAN,Gold Gift Talisman,item,Accessories,mining,1,LEGENDARY,minecraft:skull,,NONE,"Accessory Power: +16
+Gain +25% more Coins and Skill XP
+from gifts.
+Works while in Accessory Bag!
+LEGENDARY ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Gold_Gift_Talisman,neu
+GRATITUDE_ARTIFACT,GRATITUDE_ARTIFACT,Gratitude Artifact,item,Accessories,,1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+Visitors give +5% Copper.
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Gratitude_Artifact,neu
+GRATITUDE_RING,GRATITUDE_RING,Gratitude Ring,item,Accessories,,1,UNCOMMON,minecraft:skull,,NONE,"Accessory Power: +5
+Visitors give +3% Copper.
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Gratitude_Ring,neu
+GRATITUDE_TALISMAN,GRATITUDE_TALISMAN,Gratitude Talisman,item,Accessories,,1,COMMON,minecraft:skull,,NONE,"Accessory Power: +3
+Visitors give +1% Copper.
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Gratitude_Talisman,neu
+GRAVITY_TALISMAN,GRAVITY_TALISMAN,Gravity Talisman,item,Accessories,,1,UNCOMMON,minecraft:skull,,NONE,"Accessory Power: +5
+Gives between +1 and +10 
+Strength and  Defense the closer
+you are to the spawn of an Island!
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Gravity_Talisman,neu
+GREAT_SPOOK_ARTIFACT,GREAT_SPOOK_ARTIFACT,Great Spook Artifact,item,Accessories,,1,RARE,minecraft:skull,,NONE,"Fear: +6
+Accessory Power: +8
+Obtained during the Alchemist
+experiments!
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Great_Spook_Artifact,neu
+GREAT_SPOOK_RING,GREAT_SPOOK_RING,Great Spook Ring,item,Accessories,,1,UNCOMMON,minecraft:skull,,NONE,"Fear: +4
+Accessory Power: +5
+Obtained during the Alchemist
+experiments!
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Great_Spook_Ring,neu
+GREAT_SPOOK_TALISMAN,GREAT_SPOOK_TALISMAN,Great Spook Talisman,item,Accessories,,1,COMMON,minecraft:skull,,NONE,"Fear: +2
+Accessory Power: +3
+Obtained during the Alchemist
+experiments!
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Great_Spook_Talisman,neu
+GREEN_GIFT_TALISMAN,GREEN_GIFT_TALISMAN,Green Gift Talisman,item,Accessories,mining,1,UNCOMMON,minecraft:skull,,NONE,"Accessory Power: +5
+Gain +10% more Coins and Skill XP
+from gifts.
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Green_Gift_Talisman,neu
+GRIZZLY_PAW,GRIZZLY_PAW,Grizzly Paw,item,Accessories,,1,RARE,SKULL_ITEM,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Grizzly_Paw,api
+HANDY_BLOOD_CHALICE,HANDY_BLOOD_CHALICE,Handy Blood Chalice,item,Accessories,slayer,1,,minecraft:skull,,NONE,"Accessory Power: +3
+Costs 1⸎ Soulflow per 5s in combat:
+⁍ Gain +20 Ferocity
+Enabled: Off
+Right-click to toggle!
+☠ Requires Enderman Slayer 5.
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Handy_Blood_Chalice,neu
+HARMONIOUS_SURGERY_TOOLKIT,HARMONIOUS_SURGERY_TOOLKIT,Harmonious Surgery Toolkit,item,Accessories,rift,1,UNCOMMON,minecraft:skull,,NONE,"Rift Time: +10s
+Speed: +2
+If you touch a larva which another
+player touched, you both gain +1
+Larva Silk once it is harvested.
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Harmonious_Surgery_Toolkit,neu
+HASTE_ARTIFACT,HASTE_ARTIFACT,Haste Artifact,item,Accessories,mining,1,EPIC,minecraft:skull,,NONE,"Mining Speed: +25
+Accessory Power: +12
+Grants permanent Haste III.
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Haste_Artifact,neu
+HASTE_RING,HASTE_RING,Haste Ring,item,Accessories,mining,1,RARE,minecraft:skull,,NONE,"Mining Speed: +10
+Accessory Power: +8
+Grants permanent Haste II.
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Haste_Ring,neu
+HEALING_RING,HEALING_RING,Healing Ring,item,Accessories,,1,UNCOMMON,minecraft:skull,,NONE,"Vitality: +4
+Accessory Power: +5
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Healing_Ring,neu
+HEALING_TALISMAN,HEALING_TALISMAN,Healing Talisman,item,Accessories,,1,,minecraft:skull,,NONE,"Vitality: +2
+Accessory Power: +3
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Healing_Talisman,neu
+TALISMAN_ENRICHMENT_HEALTH,TALISMAN_ENRICHMENT_HEALTH,Health Enrichment,item,Accessories,,1,SPECIAL,minecraft:skull,,NONE,"Combinable in Anvil
+Enriches an accessory with the
+power of +3 Health when applied to
+a Legendary or Mythic accessory.
+Only ONE enrichment can be applied
+to a given accessory.
+SPECIAL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Health_Enrichment,neu
+HEGEMONY_ARTIFACT,HEGEMONY_ARTIFACT,Hegemony Artifact,item,Accessories,,1,LEGENDARY,minecraft:skull,,NONE,"Accessory Power: +32
+Counts for twice the Accessory
+Power in your Accessory Bag.
+Works while in Accessory Bag!
+LEGENDARY ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hegemony_Artifact,neu
+HELIANTHUS_RELIC,HELIANTHUS_RELIC,Helianthus Relic,item,Accessories,farming,1,EPIC,minecraft:skull,,NONE,"Farming Fortune: +40
+Accessory Power: +12
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Helianthus_Relic,neu
+HEPHAESTUS_RELIC,HEPHAESTUS_RELIC,Hephaestus Relic,item,Accessories,pet,1,LEGENDARY,minecraft:skull,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Increases all pet stats by 50%.
+Right-click on your summoned pet to
+give it this item!
+LEGENDARY PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hephaestus_Relic,neu
+HOCUS_POCUS_CIPHER,HOCUS_POCUS_CIPHER,Hocus-Pocus Cipher,item,Accessories,rift,1,EPIC,minecraft:skull,,NONE,"Accessory Power: +12
+While in the rift:
++65 Rift Time
++5 Intelligence
++5 Mana Regen
+X Rift-Transferable X
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hocus-Pocus_Cipher,neu
+HONEYCOMB_ARTIFACT,HONEYCOMB_ARTIFACT,Honeycomb Artifact,item,Accessories,foraging,1,RARE,minecraft:paper,,NONE,"Accessory Power: +8
+Trees smeared with Honeycomb
+attract mobs 15% faster.
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Honeycomb_Artifact,neu
+HONEYCOMB_RING,HONEYCOMB_RING,Honeycomb Ring,item,Accessories,foraging,1,UNCOMMON,minecraft:paper,,NONE,"Accessory Power: +5
+Trees smeared with Honeycomb
+attract mobs 10% faster.
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Honeycomb_Ring,neu
+HONEYCOMB_TALISMAN,HONEYCOMB_TALISMAN,Honeycomb Talisman,item,Accessories,foraging,1,COMMON,minecraft:paper,,NONE,"Accessory Power: +3
+Trees smeared with Honeycomb
+attract mobs 5% faster.
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Honeycomb_Talisman,neu
+HOTSPOT_ARTIFACT,HOTSPOT_ARTIFACT,Hotspot Artifact,item,Accessories,fishing,1,RARE,minecraft:paper,,NONE,"Accessory Power: +8
+Grants buffs when fishing in a
+Fishing Hotspot:
+• +10 Fishing Speed
+• +1 Sea Creature Chance
+• +0.5 Treasure Chance
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hotspot_Artifact,neu
+HOTSPOT_RING,HOTSPOT_RING,Hotspot Ring,item,Accessories,fishing,1,UNCOMMON,minecraft:paper,,NONE,"Accessory Power: +5
+Grants buffs when fishing in a
+Fishing Hotspot:
+• +5 Fishing Speed
+• +0.5 Sea Creature Chance
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hotspot_Ring,neu
+HOTSPOT_TALISMAN,HOTSPOT_TALISMAN,Hotspot Talisman,item,Accessories,fishing,1,COMMON,minecraft:paper,,NONE,"Accessory Power: +3
+Grants +2.5 Fishing Speed when
+fishing in a Fishing Hotspot.
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hotspot_Talisman,neu
+HUNTER_RING,HUNTER_RING,Ethologist Ring,item,Accessories,slayer,1,RARE,minecraft:skull,,NONE,"Combat Wisdom: +5
+Accessory Power: +8
+☠ Requires Wolf Slayer 7.
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ethologist_Ring,neu
+HUNTER_TALISMAN,HUNTER_TALISMAN,Ethologist Talisman,item,Accessories,slayer,1,UNCOMMON,minecraft:skull,,NONE,"Combat Wisdom: +2
+Accessory Power: +5
+☠ Requires Wolf Slayer 7.
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ethologist_Talisman,neu
+INFERNAL_KUUDRA_CORE,INFERNAL_KUUDRA_CORE,Infernal Kuudra Core,item,Accessories,"kuudra,mining",1,LEGENDARY,minecraft:skull,,NONE,"Hunting Fortune: +3
+Accessory Power: +16
+Grants +3 Hunting Fortune.
+The dark core of Kuudra!
+Works while in Accessory Bag!
+LEGENDARY ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Infernal_Kuudra_Core,neu
+INFINIPOT,INFINIPOT,InfiniPot™,item,Accessories,dungeon,1,RARE,minecraft:paper,,NONE,"Accessory Power: +8
+Upon starting a floor in The
+Catacombs, automatically consumes
+the selected Dungeon Potion from
+your inventory or Potion Bag.
+If you do not have the selected
+potion in your inventory or Potion
+Bag, it will be purchased and
+consumed automatically using Coins
+from your purse or bank.
+Selected Potion: Dungeon I Potion
+Left-click to select a potion!
+Enabled: On
+Right-click to toggle!
+“Alixer’s latest and greatest
+creation!”
+Works while in Accessory Bag!
+RARE DUNGEON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Infinipot%E2%84%A2,neu
+TALISMAN_ENRICHMENT_INTELLIGENCE,TALISMAN_ENRICHMENT_INTELLIGENCE,Intelligence Enrichment,item,Accessories,,1,SPECIAL,minecraft:skull,,NONE,"Combinable in Anvil
+Enriches an accessory with the
+power of +2 Intelligence when
+applied to a Legendary or Mythic
+accessory.
+Only ONE enrichment can be applied
+to a given accessory.
+SPECIAL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Intelligence_Enrichment,neu
+INTIMIDATION_ARTIFACT,INTIMIDATION_ARTIFACT,Intimidation Artifact,item,Accessories,,1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+Monsters at or below Level 25 will no
+longer target you.
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Intimidation_Artifact,neu
+INTIMIDATION_RELIC,INTIMIDATION_RELIC,Intimidation Relic,item,Accessories,,1,EPIC,minecraft:skull,,NONE,"Accessory Power: +12
+Monsters at or below Level 30 will no
+longer target you.
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Intimidation_Relic,neu
+INTIMIDATION_RING,INTIMIDATION_RING,Intimidation Ring,item,Accessories,,1,UNCOMMON,minecraft:skull,,NONE,"Accessory Power: +5
+Monsters at or below Level 5 will no
+longer target you.
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Intimidation_Ring,neu
+INTIMIDATION_TALISMAN,INTIMIDATION_TALISMAN,Intimidation Talisman,item,Accessories,,1,,minecraft:skull,,NONE,"Accessory Power: +3
+Level 1 monsters will no longer
+target you.
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Intimidation_Talisman,neu
+WEDDING_RING_8,WEDDING_RING_8,Invaluable Ring of Love,item,Accessories,,1,EPIC,minecraft:skull,,NONE,"Accessory Power: +12
+Grants a 1 in 1,000 chance to deal
++100% damage.
+True love is tough to find, but
+finding it hits you hard!
+Requires quest progress!
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Invaluable_Ring_of_Love,neu
+IQ_POINT,IQ_POINT,IQ Point,item,Accessories,rift,1,COMMON,minecraft:skull,,NONE,"Accessory Power: +3
+Increases your total  Intelligence
+by 1%.
+Right-click to view recipes!
+* Soulbound *
+X Rift-Transferable X
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/IQ_Point,neu
+JACOBUS_REGISTER,JACOBUS_REGISTER,Jacobus Register,item,Accessories,pet,1,LEGENDARY,minecraft:skull,,NONE,"Health: +10
+Pet Luck: +1
+Accessory Power: +16
+* Soulbound *
+Works while in Accessory Bag!
+LEGENDARY ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Jacobus_Register,neu
+JAKE_PLUSHIE,JAKE_PLUSHIE,Jake's Plushie,item,Accessories,,1,UNCOMMON,minecraft:skull,,NONE,"Health: +2
+Accessory Power: +5
+A mystery was solved!
+Increases the number of pelts
+obtained when hunting animals by +1.
+* Soulbound *
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Jake%27s_Plushie,neu
+JUNGLE_AMULET,JUNGLE_AMULET,Jungle Amulet,item,Accessories,mining,1,UNCOMMON,minecraft:skull,,NONE,"Gemstone Fortune: +10
+Accessory Power: +5
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Jungle_Amulet,neu
+JUNK_ARTIFACT,JUNK_ARTIFACT,Junk Artifact,item,Accessories,,1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+Grants +7.5 Treasure Chance while
+on the Backwater Bayou.
+One man's trash is another man's
+treasure.
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Junk_Artifact,neu
+JUNK_RING,JUNK_RING,Junk Ring,item,Accessories,,1,UNCOMMON,minecraft:skull,,NONE,"Accessory Power: +5
+Grants +5 Treasure Chance while
+on the Backwater Bayou.
+One man's trash is another man's
+treasure.
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Junk_Ring,neu
+JUNK_TALISMAN,JUNK_TALISMAN,Junk Talisman,item,Accessories,,1,COMMON,minecraft:skull,,NONE,"Accessory Power: +3
+Grants +2.5 Treasure Chance while
+on the Backwater Bayou.
+One man's trash is another man's
+treasure.
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Junk_Talisman,neu
+KING_TALISMAN,KING_TALISMAN,King Talisman,item,Accessories,,1,,minecraft:skull,,NONE,"Accessory Power: +3
+Commissions grant +10 HOTM Exp.
+* Soulbound *
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/King_Talisman,neu
+KUUDRA_FOLLOWER_ARTIFACT,KUUDRA_FOLLOWER_ARTIFACT,Kuudra Follower Artifact,item,Accessories,kuudra,1,EPIC,minecraft:skull,,NONE,"Reduces damage taken from Kuudra
+Followers by 50%.
+* Soulbound *
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Kuudra_Follower_Artifact,neu
+KUUDRA_FOLLOWER_RELIC,KUUDRA_FOLLOWER_RELIC,Kuudra Follower Relic,item,Accessories,kuudra,1,LEGENDARY,minecraft:skull,,NONE,"Accessory Power: +16
+Reduces damage taken from Kuudra
+Followers by 65%.
+* Soulbound *
+Works while in Accessory Bag!
+LEGENDARY ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Kuudra_Follower_Relic,neu
+KUUDRA_RELIC,KUUDRA_RELIC,Kuudra Relic,item,Accessories,kuudra,1,,minecraft:skull,,NONE,"Quest Item
+* Soulbound *
+SPECIAL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Kuudra_Relic,neu
+KUUDRAS_HEART,KUUDRAS_HEART,Kuudra's Heart,item,Accessories,kuudra,1,LEGENDARY,minecraft:skull,,NONE,"Accessory Power: +16
+You pick up crates 30% faster.
+You build the ballista 15% faster.
+Works while in Accessory Bag!
+LEGENDARY ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Kuudra%27s_Heart,neu
+KUUDRAS_KIDNEY,KUUDRAS_KIDNEY,Kuudra's Kidney,item,Accessories,kuudra,1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+You pick up crates 10% faster.
+You build the ballista 5% faster.
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Kuudra%27s_Kidney,neu
+KUUDRAS_LUNG,KUUDRAS_LUNG,Kuudra's Lung,item,Accessories,kuudra,1,EPIC,minecraft:skull,,NONE,"Accessory Power: +12
+You pick up crates 20% faster.
+You build the ballista 10% faster.
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Kuudra%27s_Lung,neu
+LAVA_TALISMAN,LAVA_TALISMAN,Lava Talisman,item,Accessories,,1,UNCOMMON,minecraft:skull,,NONE,"Accessory Power: +5
+Provides immunity against damage
+from most Lava.
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Lava_Talisman,neu
+WEDDING_RING_9,WEDDING_RING_9,Legendary Ring of Love,item,Accessories,,1,LEGENDARY,minecraft:skull,,NONE,"Accessory Power: +16
+Grants a 1 in 100 chance to deal
++100% damage.
+True love is tough to find, but
+finding it hits you hard!
+Requires quest progress!
+Works while in Accessory Bag!
+LEGENDARY ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Legendary_Ring_of_Love,neu
+LUCK_TALISMAN,LUCK_TALISMAN,Luck Talisman,item,Accessories,,1,UNCOMMON,SKULL_ITEM,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Luck_Talisman,api
+LUCKY_HOOF,LUCKY_HOOF,Lucky Hoof,item,Accessories,,1,UNCOMMON,minecraft:iron_horse_armor,,NONE,"Accessory Power: +5
+Gain 1% chance to find Trick or
+Treat Chests.
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Lucky_Hoof,neu
+LUMBERJACK_ARTIFACT,LUMBERJACK_ARTIFACT,Lumberjack Artifact,item,Accessories,foraging,1,RARE,minecraft:paper,,NONE,"Accessory Power: +8
+Reduces the cooldown for throwing
+your Foraging Axe by 15%.
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Lumberjack_Artifact,neu
+LUMBERJACK_RING,LUMBERJACK_RING,Lumberjack Ring,item,Accessories,foraging,1,UNCOMMON,minecraft:paper,,NONE,"Accessory Power: +5
+Reduces the cooldown for throwing
+your Foraging Axe by 10%.
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Lumberjack_Ring,neu
+LUMBERJACK_TALISMAN,LUMBERJACK_TALISMAN,Lumberjack Talisman,item,Accessories,foraging,1,COMMON,minecraft:paper,,NONE,"Accessory Power: +3
+Reduces the cooldown for throwing
+your Foraging Axe by 5%.
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Lumberjack_Talisman,neu
+LUSH_ARTIFACT,LUSH_ARTIFACT,Lush Artifact,item,Accessories,,1,EPIC,minecraft:skull,,NONE,"Health: +5
+Health Regen: +1
+Accessory Power: +12
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Lush_Artifact,neu
+LUSH_RING,LUSH_RING,Lush Ring,item,Accessories,,1,RARE,minecraft:skull,,NONE,"Health: +3
+Accessory Power: +8
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Lush_Ring,neu
+LUSH_TALISMAN,LUSH_TALISMAN,Lush Talisman,item,Accessories,,1,UNCOMMON,minecraft:skull,,NONE,"Health: +1
+Accessory Power: +5
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Lush_Talisman,neu
+LYNX_TALISMAN,LYNX_TALISMAN,Lynx Talisman,item,Accessories,,1,RARE,minecraft:skull,,NONE,"Speed: +2
+Accessory Power: +8
+* Soulbound *
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Lynx_Talisman,neu
+MAGIC_8_BALL,MAGIC_8_BALL,Magic 8 Ball,item,Accessories,"farming,fishing,foraging,mining",1,EPIC,minecraft:skull,,NONE,"Farming Fortune: +50
+Farming Wisdom: +1
+Accessory Power: +12
+Every SkyBlock Season, the Magic 8
+Ball will grant one of the following
+bonuses:
+✦ It is certain.
++25 Farming Fortune
++1☯ Farming Wisdom
+✧ Reply hazy, try again.
++25 Foraging Fortune
++1☯ Foraging Wisdom
+✧ Don't count on it.
++25 Mining Fortune
++1☯ Mining Wisdom
+✧ As I see it, yes.
++25 Fishing Speed
++1☯ Fishing Wisdom
+✧ My sources say no.
++25 Strength
++1☯ Combat Wisdom
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Magic_8_Ball,neu
+TALISMAN_ENRICHMENT_MAGIC_FIND,TALISMAN_ENRICHMENT_MAGIC_FIND,Magic Find Enrichment,item,Accessories,,1,SPECIAL,minecraft:skull,,NONE,"Combinable in Anvil
+Enriches an accessory with the
+power of +0.5 Magic Find when
+applied to a Legendary or Mythic
+accessory.
+Only ONE enrichment can be applied
+to a given accessory.
+SPECIAL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Magic_Find_Enrichment,neu
+MAGNETIC_TALISMAN,MAGNETIC_TALISMAN,Magnetic Talisman,item,Accessories,,1,UNCOMMON,minecraft:skull,,NONE,"Accessory Power: +5
+Increase the item pick up range by
+3x.
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Magnetic_Talisman,neu
+MASTER_SKULL_TIER_1,MASTER_SKULL_TIER_1,Master Skull - Tier 1,item,Accessories,dungeon,1,,minecraft:skull,,NONE,"Accessory Power: +3
+Grants +1%  Health and 
+Strength while in Master Mode
+Dungeons.
+Right-click to view recipes!
+Works while in Accessory Bag!
+COMMON DUNGEON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Master_Skull_-_Tier_1,neu
+MASTER_SKULL_TIER_10,MASTER_SKULL_TIER_10,Master Skull - Tier 10,item,Accessories,,1,LEGENDARY,SKULL_ITEM,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Master_Skull_-_Tier_10,api
+MASTER_SKULL_TIER_2,MASTER_SKULL_TIER_2,Master Skull - Tier 2,item,Accessories,dungeon,1,,minecraft:skull,,NONE,"Accessory Power: +3
+Grants +2%  Health and 
+Strength while in Master Mode
+Dungeons.
+Right-click to view recipes!
+Works while in Accessory Bag!
+COMMON DUNGEON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Master_Skull_-_Tier_2,neu
+MASTER_SKULL_TIER_3,MASTER_SKULL_TIER_3,Master Skull - Tier 3,item,Accessories,dungeon,1,UNCOMMON,minecraft:skull,,NONE,"Accessory Power: +5
+Grants +3%  Health and 
+Strength while in Master Mode
+Dungeons.
+Right-click to view recipes!
+Works while in Accessory Bag!
+UNCOMMON DUNGEON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Master_Skull_-_Tier_3,neu
+MASTER_SKULL_TIER_4,MASTER_SKULL_TIER_4,Master Skull - Tier 4,item,Accessories,dungeon,1,UNCOMMON,minecraft:skull,,NONE,"Accessory Power: +5
+Grants +4%  Health and 
+Strength while in Master Mode
+Dungeons.
+Right-click to view recipes!
+Works while in Accessory Bag!
+UNCOMMON DUNGEON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Master_Skull_-_Tier_4,neu
+MASTER_SKULL_TIER_5,MASTER_SKULL_TIER_5,Master Skull - Tier 5,item,Accessories,dungeon,1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+Grants +6%  Health and 
+Strength while in Master Mode
+Dungeons.
+Right-click to view recipes!
+Works while in Accessory Bag!
+RARE DUNGEON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Master_Skull_-_Tier_5,neu
+MASTER_SKULL_TIER_6,MASTER_SKULL_TIER_6,Master Skull - Tier 6,item,Accessories,dungeon,1,EPIC,minecraft:skull,,NONE,"Accessory Power: +12
+Grants +8%  Health and 
+Strength while in Master Mode
+Dungeons.
+Right-click to view recipes!
+Works while in Accessory Bag!
+EPIC DUNGEON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Master_Skull_-_Tier_6,neu
+MASTER_SKULL_TIER_7,MASTER_SKULL_TIER_7,Master Skull - Tier 7,item,Accessories,dungeon,1,LEGENDARY,minecraft:skull,,NONE,"Accessory Power: +16
+Grants +10%  Health and 
+Strength while in Master Mode
+Dungeons.
+Right-click to view recipes!
+Works while in Accessory Bag!
+LEGENDARY DUNGEON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Master_Skull_-_Tier_7,neu
+MASTER_SKULL_TIER_8,MASTER_SKULL_TIER_8,Master Skull - Tier 8,item,Accessories,,1,EPIC,SKULL_ITEM,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Master_Skull_-_Tier_8,api
+MASTER_SKULL_TIER_9,MASTER_SKULL_TIER_9,Master Skull - Tier 9,item,Accessories,,1,LEGENDARY,SKULL_ITEM,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Master_Skull_-_Tier_9,api
+MASTER_THESIS,MASTER_THESIS,Master's Thesis,item,Accessories,mining,1,RARE,minecraft:skull,,NONE,"Trophy Chance: +3%
+Accessory Power: +8
+A well-written paper, complete with
+labeled diagrams. It explores frog
+biodiversity and details key efforts
+made in the name of conservation.
+❣ Requires Expert Frog Collector.
+* Soulbound *
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Master%27s_Thesis,neu
+WEDDING_RING_2,WEDDING_RING_2,Mediocre Ring of Love,item,Accessories,,1,UNCOMMON,minecraft:skull,,NONE,"Accessory Power: +5
+Grants a 1 in 10,000,000,000
+chance to deal +100% damage.
+True love is tough to find, but
+finding it hits you hard!
+Requires quest progress!
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Mediocre_Ring_of_Love,neu
+MELODY_HAIR,MELODY_HAIR,Melody's Hair,item,Accessories,,1,EPIC,minecraft:string,,NONE,"Intelligence: +6
+Accessory Power: +12
+A single strand of hair from
+Melody's head.
+Left-Click: Tune up!
+Right-Click: Play note!
+❣ Requires Melody Harp completion.
+* Soulbound *
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Melody%27s_Hair,neu
+MINE_TALISMAN,MINE_TALISMAN,Mine Affinity Talisman,item,Accessories,mining,1,,minecraft:skull,,NONE,"Accessory Power: +3
+Grants +25 Speed while on Mining
+Islands.
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Mine_Affinity_Talisman,neu
+MINERAL_TALISMAN,MINERAL_TALISMAN,Mineral Talisman,item,Accessories,mining,1,RARE,minecraft:skull,,NONE,"Mining Fortune: +3
+Accessory Power: +8
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Mineral_Talisman,neu
+MINIATURIZED_TUBULATOR,MINIATURIZED_TUBULATOR,Miniaturized Tubulator,item,Accessories,rift,1,UNCOMMON,minecraft:skull,,NONE,"Health: +1
+Don't hate the player, hate the game.
+- Ice T
+* Soulbound *
+X Rift-Transferable X
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Miniaturized_Tubulator,neu
+MINOS_RELIC,MINOS_RELIC,Minos Relic,item,Accessories,pet,1,EPIC,minecraft:skull,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Increases all pet stats by 33.3%.
+Right-click on your summoned pet to
+give it this item!
+EPIC PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Minos_Relic,neu
+WEDDING_RING_4,WEDDING_RING_4,Modest Ring of Love,item,Accessories,,1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+Grants a 1 in 100,000,000 chance
+to deal +100% damage.
+True love is tough to find, but
+finding it hits you hard!
+Requires quest progress!
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Modest_Ring_of_Love,neu
+MOONGLADE_ARTIFACT,MOONGLADE_ARTIFACT,Moonglade Artifact,item,Accessories,,1,RARE,minecraft:skull,,NONE,"Fig Fortune: +15
+Mangrove Fortune: +15
+Accessory Power: +8
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Moonglade_Artifact,neu
+MOONGLADE_RING,MOONGLADE_RING,Moonglade Ring,item,Accessories,,1,UNCOMMON,minecraft:skull,,NONE,"Fig Fortune: +10
+Mangrove Fortune: +10
+Accessory Power: +5
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Moonglade_Ring,neu
+MOONGLADE_TALISMAN,MOONGLADE_TALISMAN,Moonglade Talisman,item,Accessories,,1,COMMON,minecraft:skull,,NONE,"Fig Fortune: +5
+Mangrove Fortune: +5
+Accessory Power: +3
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Moonglade_Talisman,neu
+MOONLIGHT_CRYSTAL,MOONLIGHT_CRYSTAL,Moonlight Crystal,item,Accessories,,1,EPIC,minecraft:paper,,NONE,"Accessory Power: +12
+Increases your  Strength and 
+Defense by +10 during the Night.
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Moonlight_Crystal,neu
+NETHER_ARTIFACT,NETHER_ARTIFACT,Nether Artifact,item,Accessories,,1,EPIC,minecraft:skull,,NONE,"Accessory Power: +12
+Reduces the damage taken from 
+Infernal mobs by 5%.
+While in the Crimson Isle, you will receive
+the damage reduction from all mobs.
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Nether_Artifact,neu
+NETHERRACK_LOOKING_SUNSHADE,NETHERRACK_LOOKING_SUNSHADE,Netherrack-Looking Sunshade,item,Accessories,,1,COMMON,minecraft:skull,,NONE,"Accessory Power: +3
+Makes you invisible to Dive Ghasts.
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Netherrack-Looking_Sunshade,neu
+NIBBLE_CHOCOLATE_STICK,NIBBLE_CHOCOLATE_STICK,Nibble Chocolate Stick,item,Accessories,,1,COMMON,minecraft:skull,,NONE,"Accessory Power: +3
+Grants +2% chance to find a
+Chocolate Rabbit that you haven't
+found yet and grants +10 Chocolate
+per second.
+A delightful treat from the Factory.
+Its crisp taste sparks joy with
+every bite.
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Nibble_Chocolate_Stick,neu
+NIGHT_CRYSTAL,NIGHT_CRYSTAL,Night Crystal,item,Accessories,,1,RARE,minecraft:paper,,NONE,"Accessory Power: +8
+Increases your  Strength and 
+Defense by +5 during the Night.
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Night_Crystal,neu
+NIGHT_VISION_CHARM,NIGHT_VISION_CHARM,Night Vision Charm,item,Accessories,,1,,minecraft:skull,,NONE,"Accessory Power: +3
+Grants Night Vision while this item is
+in your inventory.
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Night_Vision_Charm,neu
+ODGERS_BRONZE_TOOTH,ODGERS_BRONZE_TOOTH,Odger's Bronze Tooth,item,Accessories,fishing,1,COMMON,minecraft:skull,,NONE,"Sea Creature Chance: +0.5%
+Trophy Chance: +1%
+Accessory Power: +3
+A perfectly fine tooth, besides some
+wear and tear...
+❣ Requires Novice Trophy Fisher.
+* Soulbound *
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Odger%27s_Bronze_Tooth,neu
+ODGERS_DIAMOND_TOOTH,ODGERS_DIAMOND_TOOTH,Odger's Diamond Tooth,item,Accessories,fishing,1,EPIC,minecraft:skull,,NONE,"Sea Creature Chance: +2%
+Trophy Chance: +4%
+Accessory Power: +12
+A perfectly fine tooth, besides its
+radiant brightness...
+❣ Requires Master Trophy Fisher.
+* Soulbound *
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Odger%27s_Diamond_Tooth,neu
+ODGERS_GOLD_TOOTH,ODGERS_GOLD_TOOTH,Odger's Gold Tooth,item,Accessories,fishing,1,RARE,minecraft:skull,,NONE,"Sea Creature Chance: +1.5%
+Trophy Chance: +3%
+Accessory Power: +8
+A perfectly fine tooth, besides its
+weight...
+❣ Requires Expert Trophy Fisher.
+* Soulbound *
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Odger%27s_Gold_Tooth,neu
+ODGERS_SILVER_TOOTH,ODGERS_SILVER_TOOTH,Odger's Silver Tooth,item,Accessories,fishing,1,UNCOMMON,minecraft:skull,,NONE,"Sea Creature Chance: +1%
+Trophy Chance: +2%
+Accessory Power: +5
+A perfectly fine tooth, besides a
+broken chunk...
+❣ Requires Adept Trophy Fisher.
+* Soulbound *
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Odger%27s_Silver_Tooth,neu
+OLD_BOOT,OLD_BOOT,Old Boot,item,Accessories,,1,RARE,LEATHER_BOOTS,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Old_Boot,api
+ORGAN_DONOR_ARTIFACT,ORGAN_DONOR_ARTIFACT,Organ Donor Artifact,item,Accessories,,1,RARE,minecraft:skull,,NONE,"Cold Resistance: +1.5
+Accessory Power: +8
+Sends out a Ding when within 20
+blocks of an unlooted Frozen Corpse!
+It's an opt-out system, after all.
+* Soulbound *
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Organ_Donor_Artifact,neu
+ORGAN_DONOR_RING,ORGAN_DONOR_RING,Organ Donor Ring,item,Accessories,,1,UNCOMMON,minecraft:skull,,NONE,"Cold Resistance: +1
+Accessory Power: +5
+Sends out a Ding when within 20
+blocks of an unlooted Frozen Corpse!
+It's an opt-out system, after all.
+* Soulbound *
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Organ_Donor_Ring,neu
+ORGAN_DONOR_TALISMAN,ORGAN_DONOR_TALISMAN,Organ Donor Talisman,item,Accessories,,1,COMMON,minecraft:skull,,NONE,"Cold Resistance: +0.5
+Accessory Power: +3
+Sends out a Ding when within 20
+blocks of an unlooted Frozen Corpse!
+It's an opt-out system, after all.
+* Soulbound *
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Organ_Donor_Talisman,neu
+PANDORAS_BOX,PANDORAS_BOX,Pandora's Box,item,Accessories,,1,COMMON,minecraft:skull,,NONE,"Accessory Power: +3
+Complete challenges to earn stats
+and level up the Pandora's Box.
+Challenges completed: 0/20
+You receive +1  and +1  per
+2 challenges you complete.
+Note! You must have this item in your inventory
+or accessory bag when completing a challenge!
+Right-click to open!
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pandora%27s_Box,neu
+GARLIC_FLAVORED_GUMMY_BEAR,GARLIC_FLAVORED_GUMMY_BEAR,Perma-Jelled Garlic-Flavored Re-Heated Gummy Polar Bear,item,Accessories,"mining,rift,slayer",1,EPIC,minecraft:skull,,NONE,"Gain +5 Combat Exp from mob kills in
+the Rift.
+☠ Requires Vampire Slayer 3.
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Perma-Jelled_Garlic-Flavored_Re-Heated_Gummy_Polar_Bear,neu
+PERSONAL_COMPACTOR_4000,PERSONAL_COMPACTOR_4000,Personal Compactor 4000,item,Accessories,,1,UNCOMMON,minecraft:dropper,,NONE,"Accessory Power: +5
+Automatically turns certain materials
+in your inventory into their
+enchanted form.
+Right-click to configure!
+Does not grant Carpentry XP!
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Personal_Compactor_4000,neu
+PERSONAL_COMPACTOR_5000,PERSONAL_COMPACTOR_5000,Personal Compactor 5000,item,Accessories,,1,RARE,minecraft:dropper,,NONE,"Accessory Power: +8
+Automatically turns certain materials
+in your inventory into their
+enchanted form.
+Right-click to configure!
+Does not grant Carpentry XP!
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Personal_Compactor_5000,neu
+PERSONAL_COMPACTOR_6000,PERSONAL_COMPACTOR_6000,Personal Compactor 6000,item,Accessories,,1,EPIC,minecraft:dropper,,NONE,"Accessory Power: +12
+Automatically turns certain materials
+in your inventory into their
+enchanted form.
+Right-click to configure!
+Does not grant Carpentry XP!
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Personal_Compactor_6000,neu
+PERSONAL_COMPACTOR_7000,PERSONAL_COMPACTOR_7000,Personal Compactor 7000,item,Accessories,,1,LEGENDARY,minecraft:dropper,,NONE,"Accessory Power: +16
+Automatically turns certain materials
+in your inventory into their
+enchanted form.
+Right-click to configure!
+Does not grant Carpentry XP!
+Works while in Accessory Bag!
+LEGENDARY ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Personal_Compactor_7000,neu
+PERSONAL_DELETOR_4000,PERSONAL_DELETOR_4000,Personal Deletor 4000,item,Accessories,,1,UNCOMMON,minecraft:dispenser,,NONE,"Accessory Power: +5
+Automatically delete specific items on
+pickup.
+Right-click to configure!
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Personal_Deletor_4000,neu
+PERSONAL_DELETOR_5000,PERSONAL_DELETOR_5000,Personal Deletor 5000,item,Accessories,,1,RARE,minecraft:dispenser,,NONE,"Accessory Power: +8
+Automatically delete specific items on
+pickup.
+Right-click to configure!
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Personal_Deletor_5000,neu
+PERSONAL_DELETOR_6000,PERSONAL_DELETOR_6000,Personal Deletor 6000,item,Accessories,,1,EPIC,minecraft:dispenser,,NONE,"Accessory Power: +12
+Automatically delete specific items on
+pickup.
+Right-click to configure!
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Personal_Deletor_6000,neu
+PERSONAL_DELETOR_7000,PERSONAL_DELETOR_7000,Personal Deletor 7000,item,Accessories,,1,LEGENDARY,minecraft:dispenser,,NONE,"Accessory Power: +16
+Automatically delete specific items on
+pickup.
+Right-click to configure!
+Works while in Accessory Bag!
+LEGENDARY ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Personal_Deletor_7000,neu
+PESTHUNTER_ARTIFACT,PESTHUNTER_ARTIFACT,Pesthunter Artifact,item,Accessories,farming,1,EPIC,minecraft:skull,,NONE,"Bonus Pest Chance: +60%
+Accessory Power: +12
+Can be used to enable or disable
+your  Bonus Pest Chance stat.
+Enabled: On
+Right-click to toggle!
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pesthunter_Artifact,neu
+PESTHUNTER_RELIC,PESTHUNTER_RELIC,Pesthunter Relic,item,Accessories,farming,1,LEGENDARY,minecraft:skull,,NONE,"Bonus Pest Chance: +80%
+Accessory Power: +16
+Can be used to enable or disable
+your  Bonus Pest Chance stat.
+Enabled: On
+Right-click to toggle!
+Works while in Accessory Bag!
+LEGENDARY ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pesthunter_Relic,neu
+PESTHUNTER_RING,PESTHUNTER_RING,Pesthunter Ring,item,Accessories,farming,1,RARE,minecraft:skull,,NONE,"Bonus Pest Chance: +40%
+Accessory Power: +8
+Can be used to enable or disable
+your  Bonus Pest Chance stat.
+Enabled: On
+Right-click to toggle!
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pesthunter_Ring,neu
+PHD_GRIMOIRE,PHD_GRIMOIRE,PhD's Grimoire,item,Accessories,,1,EPIC,minecraft:skull,,NONE,"Trophy Chance: +4%
+Accessory Power: +12
+A brilliant treatise documenting the
+physiognomy of various frog
+species, their impact on surrounding
+wildlife, and...tears in the fabric of
+reality beyond our conception? What?
+❣ Requires Master Frog Collector.
+* Soulbound *
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/PhD%27s_Grimoire,neu
+PIGS_FOOT,PIGS_FOOT,Pig's Foot,item,Accessories,mining,1,RARE,minecraft:skull,,NONE,"Speed: +1
+Accessory Power: +8
+Like a Rabbit's Foot, but more
+useless.
+* Soulbound *
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pig%27s_Foot,neu
+PIGGY_BANK,PIGGY_BANK,Piggy Bank,item,Accessories,,1,UNCOMMON,minecraft:skull,,NONE,"Accessory Power: +5
+Saves your coins from death.
+Only when in inventory or Accessory Bag.
+Fragile!
+Triggers when losing 20k+ coins.
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Piggy_Bank,neu
+POCKET_ESPRESSO_MACHINE,POCKET_ESPRESSO_MACHINE,Pocket Espresso Machine,item,Accessories,slayer,1,,minecraft:skull,,NONE,"Accessory Power: +3
+Costs 1⸎ Soulflow per 5s in combat:
+⁍ Gain +100 Intelligence
+Enabled: Off
+Right-click to toggle!
+☠ Requires Enderman Slayer 4.
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pocket_Espresso_Machine,neu
+POTATO_RING,POTATO_RING,Potato Ring,item,Accessories,"farming,minion",1,UNCOMMON,minecraft:skull,,NONE,"Speed: +2
+Accessory Power: +5
+Your potato minions farm 10% faster
+while wearing on your island.
+Forged by the Potato King after
+winning the Great Potato War.
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Potato_Ring,neu
+POTATO_TALISMAN,POTATO_TALISMAN,Potato Talisman,item,Accessories,"farming,minion",1,,minecraft:skull,,NONE,"Speed: +1
+Accessory Power: +3
+Your potato minions farm 5% faster
+while wearing on your island.
+Forged by the Potato King after
+winning the Great Potato War.
+Right-click to view recipes!
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Potato_Talisman,neu
+ARTIFACT_POTION_AFFINITY,ARTIFACT_POTION_AFFINITY,Potion Affinity Artifact,item,Accessories,,1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+Increases the duration of any
+consumed Potion by 50%.
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Potion_Affinity_Artifact,neu
+RING_POTION_AFFINITY,RING_POTION_AFFINITY,Potion Affinity Ring,item,Accessories,,1,UNCOMMON,minecraft:skull,,NONE,"Accessory Power: +5
+Increases the duration of any
+consumed Potion by 25%.
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Potion_Affinity_Ring,neu
+POTION_AFFINITY_TALISMAN,POTION_AFFINITY_TALISMAN,Potion Affinity Talisman,item,Accessories,,1,,minecraft:skull,,NONE,"Accessory Power: +3
+Increases the duration of any
+consumed Potion by 10%.
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Potion_Affinity_Talisman,neu
+POWDER_OF_ONE,POWDER_OF_ONE,Powder of One,item,Accessories,mining,1,COMMON,minecraft:paper,,NONE,"Accessory Power: +3
+Increases Mithril Powder gain by
++2.5%.
+Right-click to view recipes!
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Powder_of_One,neu
+POWDER_OF_THE_FEW,POWDER_OF_THE_FEW,Powder of the Few,item,Accessories,mining,1,UNCOMMON,minecraft:paper,,NONE,"Accessory Power: +5
+Increases Mithril Powder and
+Gemstone Powder gain by +5%.
+Right-click to view recipes!
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Powder_of_the_Few,neu
+POWDER_OF_THE_MANY,POWDER_OF_THE_MANY,Powder of the Many,item,Accessories,mining,1,RARE,minecraft:paper,,NONE,"Accessory Power: +8
+Increases Mithril Powder, Gemstone
+Powder, and Glacite Powder gain by
++7.5%.
+Can be upgraded using Divan's
+Powder Coating!
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Powder_of_the_Many,neu
+POWDER_OF_THE_PEOPLE,POWDER_OF_THE_PEOPLE,Powder of the People,item,Accessories,mining,1,EPIC,minecraft:paper,,NONE,"Accessory Power: +12
+Increases Mithril Powder, Gemstone
+Powder, and Glacite Powder gain by
++10%.
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Powder_of_the_People,neu
+PRESSURE_ARTIFACT,PRESSURE_ARTIFACT,Pressure Artifact,item,Accessories,,1,RARE,minecraft:skull,,NONE,"Pressure Resistance: +30
+Accessory Power: +8
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pressure_Artifact,neu
+PRESSURE_RING,PRESSURE_RING,Pressure Ring,item,Accessories,,1,UNCOMMON,minecraft:skull,,NONE,"Pressure Resistance: +20
+Accessory Power: +5
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pressure_Ring,neu
+PRESSURE_TALISMAN,PRESSURE_TALISMAN,Pressure Talisman,item,Accessories,,1,COMMON,minecraft:skull,,NONE,"Pressure Resistance: +10
+Accessory Power: +3
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pressure_Talisman,neu
+PRESTIGE_CHOCOLATE_REALM,PRESTIGE_CHOCOLATE_REALM,Prestige Chocolate Realm,item,Accessories,,1,LEGENDARY,minecraft:skull,,NONE,"Accessory Power: +16
+Grants +10% chance to find a
+Chocolate Rabbit that you haven't
+found yet and grants +50 Chocolate
+per second.
+The Factory's pinnacle creation - its
+epic taste shatters expectations,
+offering a taste of utopia.
+Works while in Accessory Bag!
+LEGENDARY ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Prestige_Chocolate_Realm,neu
+PULSE_RING,PULSE_RING,Pulse Ring,item,Accessories,,1,UNCOMMON,minecraft:skull,,NONE,"Magic Find: +0.25
+Accessory Power: +5
+Grants an additional 1% charge when
+filling empty thunder bottles.
+Charge up by combining a Thunder in
+a Bottle (Full) with this item in an
+anvil.
+Charge: 0 Thunder
+Reach 150k Charge for +1 Rarity!
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pulse_Ring,neu
+PUNCHCARD_ARTIFACT,PUNCHCARD_ARTIFACT,Punchcard Artifact,item,Accessories,rift,1,EPIC,minecraft:skull,,NONE,"Rift Time: +30s
+Ability: Punch in!  LEFT CLICK
+Punch another player while this is in
+your inventory to both regain +25ф
+Rift Time.
+Usable once per player per rift visit
+up to 20 players.
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Punchcard_Artifact,neu
+PURPLE_GIFT_TALISMAN,PURPLE_GIFT_TALISMAN,Purple Gift Talisman,item,Accessories,mining,1,EPIC,minecraft:skull,,NONE,"Accessory Power: +12
+Gain +20% more Coins and Skill XP
+from gifts.
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Purple_Gift_Talisman,neu
+REAPER_ORB,REAPER_ORB,Reaper Orb,item,Accessories,slayer,1,LEGENDARY,minecraft:skull,,NONE,"Accessory Power: +16
+Gain a stack of 2 Strength for
+every mob killed in the last 5
+seconds.
+☠ Requires Zombie Slayer 8.
+Works while in Accessory Bag!
+LEGENDARY ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Reaper_Orb,neu
+RED_CLAW_ARTIFACT,RED_CLAW_ARTIFACT,Red Claw Artifact,item,Accessories,slayer,1,EPIC,minecraft:skull,,NONE,"Crit Damage: +5%
+Accessory Power: +12
+☠ Requires Wolf Slayer 5.
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Red_Claw_Artifact,neu
+RED_CLAW_RING,RED_CLAW_RING,Red Claw Ring,item,Accessories,slayer,1,RARE,minecraft:skull,,NONE,"Crit Damage: +3%
+Accessory Power: +8
+☠ Requires Wolf Slayer 5.
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Red_Claw_Ring,neu
+RED_CLAW_TALISMAN,RED_CLAW_TALISMAN,Red Claw Talisman,item,Accessories,slayer,1,UNCOMMON,minecraft:skull,,NONE,"Crit Damage: +1%
+Accessory Power: +5
+☠ Requires Wolf Slayer 1.
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Red_Claw_Talisman,neu
+WEDDING_RING_5,WEDDING_RING_5,Refined Ring of Love,item,Accessories,,1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+Grants a 1 in 1,000,000 chance to
+deal +100% damage.
+True love is tough to find, but
+finding it hits you hard!
+Requires quest progress!
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Refined_Ring_of_Love,neu
+RELIC_OF_COINS,RELIC_OF_COINS,Relic of Coins,item,Accessories,,1,EPIC,minecraft:skull,,NONE,"Accessory Power: +12
+A lot of coins start appearing
+around you occasionally on public
+islands. You may even pick up a
+Stock of Stonks!
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Relic_of_Coins,neu
+POWER_RELIC,POWER_RELIC,Relic of Power,item,Accessories,mining,1,EPIC,minecraft:skull,,NONE,"Accessory Power: +12
+Gemstones:
+[] [] [] [] []
+[] [] [] [] []
+[] []
+Allows you to harness the power of
+12 Gemstones, although only half of
+the normal power can be harnessed!
+❣ Requires Heart of the Mountain Tier 10.
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Relic_of_Power,neu
+RESPIRATION_ARTIFACT,RESPIRATION_ARTIFACT,Respiration Artifact,item,Accessories,rift,1,RARE,minecraft:skull,,NONE,"Respiration: +15
+Accessory Power: +8
+You hold your breath as you enter
+the Rift, allowing you to delay loss of
+Rift Time by 30 seconds.
+X Rift-Transferable X
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Respiration_Artifact,neu
+RESPIRATION_RING,RESPIRATION_RING,Respiration Ring,item,Accessories,rift,1,UNCOMMON,minecraft:skull,,NONE,"Respiration: +10
+Accessory Power: +5
+You hold your breath as you enter
+the Rift, allowing you to delay loss of
+Rift Time by 20 seconds.
+X Rift-Transferable X
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Respiration_Ring,neu
+RESPIRATION_TALISMAN,RESPIRATION_TALISMAN,Respiration Talisman,item,Accessories,rift,1,COMMON,minecraft:skull,,NONE,"Respiration: +5
+Accessory Power: +3
+You hold your breath as you enter
+the Rift, allowing you to delay loss of
+Rift Time by 10 seconds.
+X Rift-Transferable X
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Respiration_Talisman,neu
+RICH_CHOCOLATE_CHUNK,RICH_CHOCOLATE_CHUNK,Rich Chocolate Chunk,item,Accessories,,1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+Grants +6% chance to find a
+Chocolate Rabbit that you haven't
+found yet and grants +30 Chocolate
+per second.
+From the Factory's secret
+reserves, its rich flavor is a deep
+dive into indulgence.
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rich_Chocolate_Chunk,neu
+RING_OF_BROKEN_LOVE,RING_OF_BROKEN_LOVE,Ring of Broken Love,item,Accessories,rift,1,LEGENDARY,minecraft:skull,,NONE,"Rift Time: +80s
+This time around, fate really got in
+the way of love.
+LEGENDARY ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ring_of_Broken_Love,neu
+RING_OF_COINS,RING_OF_COINS,Ring of Coins,item,Accessories,mining,1,UNCOMMON,minecraft:skull,,NONE,"Accessory Power: +5
+More coins start appearing around
+you occasionally on public islands.
+Lucky!
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ring_of_Coins,neu
+RING_OF_ETERNAL_LOVE,RING_OF_ETERNAL_LOVE,Ring of Eternal Love,item,Accessories,rift,1,LEGENDARY,minecraft:skull,,NONE,"Rift Time: +80s
+Ramero and Joliet's love transcends
+the boundaries of time, space, and
+fate itself.
+LEGENDARY ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ring_of_Eternal_Love,neu
+POWER_RING,POWER_RING,Ring of Power,item,Accessories,mining,1,UNCOMMON,minecraft:skull,,NONE,"Accessory Power: +5
+Gemstones: [] [] [] []
+Allows you to harness the power of
+4 Gemstones, although only half of
+the normal power can be harnessed!
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ring_of_Power,neu
+RING_OF_SPACE,RING_OF_SPACE,Ring of Space,item,Accessories,,1,RARE,SKULL_ITEM,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Ring_of_Space,api
+CENTURY_RING,CENTURY_RING,Ring of the Century,item,Accessories,,1,UNCOMMON,minecraft:skull,,NONE,"Accessory Power: +5
+Increases your chances of finding
+Cake Souls when eating Century
+Cakes by 2%.
+What's better than a party? A party
+with free goodies and an accessory
+upgrade!
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ring_of_the_Century,neu
+WEDDING_RING_3,WEDDING_RING_3,Rubbish Ring of Love,item,Accessories,,1,UNCOMMON,minecraft:skull,,NONE,"Accessory Power: +5
+Grants a 1 in 1,000,000,000 chance
+to deal +100% damage.
+True love is tough to find, but
+finding it hits you hard!
+Requires quest progress!
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rubbish_Ring_of_Love,neu
+RUNEBLADE_ARTIFACT,RUNEBLADE_ARTIFACT,Runeblade Artifact,item,Accessories,"foraging,mining",1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+Your Axes deal 15% more  Damage
+to  Woodland mobs.
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Runeblade_Artifact,neu
+RUNEBLADE_RING,RUNEBLADE_RING,Runeblade Ring,item,Accessories,"foraging,mining",1,UNCOMMON,minecraft:skull,,NONE,"Accessory Power: +5
+Your Axes deal 10% more  Damage
+to  Woodland mobs.
+Right-click to view recipes!
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Runeblade_Ring,neu
+RUNEBLADE_TALISMAN,RUNEBLADE_TALISMAN,Runeblade Talisman,item,Accessories,"foraging,mining",1,COMMON,minecraft:skull,,NONE,"Accessory Power: +3
+Your Axes deal 5% more  Damage
+to  Woodland mobs.
+Right-click to view recipes!
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Runeblade_Talisman,neu
+SATELITE,SATELITE,Satelite,item,Accessories,rift,1,LEGENDARY,minecraft:skull,,NONE,"Accessory Power: +16
+High altitude, slow attitude. The
+procrastinator's dream stone.
+Ability: Bullet Time
+Slow down the loss of  Rift Time by
+20% in elevated areas.
+Works while in Accessory Bag!
+LEGENDARY ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Satelite,neu
+SCARF_GRIMOIRE,SCARF_GRIMOIRE,Scarf's Grimoire,item,Accessories,"dungeon,mining,rift",1,LEGENDARY,minecraft:skull,,NONE,"Accessory Power: +16
+Gain 6% more Dungeons class
+experience.
+Dark and powerful spells, includes
+his favorite ""Barrier"" that his
+Professor taught him.
+X Rift-Transferable X
+Works while in Accessory Bag!
+LEGENDARY DUNGEON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Scarf%27s_Grimoire,neu
+SCARF_STUDIES,SCARF_STUDIES,Scarf's Studies,item,Accessories,"dungeon,mining,rift",1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+Gain 2% more Dungeons class
+experience.
+The collection of his studies,
+beautiful handwriting!
+Right-click to view recipes!
+X Rift-Transferable X
+Works while in Accessory Bag!
+RARE DUNGEON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Scarf%27s_Studies,neu
+SCARF_THESIS,SCARF_THESIS,Scarf's Thesis,item,Accessories,"dungeon,mining,rift",1,EPIC,minecraft:skull,,NONE,"Accessory Power: +12
+Gain 4% more Dungeons class
+experience.
+A research on how to preserve and
+enhance class abilities in death.
+Right-click to view recipes!
+X Rift-Transferable X
+Works while in Accessory Bag!
+EPIC DUNGEON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Scarf%27s_Thesis,neu
+SCAVENGER_ARTIFACT,SCAVENGER_ARTIFACT,Scavenger Artifact,item,Accessories,,1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+Grants +0.75 coins per level of the
+killed enemy.
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Scavenger_Artifact,neu
+SCAVENGER_RING,SCAVENGER_RING,Scavenger Ring,item,Accessories,,1,UNCOMMON,minecraft:skull,,NONE,"Accessory Power: +5
+Grants +0.6 coins per level of the
+killed enemy.
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Scavenger_Ring,neu
+SCAVENGER_TALISMAN,SCAVENGER_TALISMAN,Scavenger Talisman,item,Accessories,,1,,minecraft:skull,,NONE,"Accessory Power: +3
+Grants +0.5 coins per level of the
+killed enemy.
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Scavenger_Talisman,neu
+SEA_CREATURE_ARTIFACT,SEA_CREATURE_ARTIFACT,Sea Creature Artifact,item,Accessories,fishing,1,RARE,minecraft:skull,,NONE,"Sea Creature Chance: +0.3%
+Accessory Power: +8
+Take 15% less damage from Sea
+Creatures.
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Sea_Creature_Artifact,neu
+TALISMAN_ENRICHMENT_SEA_CREATURE_CHANCE,TALISMAN_ENRICHMENT_SEA_CREATURE_CHANCE,Sea Creature Chance Enrichment,item,Accessories,fishing,1,SPECIAL,minecraft:skull,,NONE,"Combinable in Anvil
+Enriches an accessory with the
+power of +0.3 Sea Creature
+Chance when applied to a Legendary
+or Mythic accessory.
+Only ONE enrichment can be applied
+to a given accessory.
+SPECIAL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Sea_Creature_Chance_Enrichment,neu
+SEA_CREATURE_RING,SEA_CREATURE_RING,Sea Creature Ring,item,Accessories,fishing,1,UNCOMMON,minecraft:skull,,NONE,"Sea Creature Chance: +0.2%
+Accessory Power: +5
+Take 10% less damage from Sea
+Creatures.
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Sea_Creature_Ring,neu
+SEA_CREATURE_TALISMAN,SEA_CREATURE_TALISMAN,Sea Creature Talisman,item,Accessories,fishing,1,,minecraft:skull,,NONE,"Sea Creature Chance: +0.1%
+Accessory Power: +3
+Take 5% less damage from Sea
+Creatures.
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Sea_Creature_Talisman,neu
+SEAL_OF_THE_FAMILY,SEAL_OF_THE_FAMILY,Seal of the Family,item,Accessories,,1,EPIC,minecraft:skull,,NONE,"Accessory Power: +12
+Get 3% off on most shops.
+* Soulbound *
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Seal_of_the_Family,neu
+SEAL_RING,SEAL_RING,Seal Ring,item,Accessories,fishing,1,RARE,minecraft:skull,,NONE,"Sea Creature Chance: +1%
+Treasure Chance: +0.2%
+Accessory Power: +8
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Seal_Ring,neu
+SEAL_TALISMAN,SEAL_TALISMAN,Seal Talisman,item,Accessories,fishing,1,UNCOMMON,minecraft:skull,,NONE,"Sea Creature Chance: +0.5%
+Treasure Chance: +0.1%
+Accessory Power: +5
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Seal_Talisman,neu
+SHADY_RING,SHADY_RING,Shady Ring,item,Accessories,,1,UNCOMMON,minecraft:skull,,NONE,"Accessory Power: +5
+Get 1% off on most shops.
+* Soulbound *
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Shady_Ring,neu
+SHENS_REGALIA,SHENS_REGALIA,Shen's Regalia,item,Accessories,,1,LEGENDARY,minecraft:skull,,NONE,"Accessory Power: +16
+According to the rumors, Shen
+himself is crafting special items. Have
+this in your inventory to gain access
+to a unique room hidden below the
+Auction House.
+Works while in Accessory Bag!
+LEGENDARY ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Shen%27s_Regalia,neu
+SHENS_RINGALIA,SHENS_RINGALIA,Shen's Ringalia,item,Accessories,rift,1,LEGENDARY,minecraft:paper,,NONE,"Rift Time: +50s
+No matter the place or when, anyone
+marked by Shen will gain control.
+Right-click to equip!
+* Soulbound *
+LEGENDARY BRACELET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Shen%27s_Ringalia,neu
+SHINY_RELIC,SHINY_RELIC,Shiny Relic,item,Accessories,,1,SPECIAL,minecraft:skull,,NONE,"A perfect replica of the Shiny
+Relic deposited on the Blood God
+Shrine following the Dante
+fight.
+Exceedingly rare item!
+Found by: IIIIIII
+Date: 1111-11-ee
+SPECIAL MEMENTO",,TODO,https://hypixelskyblock.minecraft.wiki/w/Shiny_Relic,neu
+WEDDING_RING_0,WEDDING_RING_0,§eShiny Yellow Rock,item,Accessories,,1,,minecraft:gold_nugget,,NONE,"Accessory Power: +3
+Grants a 1 in 1,000,000,000,000
+chance to deal +100% damage.
+True love is tough to find, but
+finding it hits you hard!
+Requires quest progress!
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/%C2%A7eShiny_Yellow_Rock,neu
+SKELETON_TALISMAN,SKELETON_TALISMAN,Skeleton Talisman,item,Accessories,,1,,minecraft:skull,,NONE,"Accessory Power: +3
+Reduces the damage taken from 
+Skeletal mobs by 5%.
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Skeleton_Talisman,neu
+PARTY_HAT_SLOTH,PARTY_HAT_SLOTH,4th Anniversary Sloth Hat,item,Accessories,,1,SPECIAL,SKULL_ITEM,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/4th_Anniversary_Sloth_Hat,api
+SMOOTH_CHOCOLATE_BAR,SMOOTH_CHOCOLATE_BAR,Smooth Chocolate Bar,item,Accessories,,1,UNCOMMON,minecraft:skull,,NONE,"Accessory Power: +5
+Grants +4% chance to find a
+Chocolate Rabbit that you haven't
+found yet and grants +20 Chocolate
+per second.
+Crafted in the Factory, its
+smoothness melts hearts and tastes
+like a sweet escape.
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Smooth_Chocolate_Bar,neu
+SOULFLOW_BATTERY,SOULFLOW_BATTERY,Soulflow Battery,item,Accessories,slayer,1,RARE,minecraft:skull,Эфирная батарея,TRANSLATED,"Accessory Power: +8
+Internalized: 0⸎ Soulflow
+Ability: Overflow Mana
+When leaving combat, convert up to
+4⸎ Soulflow into 400 Overflow
+Mana.
+Enabled: On
+Right-click to toggle!
+Soulflow from abilities is drained from
+your internalized ⸎.
+☠ Requires Enderman Slayer 5.
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Soulflow_Battery,neu
+SOULFLOW_PILE,SOULFLOW_PILE,Soulflow Pile,item,Accessories,slayer,1,UNCOMMON,minecraft:skull,Конденсатор Эфира,TRANSLATED,"Accessory Power: +5
+Internalized: 0⸎ Soulflow
+Ability: Overflow Mana
+When leaving combat, convert up to
+5⸎ Soulflow into 200 Overflow
+Mana.
+Enabled: On
+Right-click to toggle!
+Soulflow from abilities is drained from
+your internalized ⸎.
+☠ Requires Enderman Slayer 2.
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Soulflow_Pile,neu
+SOULFLOW_SUPERCELL,SOULFLOW_SUPERCELL,Soulflow Supercell,item,Accessories,slayer,1,EPIC,minecraft:skull,Эфирная сверхъячейка,TRANSLATED,"Accessory Power: +12
+Internalized: 0⸎ Soulflow
+Ability: Overflow Mana
+When leaving combat, convert up to
+4⸎ Soulflow into 600 Overflow
+Mana.
+Enabled: On
+Right-click to toggle!
+Soulflow from abilities is drained from
+your internalized ⸎.
+☠ Requires Enderman Slayer 7.
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Soulflow_Supercell,neu
+SPEED_ARTIFACT,SPEED_ARTIFACT,Speed Artifact,item,Accessories,,1,RARE,minecraft:skull,,NONE,"Speed: +5
+Accessory Power: +8
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Speed_Artifact,neu
+TALISMAN_ENRICHMENT_WALK_SPEED,TALISMAN_ENRICHMENT_WALK_SPEED,Speed Enrichment,item,Accessories,,1,SPECIAL,minecraft:skull,,NONE,"Combinable in Anvil
+Enriches an accessory with the
+power of +1 Speed when applied to
+a Legendary or Mythic accessory.
+Only ONE enrichment can be applied
+to a given accessory.
+SPECIAL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Speed_Enrichment,neu
+SPEED_RELIC,SPEED_RELIC,Speed Relic,item,Accessories,"fishing,mining",1,EPIC,minecraft:skull,,NONE,"Attack Speed: +1%
+Fishing Speed: +1
+Mining Speed: +1
+Speed: +7
+Accessory Power: +12
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Speed_Relic,neu
+SPEED_RING,SPEED_RING,Speed Ring,item,Accessories,,1,UNCOMMON,minecraft:skull,,NONE,"Speed: +3
+Accessory Power: +5
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Speed_Ring,neu
+SPEED_TALISMAN,SPEED_TALISMAN,Speed Talisman,item,Accessories,,1,,minecraft:skull,,NONE,"Speed: +1
+Accessory Power: +3
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Speed_Talisman,neu
+SPIDER_ARTIFACT,SPIDER_ARTIFACT,Spider Artifact,item,Accessories,slayer,1,EPIC,minecraft:skull,,NONE,"Accessory Power: +12
+Reduces the damage taken from 
+Arthropod mobs by 15%.
+☠ Requires Spider Slayer 6.
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Spider_Artifact,neu
+SPIDER_RING,SPIDER_RING,Spider Ring,item,Accessories,slayer,1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+Reduces the damage taken from 
+Arthropod mobs by 10%.
+☠ Requires Spider Slayer 1.
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Spider_Ring,neu
+SPIDER_TALISMAN,SPIDER_TALISMAN,Spider Talisman,item,Accessories,,1,UNCOMMON,minecraft:skull,,NONE,"Accessory Power: +5
+Reduces the damage taken from 
+Arthropod mobs by 5%.
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Spider_Talisman,neu
+SPIKED_ATROCITY,SPIKED_ATROCITY,Spiked Atrocity,item,Accessories,fishing,1,EPIC,minecraft:skull,,NONE,"Accessory Power: +12
+10% chance not to consume bait.
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Spiked_Atrocity,neu
+SQUASH_RING,SQUASH_RING,Squash Ring,item,Accessories,,1,UNCOMMON,minecraft:skull,,NONE,"Wheat Fortune: +20
+Carrot Fortune: +20
+Potato Fortune: +20
+Pumpkin Fortune: +20
+Melon Slice Fortune: +20
+Cocoa Beans Fortune: +20
+Accessory Power: +5
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Squash_Ring,neu
+TALISMAN_ENRICHMENT_STRENGTH,TALISMAN_ENRICHMENT_STRENGTH,Strength Enrichment,item,Accessories,,1,SPECIAL,minecraft:skull,,NONE,"Combinable in Anvil
+Enriches an accessory with the
+power of +1 Strength when applied
+to a Legendary or Mythic accessory.
+Only ONE enrichment can be applied
+to a given accessory.
+SPECIAL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Strength_Enrichment,neu
+STUDENT_STUDIES,STUDENT_STUDIES,Student's Studies,item,Accessories,,1,UNCOMMON,minecraft:skull,,NONE,"Trophy Chance: +2%
+Accessory Power: +5
+A hastily-written infodump explaining
+the key differences between various
+frog species. It uses the wrong
+citation style and is thus deemed
+worthless, regardless of the
+information contained within.
+❣ Requires Adept Frog Collector.
+* Soulbound *
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Student%27s_Studies,neu
+SUMMONING_RING,SUMMONING_RING,Summoning Ring,item,Accessories,dungeon,1,RARE,minecraft:skull,,NONE,"Ability: Raise Souls  RIGHT CLICK
+Monsters you kill while you have this item will
+drop their soul. You can click on their souls
+on the ground using this item to absorb them
+and then spawn them to fight by your side.
+Mana cost is based on the power of the
+monsters that you summon. Shift right-click to
+view and remove souls from this item. If your
+summoned monster dies the soul will be
+removed.
+Cooldown: 1s
+Max Souls: 2
+RARE DUNGEON ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Summoning_Ring,neu
+SUNSHINE_CRYSTAL,SUNSHINE_CRYSTAL,Sunshine Crystal,item,Accessories,,1,EPIC,minecraft:paper,,NONE,"Accessory Power: +12
+Increases your  Strength and 
+Defense by +10 during the Day.
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Sunshine_Crystal,neu
+SURVIVOR_CUBE,SURVIVOR_CUBE,Survivor Cube,item,Accessories,slayer,1,RARE,minecraft:skull,,NONE,"Vitality: +3
+Accessory Power: +8
+☠ Requires Spider Slayer 7.
+* Soulbound *
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Survivor_Cube,neu
+COIN_TALISMAN,COIN_TALISMAN,Talisman of Coins,item,Accessories,,1,,minecraft:skull,,NONE,"Accessory Power: +3
+Coins start appearing around you
+occasionally on public islands. Lucky!
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Talisman_of_Coins,neu
+POWER_TALISMAN,POWER_TALISMAN,Talisman of Power,item,Accessories,mining,1,,minecraft:skull,,NONE,"Accessory Power: +3
+Gemstones: [] []
+Allows you to harness the power of
+2 Gemstones, although only half of
+the normal power can be harnessed!
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Talisman_of_Power,neu
+TALISMAN_OF_SPACE,TALISMAN_OF_SPACE,Talisman of Space,item,Accessories,,1,UNCOMMON,SKULL_ITEM,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Talisman_of_Space,api
+CENTURY_TALISMAN,CENTURY_TALISMAN,Talisman of the Century,item,Accessories,,1,COMMON,minecraft:skull,,NONE,"Accessory Power: +3
+Increases your chances of finding
+Cake Souls when eating Century
+Cakes by 1%.
+What's better than a party? A party
+with free goodies!
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Talisman_of_the_Century,neu
+TARANTULA_RING,TARANTULA_RING,Tarantula Ring,item,Accessories,slayer,1,LEGENDARY,minecraft:skull,,NONE,"Accessory Power: +16
+Every 10th melee hit on the same
+enemy deals +15% damage.
+☠ Requires Spider Slayer 7.
+Works while in Accessory Bag!
+LEGENDARY ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Tarantula_Ring,neu
+TARANTULA_TALISMAN,TARANTULA_TALISMAN,Tarantula Talisman,item,Accessories,slayer,1,EPIC,minecraft:skull,,NONE,"Accessory Power: +12
+Every 10th melee hit on the same
+enemy deals +10% damage.
+☠ Requires Spider Slayer 6.
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Tarantula_Talisman,neu
+TEST_BUCKET_PLEASE_IGNORE,TEST_BUCKET_PLEASE_IGNORE,Test Bucket Please Ignore,item,Accessories,"mining,rift",1,UNCOMMON,minecraft:skull,,NONE,"True Defense: +0.5
+Was it all a test?
+* Soulbound *
+X Rift-Transferable X
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Test_Bucket_Please_Ignore,neu
+TINY_DANCER,TINY_DANCER,Tiny Dancer,item,Accessories,rift,1,UNCOMMON,minecraft:skull,,NONE,"Crit Damage: +1%
+* Soulbound *
+X Rift-Transferable X
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Tiny_Dancer,neu
+TITANIUM_ARTIFACT,TITANIUM_ARTIFACT,Titanium Artifact,item,Accessories,mining,1,EPIC,minecraft:skull,,NONE,"Mining Speed: +45
+Accessory Power: +12
+❣ Requires Heart of the Mountain Tier 4.
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Titanium_Artifact,neu
+TITANIUM_RELIC,TITANIUM_RELIC,Titanium Relic,item,Accessories,mining,1,LEGENDARY,minecraft:skull,,NONE,"Mining Speed: +60
+Accessory Power: +16
+❣ Requires Heart of the Mountain Tier 5.
+Works while in Accessory Bag!
+LEGENDARY ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Titanium_Relic,neu
+TITANIUM_RING,TITANIUM_RING,Titanium Ring,item,Accessories,mining,1,RARE,minecraft:skull,,NONE,"Mining Speed: +30
+Accessory Power: +8
+❣ Requires Heart of the Mountain Tier 3.
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Titanium_Ring,neu
+TITANIUM_TALISMAN,TITANIUM_TALISMAN,Titanium Talisman,item,Accessories,mining,1,UNCOMMON,minecraft:skull,,NONE,"Mining Speed: +15
+Accessory Power: +5
+❣ Requires Heart of the Mountain Tier 2.
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Titanium_Talisman,neu
+TORRHUS_ARTIFACT,TORRHUS_ARTIFACT,Torrhus Artifact,item,Accessories,,1,RARE,minecraft:paper,,NONE,"Helix Fortune: +15
+Accessory Power: +8
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Torrhus_Artifact,neu
+TORRHUS_RING,TORRHUS_RING,Torrhus Ring,item,Accessories,,1,UNCOMMON,minecraft:paper,,NONE,"Helix Fortune: +10
+Accessory Power: +5
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Torrhus_Ring,neu
+TORRHUS_TALISMAN,TORRHUS_TALISMAN,Torrhus Talisman,item,Accessories,,1,COMMON,minecraft:paper,,NONE,"Helix Fortune: +5
+Accessory Power: +3
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Torrhus_Talisman,neu
+TRAPPER_CREST,TRAPPER_CREST,Trapper Crest,item,Accessories,,1,COMMON,minecraft:skull,,NONE,"Accessory Power: +3
+Earn x1.1 Pelts from tracker quests.
+Collect 100 Pelts to upgrade this
+accessory to UNCOMMON.
+Collected: 0 pelts
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Trapper_Crest,neu
+TREASURE_ARTIFACT,TREASURE_ARTIFACT,Treasure Artifact,item,Accessories,dungeon,1,LEGENDARY,minecraft:skull,,NONE,"Accessory Power: +16
+Grants +3% extra loot to end of
+dungeon chests.
+Works while in Accessory Bag!
+LEGENDARY DUNGEON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Treasure_Artifact,neu
+TREASURE_RING,TREASURE_RING,Treasure Ring,item,Accessories,dungeon,1,EPIC,minecraft:skull,,NONE,"Accessory Power: +12
+Grants +2% extra loot to end of
+dungeon chests.
+Right-click to view recipes!
+Works while in Accessory Bag!
+EPIC DUNGEON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Treasure_Ring,neu
+TREASURE_TALISMAN,TREASURE_TALISMAN,Treasure Talisman,item,Accessories,dungeon,1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+Grants +1% extra loot to end of
+dungeon chests.
+Right-click to view recipes!
+Works while in Accessory Bag!
+RARE DUNGEON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Treasure_Talisman,neu
+VACCINE_ARTIFACT,VACCINE_ARTIFACT,Vaccine Artifact,item,Accessories,,1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+Reduces the effect of poison by 50%.
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Vaccine_Artifact,neu
+VACCINE_RING,VACCINE_RING,Vaccine Ring,item,Accessories,,1,UNCOMMON,minecraft:skull,,NONE,"Accessory Power: +5
+Reduces the effect of poison by 25%.
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Vaccine_Ring,neu
+VACCINE_TALISMAN,VACCINE_TALISMAN,Vaccine Talisman,item,Accessories,,1,,minecraft:skull,,NONE,"Accessory Power: +3
+Reduces the effect of poison by 10%.
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Vaccine_Talisman,neu
+VAMPIRE_DENTIST_RELIC,VAMPIRE_DENTIST_RELIC,Vampire Dentist Relic,item,Accessories,"rift,slayer",1,LEGENDARY,minecraft:skull,,NONE,"Health Regen: +5
+Vitality: +1
+Accessory Power: +16
+Apply a natural regen tick when you
+deal melee damage. (20s cooldown)
+☠ Requires Vampire Slayer 5.
+X Rift-Transferable X
+Works while in Accessory Bag!
+LEGENDARY ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Vampire_Dentist_Relic,neu
+VILLAGE_TALISMAN,VILLAGE_TALISMAN,Village Affinity Talisman,item,Accessories,,1,,minecraft:skull,,NONE,"Accessory Power: +3
+Increases your  Speed by +10
+while held in the Village.
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Village_Affinity_Talisman,neu
+WARDING_TRINKET,WARDING_TRINKET,Warding Trinket,item,Accessories,rift,1,EPIC,minecraft:skull,,NONE,"Rift Time: +40s
+Intelligence: +5
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Warding_Trinket,neu
+WHITE_GIFT_TALISMAN,WHITE_GIFT_TALISMAN,White Gift Talisman,item,Accessories,mining,1,COMMON,minecraft:skull,,NONE,"Accessory Power: +3
+Gain +5% more Coins and Skill XP from
+gifts.
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/White_Gift_Talisman,neu
+WITCH_ARTIFACT,WITCH_ARTIFACT,Witch's Artifact,item,Accessories,,1,RARE,minecraft:skull,,NONE,"Alchemy Wisdom: +1.5
+Accessory Power: +8
+Stinks up your entire accessory bag
+- somebody clearly didn't wash their
+hands after making a stew.
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Witch%27s_Artifact,neu
+WITCH_RING,WITCH_RING,Witch's Ring,item,Accessories,,1,UNCOMMON,minecraft:skull,,NONE,"Alchemy Wisdom: +1
+Accessory Power: +5
+Stinks up your entire accessory bag
+- somebody clearly didn't wash their
+hands after making a stew.
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Witch%27s_Ring,neu
+WITCH_TALISMAN,WITCH_TALISMAN,Witch's Talisman,item,Accessories,,1,COMMON,minecraft:skull,,NONE,"Alchemy Wisdom: +0.5
+Accessory Power: +3
+Stinks up your entire accessory bag
+- somebody clearly didn't wash their
+hands after making a stew.
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Witch%27s_Talisman,neu
+WITHER_ARTIFACT,WITHER_ARTIFACT,Wither Artifact,item,Accessories,dungeon,1,EPIC,minecraft:skull,,NONE,"Accessory Power: +12
+Reduces the damage taken from 
+Wither mobs by 20%.
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Wither_Artifact,neu
+WITHER_RELIC,WITHER_RELIC,Wither Relic,item,Accessories,dungeon,1,LEGENDARY,minecraft:skull,,NONE,"Accessory Power: +16
+Reduces the damage taken from 
+Wither mobs by 25%.
+Works while in Accessory Bag!
+LEGENDARY DUNGEON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Wither_Relic,neu
+WOLF_PAW,WOLF_PAW,Wolf Paw,item,Accessories,,1,UNCOMMON,minecraft:skull,,NONE,"Speed: +1
+Accessory Power: +5
+* Soulbound *
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Wolf_Paw,neu
+WOLF_RING,WOLF_RING,Wolf Ring,item,Accessories,,1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+Reduces the damage taken from 
+Animal mobs by 10%.
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Wolf_Ring,neu
+WOLF_TALISMAN,WOLF_TALISMAN,Wolf Talisman,item,Accessories,,1,UNCOMMON,minecraft:skull,,NONE,"Accessory Power: +5
+Reduces the damage taken from 
+Animal mobs by 5%.
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Wolf_Talisman,neu
+WOOD_TALISMAN,WOOD_TALISMAN,Wood Affinity Talisman,item,Accessories,"foraging,mining",1,UNCOMMON,minecraft:skull,,NONE,"Accessory Power: +5
+Increases your  Speed by +10
+while held in the Forest, Graveyard,
+Wilderness, The Park, Moonglade
+Marsh, and Torrhus Canyon.
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Wood_Affinity_Talisman,neu
+WEDDING_RING_1,WEDDING_RING_1,§eYellow Rock of Love,item,Accessories,,1,,minecraft:gold_nugget,,NONE,"Accessory Power: +3
+Grants a 1 in 100,000,000,000
+chance to deal +100% damage.
+True love is tough to find, but
+finding it hits you hard!
+Requires quest progress!
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/%C2%A7eYellow_Rock_of_Love,neu
+ZOMBIE_ARTIFACT,ZOMBIE_ARTIFACT,Zombie Artifact,item,Accessories,slayer,1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+Reduces the damage taken from 
+Undead mobs by 15%.
+☠ Requires Zombie Slayer 7.
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Zombie_Artifact,neu
+ZOMBIE_RING,ZOMBIE_RING,Zombie Ring,item,Accessories,slayer,1,UNCOMMON,minecraft:skull,,NONE,"Accessory Power: +5
+Reduces the damage taken from 
+Undead mobs by 10%.
+☠ Requires Zombie Slayer 2.
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Zombie_Ring,neu
+ZOMBIE_TALISMAN,ZOMBIE_TALISMAN,Zombie Talisman,item,Accessories,,1,,minecraft:skull,,NONE,"Accessory Power: +3
+Reduces the damage taken from 
+Undead mobs by 5%.
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Zombie_Talisman,neu
+BAIT_ARTIFACT,BAIT_ARTIFACT,Bait Artifact,item,Accessories,new_2026_12_08,1,EPIC,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Bait_Artifact,api
+BAIT_TALISMAN,BAIT_TALISMAN,Bait Talisman,item,Accessories,new_2026_12_08,1,UNCOMMON,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Bait_Talisman,api
+SPIKED_TALISMAN,SPIKED_TALISMAN,Spiked Talisman,item,Accessories,new_2026_12_08,1,UNCOMMON,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Spiked_Talisman,api
+SPIKED_RING,SPIKED_RING,Spiked Ring,item,Accessories,new_2026_12_08,1,RARE,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Spiked_Ring,api
+ACCESSORY_ENRICHMENT,ACCESSORY_ENRICHMENT,Accessory Enrichment,item,Accessories,new_2026_12_08,1,SPECIAL,minecraft:skull_item,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Accessory_Enrichment,api
+WEATHERED_POCKET_LIGHTNING_ROD,WEATHERED_POCKET_LIGHTNING_ROD,Weathered Pocket Lightning Rod,item,Accessories,new_2026_12_08,1,RARE,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Weathered_Pocket_Lightning_Rod,api
+EMERALD_TALISMAN,EMERALD_TALISMAN,Emerald Talisman,item,Accessories,new_2026_12_08,1,,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Emerald_Talisman,api
+CATACOMBS_GOBBLER,CATACOMBS_GOBBLER,Catacombs Gobbler,item,Accessories,new_2026_12_08,1,EPIC,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Catacombs_Gobbler,api
+SMELTING_TALISMAN,SMELTING_TALISMAN,Smelting Talisman,item,Accessories,new_2026_12_08,1,COMMON,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Smelting_Talisman,api
+EXPOSED_POCKET_LIGHTNING_ROD,EXPOSED_POCKET_LIGHTNING_ROD,Exposed Pocket Lightning Rod,item,Accessories,new_2026_12_08,1,UNCOMMON,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Exposed_Pocket_Lightning_Rod,api
+EXPERIENCE_RING,EXPERIENCE_RING,Experience Ring,item,Accessories,new_2026_12_08,1,RARE,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Experience_Ring,api
+PERSONAL_COMPACTOR_HUSBANDRY_4000,PERSONAL_COMPACTOR_HUSBANDRY_4000,Personal Husbandry Compactor 4000,item,Accessories,new_2026_12_08,1,COMMON,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Personal_Husbandry_Compactor_4000,api
+PERSONAL_COMPACTOR_FARMING_4000,PERSONAL_COMPACTOR_FARMING_4000,Personal Farming Compactor 4000,item,Accessories,new_2026_12_08,1,COMMON,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Personal_Farming_Compactor_4000,api
+PERSONAL_COMPACTOR_FISHING_4000,PERSONAL_COMPACTOR_FISHING_4000,Personal Fishing Compactor 4000,item,Accessories,new_2026_12_08,1,COMMON,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Personal_Fishing_Compactor_4000,api
+POCKET_LIGHTNING_ROD,POCKET_LIGHTNING_ROD,Pocket Lightning Rod,item,Accessories,new_2026_12_08,1,COMMON,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Pocket_Lightning_Rod,api
+FOUR_LEAF_CLOVER,FOUR_LEAF_CLOVER,Four-leaf Clover,item,Accessories,new_2026_12_08,1,LEGENDARY,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Four-leaf_Clover,api
+PERSONAL_COMPACTOR_COMBAT_4000,PERSONAL_COMPACTOR_COMBAT_4000,Personal Combat Compactor 4000,item,Accessories,new_2026_12_08,1,COMMON,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Personal_Combat_Compactor_4000,api
+WOLF_ARTIFACT,WOLF_ARTIFACT,Wolf Artifact,item,Accessories,new_2026_12_08,1,EPIC,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Wolf_Artifact,api
+AUTOSTEP_TALISMAN,AUTOSTEP_TALISMAN,Autostep Talisman,item,Accessories,new_2026_12_08,1,COMMON,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Autostep_Talisman,api
+OXIDIZED_POCKET_LIGHTNING_ROD,OXIDIZED_POCKET_LIGHTNING_ROD,Oxidized Pocket Lightning Rod,item,Accessories,new_2026_12_08,1,EPIC,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Oxidized_Pocket_Lightning_Rod,api
+HASTE_TALISMAN,HASTE_TALISMAN,Haste Talisman,item,Accessories,new_2026_12_08,1,UNCOMMON,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Haste_Talisman,api
+PERSONAL_COMPACTOR_FORAGING_4000,PERSONAL_COMPACTOR_FORAGING_4000,Personal Foraging Compactor 4000,item,Accessories,new_2026_12_08,1,COMMON,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Personal_Foraging_Compactor_4000,api
+PERSONAL_COMPACTOR_MINING_4000,PERSONAL_COMPACTOR_MINING_4000,Personal Mining Compactor 4000,item,Accessories,new_2026_12_08,1,COMMON,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Personal_Mining_Compactor_4000,api
+ETHOLOGIST_ARTIFACT,ETHOLOGIST_ARTIFACT,Ethologist Artifact,item,Accessories,new_2026_12_08,1,EPIC,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Ethologist_Artifact,api
+SLAYENT_RING,SLAYENT_RING,Slayen't Ring,item,Accessories,new_2026_12_08,1,EPIC,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Slayen%27t_Ring,api
+FISH_AFFINITY_RING,FISH_AFFINITY_RING,Fish Affinity Ring,item,Accessories,new_2026_12_08,1,UNCOMMON,minecraft:skull_item,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Fish_Affinity_Ring,api
+FISH_AFFINITY_RELIC,FISH_AFFINITY_RELIC,Fish Affinity Relic,item,Accessories,new_2026_12_08,1,EPIC,minecraft:skull_item,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Fish_Affinity_Relic,api
+FISH_AFFINITY_HEIRLOOM,FISH_AFFINITY_HEIRLOOM,Fish Affinity Heirloom,item,Accessories,new_2026_12_08,1,LEGENDARY,minecraft:skull_item,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Fish_Affinity_Heirloom,api
+FISH_AFFINITY_ARTIFACT,FISH_AFFINITY_ARTIFACT,Fish Affinity Artifact,item,Accessories,new_2026_12_08,1,RARE,minecraft:skull_item,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Fish_Affinity_Artifact,api

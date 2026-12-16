@@ -1,0 +1,840 @@
+id,base_id,name_en,kind,category,tags,variants,tier,itemid,ru_name,name_status,lore_en,ru_lore,lore_status,wiki_url,source
+JERRY_NEW_YEAR_26,JERRY_NEW_YEAR_26,A Very Jerry New Year 2026,item,Event Items,"event,farming",1,LEGENDARY,minecraft:skull,,NONE,"Consume this item to unlock the A
+Very Jerry New Year 2026 Barn Skin
+on The Garden!
+Click to consume!
+LEGENDARY COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/A_Very_Jerry_New_Year_2026,neu
+AGATHA_COUPON,AGATHA_COUPON,Agatha's Coupon,item,Event Items,,1,UNCOMMON,minecraft:name_tag,,NONE,UNCOMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Agatha%27s_Coupon,neu
+STARLYN_PRIZE,STARLYN_PRIZE,Agatha's Prize,item,Event Items,,1,RARE,minecraft:paper,,NONE,"Used to purchase certain items from
+Agatha's Shop!
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Agatha%27s_Prize,neu
+ASPECT_OF_THE_JERRY,ASPECT_OF_THE_JERRY,Aspect of the Jerry,item,Event Items,event,1,,minecraft:wooden_sword,,NONE,"Damage: +1
+Ability: Parley  RIGHT CLICK
+Channel your inner Jerry.
+Cooldown: 5s
+This item can be reforged!
+COMMON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Aspect_of_the_Jerry,neu
+ASPECT_OF_THE_JERRY_SIGNATURE,ASPECT_OF_THE_JERRY_SIGNATURE,"Aspect of the Jerry, Signature Edition",item,Event Items,event,1,UNCOMMON,minecraft:wooden_sword,,NONE,"Damage: +2
+Sharpness X
+Increases melee damage dealt by 50%.
+Ability: Parley  RIGHT CLICK
+Channel your inner Jerry.
+Cooldown: 5s
+This item can be reforged!
+UNCOMMON SWORD",,TODO,"https://hypixelskyblock.minecraft.wiki/w/Aspect_of_the_Jerry,_Signature_Edition",neu
+BINGO_ARTIFACT,BINGO_ARTIFACT,Bingo Artifact,item,Event Items,event,1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+B.I.N.G.O.
+Requires Ⓑ Bingo Rank III!
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bingo_Artifact,neu
+BINGO_BLASTER,BINGO_BLASTER,Bingo Blaster,item,Event Items,event,1,EPIC,minecraft:golden_horse_armor,,NONE,"Ability Damage: +20%
+Intelligence: +300
+Ability: Bingo Blast  RIGHT CLICK
+Shoots out a piercing ray of
+water that travels up to 15
+blocks. Deals 865.2 damage
+to the first enemy hit. Damage
+is halved for each subsequent
+enemy hit.
+Mana Cost: 125
+Cooldown: 1s
+* Soulbound *
+EPIC WAND",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bingo_Blaster,neu
+BINGO_CARD,BINGO_CARD,Bingo Card,item,Event Items,event,1,SPECIAL,minecraft:paper,,NONE,"Obtained during the 18th Bingo Event
+during May 2023 for completing the
+entire Bingo Card!
+Player: Eisengolem
+Playtime: 15h
+* Co-op Soulbound *
+SPECIAL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bingo_Card,neu
+BINGO_COMBAT_TALISMAN,BINGO_COMBAT_TALISMAN,Bingo Combat Talisman,item,Event Items,event,1,,minecraft:skull,,NONE,"Combat Wisdom: +50
+* Soulbound *
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bingo_Combat_Talisman,neu
+BINGO_DISPLAY,BINGO_DISPLAY,Bingo Display,item,Event Items,event,1,COMMON,minecraft:coal_block,,NONE,"Show off your total Bingo Points!
+COMMON COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bingo_Display,neu
+BINGO_LAVA_ROD,BINGO_LAVA_ROD,Bingo Lava Rod,item,Event Items,"event,fishing",1,,minecraft:fishing_rod,,NONE,"Lava Rod
+Damage: +100
+Strength: +100
+Fishing Speed: +100
+Sea Creature Chance: +15%
+Trophy Hunter V
+Increases the chance to catch
+Trophy Fish by 10%.
+This item can be reforged!
+* Co-op Soulbound *
+RARE FISHING ROD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bingo_Lava_Rod,neu
+SKYBLOCK_BINGO_POINT,SKYBLOCK_BINGO_POINT,Bingo Point,item,Event Items,event,1,,minecraft:dye,,NONE,"Used for NEU NPC-Shops
+a SPECIAL a",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bingo_Point,neu
+BINGO_RELIC,BINGO_RELIC,Bingo Relic,item,Event Items,event,1,EPIC,minecraft:skull,,NONE,"Accessory Power: +12
+B.I.N.G.O.
+Requires Ⓑ Bingo Rank IV!
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bingo_Relic,neu
+BINGO_RING,BINGO_RING,Bingo Ring,item,Event Items,event,1,UNCOMMON,minecraft:skull,,NONE,"Accessory Power: +5
+B.I.N.G.O.
+Requires Ⓑ Bingo Rank II!
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bingo_Ring,neu
+BINGO_ROD,BINGO_ROD,Bingo Rod,item,Event Items,"event,fishing",1,,minecraft:fishing_rod,,NONE,"Damage: +125
+Strength: +125
+Fishing Speed: +100
+Sea Creature Chance: +15%
+ථ Hook NONE
+ꨃ Line NONE
+࿉ Sinker NONE
+Talk to Roddy in the Backwater
+Bayou to apply parts to this rod.
+This item can be reforged!
+* Soulbound *
+RARE FISHING ROD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bingo_Rod,neu
+BINGO_TALISMAN,BINGO_TALISMAN,Bingo Talisman,item,Event Items,event,1,COMMON,minecraft:skull,,NONE,"Accessory Power: +3
+B.I.N.G.O.
+Requires Ⓑ Bingo Rank I!
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bingo_Talisman,neu
+SECRET_BINGO_MEMENTO,SECRET_BINGO_MEMENTO,Bingo's Secrets,item,Event Items,event,1,SPECIAL,minecraft:skull,,NONE,"A quaint box holding a trove of
+whimsy and woe: from Bingo's
+cherished childhood memories to
+his most profound mysteries.
+Earned by [MVP+]
+hannibal2 in the 1st Secret
+Bingo Event during December
+2023 for being the first to
+complete the Sweet Collection
+Secret Bingo Goal.
+SPECIAL MEMENTO",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bingo%27s_Secrets,neu
+BINGOLIBUR,BINGOLIBUR,Bingolibur,item,Event Items,event,1,,minecraft:golden_sword,,NONE,"Damage: +80
+Strength: +80
+Gives +1 Magic Find for
+each SkyBlock Level (Max 50).
+* Soulbound *
+RARE SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bingolibur,neu
+BINGONIMBUS_2000,BINGONIMBUS_2000,Bingonimbus 2000,item,Event Items,"event,foraging,mining",1,,minecraft:golden_pickaxe,,NONE,"Breaking Power 7
+Damage: +30
+Mining Speed: +1,500
+Mining Fortune: +100
+A powerful tool that doesn't
+seem to break.
+This item can be reforged!
+* Soulbound *
+EPIC PICKAXE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bingonimbus_2000,neu
+JERRY_BOX_BLUE,JERRY_BOX_BLUE,Blue Jerry Box,item,Event Items,event,1,RARE,minecraft:skull,,NONE,"Obtained while Mayor Jerry is elected.
+Contains coins, Skill XP and posh jerry items.
+Right-click to open!
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Blue_Jerry_Box,neu
+JERRY_TALISMAN_BLUE,JERRY_TALISMAN_BLUE,Blue Jerry Talisman,item,Event Items,event,1,RARE,minecraft:skull,,NONE,"Intelligence: -2
+Accessory Power: +8
+Wear to prove you love Jerry, or
+wear to prove you hate Jerry.
+Right-click to view recipes!
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Blue_Jerry_Talisman,neu
+SKYBLOCK_BRONZE_MEDAL,SKYBLOCK_BRONZE_MEDAL,Bronze Medal,item,Event Items,,1,,minecraft:skull,,NONE,"Used for NEU NPC-Shops
+a SPECIAL a",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bronze_Medal,neu
+BUNNY_JERRY,BUNNY_JERRY,Bunny Jerry,item,Event Items,event,1,RARE,minecraft:skull,,NONE,"Furniture
+Easter Cosmetic
+This exclusive Easter cosmetic can
+be placed on your island or traded.
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bunny_Jerry,neu
+KUUDRA_BURNING_TIER_KEY,KUUDRA_BURNING_TIER_KEY,Burning Kuudra Key,item,Event Items,kuudra,1,,minecraft:skull,,NONE,"Used to unlock the reward chest in
+the Burning Tier of the Kuudra fight.
+Right-click to view recipes!
+* Co-op Soulbound *
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Burning_Kuudra_Key,neu
+CAMPFIRE_TALISMAN_4,CAMPFIRE_TALISMAN_4,Campfire Adept Badge I,item,Event Items,,1,UNCOMMON,minecraft:skull,,NONE,"Accessory Power: +5
+Gain +5 Health Regen while burning.
+Trial of Fire 5
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Campfire_Adept_Badge,neu
+CAMPFIRE_TALISMAN_5,CAMPFIRE_TALISMAN_5,Campfire Adept Badge II,item,Event Items,,1,UNCOMMON,minecraft:skull,,NONE,"Accessory Power: +5
+Gain +6 Health Regen while burning.
+Trial of Fire 6
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Campfire_Adept_Badge,neu
+CAMPFIRE_TALISMAN_6,CAMPFIRE_TALISMAN_6,Campfire Adept Badge III,item,Event Items,,1,UNCOMMON,minecraft:skull,,NONE,"Accessory Power: +5
+Gain +7 Health Regen while burning.
+Trial of Fire 7
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Campfire_Adept_Badge,neu
+CAMPFIRE_TALISMAN_7,CAMPFIRE_TALISMAN_7,Campfire Adept Badge IV,item,Event Items,,1,UNCOMMON,minecraft:skull,,NONE,"Accessory Power: +5
+Gain +8 Health Regen while burning.
+Trial of Fire 8
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Campfire_Adept_Badge,neu
+CAMPFIRE_TALISMAN_8,CAMPFIRE_TALISMAN_8,Campfire Cultist Badge I,item,Event Items,,1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+Gain +9 Health Regen while burning.
+Trial of Fire 9
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Campfire_Cultist_Badge,neu
+CAMPFIRE_TALISMAN_9,CAMPFIRE_TALISMAN_9,Campfire Cultist Badge II,item,Event Items,,1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+Gain +10 Health Regen while burning.
+Trial of Fire 10
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Campfire_Cultist_Badge,neu
+CAMPFIRE_TALISMAN_10,CAMPFIRE_TALISMAN_10,Campfire Cultist Badge III,item,Event Items,,1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+Gain +11 Health Regen while burning.
+Trial of Fire 11
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Campfire_Cultist_Badge,neu
+CAMPFIRE_TALISMAN_11,CAMPFIRE_TALISMAN_11,Campfire Cultist Badge IV,item,Event Items,,1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+Gain +12 Health Regen while burning.
+Trial of Fire 12
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Campfire_Cultist_Badge,neu
+CAMPFIRE_TALISMAN_12,CAMPFIRE_TALISMAN_12,Campfire Cultist Badge V,item,Event Items,,1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+Gain +13 Health Regen while burning.
+Trial of Fire 13
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Campfire_Cultist_Badge,neu
+CAMPFIRE_TALISMAN_21,CAMPFIRE_TALISMAN_21,Campfire God Badge I,item,Event Items,,1,LEGENDARY,minecraft:skull,,NONE,"Health Regen: +1
+Accessory Power: +16
+Gain +22 Health Regen while burning.
+Trial of Fire 22
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+LEGENDARY ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Campfire_God_Badge,neu
+CAMPFIRE_TALISMAN_22,CAMPFIRE_TALISMAN_22,Campfire God Badge II,item,Event Items,,1,LEGENDARY,minecraft:skull,,NONE,"Health Regen: +1.5
+Accessory Power: +16
+Gain +23 Health Regen while burning.
+Trial of Fire 23
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+LEGENDARY ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Campfire_God_Badge,neu
+CAMPFIRE_TALISMAN_23,CAMPFIRE_TALISMAN_23,Campfire God Badge III,item,Event Items,,1,LEGENDARY,minecraft:skull,,NONE,"Health Regen: +2
+Accessory Power: +16
+Gain +24 Health Regen while burning.
+Trial of Fire 24
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+LEGENDARY ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Campfire_God_Badge,neu
+CAMPFIRE_TALISMAN_24,CAMPFIRE_TALISMAN_24,Campfire God Badge IV,item,Event Items,,1,LEGENDARY,minecraft:skull,,NONE,"Health Regen: +2.5
+Accessory Power: +16
+Gain +25 Health Regen while burning.
+Trial of Fire 25
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+LEGENDARY ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Campfire_God_Badge,neu
+CAMPFIRE_TALISMAN_29,CAMPFIRE_TALISMAN_29,Campfire God Badge IX,item,Event Items,,1,LEGENDARY,minecraft:skull,,NONE,"Health Regen: +5
+Accessory Power: +16
+Gain +30 Health Regen while burning.
+Trial of Fire 30
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+LEGENDARY ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Campfire_God_Badge,neu
+CAMPFIRE_TALISMAN_25,CAMPFIRE_TALISMAN_25,Campfire God Badge V,item,Event Items,,1,LEGENDARY,minecraft:skull,,NONE,"Health Regen: +3
+Accessory Power: +16
+Gain +26 Health Regen while burning.
+Trial of Fire 26
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+LEGENDARY ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Campfire_God_Badge,neu
+CAMPFIRE_TALISMAN_26,CAMPFIRE_TALISMAN_26,Campfire God Badge VI,item,Event Items,,1,LEGENDARY,minecraft:skull,,NONE,"Health Regen: +3.5
+Accessory Power: +16
+Gain +27 Health Regen while burning.
+Trial of Fire 27
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+LEGENDARY ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Campfire_God_Badge,neu
+CAMPFIRE_TALISMAN_27,CAMPFIRE_TALISMAN_27,Campfire God Badge VII,item,Event Items,,1,LEGENDARY,minecraft:skull,,NONE,"Health Regen: +4
+Accessory Power: +16
+Gain +28 Health Regen while burning.
+Trial of Fire 28
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+LEGENDARY ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Campfire_God_Badge,neu
+CAMPFIRE_TALISMAN_28,CAMPFIRE_TALISMAN_28,Campfire God Badge VIII,item,Event Items,,1,LEGENDARY,minecraft:skull,,NONE,"Health Regen: +4.5
+Accessory Power: +16
+Gain +29 Health Regen while burning.
+Trial of Fire 29
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+LEGENDARY ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Campfire_God_Badge,neu
+CAMPFIRE_TALISMAN_1,CAMPFIRE_TALISMAN_1,Campfire Initiate Badge I,item,Event Items,,1,,minecraft:skull,,NONE,"Accessory Power: +3
+Gain +2 Health Regen while burning.
+Trial of Fire 2
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Campfire_Initiate_Badge,neu
+CAMPFIRE_TALISMAN_2,CAMPFIRE_TALISMAN_2,Campfire Initiate Badge II,item,Event Items,,1,,minecraft:skull,,NONE,"Accessory Power: +3
+Gain +3 Health Regen while burning.
+Trial of Fire 3
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Campfire_Initiate_Badge,neu
+CAMPFIRE_TALISMAN_3,CAMPFIRE_TALISMAN_3,Campfire Initiate Badge III,item,Event Items,,1,,minecraft:skull,,NONE,"Accessory Power: +3
+Gain +4 Health Regen while burning.
+Trial of Fire 4
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Campfire_Initiate_Badge,neu
+CAMPFIRE_TALISMAN_13,CAMPFIRE_TALISMAN_13,Campfire Scion Badge I,item,Event Items,,1,EPIC,minecraft:skull,,NONE,"Accessory Power: +12
+Gain +14 Health Regen while burning.
+Trial of Fire 14
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Campfire_Scion_Badge,neu
+CAMPFIRE_TALISMAN_14,CAMPFIRE_TALISMAN_14,Campfire Scion Badge II,item,Event Items,,1,EPIC,minecraft:skull,,NONE,"Accessory Power: +12
+Gain +15 Health Regen while burning.
+Trial of Fire 15
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Campfire_Scion_Badge,neu
+CAMPFIRE_TALISMAN_15,CAMPFIRE_TALISMAN_15,Campfire Scion Badge III,item,Event Items,,1,EPIC,minecraft:skull,,NONE,"Accessory Power: +12
+Gain +16 Health Regen while burning.
+Trial of Fire 16
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Campfire_Scion_Badge,neu
+CAMPFIRE_TALISMAN_16,CAMPFIRE_TALISMAN_16,Campfire Scion Badge IV,item,Event Items,,1,EPIC,minecraft:skull,,NONE,"Accessory Power: +12
+Gain +17 Health Regen while burning.
+Trial of Fire 17
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Campfire_Scion_Badge,neu
+CAMPFIRE_TALISMAN_17,CAMPFIRE_TALISMAN_17,Campfire Scion Badge V,item,Event Items,,1,EPIC,minecraft:skull,,NONE,"Accessory Power: +12
+Gain +18 Health Regen while burning.
+Trial of Fire 18
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Campfire_Scion_Badge,neu
+CAMPFIRE_TALISMAN_18,CAMPFIRE_TALISMAN_18,Campfire Scion Badge VI,item,Event Items,,1,EPIC,minecraft:skull,,NONE,"Accessory Power: +12
+Gain +19 Health Regen while burning.
+Trial of Fire 19
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Campfire_Scion_Badge,neu
+CAMPFIRE_TALISMAN_19,CAMPFIRE_TALISMAN_19,Campfire Scion Badge VII,item,Event Items,,1,EPIC,minecraft:skull,,NONE,"Accessory Power: +12
+Gain +20 Health Regen while burning.
+Trial of Fire 20
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Campfire_Scion_Badge,neu
+CAMPFIRE_TALISMAN_20,CAMPFIRE_TALISMAN_20,Campfire Scion Badge VIII,item,Event Items,,1,EPIC,minecraft:skull,,NONE,"Accessory Power: +12
+Gain +21 Health Regen while burning.
+Trial of Fire 21
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Campfire_Scion_Badge,neu
+CARNIVAL_TICKET,CARNIVAL_TICKET,Carnival Ticket,item,Event Items,event,1,UNCOMMON,minecraft:name_tag,,NONE,"Used to play games at The Carnival
+when Foxy is elected!
+It takes a while for Foxy to prepare
+her Carnivals, but she's always
+handing out Tickets to ramp up the
+hype.
+* Co-op Soulbound *
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Carnival_Ticket,neu
+SKYBLOCK_CARNIVAL_POINT,SKYBLOCK_CARNIVAL_POINT,Carnival Token,item,Event Items,event,1,,minecraft:skull,,NONE,"Used for NEU NPC-Shops
+a SPECIAL a",,TODO,https://hypixelskyblock.minecraft.wiki/w/Carnival_Token,neu
+VOTER_BADGE_ELITE,VOTER_BADGE_ELITE,Elite Voter's Badge,item,Event Items,mining,1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+Grants +9 votes in Mayor Elections.
+Complete 8 more unique Mayor Visitor
+offers to tier up!
+* Co-op Soulbound *
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Elite_Voter%27s_Badge,neu
+EXTREME_BINGO_CARD,EXTREME_BINGO_CARD,Extreme Bingo Card,item,Event Items,event,1,SPECIAL,minecraft:paper,,NONE,"Obtained during the 1st
+Extreme Bingo Event during
+December 2022 for completing
+the entire Bingo Card!
+Player: Eisengolem
+Playtime: 69h
+* Co-op Soulbound *
+SPECIAL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Extreme_Bingo_Card,neu
+FERTILIZED_JERRYSEED,FERTILIZED_JERRYSEED,Fertilized Jerryseed,item,Event Items,"event,farming",1,,minecraft:skull,,NONE,"A seed full of promise, but it thirsts
+for an odd, egg-shaped gift to
+awaken.
+* Co-op Soulbound *
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fertilized_Jerryseed,neu
+KUUDRA_FIERY_TIER_KEY,KUUDRA_FIERY_TIER_KEY,Fiery Kuudra Key,item,Event Items,kuudra,1,,minecraft:skull,,NONE,"Used to unlock the reward chest in
+the Fiery Tier of the Kuudra fight.
+Right-click to view recipes!
+* Co-op Soulbound *
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fiery_Kuudra_Key,neu
+GENERAL_MEDALLION,GENERAL_MEDALLION,General's Medallion,item,Event Items,dungeon,1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+Increases the base stats of your
+dungeon items by 1% while in The
+Catacombs for each digit on your
+secret count. (Max 5%)
+Counter: 0
+Bonus: +0%
+Once worn proudly, now covered in
+filth and soot.
+Works while in Accessory Bag!
+RARE DUNGEON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/General%27s_Medallion,neu
+SKYBLOCK_GOLD_MEDAL,SKYBLOCK_GOLD_MEDAL,Gold Medal,item,Event Items,,1,,minecraft:skull,,NONE,"Used for NEU NPC-Shops
+a SPECIAL a",,TODO,https://hypixelskyblock.minecraft.wiki/w/Gold_Medal,neu
+JERRY_TALISMAN_GOLDEN,JERRY_TALISMAN_GOLDEN,Golden Jerry Artifact,item,Event Items,event,1,LEGENDARY,minecraft:skull,,NONE,"Intelligence: -4
+Accessory Power: +16
+Wear to prove you love Jerry, or
+wear to prove you hate Jerry.
+Works while in Accessory Bag!
+LEGENDARY ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Golden_Jerry_Artifact,neu
+JERRY_BOX_GOLDEN,JERRY_BOX_GOLDEN,Golden Jerry Box,item,Event Items,event,1,LEGENDARY,minecraft:skull,,NONE,"Obtained while Mayor Jerry is elected.
+Contains coins, Skill XP and posh jerry items.
+Right-click to open!
+LEGENDARY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Golden_Jerry_Box,neu
+JERRY_BOX_GREEN,JERRY_BOX_GREEN,Green Jerry Box,item,Event Items,event,1,UNCOMMON,minecraft:skull,,NONE,"Obtained while Mayor Jerry is elected.
+Contains coins, Skill XP and posh jerry items.
+Right-click to open!
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Green_Jerry_Box,neu
+JERRY_TALISMAN_GREEN,JERRY_TALISMAN_GREEN,Green Jerry Talisman,item,Event Items,event,1,UNCOMMON,minecraft:skull,,NONE,"Intelligence: -1
+Accessory Power: +5
+Wear to prove you love Jerry, or
+wear to prove you hate Jerry.
+Right-click to view recipes!
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Green_Jerry_Talisman,neu
+KUUDRA_HOT_TIER_KEY,KUUDRA_HOT_TIER_KEY,Hot Kuudra Key,item,Event Items,kuudra,1,,minecraft:skull,,NONE,"Used to unlock the reward chest in
+the Hot Tier of the Kuudra fight.
+Right-click to view recipes!
+* Co-op Soulbound *
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hot_Kuudra_Key,neu
+KUUDRA_INFERNAL_TIER_KEY,KUUDRA_INFERNAL_TIER_KEY,Infernal Kuudra Key,item,Event Items,kuudra,1,,minecraft:skull,,NONE,"Used to unlock the reward chest in
+the Infernal Tier of the Kuudra fight.
+* Co-op Soulbound *
+LEGENDARY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Infernal_Kuudra_Key,neu
+INFLATABLE_JERRY,INFLATABLE_JERRY,Inflatable Jerry,item,Event Items,"dungeon,event",1,,minecraft:polar_bear_spawn_egg,,NONE,"May it be a light to you in dark
+places, when all other lights go out.
+Dungeons only!
+COMMON DUNGEON ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Inflatable_Jerry,neu
+JACOBS_PARTICIPATION_MEDAL,JACOBS_PARTICIPATION_MEDAL,Jacob's Participation Medal,item,Event Items,"farming,minion",1,EPIC,minecraft:paper,,NONE,"Minion Fuel
+Legacy Item
+Use this as Fuel on ONE Farming
+minion, and it will occasionally
+generate Jacob's Tickets for 3d.
+A recreation of a medal Jacob used
+to give out for his contests. They
+are too popular now to be given out.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Jacob%27s_Participation_Medal,neu
+JACOBS_TICKET,JACOBS_TICKET,Jacob's Ticket,item,Event Items,,1,UNCOMMON,minecraft:paper,,NONE,UNCOMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Jacob%27s_Ticket,neu
+JERRY_CANDY,JERRY_CANDY,Jerry Candy,item,Event Items,event,1,UNCOMMON,minecraft:skull,,NONE,"Right-click to consume and
+gain the Jerry Effect (20:00):
++100 Health
++20 Strength
++2 Ferocity
++100 Intelligence
++3 Magic Find
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Jerry_Candy,neu
+JERRY_HELMET,JERRY_HELMET,Jerry Helmet,item,Event Items,event,1,,minecraft:skull,,NONE,"Intelligence: -1
+Ability: Think
+Channel your inner Jerry.
+Obtained from the A Honk and Seek
+Adventure event during April Fools.
+This item can be reforged!
+SPECIAL HELMET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Jerry_Helmet,neu
+JERRY_STONE,JERRY_STONE,Jerry Stone,item,Event Items,"event,mining",1,UNCOMMON,minecraft:paper,,NONE,"Reforge Stone
+Combinable in Anvil
+Applies the Jerry's reforge when
+combined with Aspect of the Jerry
+and Aspect of the Jerry, Signature
+Edition.
+Use with your favorite Aspect of the
+Jerry.
+Grants the following stats that scale
+with the item's rarity:
+ Strength
+ Crit Chance
+ Crit Damage
+Right-click to view rarity scaling!
+❣ Requires Mining Skill 1.
+UNCOMMON REFORGE STONE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Jerry_Stone,neu
+JERRY_STAFF,JERRY_STAFF,Jerry-chine Gun,item,Event Items,"event,mining",1,EPIC,minecraft:golden_horse_armor,Джерримёт,TRANSLATED,"Damage: +80
+Intelligence: +200
+Ability: Rapid-fire  RIGHT CLICK
+Shoots a Jerry bullet, dealing 500
+damage on impact and knocking you
+back.
+Each shot costs +30 mana more than
+the previous, resetting after 4s of
+not firing.
+This item can be reforged!
+EPIC SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Jerry-chine_Gun,neu
+JERRYFLOWER,JERRYFLOWER,Jerryflower,item,Event Items,"event,farming",1,LEGENDARY,minecraft:skull,,NONE,"Jerryflower never sleeps,
+Jerryflower never stops,
+Jerryflower is always watching.
+Complete Visitor Beth's quest to
+Analyze this crop!
+* Co-op Soulbound *
+LEGENDARY MUTATION",,TODO,https://hypixelskyblock.minecraft.wiki/w/Jerryflower,neu
+JUNGLE_KEY,JUNGLE_KEY,Jungle Key,item,Event Items,,1,EPIC,minecraft:tripwire_hook,,NONE,"Used to open the entrance to the
+Jungle Temple.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Jungle_Key,neu
+KEY_TO_KAT_SOUL,KEY_TO_KAT_SOUL,Key to Infested House Soul,item,Event Items,,1,RARE,minecraft:gold_nugget,,NONE,"Hold this item in your inventory
+to use the soul in the infested
+house.
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Key_to_Infested_House_Soul,neu
+KUUDRA_TIER_KEY,KUUDRA_TIER_KEY,Kuudra Key,item,Event Items,kuudra,1,,minecraft:skull,,NONE,"Used to unlock the reward chest in
+the Basic Tier of the Kuudra fight.
+Right-click to view recipes!
+* Co-op Soulbound *
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Kuudra_Key,neu
+MIRIA_COUPON,MIRIA_COUPON,Miria's Coupon,item,Event Items,,1,RARE,minecraft:name_tag,,NONE,"Can be spent in Miria's Shop!
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Miria%27s_Coupon,neu
+MIRIA_PRIZE,MIRIA_PRIZE,Miria's Prize,item,Event Items,,1,EPIC,minecraft:paper,,NONE,"Used to purchase certain items from
+Miria's Shop!
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Miria%27s_Prize,neu
+ASSISTANT,ASSISTANT,Move Jerry,item,Event Items,event,1,,minecraft:polar_bear_spawn_egg,,NONE,"Place this where you would like
+Jerry to move to!
+COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Move_Jerry,neu
+PESTHUNTER_BADGE,PESTHUNTER_BADGE,Pesthunter Badge,item,Event Items,farming,1,UNCOMMON,minecraft:skull,,NONE,"Bonus Pest Chance: +20%
+Accessory Power: +5
+Can be used to enable or disable
+your  Bonus Pest Chance stat.
+Enabled: On
+Right-click to toggle!
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pesthunter_Badge,neu
+JERRY_BOX_PURPLE,JERRY_BOX_PURPLE,Purple Jerry Box,item,Event Items,event,1,EPIC,minecraft:skull,,NONE,"Obtained while Mayor Jerry is elected.
+Contains coins, Skill XP and posh jerry items.
+Right-click to open!
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Purple_Jerry_Box,neu
+JERRY_TALISMAN_PURPLE,JERRY_TALISMAN_PURPLE,Purple Jerry Talisman,item,Event Items,event,1,EPIC,minecraft:skull,,NONE,"Intelligence: -3
+Accessory Power: +12
+Wear to prove you love Jerry, or
+wear to prove you hate Jerry.
+Right-click to view recipes!
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Purple_Jerry_Talisman,neu
+MINING_RAFFLE_TICKET,MINING_RAFFLE_TICKET,Raffle Ticket,item,Event Items,mining,1,UNCOMMON,minecraft:name_tag,,NONE,"Bring this back to the raffle box!
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Raffle_Ticket,neu
+SECRET_DUNGEON_REDSTONE_KEY,SECRET_DUNGEON_REDSTONE_KEY,Redstone Key,item,Event Items,dungeon,1,RARE,minecraft:skull,,NONE,RARE DUNGEON ITEM,,TODO,https://hypixelskyblock.minecraft.wiki/w/Redstone_Key,neu
+SAFETY_BADGE,SAFETY_BADGE,Safety Badge,item,Event Items,,1,COMMON,minecraft:skull,,NONE,"Defense: +3
+Intelligence: +1
+Accessory Power: +3
+The holder of this badge is a
+certified Safety Advocate!
+* Soulbound *
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Safety_Badge,neu
+SECRET_BINGO_CARD,SECRET_BINGO_CARD,Secret Bingo Card,item,Event Items,event,1,SPECIAL,minecraft:paper,,NONE,"Obtained during the 1st
+Secret Bingo Event during
+December 2023 for completing
+the entire Bingo Card!
+Player: Lulonaut
+Playtime: 11h
+Placement: 1
+* Co-op Soulbound *
+SPECIAL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bingo_Card_(Item),neu
+SHINY_SHARD,SHINY_SHARD,Shiny Token,item,Event Items,,1,RARE,minecraft:skull,,NONE,"Drops from Shiny Pigs during the
+Year of the Pig!
+Can be spent in the Year of the Pig
+Shop!
+* Soulbound *
+RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Shiny_Token,neu
+SKYBLOCK_SILVER_MEDAL,SKYBLOCK_SILVER_MEDAL,Silver Medal,item,Event Items,,1,,minecraft:skull,,NONE,"Used for NEU NPC-Shops
+a SPECIAL a",,TODO,https://hypixelskyblock.minecraft.wiki/w/Silver_Medal,neu
+SKELETON_KEY,SKELETON_KEY,Skeleton Key,item,Event Items,mining,1,LEGENDARY,minecraft:paper,,NONE,"Can be used to open backpacks with
+a Skeleton lock held by Frozen
+Corpses in the Glacite Mineshafts.
+Forged by the finest Dwarven
+Blacksmith around. The name would
+come to be quite ironic.
+LEGENDARY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Skeleton_Key,neu
+SKELETON_KEYCHAIN,SKELETON_KEYCHAIN,Skeleton Keychain,item,Event Items,mining,1,LEGENDARY,minecraft:skull,,NONE,"Consumable
+Consume to unhook the keychain
+containing 16x Skeleton Key.
+Fred the Foreman's contribution to
+the Year 500 Raffle.
+Right-click to consume!
+* Soulbound *
+LEGENDARY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Skeleton_Keychain,neu
+SOUL_CAMPFIRE_TALISMAN_4,SOUL_CAMPFIRE_TALISMAN_4,Soul Campfire Adept Badge I,item,Event Items,,1,UNCOMMON,minecraft:skull,,NONE,"Accessory Power: +5
+Grants +5 Defense while burning.
+Trial of Blue Flames 5
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge,neu
+SOUL_CAMPFIRE_TALISMAN_5,SOUL_CAMPFIRE_TALISMAN_5,Soul Campfire Adept Badge II,item,Event Items,,1,UNCOMMON,minecraft:skull,,NONE,"Accessory Power: +5
+Grants +6 Defense while burning.
+Trial of Blue Flames 6
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge,neu
+SOUL_CAMPFIRE_TALISMAN_6,SOUL_CAMPFIRE_TALISMAN_6,Soul Campfire Adept Badge III,item,Event Items,,1,UNCOMMON,minecraft:skull,,NONE,"Accessory Power: +5
+Grants +7 Defense while burning.
+Trial of Blue Flames 7
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge,neu
+SOUL_CAMPFIRE_TALISMAN_7,SOUL_CAMPFIRE_TALISMAN_7,Soul Campfire Adept Badge IV,item,Event Items,,1,UNCOMMON,minecraft:skull,,NONE,"Accessory Power: +5
+Grants +8 Defense while burning.
+Trial of Blue Flames 8
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge,neu
+SOUL_CAMPFIRE_TALISMAN_8,SOUL_CAMPFIRE_TALISMAN_8,Soul Campfire Cultist Badge I,item,Event Items,,1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+Grants +9 Defense while burning.
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge,neu
+SOUL_CAMPFIRE_TALISMAN_9,SOUL_CAMPFIRE_TALISMAN_9,Soul Campfire Cultist Badge II,item,Event Items,,1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+Grants +10 Defense while burning.
+Trial of Blue Flames 10
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge,neu
+SOUL_CAMPFIRE_TALISMAN_10,SOUL_CAMPFIRE_TALISMAN_10,Soul Campfire Cultist Badge III,item,Event Items,,1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+Grants +11 Defense while burning.
+Trial of Blue Flames 11
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge,neu
+SOUL_CAMPFIRE_TALISMAN_11,SOUL_CAMPFIRE_TALISMAN_11,Soul Campfire Cultist Badge IV,item,Event Items,,1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+Grants +12 Defense while burning.
+Trial of Blue Flames 12
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge,neu
+SOUL_CAMPFIRE_TALISMAN_12,SOUL_CAMPFIRE_TALISMAN_12,Soul Campfire Cultist Badge V,item,Event Items,,1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+Grants +13 Defense while burning.
+Trial of Blue Flames 13
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge,neu
+SOUL_CAMPFIRE_TALISMAN_21,SOUL_CAMPFIRE_TALISMAN_21,Soul Campfire God Badge I,item,Event Items,,1,LEGENDARY,minecraft:skull,,NONE,"Mending: +2
+Accessory Power: +16
+Grants +22 Defense while burning.
+Trial of Blue Flames XXII
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+LEGENDARY ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge,neu
+SOUL_CAMPFIRE_TALISMAN_22,SOUL_CAMPFIRE_TALISMAN_22,Soul Campfire God Badge II,item,Event Items,,1,LEGENDARY,minecraft:skull,,NONE,"Mending: +3
+Accessory Power: +16
+Grants +23 Defense while burning.
+Trial of Blue Flames 23
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+LEGENDARY ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge,neu
+SOUL_CAMPFIRE_TALISMAN_23,SOUL_CAMPFIRE_TALISMAN_23,Soul Campfire God Badge III,item,Event Items,,1,LEGENDARY,minecraft:skull,,NONE,"Mending: +4
+Accessory Power: +16
+Grants +24 Defense while burning.
+Trial of Blue Flames 24
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+LEGENDARY ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge,neu
+SOUL_CAMPFIRE_TALISMAN_24,SOUL_CAMPFIRE_TALISMAN_24,Soul Campfire God Badge IV,item,Event Items,,1,LEGENDARY,minecraft:skull,,NONE,"Mending: +5
+Accessory Power: +16
+Grants +25 Defense while burning.
+Trial of Blue Flames 25
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+LEGENDARY ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge,neu
+SOUL_CAMPFIRE_TALISMAN_29,SOUL_CAMPFIRE_TALISMAN_29,Soul Campfire God Badge IX,item,Event Items,,1,LEGENDARY,minecraft:skull,,NONE,"Mending: +10
+Accessory Power: +16
+Grants +30 Defense while burning.
+Trial of Blue Flames 30
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+LEGENDARY ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge,neu
+SOUL_CAMPFIRE_TALISMAN_25,SOUL_CAMPFIRE_TALISMAN_25,Soul Campfire God Badge V,item,Event Items,,1,LEGENDARY,minecraft:skull,,NONE,"Mending: +6
+Accessory Power: +16
+Grants +26 Defense while burning.
+Trial of Blue Flames 26
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+LEGENDARY ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge,neu
+SOUL_CAMPFIRE_TALISMAN_26,SOUL_CAMPFIRE_TALISMAN_26,Soul Campfire God Badge VI,item,Event Items,,1,LEGENDARY,minecraft:skull,,NONE,"Mending: +7
+Accessory Power: +16
+Grants +27 Defense while burning.
+Trial of Blue Flames 27
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+LEGENDARY ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge,neu
+SOUL_CAMPFIRE_TALISMAN_27,SOUL_CAMPFIRE_TALISMAN_27,Soul Campfire God Badge VII,item,Event Items,,1,LEGENDARY,minecraft:skull,,NONE,"Mending: +8
+Accessory Power: +16
+Grants +28 Defense while burning.
+Trial of Blue Flames 28
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+LEGENDARY ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge,neu
+SOUL_CAMPFIRE_TALISMAN_28,SOUL_CAMPFIRE_TALISMAN_28,Soul Campfire God Badge VIII,item,Event Items,,1,LEGENDARY,minecraft:skull,,NONE,"Mending: +9
+Accessory Power: +16
+Grants +29 Defense while burning.
+Trial of Blue Flames 29
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+LEGENDARY ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge,neu
+SOUL_CAMPFIRE_TALISMAN_1,SOUL_CAMPFIRE_TALISMAN_1,Soul Campfire Initiate Badge I,item,Event Items,,1,,minecraft:skull,,NONE,"Accessory Power: +3
+Grants +2 Defense while burning.
+Trial of Blue Flames 2
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge,neu
+SOUL_CAMPFIRE_TALISMAN_2,SOUL_CAMPFIRE_TALISMAN_2,Soul Campfire Initiate Badge II,item,Event Items,,1,,minecraft:skull,,NONE,"Accessory Power: +3
+Grants +3 Defense while burning.
+Trial of Blue Flames 3
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge,neu
+SOUL_CAMPFIRE_TALISMAN_3,SOUL_CAMPFIRE_TALISMAN_3,Soul Campfire Initiate Badge III,item,Event Items,,1,,minecraft:skull,,NONE,"Accessory Power: +3
+Grants +4 Defense while burning.
+Trial of Blue Flames 4
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge,neu
+SOUL_CAMPFIRE_TALISMAN_13,SOUL_CAMPFIRE_TALISMAN_13,Soul Campfire Scion Badge I,item,Event Items,,1,EPIC,minecraft:skull,,NONE,"Accessory Power: +12
+Grants +14 Defense while burning.
+Trial of Blue Flames 14
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge,neu
+SOUL_CAMPFIRE_TALISMAN_14,SOUL_CAMPFIRE_TALISMAN_14,Soul Campfire Scion Badge II,item,Event Items,,1,EPIC,minecraft:skull,,NONE,"Accessory Power: +12
+Grants +15 Defense while burning.
+Trial of Blue Flames 15
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge,neu
+SOUL_CAMPFIRE_TALISMAN_15,SOUL_CAMPFIRE_TALISMAN_15,Soul Campfire Scion Badge III,item,Event Items,,1,EPIC,minecraft:skull,,NONE,"Accessory Power: +12
+Grants +16 Defense while burning.
+Trial of Blue Flames 16
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge,neu
+SOUL_CAMPFIRE_TALISMAN_16,SOUL_CAMPFIRE_TALISMAN_16,Soul Campfire Scion Badge IV,item,Event Items,,1,EPIC,minecraft:skull,,NONE,"Accessory Power: +12
+Grants +17 Defense while burning.
+Trial of Blue Flames 17
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge,neu
+SOUL_CAMPFIRE_TALISMAN_17,SOUL_CAMPFIRE_TALISMAN_17,Soul Campfire Scion Badge V,item,Event Items,,1,EPIC,minecraft:skull,,NONE,"Accessory Power: +12
+Grants +18 Defense while burning.
+Trial of Blue Flames 18
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge,neu
+SOUL_CAMPFIRE_TALISMAN_18,SOUL_CAMPFIRE_TALISMAN_18,Soul Campfire Scion Badge VI,item,Event Items,,1,EPIC,minecraft:skull,,NONE,"Accessory Power: +12
+Grants +19 Defense while burning.
+Trial of Blue Flames 19
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge,neu
+SOUL_CAMPFIRE_TALISMAN_19,SOUL_CAMPFIRE_TALISMAN_19,Soul Campfire Scion Badge VII,item,Event Items,,1,EPIC,minecraft:skull,,NONE,"Accessory Power: +12
+Grants +20 Defense while burning.
+Trial of Blue Flames 20
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge,neu
+SOUL_CAMPFIRE_TALISMAN_20,SOUL_CAMPFIRE_TALISMAN_20,Soul Campfire Scion Badge VIII,item,Event Items,,1,EPIC,minecraft:skull,,NONE,"Accessory Power: +12
+Grants +21 Defense while burning.
+Trial of Blue Flames 21
+""Fire guy!""
+* Soulbound *
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Soul_Campfire_Badge,neu
+VOTER_BADGE_SUPREME,VOTER_BADGE_SUPREME,Supreme Voter's Badge,item,Event Items,,1,EPIC,minecraft:skull,,NONE,"Accessory Power: +12
+Grants +12 votes in Mayor Elections.
+* Co-op Soulbound *
+Works while in Accessory Bag!
+EPIC ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Supreme_Voter%27s_Badge,neu
+TOKEN_OF_THE_CENTURY,TOKEN_OF_THE_CENTURY,Token of the Century,item,Event Items,,1,UNCOMMON,minecraft:skull,,NONE,"Right-click to view recipes!
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Token_of_the_Century,neu
+TROPHY_LINE,TROPHY_LINE,Trophy Line,item,Event Items,fishing,1,RARE,minecraft:paper,,NONE,"Grants +5 Trophy Chance.
+Talk to Roddy in the Backwater
+Bayou to apply this Line to a Fishing
+Rod.
+❣ Requires Fishing Skill 20.
+❣ Requires Lotus Collection IX.
+RARE ROD PART",,TODO,https://hypixelskyblock.minecraft.wiki/w/Trophy_Line,neu
+TUNGSTEN_KEY,TUNGSTEN_KEY,Tungsten Key,item,Event Items,mining,1,EPIC,minecraft:paper,,NONE,"Can be used to open backpacks with
+a Tungsten lock held by Frozen
+Corpses in the Glacite Mineshafts.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Tungsten_Key,neu
+UMBER_KEY,UMBER_KEY,Umber Key,item,Event Items,mining,1,EPIC,minecraft:deadbush,,NONE,"Can be used to open backpacks with
+an Umber lock held by Frozen
+Corpses in the Glacite Mineshafts.
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Umber_Key,neu
+UNFULFILLED_JERRYSEED,UNFULFILLED_JERRYSEED,Unfulfilled Jerryseed,item,Event Items,"event,farming",1,,minecraft:skull,,NONE,"A special seed from Jerry himself!
+However it's missing something...
+* Co-op Soulbound *
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Unfulfilled_Jerryseed,neu
+UNRIPE_JERRYSEED,UNRIPE_JERRYSEED,Unripe Jerryseed,item,Event Items,"event,farming",1,,minecraft:skull,,NONE,"Untouched. Unworthy, It yearns for
+something... beneath it.
+This item can be reforged!
+* Co-op Soulbound *
+RARE SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Unripe_Jerryseed,neu
+VOTER_BADGE_VIP,VOTER_BADGE_VIP,VIP Voter's Badge,item,Event Items,mining,1,UNCOMMON,minecraft:skull,,NONE,"Accessory Power: +5
+Grants +6 votes in Mayor Elections.
+Complete 5 more unique Mayor Visitor
+offers to tier up!
+* Co-op Soulbound *
+Works while in Accessory Bag!
+UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/VIP_Voter%27s_Badge,neu
+VOTER_BADGE,VOTER_BADGE,Voter's Badge,item,Event Items,mining,1,COMMON,minecraft:skull,,NONE,"Accessory Power: +3
+Grants +3 votes in Mayor Elections.
+Complete 3 more unique Mayor Visitor
+offers to tier up!
+* Co-op Soulbound *
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Voter%27s_Badge,neu
+JERRY_RUNE;3,JERRY_RUNE,◆ Jerry Rune III,item,Event Items,event,1,,minecraft:skull,,NONE,"Requires level 4
+Weapons
+It's Jerrys all the way down.
+Apply this rune to weapons at the
+Runic Pedestal!
+COMMON COSMETIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Jerry_Rune,neu

@@ -1,0 +1,741 @@
+id,base_id,name_en,kind,category,tags,variants,tier,itemid,ru_name,name_status,lore_en,ru_lore,lore_status,wiki_url,source
+PET_ITEM_ALL_SKILLS_BOOST_COMMON,PET_ITEM_ALL_SKILLS_BOOST_COMMON,All Skills Exp Boost,item,Pet Items,pet,1,,minecraft:diamond,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Gives +10% pet exp for all skills.
+Right-click on your summoned pet to
+give it this item!
+COMMON PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/All_Skills_Exp_Boost,neu
+PET_ITEM_ALL_SKILLS_BOOST_EPIC,PET_ITEM_ALL_SKILLS_BOOST_EPIC,All Skills Exp Boost,item,Pet Items,,1,EPIC,DIAMOND,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/All_Skills_Exp_Boost,api
+PET_ITEM_ALL_SKILLS_BOOST_LEGENDARY,PET_ITEM_ALL_SKILLS_BOOST_LEGENDARY,All Skills Exp Boost,item,Pet Items,,1,LEGENDARY,DIAMOND,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/All_Skills_Exp_Boost,api
+PET_ITEM_ALL_SKILLS_BOOST_RARE,PET_ITEM_ALL_SKILLS_BOOST_RARE,All Skills Exp Boost,item,Pet Items,,1,RARE,DIAMOND,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/All_Skills_Exp_Boost,api
+PET_ITEM_ALL_SKILLS_BOOST_UNCOMMON,PET_ITEM_ALL_SKILLS_BOOST_UNCOMMON,All Skills Exp Boost,item,Pet Items,,1,UNCOMMON,DIAMOND,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/All_Skills_Exp_Boost,api
+PET_ITEM_BIG_TEETH_COMMON,PET_ITEM_BIG_TEETH_COMMON,Big Teeth,item,Pet Items,pet,1,,minecraft:ghast_tear,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Grants +5 Crit Chance.
+Right-click on your summoned pet to
+give it this item!
+COMMON PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Big_Teeth,neu
+PET_ITEM_BIG_TEETH_UNCOMMON,PET_ITEM_BIG_TEETH_UNCOMMON,Big Teeth,item,Pet Items,,1,UNCOMMON,GHAST_TEAR,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Big_Teeth,api
+PET_ITEM_BIG_TEETH_RARE,PET_ITEM_BIG_TEETH_RARE,Big Teeth,item,Pet Items,,1,RARE,GHAST_TEAR,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Big_Teeth,api
+PET_ITEM_BIG_TEETH_EPIC,PET_ITEM_BIG_TEETH_EPIC,Big Teeth,item,Pet Items,,1,EPIC,GHAST_TEAR,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Big_Teeth,api
+PET_ITEM_BIG_TEETH_LEGENDARY,PET_ITEM_BIG_TEETH_LEGENDARY,Big Teeth,item,Pet Items,,1,LEGENDARY,GHAST_TEAR,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Big_Teeth,api
+BIGGER_TEETH,BIGGER_TEETH,Bigger Teeth,item,Pet Items,pet,1,UNCOMMON,minecraft:ghast_tear,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Grants +10 Crit Chance.
+Right-click on your summoned pet to
+give it this item!
+UNCOMMON PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bigger_Teeth,neu
+PET_ITEM_BINGO_BOOSTER,PET_ITEM_BINGO_BOOSTER,Bingo Booster,item,Pet Items,"event,pet",1,,minecraft:rabbit_foot,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Doubles the efficiency of the
+Lucky Looting perk of your
+Bingo Pet.
+Right-click on your summoned pet to
+apply this skin!
+EPIC PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bingo_Booster,neu
+BROWN_BANDANA,BROWN_BANDANA,Brown Bandana,item,Pet Items,"farming,pet",1,EPIC,minecraft:skull,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Gain +0.2 Bonus Pest Chance for
+every Pest Bestiary tier unlocked.
+Right-click on your summoned pet to
+give it this item!
+EPIC PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Brown_Bandana,neu
+PET_ITEM_BUBBLEGUM,PET_ITEM_BUBBLEGUM,Bubblegum,item,Pet Items,pet,1,RARE,minecraft:skull,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Your pet fuses its power with placed
+Deployables to give them 2x duration.
+Right-click on your summoned pet to
+give it this item!
+RARE PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bubblegum,neu
+BURNT_TEXTS,BURNT_TEXTS,Burnt Texts,item,Pet Items,"fishing,pet",1,LEGENDARY,minecraft:skull,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Grants +5 Double Hook Chance, but
+reduces your  Fishing Speed by 50.
+Right-click on your summoned pet to
+give it this item!
+LEGENDARY PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Burnt_Texts,neu
+PET_ITEM_CHOCOLATE_SYRINGE,PET_ITEM_CHOCOLATE_SYRINGE,Chocolate Syringe,item,Pet Items,pet,1,MYTHIC,minecraft:skull,,NONE,"Use at Kat to upgrade Rabbit Pets to
+Mythic rarity.
+MYTHIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Chocolate_Syringe,neu
+PET_ITEM_COMBAT_SKILL_BOOST_UNCOMMON,PET_ITEM_COMBAT_SKILL_BOOST_UNCOMMON,Uncommon Combat Growth Boost,item,Pet Items,pet,1,UNCOMMON,minecraft:iron_sword,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Gives +30% pet exp for Combat.
+Right-click on your summoned pet to
+give it this item!
+UNCOMMON PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Uncommon_Combat_Growth_Boost,neu
+PET_ITEM_COMBAT_SKILL_BOOST_RARE,PET_ITEM_COMBAT_SKILL_BOOST_RARE,Rare Combat Growth Boost,item,Pet Items,pet,1,RARE,minecraft:iron_sword,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Gives +40% pet exp for Combat.
+Right-click on your summoned pet to
+give it this item!
+RARE PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rare_Combat_Growth_Boost,neu
+PET_ITEM_COMBAT_SKILL_BOOST_EPIC,PET_ITEM_COMBAT_SKILL_BOOST_EPIC,Epic Combat Growth Boost,item,Pet Items,pet,1,EPIC,minecraft:iron_sword,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Gives +50% pet exp for Combat.
+Right-click on your summoned pet to
+give it this item!
+EPIC PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Epic_Combat_Growth_Boost,neu
+PET_ITEM_COMBAT_SKILL_BOOST_COMMON,PET_ITEM_COMBAT_SKILL_BOOST_COMMON,Common Combat Growth Boost,item,Pet Items,pet,1,,minecraft:iron_sword,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Gives +20% pet exp for Combat.
+Right-click on your summoned pet to
+give it this item!
+COMMON PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Common_Combat_Growth_Boost,neu
+PET_ITEM_COMBAT_SKILL_BOOST_LEGENDARY,PET_ITEM_COMBAT_SKILL_BOOST_LEGENDARY,Legendary Combat Growth Boost,item,Pet Items,,1,LEGENDARY,IRON_SWORD,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Legendary_Combat_Growth_Boost,api
+CRETAN_URN,CRETAN_URN,Cretan Urn,item,Pet Items,pet,1,EPIC,minecraft:skull,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Grants +5 Pet Luck.
+Right-click on your summoned pet to
+give it this item!
+EPIC PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Cretan_Urn,neu
+CROCHET_TIGER_PLUSHIE,CROCHET_TIGER_PLUSHIE,Crochet Tiger Plushie,item,Pet Items,pet,1,EPIC,minecraft:skull,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Grants +35 Attack Speed.
+Right-click on your summoned pet to
+give it this item!
+EPIC PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Crochet_Tiger_Plushie,neu
+CONTRABAND,CONTRABAND,Drone Mod: Contraband,item,Pet Items,"fishing,pet",1,EPIC,minecraft:paper,,NONE,"Consumable
+Can be applied to Precursor Drone
+to grant it +7.5 Sea Creature
+Chance and unlock the Contraband
+perk.
+Contraband
+When Fishing, catching a Sea
+Creature has a 0.1-10% chance to
+also give you Treasure.
+Chances scale with pet level.
+Right-click on your summoned
+Precursor Drone to give it this item!
+EPIC PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Drone_Mod:_Contraband,neu
+GRUNGLE,GRUNGLE,Drone Mod: Grungle,item,Pet Items,"foraging,pet",1,EPIC,minecraft:paper,,NONE,"Consumable
+Can be applied to Precursor Drone
+to grant it +50 Foraging Fortune
+and unlock the Grungle perk.
+Grungle
+When Foraging, you can now ONLY
+throw your Foraging Axe, but the
+Throwing Axe Penalty is reduced by
+0-100%.
+Chances scale with pet level.
+Right-click on your summoned
+Precursor Drone to give it this item!
+EPIC PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Drone_Mod:_Grungle,neu
+MINING_OFF_CAMERA,MINING_OFF_CAMERA,Drone Mod: Mining Off Camera,item,Pet Items,"mining,pet",1,EPIC,minecraft:paper,,NONE,"Consumable
+Can be applied to Precursor Drone
+to grant it +75 Mining Fortune and
+unlock the Mining Off Camera perk.
+Mining Off Camera
+When Mining, each collection
+progress grants a 0.0005-0.005%
+chance to drop a random enchanted
+mining item.
+Chances scale with pet level.
+Right-click on your summoned
+Precursor Drone to give it this item!
+EPIC PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Drone_Mod:_Mining_Off_Camera,neu
+DWARF_TURTLE_SHELMET,DWARF_TURTLE_SHELMET,Dwarf Turtle Shelmet,item,Pet Items,pet,1,EPIC,minecraft:skull,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Grants +10 True Defense and
+makes the pet's owner immune to
+knockback.
+Right-click on your summoned pet to
+give it this item!
+EPIC PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Dwarf_Turtle_Shelmet,neu
+EDIBLE_SEAWEED,EDIBLE_SEAWEED,Edible Seaweed,item,Pet Items,"fishing,pet",1,RARE,minecraft:skull,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Grants +10 Fishing Speed.
+Right-click on your summoned pet to
+give it this item!
+RARE PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Edible_Seaweed,neu
+PET_ITEM_EXP_SHARE,PET_ITEM_EXP_SHARE,Exp Share,item,Pet Items,pet,1,EPIC,minecraft:yellow_flower,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+While equipped in an Exp Share slot
+this pet gains +15% Exp Share rate.
+Right-click on your summoned pet to
+give it this item!
+EPIC PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Exp_Share,neu
+PET_ITEM_EXP_SHARE_DROP,PET_ITEM_EXP_SHARE_DROP,Exp Share Core,item,Pet Items,"mining,pet",1,EPIC,minecraft:dye,,NONE,"Used to craft the Exp Share pet item.
+Right-click to view recipes!
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Exp_Share_Core,neu
+PET_ITEM_FARMING_SKILL_BOOST_UNCOMMON,PET_ITEM_FARMING_SKILL_BOOST_UNCOMMON,Uncommon Farming Growth Boost,item,Pet Items,"farming,pet",1,UNCOMMON,minecraft:iron_hoe,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Gives +30% pet exp for Farming.
+Right-click on your summoned pet to
+give it this item!
+UNCOMMON PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Uncommon_Farming_Growth_Boost,neu
+PET_ITEM_FARMING_SKILL_BOOST_RARE,PET_ITEM_FARMING_SKILL_BOOST_RARE,Rare Farming Growth Boost,item,Pet Items,"farming,pet",1,RARE,minecraft:iron_hoe,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Gives +40% pet exp for Farming.
+Right-click on your summoned pet to
+give it this item!
+RARE PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rare_Farming_Growth_Boost,neu
+PET_ITEM_FARMING_SKILL_BOOST_EPIC,PET_ITEM_FARMING_SKILL_BOOST_EPIC,Epic Farming Growth Boost,item,Pet Items,"farming,pet",1,EPIC,minecraft:iron_hoe,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Gives +50% pet exp for Farming.
+Right-click on your summoned pet to
+give it this item!
+EPIC PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Epic_Farming_Growth_Boost,neu
+PET_ITEM_FARMING_SKILL_BOOST_COMMON,PET_ITEM_FARMING_SKILL_BOOST_COMMON,Common Farming Growth Boost,item,Pet Items,"farming,pet",1,,minecraft:iron_hoe,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Gives +20% pet exp for Farming.
+Right-click on your summoned pet to
+give it this item!
+COMMON PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Common_Farming_Growth_Boost,neu
+PET_ITEM_FARMING_SKILL_BOOST_LEGENDARY,PET_ITEM_FARMING_SKILL_BOOST_LEGENDARY,Legendary Farming Growth Boost,item,Pet Items,,1,LEGENDARY,IRON_HOE,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Legendary_Farming_Growth_Boost,api
+PET_ITEM_FISHING_SKILL_BOOST_UNCOMMON,PET_ITEM_FISHING_SKILL_BOOST_UNCOMMON,Uncommon Fishing Growth Boost,item,Pet Items,"fishing,pet",1,UNCOMMON,minecraft:fish,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Gives +30% pet exp for Fishing.
+Right-click on your summoned pet to
+give it this item!
+UNCOMMON PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Uncommon_Fishing_Growth_Boost,neu
+PET_ITEM_FISHING_SKILL_BOOST_RARE,PET_ITEM_FISHING_SKILL_BOOST_RARE,Rare Fishing Growth Boost,item,Pet Items,"fishing,pet",1,RARE,minecraft:fish,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Gives +40% pet exp for Fishing.
+Right-click on your summoned pet to
+give it this item!
+RARE PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rare_Fishing_Growth_Boost,neu
+PET_ITEM_FISHING_SKILL_BOOST_EPIC,PET_ITEM_FISHING_SKILL_BOOST_EPIC,Epic Fishing Growth Boost,item,Pet Items,"fishing,pet",1,EPIC,minecraft:fish,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Gives +50% pet exp for Fishing.
+Right-click on your summoned pet to
+give it this item!
+EPIC PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Epic_Fishing_Growth_Boost,neu
+PET_ITEM_FISHING_SKILL_BOOST_COMMON,PET_ITEM_FISHING_SKILL_BOOST_COMMON,Common Fishing Growth Boost,item,Pet Items,"fishing,pet",1,,minecraft:fish,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Gives +20% pet exp for Fishing.
+Right-click on your summoned pet to
+give it this item!
+COMMON PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Common_Fishing_Growth_Boost,neu
+PET_ITEM_FISHING_SKILL_BOOST_LEGENDARY,PET_ITEM_FISHING_SKILL_BOOST_LEGENDARY,Legendary Fishing Growth Boost,item,Pet Items,,1,LEGENDARY,RAW_FISH,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Legendary_Fishing_Growth_Boost,api
+PET_ITEM_FLYING_PIG,PET_ITEM_FLYING_PIG,Flying Pig,item,Pet Items,pet,1,RARE,minecraft:feather,,NONE,"Consumed on use
+This pet item may only be used on a
+Pig pet.
+Grants +40 Potato Fortune and
++20 Speed.
+Right-click on your summoned pet to
+give it this item!
+RARE PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Flying_Pig,neu
+PET_ITEM_FORAGING_SKILL_BOOST_UNCOMMON,PET_ITEM_FORAGING_SKILL_BOOST_UNCOMMON,Uncommon Foraging Growth Boost,item,Pet Items,"foraging,pet",1,UNCOMMON,minecraft:iron_axe,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Gives +30% pet exp for Foraging.
+Right-click on your summoned pet to
+give it this item!
+UNCOMMON PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Uncommon_Foraging_Growth_Boost,neu
+PET_ITEM_FORAGING_SKILL_BOOST_RARE,PET_ITEM_FORAGING_SKILL_BOOST_RARE,Rare Foraging Growth Boost,item,Pet Items,"foraging,pet",1,RARE,minecraft:iron_axe,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Gives +40% pet exp for Foraging.
+Right-click on your summoned pet to
+give it this item!
+RARE PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rare_Foraging_Growth_Boost,neu
+PET_ITEM_FORAGING_SKILL_BOOST_EPIC,PET_ITEM_FORAGING_SKILL_BOOST_EPIC,Epic Foraging Growth Boost,item,Pet Items,"foraging,pet",1,EPIC,minecraft:iron_axe,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Gives +50% pet exp for Foraging.
+Right-click on your summoned pet to
+give it this item!
+EPIC PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Epic_Foraging_Growth_Boost,neu
+PET_ITEM_FORAGING_SKILL_BOOST_COMMON,PET_ITEM_FORAGING_SKILL_BOOST_COMMON,Common Foraging Growth Boost,item,Pet Items,"foraging,pet",1,,minecraft:iron_axe,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Gives +20% pet exp for Foraging.
+Right-click on your summoned pet to
+give it this item!
+COMMON PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Common_Foraging_Growth_Boost,neu
+PET_ITEM_FORAGING_SKILL_BOOST_LEGENDARY,PET_ITEM_FORAGING_SKILL_BOOST_LEGENDARY,Legendary Foraging Growth Boost,item,Pet Items,,1,LEGENDARY,IRON_AXE,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Legendary_Foraging_Growth_Boost,api
+FOUR_EYED_FISH,FOUR_EYED_FISH,Four-Eyed Fish,item,Pet Items,"fishing,pet",1,EPIC,minecraft:skull,,NONE,"Consumed on use
+This pet item may only be used on a
+Griffin pet.
+Gain +2,000 coins when digging up
+any Griffin Burrow.
+Grants +13 Magic Find and +55
+Defense.
+Right-click on your summoned pet to
+give it this item!
+EPIC PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Four-Eyed_Fish,neu
+GIANT_SLOTH_CLAW,GIANT_SLOTH_CLAW,Giant Sloth Claw,item,Pet Items,pet,1,LEGENDARY,minecraft:paper,,NONE,"Use at Kat to upgrade Sloth Pets
+from Epic to Legendary.
+LEGENDARY PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Giant_Sloth_Claw,neu
+GOLD_CLAWS,GOLD_CLAWS,Gold Claws,item,Pet Items,pet,1,UNCOMMON,minecraft:gold_ingot,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Increases the pet's  Crit Damage
+by 50% and  Crit Chance by 50%.
+Right-click on your summoned pet to
+give it this item!
+UNCOMMON PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Gold_Claws,neu
+GRANDMAS_KNITTING_NEEDLE,GRANDMAS_KNITTING_NEEDLE,Grandma's Knitting Needle,item,Pet Items,"pet,rift",1,RARE,minecraft:stick,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Can be applied to Grandma Wolf pets.
+Grants +5%  Magic Find when
+getting a combo of 50 or above.
+Right-click on your summoned pet to
+give it this item!
+X Rift-Transferable X
+RARE PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Grandma%27s_Knitting_Needle,neu
+PET_ITEM_HARDENED_SCALES_UNCOMMON,PET_ITEM_HARDENED_SCALES_UNCOMMON,Diamond Scales,item,Pet Items,pet,1,UNCOMMON,minecraft:prismarine_crystals,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Grants +25 Defense.
+Right-click on your summoned pet to
+give it this item!
+UNCOMMON PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Diamond_Scales,neu
+PET_ITEM_HARDENED_SCALES_COMMON,PET_ITEM_HARDENED_SCALES_COMMON,Diamond Scales,item,Pet Items,,1,,PRISMARINE_CRYSTALS,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Diamond_Scales,api
+PET_ITEM_HARDENED_SCALES_RARE,PET_ITEM_HARDENED_SCALES_RARE,Diamond Scales,item,Pet Items,,1,RARE,PRISMARINE_CRYSTALS,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Diamond_Scales,api
+PET_ITEM_HARDENED_SCALES_EPIC,PET_ITEM_HARDENED_SCALES_EPIC,Diamond Scales,item,Pet Items,,1,EPIC,PRISMARINE_CRYSTALS,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Diamond_Scales,api
+PET_ITEM_HARDENED_SCALES_LEGENDARY,PET_ITEM_HARDENED_SCALES_LEGENDARY,Diamond Scales,item,Pet Items,,1,LEGENDARY,PRISMARINE_CRYSTALS,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Diamond_Scales,api
+HEPHAESTUS_PLUSHIE,HEPHAESTUS_PLUSHIE,Hephaestus Plushie,item,Pet Items,pet,1,LEGENDARY,minecraft:skull,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Grants +50 Attack Speed.
+Right-click on your summoned pet to
+give it this item!
+LEGENDARY PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hephaestus_Plushie,neu
+HEPHAESTUS_REMEDIES,HEPHAESTUS_REMEDIES,Hephaestus Remedies,item,Pet Items,pet,1,LEGENDARY,minecraft:skull,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Increases this pet's  Strength by
+100%.
+Right-click on your summoned pet to
+give it this item!
+LEGENDARY PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hephaestus_Remedies,neu
+HEPHAESTUS_SHELMET,HEPHAESTUS_SHELMET,Hephaestus Shelmet,item,Pet Items,pet,1,LEGENDARY,minecraft:skull,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Grants +20 True Defense and
+makes the pet's owner immune to
+knockback.
+Right-click on your summoned pet to
+give it this item!
+LEGENDARY PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hephaestus_Shelmet,neu
+HEPHAESTUS_SOUVENIR,HEPHAESTUS_SOUVENIR,Hephaestus Souvenir,item,Pet Items,"fishing,pet",1,LEGENDARY,minecraft:skull,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Grants +10 Sea Creature Chance.
+Right-click on your summoned pet to
+give it this item!
+LEGENDARY PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hephaestus_Souvenir,neu
+HEPHAESTUS_URN,HEPHAESTUS_URN,Hephaestus Urn,item,Pet Items,pet,1,LEGENDARY,minecraft:skull,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Grants +10 Pet Luck.
+Right-click on your summoned pet to
+give it this item!
+LEGENDARY PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hephaestus_Urn,neu
+PET_ITEM_IRON_CLAWS_COMMON,PET_ITEM_IRON_CLAWS_COMMON,Iron Claws,item,Pet Items,pet,1,,minecraft:iron_ingot,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Increases the pet's  Crit Damage
+by 40% and  Crit Chance by 40%.
+Right-click on your summoned pet to
+give it this item!
+COMMON PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Iron_Claws,neu
+PET_ITEM_IRON_CLAWS_EPIC,PET_ITEM_IRON_CLAWS_EPIC,Iron Claws,item,Pet Items,,1,EPIC,IRON_INGOT,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Iron_Claws,api
+PET_ITEM_IRON_CLAWS_UNCOMMON,PET_ITEM_IRON_CLAWS_UNCOMMON,Iron Claws,item,Pet Items,,1,UNCOMMON,IRON_INGOT,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Iron_Claws,api
+PET_ITEM_IRON_CLAWS_LEGENDARY,PET_ITEM_IRON_CLAWS_LEGENDARY,Iron Claws,item,Pet Items,,1,LEGENDARY,IRON_INGOT,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Iron_Claws,api
+PET_ITEM_IRON_CLAWS_RARE,PET_ITEM_IRON_CLAWS_RARE,Iron Claws,item,Pet Items,,1,RARE,IRON_INGOT,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Iron_Claws,api
+PET_ITEM_TOY_JERRY,PET_ITEM_TOY_JERRY,Jerry 3D Glasses,item,Pet Items,"event,pet",1,MYTHIC,minecraft:skull,,NONE,"Use at Kat to upgrade Jerry Pets to
+Mythic rarity.
+MYTHIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Jerry_3D_Glasses,neu
+LARGE_SLOTH_CLAW,LARGE_SLOTH_CLAW,Large Sloth Claw,item,Pet Items,pet,1,EPIC,minecraft:paper,,NONE,"Use at Kat to upgrade Sloth Pets
+from Rare to Epic.
+EPIC PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Large_Sloth_Claw,neu
+LOTUS_CROWN,LOTUS_CROWN,Lotus Crown,item,Pet Items,"mining,pet",1,LEGENDARY,minecraft:skull,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Trophies are +10% more likely to be
+DIAMOND.
+Right-click on your summoned pet to
+give it this item!
+A splendid, yet tiny crown; just
+about the right size for your pet!
+LEGENDARY PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Lotus_Crown,neu
+PET_ITEM_LUCKY_CLOVER,PET_ITEM_LUCKY_CLOVER,Lucky Clover,item,Pet Items,pet,1,EPIC,minecraft:waterlily,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Grants +7 Magic Find and +7
+Overbloom.
+Right-click on your summoned pet to
+give it this item!
+EPIC PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Lucky_Clover,neu
+PET_ITEM_LUCKY_CLOVER_DROP,PET_ITEM_LUCKY_CLOVER_DROP,Lucky Clover Core,item,Pet Items,"mining,pet",1,EPIC,minecraft:dye,,NONE,"Used to craft the Lucky Clover pet
+item.
+Right-click to view recipes!
+EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Lucky_Clover_Core,neu
+MEDIUM_SLOTH_CLAW,MEDIUM_SLOTH_CLAW,Medium Sloth Claw,item,Pet Items,pet,1,RARE,minecraft:paper,,NONE,"Use at Kat to upgrade Sloth Pets
+from Uncommon to Rare.
+RARE PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Medium_Sloth_Claw,neu
+PET_ITEM_MINING_SKILL_BOOST_UNCOMMON,PET_ITEM_MINING_SKILL_BOOST_UNCOMMON,Uncommon Mining Growth Boost,item,Pet Items,"mining,pet",1,UNCOMMON,minecraft:iron_pickaxe,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Gives +30% pet exp for Mining.
+Right-click on your summoned pet to
+give it this item!
+UNCOMMON PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Uncommon_Mining_Growth_Boost,neu
+PET_ITEM_MINING_SKILL_BOOST_RARE,PET_ITEM_MINING_SKILL_BOOST_RARE,Rare Mining Growth Boost,item,Pet Items,"mining,pet",1,RARE,minecraft:iron_pickaxe,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Gives +40% pet exp for Mining.
+Right-click on your summoned pet to
+give it this item!
+RARE PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rare_Mining_Growth_Boost,neu
+PET_ITEM_MINING_SKILL_BOOST_COMMON,PET_ITEM_MINING_SKILL_BOOST_COMMON,Common Mining Growth Boost,item,Pet Items,"mining,pet",1,,minecraft:iron_pickaxe,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Gives +20% pet exp for Mining.
+Right-click on your summoned pet to
+give it this item!
+COMMON PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Common_Mining_Growth_Boost,neu
+PET_ITEM_MINING_SKILL_BOOST_LEGENDARY,PET_ITEM_MINING_SKILL_BOOST_LEGENDARY,Legendary Mining Growth Boost,item,Pet Items,,1,LEGENDARY,IRON_PICKAXE,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Legendary_Mining_Growth_Boost,api
+PET_ITEM_MINING_SKILL_BOOST_EPIC,PET_ITEM_MINING_SKILL_BOOST_EPIC,Epic Mining Growth Boost,item,Pet Items,,1,EPIC,IRON_PICKAXE,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Epic_Mining_Growth_Boost,api
+POIGNANT_LUCKY_CLOVER,POIGNANT_LUCKY_CLOVER,Poignant Lucky Clover,item,Pet Items,pet,1,LEGENDARY,minecraft:paper,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Grants +13 Magic Find and +13
+Overbloom.
+Right-click on your summoned pet to
+give it this item!
+LEGENDARY PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Poignant_Lucky_Clover,neu
+PET_ITEM_PURE_MITHRIL_GEM,PET_ITEM_PURE_MITHRIL_GEM,Pure Mithril Gem,item,Pet Items,"mining,pet",1,MYTHIC,minecraft:skull,,NONE,"Use at Kat to upgrade Mithril Golem
+Pets to Mythic rarity.
+MYTHIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pure_Mithril_Gem,neu
+PET_ITEM_QUICK_CLAW,PET_ITEM_QUICK_CLAW,Quick Claw,item,Pet Items,"mining,pet",1,LEGENDARY,minecraft:skull,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Every 2 pet levels, you gain +1
+Mining Speed and +1 Mining Fortune.
+Right-click on your summoned pet to
+give it this item!
+LEGENDARY PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Quick_Claw,neu
+REAPER_GEM,REAPER_GEM,Reaper Gem,item,Pet Items,pet,1,LEGENDARY,minecraft:skull,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Gain 8 Ferocity for 5s on kill.
+Right-click on your summoned pet to
+give it this item!
+* Co-op Soulbound *
+LEGENDARY PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Reaper_Gem,neu
+REINFORCED_SCALES,REINFORCED_SCALES,Reinforced Scales,item,Pet Items,pet,1,RARE,minecraft:prismarine_crystals,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Grants +40 Defense.
+Right-click on your summoned pet to
+give it this item!
+RARE PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Reinforced_Scales,neu
+RUBBER_SNORKEL,RUBBER_SNORKEL,Rubber Snorkel,item,Pet Items,"foraging,pet",1,RARE,minecraft:paper,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Grants 5 Respiration, doubled while
+on Foraging Islands.
+Right-click on your summoned pet to
+give it this item!
+RARE PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rubber_Snorkel,neu
+PET_ITEM_SADDLE,PET_ITEM_SADDLE,Saddle,item,Pet Items,pet,1,UNCOMMON,minecraft:saddle,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Grants +30 Speed.
+Right-click on your summoned pet to
+give it this item!
+UNCOMMON PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Saddle,neu
+SERRATED_CLAWS,SERRATED_CLAWS,Serrated Claws,item,Pet Items,pet,1,RARE,minecraft:prismarine_shard,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Grants +25 Crit Damage.
+Right-click on your summoned pet to
+give it this item!
+RARE PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Serrated_Claws,neu
+PET_ITEM_SHARPENED_CLAWS_UNCOMMON,PET_ITEM_SHARPENED_CLAWS_UNCOMMON,Sharpened Claws,item,Pet Items,pet,1,UNCOMMON,minecraft:prismarine_shard,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Grants +15 Crit Damage.
+Right-click on your summoned pet to
+give it this item!
+UNCOMMON PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Sharpened_Claws,neu
+PET_ITEM_SHARPENED_CLAWS_LEGENDARY,PET_ITEM_SHARPENED_CLAWS_LEGENDARY,Sharpened Claws,item,Pet Items,,1,LEGENDARY,PRISMARINE_SHARD,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Sharpened_Claws,api
+PET_ITEM_SHARPENED_CLAWS_RARE,PET_ITEM_SHARPENED_CLAWS_RARE,Sharpened Claws,item,Pet Items,,1,RARE,PRISMARINE_SHARD,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Sharpened_Claws,api
+PET_ITEM_SHARPENED_CLAWS_COMMON,PET_ITEM_SHARPENED_CLAWS_COMMON,Sharpened Claws,item,Pet Items,,1,,PRISMARINE_SHARD,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Sharpened_Claws,api
+PET_ITEM_SHARPENED_CLAWS_EPIC,PET_ITEM_SHARPENED_CLAWS_EPIC,Sharpened Claws,item,Pet Items,,1,EPIC,PRISMARINE_SHARD,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Sharpened_Claws,api
+SMALL_SLOTH_CLAW,SMALL_SLOTH_CLAW,Small Sloth Claw,item,Pet Items,pet,1,UNCOMMON,minecraft:paper,,NONE,"Use at Kat to upgrade Sloth Pets
+from Common to Uncommon.
+UNCOMMON PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Small_Sloth_Claw,neu
+SNAKE_EYES,SNAKE_EYES,Snake Eyes,item,Pet Items,pet,1,LEGENDARY,minecraft:skull,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Grants +1.1 Treasure Chance.
+Right-click on your summoned pet to
+give it this item!
+LEGENDARY PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Snake_Eyes,neu
+PET_ITEM_SPOOKY_CUPCAKE,PET_ITEM_SPOOKY_CUPCAKE,Spooky Cupcake,item,Pet Items,"event,pet",1,UNCOMMON,minecraft:skull,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Grants +30 Strength and +20
+Speed.
+Right-click on your summoned pet to
+give it this item!
+UNCOMMON PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Spooky_Cupcake,neu
+DEAD_CAT_FOOD,DEAD_CAT_FOOD,Dead Cat Food,item,Pet Items,"foraging,pet,rift",1,RARE,minecraft:cooked_fish,,NONE,"Use on a mythological cat to
+transform this item.
+Pss-pss-pss-pss
+Good cats only!
+X Rift-Transferable X
+RARE PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Dead_Cat_Food,neu
+PET_ITEM_TEXTBOOK,PET_ITEM_TEXTBOOK,Textbook,item,Pet Items,pet,1,LEGENDARY,minecraft:book,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Increases the pet's  Intelligence
+by 100%.
+Right-click on your summoned pet to
+give it this item!
+LEGENDARY PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Textbook,neu
+PET_ITEM_TIER_BOOST,PET_ITEM_TIER_BOOST,Tier Boost,item,Pet Items,pet,1,LEGENDARY,minecraft:hopper,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Boosts the rarity of your pet by 1
+tier!
+Right-click on your summoned pet to
+give it this item!
+LEGENDARY PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Tier_Boost,neu
+PET_ITEM_TIER_BOOST_DROP,PET_ITEM_TIER_BOOST_DROP,Tier Boost Core,item,Pet Items,"mining,pet",1,LEGENDARY,minecraft:dye,,NONE,"Used to craft the Tier Boost pet item.
+Right-click to view recipes!
+LEGENDARY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Tier_Boost_Core,neu
+PET_ITEM_TITANIUM_MINECART,PET_ITEM_TITANIUM_MINECART,Titanium Minecart,item,Pet Items,"mining,pet",1,RARE,minecraft:skull,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Grants +33.3 Mining Fortune while
+mining Titanium Ore.
+Right-click on your summoned pet to
+give it this item!
+RARE PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Titanium_Minecart,neu
+UNALLOYED_SPEED,UNALLOYED_SPEED,Unalloyed Speed,item,Pet Items,pet,1,EPIC,minecraft:skull,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Grants +50 Max Speed Cap.
+Right-click on your summoned pet to
+give it this item!
+EPIC PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Unalloyed_Speed,neu
+PET_ITEM_VAMPIRE_FANG,PET_ITEM_VAMPIRE_FANG,Vampire Fang,item,Pet Items,pet,1,MYTHIC,minecraft:ghast_tear,,NONE,"Use at Kat to upgrade Bat Pets to
+Mythic rarity.
+MYTHIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Vampire_Fang,neu
+WASHED_UP_SOUVENIR,WASHED_UP_SOUVENIR,Washed-up Souvenir,item,Pet Items,"fishing,pet",1,EPIC,minecraft:skull,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Grants +5 Sea Creature Chance.
+Right-click on your summoned pet to
+give it this item!
+EPIC PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Washed-Up_Souvenir,neu
+WINDING_IVY,WINDING_IVY,Winding Ivy,item,Pet Items,"foraging,pet",1,RARE,minecraft:paper,,NONE,"Consumed on use
+Pet Items can boost pets in many
+powerful ways! A pet can only hold
+one Pet Item, but you can swap it at
+any time!
+The pet must be visible to apply the item!
+Grants +10 Sweep.
+Right-click on your summoned pet to
+give it this item!
+RARE PET ITEM",,TODO,https://hypixelskyblock.minecraft.wiki/w/Winding_Ivy,neu
+REDSTONE_REPULSOR,REDSTONE_REPULSOR,Redstone Repulsor,item,Pet Items,new_2026_12_08,1,RARE,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Redstone_Repulsor,api
+ENDLESS_BUSHEL,ENDLESS_BUSHEL,Endless Bushel,item,Pet Items,new_2026_12_08,1,UNCOMMON,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Endless_Bushel,api
+ORE_LASER,ORE_LASER,Ore Laser,item,Pet Items,new_2026_12_08,1,UNCOMMON,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Ore_Laser,api
+GUARDIAN_SPIRIT_STONE,GUARDIAN_SPIRIT_STONE,Guardian Spirit Stone,item,Pet Items,new_2026_12_08,1,LEGENDARY,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Guardian_Spirit_Stone,api
+LARGE_DOLPHIN_CHARM,LARGE_DOLPHIN_CHARM,Large Dolphin Charm,item,Pet Items,new_2026_12_08,1,EPIC,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Large_Dolphin_Charm,api
+MEDIUM_DOLPHIN_CHARM,MEDIUM_DOLPHIN_CHARM,Medium Dolphin Charm,item,Pet Items,new_2026_12_08,1,RARE,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Medium_Dolphin_Charm,api
+SMALL_DOLPHIN_CHARM,SMALL_DOLPHIN_CHARM,Small Dolphin Charm,item,Pet Items,new_2026_12_08,1,UNCOMMON,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Small_Dolphin_Charm,api
+MASSIVE_DOLPHIN_CHARM,MASSIVE_DOLPHIN_CHARM,Massive Dolphin Charm,item,Pet Items,new_2026_12_08,1,MYTHIC,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Massive_Dolphin_Charm,api
+GIANT_DOLPHIN_CHARM,GIANT_DOLPHIN_CHARM,Giant Dolphin Charm,item,Pet Items,new_2026_12_08,1,LEGENDARY,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Giant_Dolphin_Charm,api

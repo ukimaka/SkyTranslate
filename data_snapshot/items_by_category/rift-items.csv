@@ -1,0 +1,427 @@
+id,base_id,name_en,kind,category,tags,variants,tier,itemid,ru_name,name_status,lore_en,ru_lore,lore_status,wiki_url,source
+FACTION_RABBIT_ALLEY,FACTION_RABBIT_ALLEY,Alley,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a City Faction Rabbit!
+Grants +1 Chocolate and 0.002x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+COMMON RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_ANCHOR,FACTION_RABBIT_ANCHOR,Anchor,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a Beach Faction Rabbit!
+Grants +2 Chocolate and 0.003x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+UNCOMMON RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_ASTER,FACTION_RABBIT_ASTER,Aster,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a Country Faction Rabbit!
+Grants +4 Chocolate and 0.004x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+RARE RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_AVALANCHE,FACTION_RABBIT_AVALANCHE,Avalanche,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a Mountain Faction Rabbit!
+Grants +10 Chocolate and 0.005x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+EPIC RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+BINGO_RIFT_TALISMAN,BINGO_RIFT_TALISMAN,Bingo Rift Talisman,item,Rift Items,"event,rift",1,,minecraft:skull,,NONE,"While on a Bingo profile, you may join
+the Rift at no cost.
+* Soulbound *
+Works while in Accessory Bag!
+COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bingo_Rift_Talisman,neu
+FACTION_RABBIT_CANYON,FACTION_RABBIT_CANYON,Canyon,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a Mountain Faction Rabbit!
+Grants +2 Chocolate and 0.003x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+UNCOMMON RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_CHASM,FACTION_RABBIT_CHASM,Chasm,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a Mountain Faction Rabbit!
+Grants +1 Chocolate and 0.002x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+COMMON RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_CLOVER,FACTION_RABBIT_CLOVER,Clover,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a Country Faction Rabbit!
+Grants +2 Chocolate and 0.003x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+UNCOMMON RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_COBBLE,FACTION_RABBIT_COBBLE,Cobble,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a City Faction Rabbit!
+Grants +1 Chocolate and 0.002x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+COMMON RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_COCONUT,FACTION_RABBIT_COCONUT,Coconut,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a Beach Faction Rabbit!
+Grants +4 Chocolate and 0.004x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+RARE RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_CRAG,FACTION_RABBIT_CRAG,Crag,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a Mountain Faction Rabbit!
+Grants +4 Chocolate and 0.004x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+RARE RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_DAISY,FACTION_RABBIT_DAISY,Daisy,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a Country Faction Rabbit!
+Grants +1 Chocolate and 0.002x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+COMMON RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_DUNE,FACTION_RABBIT_DUNE,Dune,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a Beach Faction Rabbit!
+Grants +10 Chocolate and 0.005x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+EPIC RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_EAGLE,FACTION_RABBIT_EAGLE,Eagle,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a Mountain Faction Rabbit!
+Grants +4 Chocolate and 0.004x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+RARE RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+SKYBLOCK_ENIGMA_SOUL,SKYBLOCK_ENIGMA_SOUL,Enigma Soul (Rift),item,Rift Items,rift,1,,minecraft:skull,,NONE,"Used for NEU NPC-Shops
+a SPECIAL a",,TODO,https://hypixelskyblock.minecraft.wiki/w/Enigma_Soul,neu
+SKYBLOCK_FLY,SKYBLOCK_FLY,Fly (Rift),item,Rift Items,rift,1,,minecraft:skull,,NONE,"Used for NEU NPC-Shops
+Can be collected with the
+Turbomax Vacuum Cleaner.
+a SPECIAL a",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fly,neu
+FACTION_RABBIT_GLACIER,FACTION_RABBIT_GLACIER,Glacier,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a Mountain Faction Rabbit!
+Grants +1 Chocolate and 0.002x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+COMMON RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_GRAFFITI,FACTION_RABBIT_GRAFFITI,Graffiti,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a City Faction Rabbit!
+Grants +2 Chocolate and 0.003x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+UNCOMMON RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_GRANITE,FACTION_RABBIT_GRANITE,Granite,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a Mountain Faction Rabbit!
+Grants +1 Chocolate and 0.002x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+COMMON RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_HAYBALE,FACTION_RABBIT_HAYBALE,Haybale,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a Country Faction Rabbit!
+Grants +1 Chocolate and 0.002x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+COMMON RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_HAZEL,FACTION_RABBIT_HAZEL,Hazel,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a Country Faction Rabbit!
+Grants +1 Chocolate and 0.002x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+COMMON RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_HORIZON,FACTION_RABBIT_HORIZON,Horizon,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a Mountain Faction Rabbit!
+Grants +0.02x Chocolate per second
+to your Chocolate Factory.
+Right click to add to your Factory!
+LEGENDARY RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_ICEFUR,FACTION_RABBIT_ICEFUR,Icefur,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a Mountain Faction Rabbit!
+Grants +2 Chocolate and 0.003x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+UNCOMMON RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_IRIS,FACTION_RABBIT_IRIS,Iris,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a Country Faction Rabbit!
+Grants +4 Chocolate and 0.004x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+RARE RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_JUNIPER,FACTION_RABBIT_JUNIPER,Juniper,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a Country Faction Rabbit!
+Grants +10 Chocolate and 0.005x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+EPIC RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_LAGOON,FACTION_RABBIT_LAGOON,Lagoon,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a Beach Faction Rabbit!
+Grants +2 Chocolate and 0.003x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+UNCOMMON RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_LAVENDER,FACTION_RABBIT_LAVENDER,Lavender,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a Country Faction Rabbit!
+Grants +10 Chocolate and 0.005x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+EPIC RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_MARIGOLD,FACTION_RABBIT_MARIGOLD,Marigold,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a Country Faction Rabbit!
+Grants +2 Chocolate and 0.003x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+UNCOMMON RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_MAYOR,FACTION_RABBIT_MAYOR,Mayor,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a City Faction Rabbit!
+Grants +0.02x Chocolate per second
+to your Chocolate Factory.
+Right click to add to your Factory!
+LEGENDARY RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_MINISTER,FACTION_RABBIT_MINISTER,Minister,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a City Faction Rabbit!
+Grants +10 Chocolate and 0.005x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+EPIC RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_MISTRAL,FACTION_RABBIT_MISTRAL,Mistral,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a Mountain Faction Rabbit!
+Grants +1 Chocolate and 0.002x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+COMMON RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_MOCKTAIL,FACTION_RABBIT_MOCKTAIL,Mocktail,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a Beach Faction Rabbit!
+Grants +2 Chocolate and 0.003x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+UNCOMMON RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_MOSS,FACTION_RABBIT_MOSS,Moss,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a Country Faction Rabbit!
+Grants +2 Chocolate and 0.003x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+UNCOMMON RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_NECTAR,FACTION_RABBIT_NECTAR,Nectar,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a Country Faction Rabbit!
+Grants +2 Chocolate and 0.003x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+UNCOMMON RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_NEON,FACTION_RABBIT_NEON,Neon,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a City Faction Rabbit!
+Grants +10 Chocolate and 0.005x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+EPIC RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_OASIS,FACTION_RABBIT_OASIS,Oasis,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a Beach Faction Rabbit!
+Grants +4 Chocolate and 0.004x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+RARE RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_PALM,FACTION_RABBIT_PALM,Palm,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a Beach Faction Rabbit!
+Grants +1 Chocolate and 0.002x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+COMMON RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_PEON,FACTION_RABBIT_PEON,Peon,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a City Faction Rabbit!
+Grants +1 Chocolate and 0.002x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+COMMON RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+RIFT_WIZARD_TOWER_PORTAL,RIFT_WIZARD_TOWER_PORTAL,Portal to The Rift,item,Rift Items,rift,1,,minecraft:skull,,NONE,"Placing this item on your private
+island will create a portal to The Rift
+for you to use whenever you want!
+The portal will spawn facing you on
+the block you click on.
+COMMON PORTAL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Portal_to_The_Rift,neu
+REED_BOAT,REED_BOAT,Rift Boat,item,Rift Items,rift,1,UNCOMMON,minecraft:boat,,NONE,"Built by Reed, who turns out to
+be a bit of a scammer.
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rift_Boat,neu
+RIFT_NECKLACE_OUTSIDE,RIFT_NECKLACE_OUTSIDE,Rift Necklace,item,Rift Items,"farming,mining,rift",1,COMMON,minecraft:skull,,NONE,"Health: +150
+Defense: +30
+Strength: +25
+Intelligence: +85
+Magic Find: +8
+Combat Wisdom: +1
+Farming Wisdom: +1
+Enchanting Wisdom: +1
+A very powerful piece of equipment
+originating from the Rift Dimension.
+Becomes more powerful as you fill
+the Rift Gallery.
+Secured: 8/8 Timecharms
+Right-click to equip!
+This item can be reforged!
+* Soulbound *
+LEGENDARY NECKLACE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rift_Necklace,neu
+RIFT_NECKLACE_INSIDE,RIFT_NECKLACE_INSIDE,Rift Necklace,item,Rift Items,"mining,rift",1,MYTHIC,minecraft:paper,,NONE,"Rift Time: +380s
+Hearts: +1
+Rift Damage: +1
+Intelligence: +10
+Speed: +6
+Mana Regen: +25%
+The most powerful necklace ever
+created by Elise MDCCCXIV.
+Becomes more powerful as you fill
+the Rift Gallery.
+Secured: 8/8 Timecharms
+Right-click to equip!
+* Soulbound *
+MYTHIC NECKLACE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rift_Necklace,neu
+RIFT_PRISM,RIFT_PRISM,Rift Prism,item,Rift Items,rift,1,RARE,minecraft:skull,,NONE,"Accessory Power: +8
+While in your accessory bag, you may join the
+Rift at no cost.
+Talk with Erihann in the Wizard Tower
+of the Hub to consume this
+accessory.
+X Rift-Transferable X
+Works while in Accessory Bag!
+RARE ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rift_Prism,neu
+RIFTWART_ROOTS,RIFTWART_ROOTS,Riftwart Roots,item,Rift Items,rift,1,UNCOMMON,minecraft:nether_wart,,NONE,"Do not eat.
+UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Riftwart_Roots,neu
+FACTION_RABBIT_ROOT,FACTION_RABBIT_ROOT,Root,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a Country Faction Rabbit!
+Grants +1 Chocolate and 0.002x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+COMMON RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_ROSEBUD,FACTION_RABBIT_ROSEBUD,Rosebud,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a Country Faction Rabbit!
+Grants +0.02x Chocolate per second
+to your Chocolate Factory.
+Right click to add to your Factory!
+LEGENDARY RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_SANDY,FACTION_RABBIT_SANDY,Sandy,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a Beach Faction Rabbit!
+Grants +1 Chocolate and 0.002x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+COMMON RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_SCREE,FACTION_RABBIT_SCREE,Scree,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a Mountain Faction Rabbit!
+Grants +2 Chocolate and 0.003x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+UNCOMMON RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_SEABUN,FACTION_RABBIT_SEABUN,Seabun,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a Beach Faction Rabbit!
+Grants +2 Chocolate and 0.003x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+UNCOMMON RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_SEASHELL,FACTION_RABBIT_SEASHELL,Seashell,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a Beach Faction Rabbit!
+Grants +1 Chocolate and 0.002x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+COMMON RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_SHORTCUT,FACTION_RABBIT_SHORTCUT,Shortcut,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a City Faction Rabbit!
+Grants +4 Chocolate and 0.004x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+RARE RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_SILO,FACTION_RABBIT_SILO,Silo,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a Country Faction Rabbit!
+Grants +4 Chocolate and 0.004x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+RARE RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+SKYBLOCK_SILVERFISH,SKYBLOCK_SILVERFISH,Silverfish (Rift),item,Rift Items,"fishing,rift",1,,minecraft:skull,,NONE,"Used for NEU NPC-Shops
+Can be collected with the
+Turbomax Vacuum Cleaner.
+a SPECIAL a",,TODO,https://hypixelskyblock.minecraft.wiki/w/Silverfish,neu
+FACTION_RABBIT_SKYRISE,FACTION_RABBIT_SKYRISE,Skyrise,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a City Faction Rabbit!
+Grants +2 Chocolate and 0.003x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+UNCOMMON RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_SPEEDY,FACTION_RABBIT_SPEEDY,Speedy,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a City Faction Rabbit!
+Grants +1 Chocolate and 0.002x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+COMMON RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+SKYBLOCK_SPIDER,SKYBLOCK_SPIDER,Spider (Rift),item,Rift Items,rift,1,,minecraft:skull,,NONE,"Used for NEU NPC-Shops
+Can be collected with the
+Turbomax Vacuum Cleaner.
+a SPECIAL a",,TODO,https://hypixelskyblock.minecraft.wiki/w/Spider,neu
+FACTION_RABBIT_SPLASH,FACTION_RABBIT_SPLASH,Splash,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a Beach Faction Rabbit!
+Grants +1 Chocolate and 0.002x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+COMMON RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_STARFISH,FACTION_RABBIT_STARFISH,Starfish,item,Rift Items,fishing,1,,minecraft:skull,,NONE,"This is a Beach Faction Rabbit!
+Grants +4 Chocolate and 0.004x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+RARE RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_SUBWAY,FACTION_RABBIT_SUBWAY,Subway,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a City Faction Rabbit!
+Grants +1 Chocolate and 0.002x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+COMMON RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_SUMMIT,FACTION_RABBIT_SUMMIT,Summit,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a Mountain Faction Rabbit!
+Grants +10 Chocolate and 0.005x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+EPIC RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_SUNSET,FACTION_RABBIT_SUNSET,Sunset,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a Beach Faction Rabbit!
+Grants +0.02x Chocolate per second
+to your Chocolate Factory.
+Right click to add to your Factory!
+LEGENDARY RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_SURF,FACTION_RABBIT_SURF,Surf,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a Beach Faction Rabbit!
+Grants +10 Chocolate and 0.005x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+EPIC RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_TAN,FACTION_RABBIT_TAN,Tan,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a Beach Faction Rabbit!
+Grants +1 Chocolate and 0.002x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+COMMON RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_TAXI,FACTION_RABBIT_TAXI,Taxi,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a City Faction Rabbit!
+Grants +4 Chocolate and 0.004x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+RARE RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_TIMBER,FACTION_RABBIT_TIMBER,Timber,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a Mountain Faction Rabbit!
+Grants +1 Chocolate and 0.002x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+COMMON RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_TRAFFIC,FACTION_RABBIT_TRAFFIC,Traffic,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a City Faction Rabbit!
+Grants +2 Chocolate and 0.003x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+UNCOMMON RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_TUNDRA,FACTION_RABBIT_TUNDRA,Tundra,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a Mountain Faction Rabbit!
+Grants +4 Chocolate and 0.004x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+RARE RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_TUNNEL,FACTION_RABBIT_TUNNEL,Tunnel,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a City Faction Rabbit!
+Grants +2 Chocolate and 0.003x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+UNCOMMON RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_TWIGY,FACTION_RABBIT_TWIGY,Twigy,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a Country Faction Rabbit!
+Grants +1 Chocolate and 0.002x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+COMMON RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_VALLEY,FACTION_RABBIT_VALLEY,Valley,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a Mountain Faction Rabbit!
+Grants +2 Chocolate and 0.003x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+UNCOMMON RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
+FACTION_RABBIT_WALKER,FACTION_RABBIT_WALKER,Walker,item,Rift Items,,1,,minecraft:skull,,NONE,"This is a City Faction Rabbit!
+Grants +4 Chocolate and 0.004x
+Chocolate per second to your
+Chocolate Factory.
+Right click to add to your Factory!
+RARE RABBIT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Faction_Rabbits,neu
