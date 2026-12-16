@@ -1,0 +1,26 @@
+# Local data — живёт в отдельном репозитории SkyTranslate-data
+/data/
+/backups/
+/screenshots/
+
+# Внутренние заметки и агентские файлы
+/AGENT_DIARY.md
+/.secrets/
+
+# Сборка
+/.gradle/
+/build/
+/run/
+/dist/
+*.log
+*.iml
+
+# IDE
+/.idea/
+/.vscode/
+/.fleet/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
