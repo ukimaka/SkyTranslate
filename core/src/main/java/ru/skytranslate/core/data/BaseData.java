@@ -29,6 +29,9 @@ public final class BaseData {
 	/** Нормализованная английская строка lore -> русская (ручные lore-строки). */
 	public final Map<String, String> loreLines = new LinkedHashMap<>();
 	public final List<GlossaryTerm> glossary = new ArrayList<>();
+	private List<GlossaryTerm> glossaryBase = null;
+	/** Пользовательские перекрытия терминов (normalized en -> ru); база stats/abilities не изменяется. */
+	private final Map<String, String> userTermOverrides = new LinkedHashMap<>();
 	public final Map<String, String> vanillaAliases = new LinkedHashMap<>();
 	public final List<PatternEntry> patterns = new ArrayList<>();
 	/** Список KEEP-терминов, отсортированный по длине (для маскирования). */
@@ -67,18 +70,27 @@ public final class BaseData {
 	}
 
 	public String lookupStat(String en) {
-		return stats.get(TextNormalizer.normalizeKey(en));
+		String k = TextNormalizer.normalizeKey(en);
+		String u = userTermOverrides.get(k);
+		return u != null ? u : stats.get(k);
 	}
 
 	public String lookupAbility(String raw) {
 		String k = TextNormalizer.normalizeKey(raw);
+		String u = userTermOverrides.get(k);
+		if (u != null) return u;
 		String v = abilities.get(k);
 		if (v != null) return v;
 		// «Ability: Name  RIGHT CLICK» и похожие заголовки: ищем самое длинное вхождение имени.
+		String best = null;
+		int bestLen = 0;
 		for (Map.Entry<String, String> e : abilities.entrySet()) {
-			if (!e.getKey().isEmpty() && k.contains(e.getKey())) return e.getValue();
+			if (!e.getKey().isEmpty() && k.contains(e.getKey()) && e.getKey().length() > bestLen) { best = e.getValue(); bestLen = e.getKey().length(); }
 		}
-		return null;
+		for (Map.Entry<String, String> e : userTermOverrides.entrySet()) {
+			if (!e.getKey().isEmpty() && k.contains(e.getKey()) && e.getKey().length() > bestLen) { best = e.getValue(); bestLen = e.getKey().length(); }
+		}
+		return best;
 	}
 
 	public String lookupUi(String en) {
@@ -98,6 +110,78 @@ public final class BaseData {
 			if (TextNormalizer.normalizeKey(keep).equals(k)) return true;
 		}
 		return false;
+	}
+
+	/**
+	 * Наложить пользовательский слой глоссария поверх базы (без изменения CSV).
+	 * Пользовательский термин перекрывает одноимённый базовый, влияет на точные строки, подсказки терминов,
+	 * KEEP-маскирование и ручные статы/способности. Вызывать после загрузки базы и после каждого изменения.
+	 */
+	public void applyUserGlossary(java.util.List<UserGlossaryTerm> userTerms) {
+		if (glossaryBase == null) glossaryBase = new ArrayList<>(glossary);
+		glossary.clear();
+		glossary.addAll(glossaryBase);
+		userTermOverrides.clear();
+		if (userTerms == null || userTerms.isEmpty()) {
+			rebuildTermIndex();
+			return;
+		}
+		java.util.Map<String, UserGlossaryTerm> overrides = new LinkedHashMap<>();
+		for (UserGlossaryTerm t : userTerms) {
+			if (t == null || t.termEn() == null || t.termEn().isBlank()) continue;
+			overrides.put(TextNormalizer.normalizeKey(t.termEn()), t);
+		}
+		if (overrides.isEmpty()) { rebuildTermIndex(); return; }
+		glossary.removeIf(g -> g != null && overrides.containsKey(TextNormalizer.normalizeKey(g.termEn())));
+		for (UserGlossaryTerm u : overrides.values()) {
+			glossary.add(new GlossaryTerm(u.termEn(), u.termRu(), "USER", u.keep(), u.notes()));
+			String k = TextNormalizer.normalizeKey(u.termEn());
+			if (!u.keep() && !u.termRu().isBlank()) userTermOverrides.put(k, u.termRu());
+		}
+		glossary.sort(java.util.Comparator.comparing(t -> t.termEn() == null ? "" : t.termEn().toLowerCase(Locale.ROOT)));
+		rebuildTermIndex();
+	}
+
+	/** Пересобрать keepTerms/pretranslatedTerms/pretranslatedExact из текущего глоссария, статов, способностей и ручных имён. */
+	public void rebuildTermIndex() {
+		List<String> keep = new ArrayList<>();
+		for (GlossaryTerm t : glossary) {
+			if (t.keep() && t.termEn() != null && !t.termEn().isBlank()) keep.add(t.termEn());
+		}
+		keep.sort(java.util.Comparator.comparingInt(String::length).reversed());
+		keepTerms = keep;
+		Map<String, String> pre = new java.util.HashMap<>();
+		for (Map.Entry<String, String> e : abilities.entrySet()) {
+			if (e.getKey().length() >= 3 && e.getValue() != null && !e.getValue().isBlank()) pre.putIfAbsent(e.getKey(), e.getValue());
+		}
+		for (Map.Entry<String, String> e : stats.entrySet()) {
+			if (e.getKey().length() >= 3 && e.getValue() != null && !e.getValue().isBlank()) pre.putIfAbsent(e.getKey(), e.getValue());
+		}
+		for (GlossaryTerm t : glossary) {
+			if (t.keep() || t.termEn() == null || t.termRu() == null || t.termRu().isBlank()) continue;
+			String st = t.status() == null ? "" : t.status().trim().toUpperCase(Locale.ROOT);
+			if (!(st.equals("APPROVED") || st.equals("MANUAL") || st.equals("USER") || st.isEmpty())) continue;
+			String k = TextNormalizer.normalizeKey(t.termEn());
+			if (k.length() >= 3) pre.putIfAbsent(k, t.termRu());
+		}
+		for (ItemEntry e : byName.values()) {
+			if (e.isNameManual() && e.ruName != null && !e.ruName.isBlank()) {
+				String k = TextNormalizer.normalizeKey(e.nameEn);
+				if (k.length() >= 4) pre.putIfAbsent(k, e.ruName);
+			}
+		}
+		// Пользовательские термины — последними, чтобы перекрывать базовые, статы/способности и ручные имена.
+		for (Map.Entry<String, String> e : userTermOverrides.entrySet()) {
+			if (e.getKey().length() >= 2 && e.getValue() != null && !e.getValue().isBlank()) pre.put(e.getKey(), e.getValue());
+		}
+		List<Map.Entry<String, String>> preList = new ArrayList<>(pre.entrySet());
+		preList.sort((a, b) -> {
+			int c = Integer.compare(b.getKey().length(), a.getKey().length());
+			return c != 0 ? c : a.getKey().compareTo(b.getKey());
+		});
+		pretranslatedTerms = preList;
+		pretranslatedExact.clear();
+		pretranslatedExact.putAll(pre);
 	}
 
 	/** Русский перевод, если строка целиком совпадает с ручным термином (не зависит от склонения). */

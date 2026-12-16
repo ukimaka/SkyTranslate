@@ -1,5 +1,7 @@
 package ru.skytranslate.core.cache;
 
+import ru.skytranslate.core.data.UserGlossaryTerm;
+
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
@@ -28,6 +30,7 @@ public final class TranslationStore implements AutoCloseable {
 	private final Path dbPath;
 	private final Connection conn;
 	private final Map<String, StoredTranslation> memory = new ConcurrentHashMap<>();
+	private final Map<String, UserGlossaryTerm> userGlossary = new ConcurrentHashMap<>();
 	private final Object writeLock = new Object();
 	private boolean closed;
 
@@ -83,8 +86,66 @@ public final class TranslationStore implements AutoCloseable {
 			st.execute("CREATE TABLE IF NOT EXISTS meta (key TEXT PRIMARY KEY, value TEXT NOT NULL)");
 			st.execute("CREATE TABLE IF NOT EXISTS wiki_pages (title_key TEXT PRIMARY KEY, title TEXT NOT NULL, extract TEXT NOT NULL, url TEXT NOT NULL, fetched_at INTEGER NOT NULL)");
 			st.execute("CREATE TABLE IF NOT EXISTS wiki_search (query_key TEXT PRIMARY KEY, results_json TEXT NOT NULL, fetched_at INTEGER NOT NULL)");
+			st.execute("CREATE TABLE IF NOT EXISTS glossary_user (term_key TEXT PRIMARY KEY, term_en TEXT NOT NULL, term_ru TEXT NOT NULL, keep INTEGER NOT NULL DEFAULT 0, notes TEXT, updated_at INTEGER NOT NULL)");
 		}
 		loadAll();
+		loadUserGlossary();
+	}
+
+	private void loadUserGlossary() {
+		try (Statement st = conn.createStatement(); ResultSet rs = st.executeQuery("SELECT term_en, term_ru, keep, notes FROM glossary_user")) {
+			while (rs.next()) {
+				UserGlossaryTerm t = new UserGlossaryTerm(rs.getString(1), rs.getString(2), rs.getInt(3) != 0, rs.getString(4));
+				if (!t.termEn().isBlank()) userGlossary.put(t.termEn().toLowerCase(Locale.ROOT), t);
+			}
+		} catch (SQLException ignored) { }
+	}
+
+	public List<UserGlossaryTerm> userGlossaryAll() {
+		List<UserGlossaryTerm> out = new ArrayList<>(userGlossary.values());
+		out.sort(Comparator.comparing(t -> t.termEn().toLowerCase(Locale.ROOT)));
+		return out;
+	}
+
+	public UserGlossaryTerm userGlossaryGet(String termEn) {
+		if (termEn == null) return null;
+		return userGlossary.get(termEn.trim().toLowerCase(Locale.ROOT));
+	}
+
+	public synchronized boolean putUserGlossary(UserGlossaryTerm t) {
+		if (t == null || t.termEn().isBlank()) return false;
+		String key = t.termEn().toLowerCase(Locale.ROOT);
+		long now = System.currentTimeMillis() / 1000L;
+		synchronized (writeLock) {
+			try (PreparedStatement ps = conn.prepareStatement("INSERT INTO glossary_user(term_key,term_en,term_ru,keep,notes,updated_at) VALUES(?,?,?,?,?,?) ON CONFLICT(term_key) DO UPDATE SET term_en=excluded.term_en, term_ru=excluded.term_ru, keep=excluded.keep, notes=excluded.notes, updated_at=excluded.updated_at")) {
+				ps.setString(1, key);
+				ps.setString(2, t.termEn());
+				ps.setString(3, t.termRu());
+				ps.setInt(4, t.keep() ? 1 : 0);
+				ps.setString(5, t.notes());
+				ps.setLong(6, now);
+				ps.executeUpdate();
+				userGlossary.put(key, t);
+				return true;
+			} catch (SQLException e) {
+				return false;
+			}
+		}
+	}
+
+	public synchronized boolean deleteUserGlossary(String termEn) {
+		if (termEn == null) return false;
+		String key = termEn.trim().toLowerCase(Locale.ROOT);
+		synchronized (writeLock) {
+			try (PreparedStatement ps = conn.prepareStatement("DELETE FROM glossary_user WHERE term_key=?")) {
+				ps.setString(1, key);
+				boolean ok = ps.executeUpdate() > 0;
+				userGlossary.remove(key);
+				return ok;
+			} catch (SQLException e) {
+				return false;
+			}
+		}
 	}
 
 	private void loadAll() throws SQLException {

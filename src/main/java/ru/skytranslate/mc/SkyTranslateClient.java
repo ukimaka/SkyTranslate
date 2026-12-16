@@ -85,6 +85,7 @@ public final class SkyTranslateClient {
 				base.dataVersion, base.itemsByName.size(), base.abilities.size(), base.stats.size(), base.glossary.size());
 		Path modDir = gameDir.resolve("skytranslate");
 		store = new TranslationStore(modDir.resolve("skytranslate.db"), modDir.resolve("native"));
+		base.applyUserGlossary(store.userGlossaryAll());
 		LlmClient llm = new LlmClient(config, configManager::resolveApiKey);
 		service = new TranslationService(base, store, config, llm);
 		chat = new ChatManager(this);
@@ -191,6 +192,7 @@ public final class SkyTranslateClient {
 	public void reloadBase() throws Exception {
 		DataResources.Loaded loaded = DataResources.load(configDir);
 		this.base = loaded.data();
+		if (this.store != null) this.base.applyUserGlossary(this.store.userGlossaryAll());
 		if (this.service != null) this.service.reloadBase(this.base);
 		reloadRuntimePrompt();
 	}

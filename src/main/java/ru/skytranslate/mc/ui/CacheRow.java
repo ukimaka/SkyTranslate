@@ -15,14 +15,20 @@ public final class CacheRow extends AbstractWidget {
 	private final String source;
 	private final String translation;
 	private final boolean user;
+	private final String badge;
 	private final BooleanSupplier selected;
 	private final Runnable action;
 
 	public CacheRow(int x, int y, int width, String source, String translation, boolean user, BooleanSupplier selected, Runnable action) {
+		this(x, y, width, source, translation, user, user ? "ручн." : "LLM", selected, action);
+	}
+
+	public CacheRow(int x, int y, int width, String source, String translation, boolean user, String badge, BooleanSupplier selected, Runnable action) {
 		super(x, y, width, 34, Component.empty());
 		this.source = source == null ? "" : source;
 		this.translation = translation == null ? "" : translation;
 		this.user = user;
+		this.badge = badge == null ? "" : badge;
 		this.selected = selected;
 		this.action = action;
 	}
@@ -47,9 +53,8 @@ public final class CacheRow extends AbstractWidget {
 		g.fill(x, y + height - 1, x + width, y + height, 0xFF20242D);
 		String src = trim(font, source.replace('\n', ' '), width - 46);
 		g.text(font, src, x + 8, y + 5, Theme.TEXT, false);
-		String badge = user ? "ручн." : "LLM";
-		int bw = font.width(badge);
-		g.text(font, badge, x + width - bw - 6, y + 5, user ? Theme.GREEN : Theme.TEXT_MUTED, false);
+		int bw = font.width(this.badge);
+		g.text(font, this.badge, x + width - bw - 6, y + 5, user ? Theme.GREEN : Theme.TEXT_MUTED, false);
 		String tr = trim(font, translation.replace('\n', ' '), width - 16);
 		g.text(font, tr, x + 8, y + 18, Theme.TEXT_DIM, false);
 	}

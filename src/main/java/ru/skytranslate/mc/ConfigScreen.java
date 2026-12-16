@@ -487,7 +487,11 @@ public final class ConfigScreen extends Screen {
 
 	private void buildGlossary() {
 		section("Глоссарий базы");
-		info("Терминов", "APPROVED/ручные термины защищаются при переводе; KEEP-термины не переводятся. Редактирование глоссария из игры появится позже.");
+		info("Терминов", "APPROVED/ручные термины защищаются при переводе; KEEP-термины не переводятся. Пользовательские термины хранятся в SQLite поверх базы и не меняют CSV.");
+		action("Редактор глоссария", "Поиск, просмотр базы и пользовательских терминов, добавление/правка/удаление перекрытий. Изменения применяются сразу.", 100, "Открыть", () -> {
+			Minecraft mc = Minecraft.getInstance();
+			if (mc != null) mc.setScreenAndShow(new GlossaryEditorScreen(client));
+		});
 		int shown = 0;
 		for (GlossaryTerm t : client.base().glossary) {
 			if (t.termEn() == null || t.termEn().isBlank()) continue;
