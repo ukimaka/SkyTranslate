@@ -127,6 +127,33 @@ public final class BaseValidator {
 		}
 		if (!gProblems.isEmpty()) warnings.add("Глоссарий (" + gProblems.size() + "): " + sample(gProblems));
 
+		// 5b. Расхождения между ручными статами/способностями и глоссарием (одно EN — разные RU).
+		Map<String, GlossaryTerm> approvedGlossary = new HashMap<>();
+		for (GlossaryTerm t : b.glossary) {
+			if (t == null || t.termEn() == null || t.termEn().isBlank() || t.keep()) continue;
+			String st = t.status() == null ? "" : t.status().trim().toUpperCase(Locale.ROOT);
+			if (!(st.equals("APPROVED") || st.equals("MANUAL") || st.equals("USER"))) continue;
+			if (t.termRu() == null || t.termRu().isBlank()) continue;
+			approvedGlossary.putIfAbsent(TextNormalizer.normalizeKey(t.termEn()), t);
+		}
+		List<String> statGlossaryMismatch = new ArrayList<>();
+		for (var e : b.stats.entrySet()) {
+			GlossaryTerm g = approvedGlossary.get(e.getKey());
+			if (g != null && e.getValue() != null && !e.getValue().isBlank() && !g.termRu().trim().equalsIgnoreCase(e.getValue().trim())) {
+				statGlossaryMismatch.add("стат «" + strippedTerm(g.termEn()) + "»: статистика → «" + e.getValue() + "», глоссарий → «" + g.termRu() + "»");
+			}
+		}
+		for (var e : b.abilities.entrySet()) {
+			GlossaryTerm g = approvedGlossary.get(e.getKey());
+			if (g != null && e.getValue() != null && !e.getValue().isBlank() && !g.termRu().trim().equalsIgnoreCase(e.getValue().trim())) {
+				statGlossaryMismatch.add("способность «" + strippedTerm(g.termEn()) + "»: ability_names → «" + e.getValue() + "», глоссарий → «" + g.termRu() + "»");
+			}
+		}
+		if (!statGlossaryMismatch.isEmpty()) {
+			warnings.add("Расхождения статы/способности ↔ глоссарий (" + statGlossaryMismatch.size() + "): " + sample(statGlossaryMismatch)
+					+ ". В tooltip приоритет у SkyBlock_stats.csv/ability_names.csv; глоссарий влияет на LLM-подсказки. Можно согласовать или перекрыть в редакторе глоссария.");
+		}
+
 		// 6. KEEP-термины и итог
 		if (b.keepTerms == null || b.keepTerms.isEmpty()) warnings.add("Нет KEEP-терминов (SkyBlock и т.п.) — проверь glossary_draft.csv");
 		int manualTotal = 0;
@@ -179,6 +206,11 @@ public final class BaseValidator {
 			if (c >= 'A' && c <= 'Z' || c >= 'a' && c <= 'z') return true;
 		}
 		return false;
+	}
+
+	private static String strippedTerm(String term) {
+		if (term == null) return "";
+		return term.trim();
 	}
 
 	private static String sample(List<String> list) {

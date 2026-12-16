@@ -51,6 +51,23 @@ class BaseValidatorTest {
 	}
 
 	@Test
+	void detectsStatAndAbilityMismatchWithGlossary() {
+		BaseData b = new BaseData();
+		b.stats.put("magic find", "Магическое везение");
+		b.abilities.put("pursuit", "Охота за трофеями");
+		b.glossary.add(new GlossaryTerm("Magic Find", "Магическая находка", "APPROVED", false, ""));
+		b.glossary.add(new GlossaryTerm("Pursuit", "Неуловимость", "APPROVED", false, ""));
+		b.glossary.add(new GlossaryTerm("Strength", "Сила", "APPROVED", false, ""));
+		b.stats.put("strength", "Сила");
+		var r = BaseValidator.validate(b);
+		assertEquals(0, r.errors(), r.text());
+		assertTrue(r.text().contains("Расхождения статы/способности ↔ глоссарий (2)"), r.text());
+		assertTrue(r.text().contains("Magic Find"), r.text());
+		assertTrue(r.text().contains("Pursuit"), r.text());
+		assertFalse(r.text().contains("«Strength»"), "совпадающие термины не должны попадать в расхождения");
+	}
+
+	@Test
 	void nullBaseIsReported() {
 		var r = BaseValidator.validate(null);
 		assertEquals(1, r.errors());
