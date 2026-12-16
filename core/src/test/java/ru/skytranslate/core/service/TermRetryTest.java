@@ -28,7 +28,7 @@ class TermRetryTest {
 	@Test
 	void retriesOnceWhenRequiredTermIsReplacedBySynonym(@TempDir Path dir) throws Exception {
 		BaseData base = new BaseData();
-		base.pretranslatedTerms = List.of(Map.entry("greed", "Алчность"));
+		base.pretranslatedTerms = List.of(Map.entry("hyperion", "Гиперион"));
 		Config cfg = new Config();
 		AtomicInteger calls = new AtomicInteger();
 		AtomicReference<String> secondSystem = new AtomicReference<>();
@@ -45,7 +45,7 @@ class TermRetryTest {
 				JsonObject tr = new JsonObject();
 				for (var el : u.getAsJsonArray("items")) {
 					JsonObject it = el.getAsJsonObject();
-					tr.addProperty(it.get("id").getAsString(), n == 1 ? "Жадность помогает" : "Алчность помогает");
+					tr.addProperty(it.get("id").getAsString(), n == 1 ? "Меч помогает" : "Гиперион помогает");
 				}
 				JsonObject root = new JsonObject();
 				JsonObject msg = new JsonObject();
@@ -72,14 +72,14 @@ class TermRetryTest {
 			svc = new TranslationService(base, store, cfg, new LlmClient(cfg, () -> "test-key"));
 			CountDownLatch latch = new CountDownLatch(1);
 			svc.setListener(ev -> latch.countDown());
-			svc.translate(TranslationKind.CHAT_SYSTEM, "Greed helps");
+			svc.translate(TranslationKind.CHAT_SYSTEM, "Hyperion helps");
 			assertTrue(latch.await(10, TimeUnit.SECONDS), "retry should finish; lastError=" + svc.lastError());
 			assertEquals(2, calls.get(), "должен быть ровно один повтор");
 			assertNotNull(secondSystem.get());
-			assertTrue(secondSystem.get().toLowerCase(java.util.Locale.ROOT).contains("greed => алчность"), "в промпте должен быть термин запроса");
+			assertTrue(secondSystem.get().toLowerCase(java.util.Locale.ROOT).contains("hyperion => гиперион"), "в промпте должен быть термин запроса");
 			assertTrue(secondSystem.get().contains("не использованы обязательные термины"), "повторный промпт должен требовать термин");
-			var got = svc.translate(TranslationKind.CHAT_SYSTEM, "Greed helps");
-			assertEquals("Алчность помогает", got.text());
+			var got = svc.translate(TranslationKind.CHAT_SYSTEM, "Hyperion helps");
+			assertEquals("Гиперион помогает", got.text());
 			assertEquals(TranslationService.Origin.LLM, got.origin());
 		} finally {
 			if (svc != null) svc.close();

@@ -53,23 +53,9 @@ public final class LlmPrompt {
 	/** Системный промпт с глоссарием и терминами, реально встретившимися в этом запросе. */
 	public static String systemPrompt(BaseData base, List<TermHint> hints) {
 		StringBuilder b = new StringBuilder(CONTRACT);
-		if (base != null && !base.glossary.isEmpty()) {
-			List<GlossaryTerm> terms = new ArrayList<>(base.glossary);
-			terms.sort(Comparator.comparing(t -> t.termEn().toLowerCase(Locale.ROOT)));
-			b.append("\nГлоссарий (EN => RU; KEEP = не переводить):\n");
-			int count = 0;
-			for (GlossaryTerm t : terms) {
-				if (t.termEn() == null || t.termEn().isBlank()) continue;
-				String st = t.status() == null ? "" : t.status().trim().toUpperCase(Locale.ROOT);
-				if (!(st.equals("APPROVED") || st.equals("MANUAL") || st.isEmpty())) continue;
-				if (t.keep()) {
-					b.append("- ").append(t.termEn()).append(" => KEEP\n");
-				} else if (t.termRu() != null && !t.termRu().isBlank()) {
-					b.append("- ").append(t.termEn()).append(" => ").append(t.termRu()).append('\n');
-				}
-				if (++count >= 140) break;
-			}
-		}
+		// Экономия токенов: полный глоссарий (140 терминов, ~3.3 тыс. символов) раньше уходил в КАЖДЫЙ запрос,
+		// хотя в 99% строк встречается 0–2 термина. Теперь в системный промпт попадают только термины,
+		// реально найденные в тексте батча (hints); остальные при необходимости переводит сама модель.
 		if (hints != null && !hints.isEmpty()) {
 			LinkedHashSet<String> seen = new LinkedHashSet<>();
 			StringBuilder hb = new StringBuilder();

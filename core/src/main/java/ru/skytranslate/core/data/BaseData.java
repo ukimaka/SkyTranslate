@@ -217,9 +217,25 @@ public final class BaseData {
 				int idx = clean.indexOf(en, from);
 				if (idx < 0) break;
 				from = idx + 1;
+				// Не считаем термином кусок команды или URL: /stats, https://...
+				int tokStart = idx;
+				while (tokStart > 0 && !Character.isWhitespace(clean.charAt(tokStart - 1))) tokStart--;
+				int tokEnd = idx + en.length();
+				while (tokEnd < clean.length() && !Character.isWhitespace(clean.charAt(tokEnd))) tokEnd++;
+				String token = clean.substring(tokStart, tokEnd);
+				if (token.startsWith("/") || token.contains("://") || token.startsWith("www.")) continue;
 				int end = idx + en.length();
 				if (idx > 0 && Character.isLetterOrDigit(clean.charAt(idx - 1))) continue;
-				if (end < clean.length() && Character.isLetterOrDigit(clean.charAt(end))) continue;
+				// Разрешаем простые английские окончания: Dragons, Bosses, Kuudra's — только для терминов длиной >= 5,
+				// иначе "End" ложно ловит "Ends in:" и заставляет LLM писать «Край» вместо «Завершится».
+				int realEnd = end;
+				if (en.length() >= 5) {
+					if (clean.startsWith("'s", realEnd)) realEnd += 2;
+					else if (clean.startsWith("es", realEnd) && (realEnd + 2 == clean.length() || !Character.isLetterOrDigit(clean.charAt(realEnd + 2)))) realEnd += 2;
+					else if (clean.startsWith("s", realEnd) && (realEnd + 1 == clean.length() || !Character.isLetterOrDigit(clean.charAt(realEnd + 1)))) realEnd += 1;
+				}
+				if (realEnd == end && end < clean.length() && Character.isLetterOrDigit(clean.charAt(end))) continue;
+				end = realEnd;
 				boolean overlap = false;
 				for (int i = idx; i < end; i++) if (covered[i]) { overlap = true; break; }
 				if (overlap) continue;

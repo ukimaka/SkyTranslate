@@ -1,4 +1,4 @@
-# Соответствие SPEC — SkyTranslate 0.1.0-alpha.1
+# Соответствие SPEC — SkyTranslate 0.1.0-alpha.2
 
 Короткая карта: что из SPEC/PLAN реализовано и проверено, что реализовано частично, что отложено и почему.
 Подробности — в [README.md](README.md), решения — в `AGENT_DIARY.md` (вне репозитория).
@@ -94,12 +94,13 @@
 | --- | --- | --- |
 | `manifest.json`, ZIP, SHA-256, release-ассеты | ✅ | `tools/publish_data.py`; локальные артефакты `dist/data/`; data-репо 2026121603. |
 | Проверка обновлений при запуске/раз в 24 ч | ✅ | `DataUpdater` + `SkyTranslateClient`; локальный релиз-сервер: 1601→1602→1603, бэкап и горячая замена проверены. |
-| Публикация на GitHub и проверка реального обновления | ✅ | Опубликованы: код `v0.1.0-alpha.1` (https://github.com/ukimaka/SkyTranslate/releases/tag/v0.1.0-alpha.1) и база `data-2026121603` (https://github.com/ukimaka/SkyTranslate-data/releases/tag/data-2026121603). Реальное автообновление проверено на GitHub: тестовая сборка 1602 → скачивание `data-2026121603`, SHA-256, бэкап, горячая замена, 1603. |
-| Тесты | ✅ | 18 тестовых классов (core), 45 тестов: база, маскирование, склонения, lore, RAG, приоритеты, REVIEW/KEEP/бюджет, обмен кэшем, валидатор, чат-классификатор, LLM-мок, ванильные названия, пользовательский глоссарий. |
-| Сборка | ✅ | `./gradlew build`; `skytranslate-0.1.0-alpha.1.jar` ~13 МБ. |
-| Релиз мода (GitHub Release/Modrinth/CurseForge) | ✅ | GitHub Release `v0.1.0-alpha.1` опубликован (jar, data ZIP, manifest, SHA256SUMS, RELEASE_NOTES); data-релиз `data-2026121603` опубликован; ассеты и SHA-256 сверены скачиванием. Modrinth/CurseForge не публиковались. |
+| Публикация на GitHub и проверка реального обновления | ✅ | Опубликованы: код `v0.1.0-alpha.1` (https://github.com/ukimaka/SkyTranslate/releases/tag/v0.1.0-alpha.2) и база `data-2026121603` (https://github.com/ukimaka/SkyTranslate-data/releases/tag/data-2026121603). Реальное автообновление проверено на GitHub: тестовая сборка 1602 → скачивание `data-2026121603`, SHA-256, бэкап, горячая замена, 1603. |
+| Тесты | ✅ | 18 тестовых классов (core), 49 тестов: база, маскирование, склонения, lore, RAG, приоритеты, REVIEW/KEEP/бюджет, обмен кэшем, валидатор, чат-классификатор, LLM-мок, ванильные названия, пользовательский глоссарий. |
+| Сборка | ✅ | `./gradlew build`; `skytranslate-0.1.0-alpha.2.jar` ~13 МБ. |
+| Релиз мода (GitHub Release/Modrinth/CurseForge) | ✅ | GitHub Release `v0.1.0-alpha.2` опубликован (jar, data ZIP, manifest, SHA256SUMS, RELEASE_NOTES); data-релиз `data-2026121603` опубликован; ассеты и SHA-256 сверены скачиванием. Modrinth/CurseForge не публиковались. |
 | Проверка на реальном XFCE-дисплее | ⛔ | Игра проверялась на Xvfb :99 (llvmpipe, 1600×900, GUI scale 2); физический дисплей не трогали (тихий режим). |
-| CUA Driver MCP (установка по просьбе владельца) | ✅ | Cua Driver 0.76.2 Linux + локальный бандл DSH `dsh-plugins/cua-driver-mcp`; `application: applied`; инструменты `mcp__cua-driver-mcp__*` доступны (`get_screen_size`, `list_windows`), MCP-процесс жив; телеметрия CUA отключена. Подробности — в README бандла и дневнике. |
+| Стоимость LLM и замер 10 минут игры | ✅ | Замер на приватном острове: 27 запросов, 27 868 prompt + 2 361 completion (30 229 токенов / 10 мин), 70 новых переводов; 1 032 prompt на запрос против 2 168 ранее (−52%). Убран полный глоссарий из промпта, динамические поверхности маскируют числа (кэш не ломается), лишнее не переводится, ретраи только для строгих терминов (в замере ретраи ели 17% токенов). Метрики — таблица `llm_requests`. Расход агента/CUA не входит. |
+| CUA Driver MCP (установка по просьбе владельца) | ✅ | Cua Driver 0.76.2 Linux + локальный бандл DSH `dsh-plugins/cua-driver-mcp`; `application: applied`; инструменты `mcp__cua-driver-mcp__*` доступны; MCP-процесс жив; телеметрия CUA отключена. В alpha.2 через CUA открыто реальное окно Minecraft на физическом дисплее (1600×900, второй монитор), выполнен вход на приватный остров, наведение на предметы, SkyBlock Menu → Stats & Equipment, `/skytranslate`, `/is`; управление и наблюдение шли через CUA (клавиатура/клики/второй указатель/скриншоты). |
 
 ## 8. Согласованные с владельцем отклонения
 

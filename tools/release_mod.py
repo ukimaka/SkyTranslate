@@ -139,6 +139,15 @@ def prepare(mod_version: str, data_version: str, skip_build: bool) -> dict:
 - **База переводов:** {data_version} (`{dm['asset']}`, SHA-256 `{dm['sha256']}`)
 - **Собрано:** {datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace('+00:00','Z')}
 
+## Что нового в alpha.2
+
+- **Стоимость LLM снижена примерно вдвое на запрос:** из системного промпта убран полный глоссарий (139 терминов, ~3,2 тыс. символов) — в запрос идут только термины, реально встреченные в тексте. Замер на приватном острове (10 минут): 27 запросов, 27 868 prompt + 2 361 completion токенов, 70 новых переводов; в среднем 1 032 prompt / 87 completion на запрос против 2 168 / 96 в прежнем 5-минутном тесте.
+- **Динамические поверхности не пересчитываются:** в boss bar, sidebar, action bar, Tab, заголовках, именах предметов/мобов/меню малые числа 1–99 заменяются плейсхолдерами — таймеры и счётчики переиспользуют кэш (проверено тестом: смена «5 секунд» на «6 секунд» не вызывает LLM).
+- **Не переводим лишнее:** чистые числа/символы, римские цифры и уже русский текст не уходят в LLM.
+- **Ретраи только для строгих терминов:** повтор запроса из-за коротких слов («Ends in» → End, «/stats» → Stats) отключён; в замере такие ретраи съедали ~17% токенов.
+- **Метрики:** каждый запрос пишется в таблицу `llm_requests` (виды, число строк, токены, размеры промпта/контекста, время) для контроля расходов.
+- Исправления предыдущей alpha.1: сохранение форматирования чата и тултипов, рабочее меню `/skytranslate`, декодирование manifest.json при автообновлении с GitHub.
+
 ## Установка
 
 1. Minecraft 26.3, Fabric Loader 0.20.1+, Java 25, Fabric API 0.169.0+26.3.
@@ -155,7 +164,8 @@ def prepare(mod_version: str, data_version: str, skip_build: bool) -> dict:
 
 См. `README.md` и `SPEC_COMPLIANCE.md`. Кратко: HOVER-режим чата игроков и таблички не проверены в бою/лобби;
 сборка по роду/шаблонам из CSV не реализована (в данных нет рода/форм); RAG вместо tool-loop;
-Deep translate не сохраняет auto; boss bar/action bar не проверены в бою.
+Deep translate не сохраняет auto; boss bar/action bar проверены на уровне кэша/тестов, но не в бою.
+Стоимость указана по токенам DeepSeek из тестовой БД; расход самого агента/CUA в неё не входит.
 """, encoding="utf-8")
     # SHA256SUMS
     lines = []
@@ -240,7 +250,7 @@ def main() -> int:
     ap.add_argument("--skip-data", action="store_true", help="не публиковать data-релиз (уже опубликован)")
     ap.add_argument("--repo", default="ukimaka/SkyTranslate")
     args = ap.parse_args()
-    mod_version = args.version or read_prop("mod_version", "0.1.0-alpha.1")
+    mod_version = args.version or read_prop("mod_version", "0.1.0-alpha.2")
     if args.data_version:
         data_version = args.data_version
     else:

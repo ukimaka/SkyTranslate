@@ -57,6 +57,14 @@ class TextMaskerTest {
 	}
 
 	@Test
+	void dynamicMaskMasksSmallNumbers() {
+		BaseData b = new BaseData();
+		assertEquals("Lobby: ⟦n0⟧", TextMasker.mask("Lobby: 1", b, false).masked);
+		assertEquals("Лобби: 1", TextMasker.mask("Lobby: 1", b, false).restore("Лобби: ⟦n0⟧"));
+		assertEquals("Sale ends in ⟦n0⟧ seconds", TextMasker.mask("Sale ends in 5 seconds", b, false).masked);
+	}
+
+	@Test
 	void romanNumeralsAndSignsKeptInPlaceholder() {
 		MaskedText m = TextMasker.mask("Sharpness VII +150% Damage", new BaseData());
 		assertEquals("Sharpness VII ⟦n0⟧ Damage", m.masked);

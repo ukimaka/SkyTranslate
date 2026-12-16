@@ -155,7 +155,12 @@ public final class TranslationService {
 				out.add(new Result(source, Origin.ORIGINAL, false, q.kind().id, source));
 				continue;
 			}
-			MaskedText mask = TextMasker.mask(source, b);
+			// Чистые числа/символы, Roman numerals и уже русский текст переводить не нужно — не тратим запрос.
+			if (!needsTranslation(source, q.kind())) {
+				out.add(new Result(source, Origin.ORIGINAL, false, q.kind().id, source));
+				continue;
+			}
+			MaskedText mask = maskFor(q.kind(), source);
 			String llmKey = q.kind().id + "|v" + CACHE_VERSION + "|" + TextNormalizer.normalizeKey(mask.masked);
 			StoredTranslation cached = store.get(llmKey);
 			if (cached != null && !cached.isUser()) {
@@ -376,8 +381,22 @@ public final class TranslationService {
 			}
 			String extra = "";
 			for (int attempt = 0; attempt < 2; attempt++) {
+				long t0 = System.currentTimeMillis();
 				LlmBatchResult res = llm.translate(itemsForReq, llmContext, sysBase + extra);
 				store.addUsage(1, res.promptTokens, res.completionTokens);
+				StringBuilder reqKinds = new StringBuilder();
+				for (var e : chunk) {
+					Query q = queryByKey.get(e.getKey());
+					if (reqKinds.length() > 0) reqKinds.append(',');
+					reqKinds.append(q == null || q.kind() == null ? "?" : q.kind().id);
+				}
+				// Метрики без текстов: сколько запросов/токенов/символов промпта и контекста ушло.
+				store.logLlmRequest(reqKinds.toString(), chunk.size(), res.promptTokens, res.completionTokens,
+						(sysBase + extra).length(), llmContext.length(), System.currentTimeMillis() - t0);
+				if (config.debug) {
+					LOG.log(Level.INFO, "LLM metrics: items={0} kinds=[{1}] sysChars={2} ctxChars={3} promptTokens={4} completionTokens={5} ms={6}",
+							new Object[]{chunk.size(), reqKinds, (sysBase + extra).length(), llmContext.length(), res.promptTokens, res.completionTokens, System.currentTimeMillis() - t0});
+				}
 				if (!res.ok) {
 					lastError = res.error;
 					LOG.log(Level.WARNING, "LLM batch failed: {0} (HTTP {1})", new Object[]{res.error, res.httpStatus});
@@ -390,6 +409,7 @@ public final class TranslationService {
 				Map<String, String> maskedByKey = new LinkedHashMap<>();
 				Map<String, String> invalidByKey = new LinkedHashMap<>();
 				List<String> violated = new ArrayList<>();
+				List<TermHint> violatedHints = new ArrayList<>();
 				Set<String> violatedSeen = new LinkedHashSet<>();
 				for (var e : chunk) {
 					String key = e.getKey();
@@ -406,10 +426,10 @@ public final class TranslationService {
 					maskedByKey.put(key, translated.trim());
 					for (TermHint miss : TermValidator.missing(restored, requiredByKey.getOrDefault(key, List.of()))) {
 						String v = miss.en() + " => " + miss.ru();
-						if (violatedSeen.add(v)) violated.add(v);
+						if (violatedSeen.add(v)) { violated.add(v); violatedHints.add(miss); }
 					}
 				}
-				if (!violated.isEmpty() && attempt == 0 && invalidByKey.size() < chunk.size()) {
+				if (!violated.isEmpty() && attempt == 0 && retryWorthy(violatedHints) && invalidByKey.size() < chunk.size()) {
 					LOG.log(Level.INFO, "LLM didn''t use required terms {0}; retrying once with stricter prompt", violated);
 					extra = "\nВАЖНО: в предыдущем ответе не использованы обязательные термины: " + String.join("; ", violated)
 							+ ". Обязательно используй их в правильной форме (склонение/число допустимо), не заменяй синонимами. Верни JSON заново для всех id.";
@@ -490,6 +510,57 @@ public final class TranslationService {
 		return null;
 	}
 
+	/**
+	 * Стоит ли переспрашивать модель из-за неиспользованных терминов. Повтор — это полный второй запрос,
+	 * поэтому он оправдан только для «строгих» терминов (многословные или длинные имена/бренды).
+	 * Короткие/common-слова вроде "Stats" или "End" модель естественно переводит синонимом;
+	 * принудительный ретрай стоил ~17% токенов сессии и портил текст («Ends in» → «Край»).
+	 */
+	static boolean retryWorthy(List<TermHint> violated) {
+		if (violated == null) return false;
+		for (TermHint h : violated) {
+			if (h == null || h.en() == null) continue;
+			String en = h.en().trim();
+			if (en.contains(" ") || en.length() >= 7) return true;
+		}
+		return false;
+	}
+
+	/** Малые числа оставляем цифрами только в связном тексте, где важно согласование числа. */
+	private static boolean allowSmallNumbers(TranslationKind kind) {
+		if (kind == null) return true;
+		return switch (kind) {
+			case LORE_LINE, ITEM_LORE, CHAT_NPC, CHAT_SYSTEM, QUEST, PLAYER_CHAT, ABILITY, STAT, UI, ENCHANTMENT, REFORGE -> true;
+			// Динамические/короткие поверхности: таймеры, счётчики, страницы, уровни, редкости.
+			default -> false;
+		};
+	}
+
+	private MaskedText maskFor(TranslationKind kind, String source) {
+		return TextMasker.mask(source, base, allowSmallNumbers(kind));
+	}
+
+	/** Нужен ли вообще LLM: есть латинские буквы (не только Roman numerals) и это не чистая кириллица/символы. */
+	static boolean needsTranslation(String source, TranslationKind kind) {
+		if (source == null || source.isBlank()) return false;
+		String clean = TextNormalizer.clean(source);
+		boolean latin = false;
+		boolean otherLetter = false;
+		for (int i = 0; i < clean.length(); ) {
+			int cp = clean.codePointAt(i);
+			i += Character.charCount(cp);
+			if ((cp >= 'A' && cp <= 'Z') || (cp >= 'a' && cp <= 'z')) { latin = true; continue; }
+			if (Character.isLetter(cp)) otherLetter = true;
+		}
+		if (!latin) return false; // только цифры/символы/кириллица
+		if (otherLetter) return true; // смешанный текст с кириллицей — пусть решает LLM
+		// Только латиница: если это исключительно римские цифры (I, IV, XII...), переводить нечего.
+		String core = clean.replaceAll("[^A-Za-z]", "").toUpperCase(Locale.ROOT);
+		if (core.isEmpty()) return false;
+		if (core.matches("[IVXLC]+") && clean.replaceAll("[IVXLCivxlc\\s]", "").isEmpty()) return false;
+		return true;
+	}
+
 	private void recordMissingOnce(TranslationKind kind, String source, String surface, String dedupeKey) {
 		if (!config.collectMissing || source == null || source.isBlank()) return;
 		if (dedupeKey != null && !missingRecorded.add(dedupeKey)) return;
@@ -540,7 +611,8 @@ public final class TranslationService {
 		if (t == null) return "";
 		if (t.isUser()) return t.translation();
 		try {
-			MaskedText m = TextMasker.mask(t.sourceText(), base);
+			TranslationKind kind = TranslationKind.fromId(t.kind());
+			MaskedText m = maskFor(kind, t.sourceText());
 			String r = m.restore(t.translation());
 			return r == null || r.isBlank() ? t.translation() : r;
 		} catch (Throwable ignored) {
@@ -551,7 +623,7 @@ public final class TranslationService {
 	/** Удалить и ручную правку, и auto для строки (полный сброс). */
 	public boolean deleteEntry(TranslationKind kind, String source) {
 		String literalKey = kind.id + "|" + TextNormalizer.normalizeKey(source);
-		MaskedText mask = TextMasker.mask(source, base);
+		MaskedText mask = maskFor(kind, source);
 		String llmKey = kind.id + "|v" + CACHE_VERSION + "|" + TextNormalizer.normalizeKey(mask.masked);
 		boolean a = store.delete(literalKey);
 		boolean b = store.delete(llmKey);
@@ -564,7 +636,7 @@ public final class TranslationService {
 		StoredTranslation u = store.getUser(literalKey);
 		if (u != null) return store.delete(literalKey);
 		// auto ищем по llmKey
-		MaskedText mask = TextMasker.mask(source, base);
+		MaskedText mask = maskFor(kind, source);
 		String llmKey = kind.id + "|v" + CACHE_VERSION + "|" + TextNormalizer.normalizeKey(mask.masked);
 		return store.delete(llmKey);
 	}

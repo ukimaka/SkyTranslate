@@ -22,6 +22,15 @@ public final class TextMasker {
 	private record Term(String enLower, String value, boolean keep) {}
 
 	public static MaskedText mask(String raw, BaseData base) {
+		return mask(raw, base, true);
+	}
+
+	/**
+	 * @param allowSmallNumbers оставлять малые целые 1..99 цифрами (для согласования числа в связном тексте).
+	 *        Для динамических поверхностей (boss bar, sidebar, action bar, tab, имена/заголовки) лучше false:
+	 *        тогда таймеры/счётчики заменяются плейсхолдерами и кэш не пересчитывается каждую секунду.
+	 */
+	public static MaskedText mask(String raw, BaseData base, boolean allowSmallNumbers) {
 		String clean = TextNormalizer.clean(raw);
 		if (clean.isEmpty()) return new MaskedText("", Map.of());
 		List<Term> terms = new ArrayList<>();
@@ -98,7 +107,7 @@ public final class TextMasker {
 					String num = clean.substring(start, j);
 					// Малые целые 1..99 без суффиксов/% оставляем цифрами: LLM согласует род/число
 					// («1 монета», «2 монеты», «5 монет», «21 монета»). Большие числа/проценты/1k — плейсхолдеры.
-					boolean smallPlain = !hadSuffix && !hadPercent && num.matches("[0-9]{1,2}");
+					boolean smallPlain = allowSmallNumbers && !hadSuffix && !hadPercent && num.matches("[0-9]{1,2}");
 					if (smallPlain) {
 						int v = Integer.parseInt(num);
 						if (v >= 1 && v <= 99) {

@@ -88,6 +88,7 @@ public final class TranslationStore implements AutoCloseable {
 					prompt_tokens INTEGER NOT NULL DEFAULT 0,
 					completion_tokens INTEGER NOT NULL DEFAULT 0
 				)""");
+			st.execute("CREATE TABLE IF NOT EXISTS llm_requests (id INTEGER PRIMARY KEY AUTOINCREMENT, ts INTEGER NOT NULL, kinds TEXT, items INTEGER NOT NULL DEFAULT 0, prompt_tokens INTEGER NOT NULL DEFAULT 0, completion_tokens INTEGER NOT NULL DEFAULT 0, sys_chars INTEGER NOT NULL DEFAULT 0, ctx_chars INTEGER NOT NULL DEFAULT 0, ms INTEGER NOT NULL DEFAULT 0)");
 			st.execute("CREATE TABLE IF NOT EXISTS meta (key TEXT PRIMARY KEY, value TEXT NOT NULL)");
 			st.execute("CREATE TABLE IF NOT EXISTS wiki_pages (title_key TEXT PRIMARY KEY, title TEXT NOT NULL, extract TEXT NOT NULL, url TEXT NOT NULL, fetched_at INTEGER NOT NULL)");
 			st.execute("CREATE TABLE IF NOT EXISTS wiki_search (query_key TEXT PRIMARY KEY, results_json TEXT NOT NULL, fetched_at INTEGER NOT NULL)");
@@ -496,6 +497,23 @@ public final class TranslationStore implements AutoCloseable {
 			while (rs.next()) out.put(rs.getString(1), new long[]{rs.getLong(2), rs.getLong(3), rs.getLong(4)});
 		} catch (SQLException ignored) { }
 		return out;
+	}
+
+	/** Записать метрики одного LLM-запроса (без текстов) для замера стоимости и разбора, что ест токены. */
+	public void logLlmRequest(String kinds, int items, int promptTokens, int completionTokens, int sysChars, int ctxChars, long ms) {
+		synchronized (writeLock) {
+			try (PreparedStatement ps = conn.prepareStatement("INSERT INTO llm_requests(ts,kinds,items,prompt_tokens,completion_tokens,sys_chars,ctx_chars,ms) VALUES(?,?,?,?,?,?,?,?)")) {
+				ps.setLong(1, System.currentTimeMillis() / 1000L);
+				ps.setString(2, kinds == null ? "" : kinds);
+				ps.setInt(3, items);
+				ps.setInt(4, promptTokens);
+				ps.setInt(5, completionTokens);
+				ps.setInt(6, sysChars);
+				ps.setInt(7, ctxChars);
+				ps.setLong(8, ms);
+				ps.executeUpdate();
+			} catch (SQLException ignored) { }
+		}
 	}
 
 	public long[] usageToday() {
