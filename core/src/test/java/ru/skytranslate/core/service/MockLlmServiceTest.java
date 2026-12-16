@@ -28,7 +28,9 @@ import static org.junit.jupiter.api.Assertions.*;
 class MockLlmServiceTest {
 	@Test
 	void batchFallbackThenCacheAndUserOverride(@TempDir Path dir) throws Exception {
-		Path dataDir = Path.of("../SkyTranslate/data").toAbsolutePath().normalize();
+		// Сначала снапшот из репозитория (воспроизводимо в чистом клоне), затем рабочая копия владельца.
+		Path dataDir = Path.of("../data_snapshot").toAbsolutePath().normalize();
+		if (!Files.isDirectory(dataDir)) dataDir = Path.of("../SkyTranslate/data").toAbsolutePath().normalize();
 		if (!Files.isDirectory(dataDir)) dataDir = Path.of("/home/baka/SkyTranslate/data");
 		org.junit.jupiter.api.Assumptions.assumeTrue(Files.isDirectory(dataDir));
 		BaseData base = BaseLoader.loadDirectory(dataDir);
