@@ -28,7 +28,7 @@ public final class DeepPrompt {
 				- Используй принятую русскую терминологию Hypixel SkyBlock; не заменяй термины синонимами.
 				- Не выдумывай факты, которых нет в <source>/<wiki>; если не уверен — скажи «неясно».
 				- Не добавляй ударения и лишнюю диакритику.
-				""";
+				""" + LlmPrompt.runtimeStyleBlock();
 	}
 
 	public static String user(String name, java.util.List<String> lore, String wikiContext) {

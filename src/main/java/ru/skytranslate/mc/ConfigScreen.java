@@ -575,6 +575,7 @@ public final class ConfigScreen extends Screen {
 		toggle("Safe mode", "Разрешить только локальные LLM-провайдеры (localhost/127.0.0.1); внешние запросы отключаются.", () -> cfg.safeMode, v -> { cfg.safeMode = v; save(); });
 		toggle("Debug", "Подробные сообщения в лог (без API-ключа и текстов чата).", () -> cfg.debug, v -> { cfg.debug = v; save(); });
 		info("Конфиг", "Файл: " + client.configManager().file());
+		info("Стиль и agents.md", "Файл: " + client.configDir().resolve("agents.md") + ". Если создать его, текст добавится к системному промпту (стиль, обращение «ты»/«вы», предпочтения). Перечитывается кнопкой «Перезагрузить базу» и при запуске.");
 		info("Кэш и экспорт", "Каталог: " + client.gameDir().resolve("skytranslate"));
 	}
 

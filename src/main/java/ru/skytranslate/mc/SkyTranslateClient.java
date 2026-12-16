@@ -23,10 +23,13 @@ import ru.skytranslate.core.config.Config;
 import ru.skytranslate.core.config.ConfigManager;
 import ru.skytranslate.core.data.BaseData;
 import ru.skytranslate.core.llm.LlmClient;
+import ru.skytranslate.core.prompt.LlmPrompt;
+import ru.skytranslate.mixin.KeyMappingAccessor;
 import ru.skytranslate.core.service.TranslationService;
 import ru.skytranslate.core.update.DataUpdater;
 import ru.skytranslate.core.wiki.WikiClient;
 
+import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.Locale;
 
@@ -74,6 +77,7 @@ public final class SkyTranslateClient {
 	private void boot() throws Exception {
 		configManager = new ConfigManager(configDir);
 		config = configManager.load();
+		reloadRuntimePrompt();
 		DataResources.Loaded loaded = DataResources.load(configDir);
 		base = loaded.data();
 		SkyTranslateMod.LOGGER.info("Loaded base {} ({} items by name, {} abilities, {} stats, {} glossary)",
@@ -119,7 +123,7 @@ public final class SkyTranslateClient {
 			if (!(screen instanceof AbstractContainerScreen<?>)) return;
 			ScreenKeyboardEvents.afterKeyPress(screen).register((s, event) -> {
 				try {
-					if (event.key() != InputConstants.KEY_H || AltState.down()) return;
+					if (event.key() != deepKeyCode() || AltState.down()) return;
 					var focused = s.getFocused();
 					if (focused instanceof EditBox || focused instanceof MultiLineEditBox) return;
 					if (mc != null && mc.gui.screen() == s) tryDeepTranslate(mc);
@@ -131,8 +135,17 @@ public final class SkyTranslateClient {
 		SkyTranslateMod.LOGGER.info("SkyTranslate hooks registered");
 	}
 
+	private int deepKeyCode() {
+		try {
+			InputConstants.Key k = ((KeyMappingAccessor) deepKey).skytranslate$getKey();
+			return k == null ? InputConstants.KEY_H : k.getValue();
+		} catch (Throwable ignored) {
+			return InputConstants.KEY_H;
+		}
+	}
+
 	private void tryDeepTranslate(Minecraft mc) {
-		if (mc == null || !config.enabled || !config.llmEnabled) return;
+		if (mc == null || !config.enabled || !config.llmEnabled || !active()) return;
 		Screen screen = mc.gui.screen();
 		if (screen != null) {
 			if (!(screen instanceof AbstractContainerScreen<?>)) return;
@@ -156,6 +169,25 @@ public final class SkyTranslateClient {
 		DataResources.Loaded loaded = DataResources.load(configDir);
 		this.base = loaded.data();
 		if (this.service != null) this.service.reloadBase(this.base);
+		reloadRuntimePrompt();
+	}
+
+	/** Перечитать пользовательский стиль config/skytranslate/agents.md. */
+	public void reloadRuntimePrompt() {
+		try {
+			Path f = configDir.resolve("agents.md");
+			if (Files.isRegularFile(f)) {
+				String s = Files.readString(f, java.nio.charset.StandardCharsets.UTF_8);
+				if (s.length() > 12000) s = s.substring(0, 12000);
+				LlmPrompt.setRuntimeStyle(s);
+				SkyTranslateMod.LOGGER.info("Loaded runtime style agents.md ({} chars)", s.length());
+			} else {
+				LlmPrompt.setRuntimeStyle("");
+			}
+		} catch (Throwable t) {
+			LlmPrompt.setRuntimeStyle("");
+			SkyTranslateMod.LOGGER.warn("agents.md not loaded: {}", t.toString());
+		}
 	}
 
 	/** Проверить data-релиз и применить обновление. Блокирующий; вызывать из фонового потока. */

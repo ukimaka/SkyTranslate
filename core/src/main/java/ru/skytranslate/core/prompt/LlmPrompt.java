@@ -30,6 +30,19 @@ public final class LlmPrompt {
 			""";
 
 	public static final String STYLE_FILE = "agents.md";
+	private static volatile String runtimeStyle = "";
+
+	/** Пользовательский стиль из config/skytranslate/agents.md; пустая строка — встроенный контракт. */
+	public static void setRuntimeStyle(String text) {
+		runtimeStyle = text == null ? "" : text.trim();
+	}
+
+	public static String runtimeStyleBlock() {
+		String s = runtimeStyle;
+		if (s == null || s.isBlank()) return "";
+		if (s.length() > 12000) s = s.substring(0, 12000);
+		return "\nДополнительный стиль от владельца (agents.md; соблюдай, если не противоречит техническому контракту):\n" + s + "\n";
+	}
 
 	/** Системный промпт с глоссарием. */
 	public static String systemPrompt(BaseData base) {
@@ -70,6 +83,7 @@ public final class LlmPrompt {
 				b.append("\nТермины, встретившиеся в этом тексте (обязательно используй их в правильной форме; склонение/число допустимо, синонимы — нет):\n").append(hb);
 			}
 		}
+		b.append(runtimeStyleBlock());
 		b.append("\nВерни только JSON с ключом translations. Не добавляй ничего вне JSON.");
 		return b.toString();
 	}
