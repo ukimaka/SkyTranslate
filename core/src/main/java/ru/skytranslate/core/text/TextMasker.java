@@ -10,7 +10,7 @@ import java.util.Map;
 
 /**
  * Маскирование перед отправкой в LLM:
- *  - числа -> ⟦n0⟧;
+ *  - большие числа, проценты и числа с суффиксами -> ⟦n0⟧; малые целые 1..99 без суффиксов остаются цифрами (для согласования «1 монета / 2 монеты / 21 монета»);
  *  - KEEP-термины -> ⟦k0⟧ (вернуть как в оригинале).
  * Ручные TRANSLATE-термины НЕ заменяются плейсхолдерами: LLM видит их в контексте и склоняет,
  * а обязательность нужной основы проверяет TermValidator. Это исправляет «с Кудра» → «с Кудрой»
@@ -92,9 +92,21 @@ public final class TextMasker {
 					j++;
 				}
 				if (any) {
-					if (j < len && "kKmMbBtT".indexOf(clean.charAt(j)) >= 0) j++;
-					if (j < len && clean.charAt(j) == '%') j++;
+					boolean hadSuffix = false, hadPercent = false;
+					if (j < len && "kKmMbBtT".indexOf(clean.charAt(j)) >= 0) { j++; hadSuffix = true; }
+					if (j < len && clean.charAt(j) == '%') { j++; hadPercent = true; }
 					String num = clean.substring(start, j);
+					// Малые целые 1..99 без суффиксов/% оставляем цифрами: LLM согласует род/число
+					// («1 монета», «2 монеты», «5 монет», «21 монета»). Большие числа/проценты/1k — плейсхолдеры.
+					boolean smallPlain = !hadSuffix && !hadPercent && num.matches("[0-9]{1,2}");
+					if (smallPlain) {
+						int v = Integer.parseInt(num);
+						if (v >= 1 && v <= 99) {
+							out.append(num);
+							i = j;
+							continue;
+						}
+					}
 					String ph = "n" + n++;
 					values.put(ph, num);
 					out.append('⟦').append(ph).append('⟧');

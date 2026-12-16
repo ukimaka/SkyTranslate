@@ -34,6 +34,21 @@ class TextMaskerTest {
 	}
 
 	@Test
+	void smallCountsStayForPluralAgreement() {
+		BaseData b = new BaseData();
+		assertEquals("You received 1 Coin", TextMasker.mask("You received 1 Coin", b).masked);
+		assertEquals("You received 2 Coins", TextMasker.mask("You received 2 Coins", b).masked);
+		assertEquals("You received 21 Coins", TextMasker.mask("You received 21 Coins", b).masked);
+		MaskedText m = TextMasker.mask("You received 21 Coins", b);
+		assertEquals("Получено 21 монета", m.restore("Получено 21 монета"));
+		// Большие числа, проценты и суффиксы по-прежнему маскируются.
+		assertEquals("You received ⟦n0⟧ Coins", TextMasker.mask("You received 150 Coins", b).masked);
+		assertEquals("Gain ⟦n0⟧ Coins", TextMasker.mask("Gain +5% Coins", b).masked);
+		assertEquals("Gain ⟦n0⟧ Coins", TextMasker.mask("Gain 1k Coins", b).masked);
+		assertEquals("Gain ⟦n0⟧", TextMasker.mask("Gain 100%", b).masked);
+	}
+
+	@Test
 	void romanNumeralsAndSignsKeptInPlaceholder() {
 		MaskedText m = TextMasker.mask("Sharpness VII +150% Damage", new BaseData());
 		assertEquals("Sharpness VII ⟦n0⟧ Damage", m.masked);

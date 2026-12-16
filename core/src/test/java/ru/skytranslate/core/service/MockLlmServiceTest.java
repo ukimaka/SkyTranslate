@@ -109,20 +109,20 @@ class MockLlmServiceTest {
 			assertEquals("Зачарованный алмаз", baseRu.text());
 			assertEquals(TranslationService.Origin.BASE, baseRu.origin());
 
-			var n1 = svc.translate(TranslationKind.CHAT_SYSTEM, "You received 5 Coins");
+			var n1 = svc.translate(TranslationKind.CHAT_SYSTEM, "You received 150 Coins");
 			long deadline = System.currentTimeMillis() + 10_000;
 			while (n1.pending() && System.currentTimeMillis() < deadline) {
 				Thread.sleep(50);
-				n1 = svc.translate(TranslationKind.CHAT_SYSTEM, "You received 5 Coins");
+				n1 = svc.translate(TranslationKind.CHAT_SYSTEM, "You received 150 Coins");
 			}
-			assertEquals("Получено 5 монет", n1.text());
+			assertEquals("Получено 150 монет", n1.text());
 			assertEquals(TranslationService.Origin.LLM, n1.origin());
 			var n2 = svc.translate(TranslationKind.CHAT_SYSTEM, "You received 123 Coins");
 			assertEquals("Получено 123 монет", n2.text());
 			assertEquals(TranslationService.Origin.LLM, n2.origin());
 			assertNotNull(requestBody.get());
 			assertTrue(requestBody.get().contains("⟦n0⟧"), "numbers must be masked before sending");
-			assertFalse(requestBody.get().contains("You received 5 Coins"), "raw text must not be sent when masked");
+			assertFalse(requestBody.get().contains("You received 150 Coins"), "large number must be masked before sending");
 		} finally {
 			if (svc != null) svc.close();
 			if (store != null) store.close();

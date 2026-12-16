@@ -40,10 +40,10 @@ class BaseTermsTest {
 	@Test
 	void manualTermsAreNotForcedIntoNamespace() {
 		BaseData b = base();
-		MaskedText m = TextMasker.mask("Use Greed near Kuudra with 5 Coins", b);
+		MaskedText m = TextMasker.mask("Use Greed near Kuudra with 150 Coins", b);
 		assertTrue(m.masked.contains("Greed"), "LLM должен видеть термин, чтобы склонять его");
 		assertTrue(m.masked.contains("Kuudra"));
 		assertTrue(m.masked.contains("⟦n0⟧"));
-		assertEquals("Используй Алчность рядом с Кудрой и 5 монетами", m.restore("Используй Алчность рядом с Кудрой и ⟦n0⟧ монетами"));
+		assertEquals("Используй Алчность рядом с Кудрой и 150 монетами", m.restore("Используй Алчность рядом с Кудрой и ⟦n0⟧ монетами"));
 	}
 }
