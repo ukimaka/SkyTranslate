@@ -354,9 +354,12 @@ public final class TranslationService {
 					if (hintSeen.add(h.en().toLowerCase(Locale.ROOT))) batchHints.add(h);
 				}
 			}
-			boolean compact = compactBatch(chunk, queryByKey);
-			String sysBase = compact ? LlmPrompt.systemPromptCompact(batchHints) : LlmPrompt.systemPrompt(b, batchHints);
-			String hash = LlmPrompt.hash(b, llm.model() + (compact ? "|compact" : ""));
+			String promptTier = promptTierFor(chunk, queryByKey);
+			String sysBase;
+			if (promptTier.equals("compact")) sysBase = LlmPrompt.systemPromptCompact(batchHints);
+			else if (promptTier.equals("chat")) sysBase = LlmPrompt.systemPromptChat(batchHints);
+			else sysBase = LlmPrompt.systemPrompt(b, batchHints);
+			String hash = LlmPrompt.hash(b, llm.model() + (promptTier.equals("full") ? "" : "|" + promptTier));
 			lastPromptHash = hash;
 			List<LlmItem> itemsForReq = new ArrayList<>();
 			for (var e : chunk) itemsForReq.add(e.getValue());
@@ -544,6 +547,24 @@ public final class TranslationService {
 			if (q == null || !compactKind(q.kind())) return false;
 		}
 		return true;
+	}
+
+	/** Чат (системные/игроки) без NPC/квестов — можно средний промпт без правил про предметы и вики. */
+	static boolean chatBatch(List<Map.Entry<String, LlmItem>> chunk, Map<String, Query> queryByKey) {
+		if (chunk == null || chunk.isEmpty()) return false;
+		for (var e : chunk) {
+			Query q = queryByKey.get(e.getKey());
+			if (q == null || q.kind() == null) return false;
+			if (q.kind() != TranslationKind.CHAT_SYSTEM && q.kind() != TranslationKind.PLAYER_CHAT) return false;
+		}
+		return true;
+	}
+
+	/** Какой системный промпт использовать для батча: compact (подписи), chat (системный чат/игроки) или full. */
+	static String promptTierFor(List<Map.Entry<String, LlmItem>> chunk, Map<String, Query> queryByKey) {
+		if (compactBatch(chunk, queryByKey)) return "compact";
+		if (chatBatch(chunk, queryByKey)) return "chat";
+		return "full";
 	}
 
 	/** Малые числа оставляем цифрами только в связном тексте, где важно согласование числа. */

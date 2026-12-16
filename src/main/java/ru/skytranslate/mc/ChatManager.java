@@ -5,6 +5,7 @@ import net.minecraft.client.gui.components.ChatComponent;
 import net.minecraft.client.multiplayer.chat.GuiMessage;
 import net.minecraft.network.chat.Component;
 import ru.skytranslate.SkyTranslateMod;
+import ru.skytranslate.core.service.ChatBatchPolicy;
 import ru.skytranslate.core.service.ChatClassifier;
 import ru.skytranslate.core.service.TranslationKind;
 import ru.skytranslate.core.service.TranslationService;
@@ -29,6 +30,8 @@ public final class ChatManager {
 	private final Map<String, Tracked> tracked = new ConcurrentHashMap<>();
 	private final List<Pending> pending = new CopyOnWriteArrayList<>();
 	private final Map<String, Deque<String>> npcHistory = new ConcurrentHashMap<>();
+	/** Очередь системных сообщений/чата игроков для объединения в один LLM-запрос. */
+	private final List<QueuedChat> chatQueue = new ArrayList<>();
 	/** HOVER-режим: оригинал сообщения + перевод в hover (не заменяет текст). */
 	private final Map<String, HoverTracked> hoverTracked = new ConcurrentHashMap<>();
 	private volatile boolean altDown = false;
@@ -37,6 +40,7 @@ public final class ChatManager {
 	private record Tracked(String originalFull, String translatedFull, Component originalComponent) {}
 	private record Pending(String originalFull, String bodyText, String prefix, boolean hoverOnly) {}
 	private record HoverTracked(String originalFull, String translation) {}
+	private record QueuedChat(long at, String plain, String body, String prefix, boolean hoverOnly, TranslationKind kind) {}
 
 	public ChatManager(SkyTranslateClient client) {
 		this.client = client;
@@ -64,6 +68,12 @@ public final class ChatManager {
 				case PLAYER -> TranslationKind.PLAYER_CHAT;
 				case SYSTEM -> TranslationKind.CHAT_SYSTEM;
 			};
+			// Системный чат и сообщения игроков копим коротким окном: пачка строк уходит одним запросом.
+			// NPC/квесты переводим сразу — им нужен контекст предыдущих реплик NPC.
+			if (kind == TranslationKind.CHAT_SYSTEM || kind == TranslationKind.PLAYER_CHAT) {
+				enqueueChat(plain, p.body(), p.prefix(), hoverOnly, kind);
+				return message;
+			}
 			String context = context(p);
 			TranslationService.Result r = service.translateBatch(List.of(new TranslationService.Query(kind, p.body())), context, "chat", null).get(0);
 			if (r == null || r.pending()) {
@@ -89,6 +99,47 @@ public final class ChatManager {
 			SkyTranslateMod.LOGGER.warn("Chat translation failed: {}", t.toString());
 			return message;
 		}
+	}
+
+	private void enqueueChat(String plain, String body, String prefix, boolean hoverOnly, TranslationKind kind) {
+		chatQueue.add(new QueuedChat(System.currentTimeMillis(), plain, body, prefix, hoverOnly, kind));
+		pending.add(new Pending(plain, body, prefix, hoverOnly));
+		if (pending.size() > 256) pending.remove(0);
+		if (chatQueue.size() > 64) chatQueue.remove(0);
+	}
+
+	/** Отправить накопленную пачку чата одним запросом, когда наступило окно тишины/максимальное ожидание. */
+	private void flushChatQueue() {
+		if (chatQueue.isEmpty() || !client.ready()) return;
+		long now = System.currentTimeMillis();
+		long oldest = chatQueue.get(0).at();
+		long newest = chatQueue.get(chatQueue.size() - 1).at();
+		if (!ChatBatchPolicy.shouldFlush(oldest, newest, chatQueue.size(), now)) return;
+		List<QueuedChat> batch = new ArrayList<>(chatQueue);
+		chatQueue.clear();
+		List<TranslationService.Query> queries = new ArrayList<>(batch.size());
+		for (QueuedChat q : batch) queries.add(new TranslationService.Query(q.kind(), q.body()));
+		List<TranslationService.Result> results;
+		try {
+			results = service.translateBatch(queries, "Hypixel SkyBlock chat", "chat", null);
+		} catch (Throwable t) {
+			SkyTranslateMod.LOGGER.warn("Chat batch failed: {}", t.toString());
+			return;
+		}
+		int ready = 0, waiting = 0;
+		for (int i = 0; i < batch.size() && i < results.size(); i++) {
+			QueuedChat q = batch.get(i);
+			TranslationService.Result r = results.get(i);
+			if (r == null) continue;
+			if (r.pending()) { waiting++; continue; }
+			if (!r.translated() || r.text() == null || r.text().isBlank()) {
+				for (Pending p : pending) if (q.body().equals(p.bodyText())) { pending.remove(p); break; }
+				continue;
+			}
+			ready++;
+			applyEvent(new TranslationService.Event(q.kind(), q.body(), r.text(), r.origin()));
+		}
+		if (client.config().debug) SkyTranslateMod.LOGGER.info("Chat batch: {} messages -> {} ready, {} waiting", batch.size(), ready, waiting);
 	}
 
 	private String context(ChatClassifier.Parts p) {
@@ -161,6 +212,7 @@ public final class ChatManager {
 
 	/** Вызывать каждый клиентский тик: переключает hover оригинала при изменении Alt. */
 	public void tick() {
+		if (client.ready()) flushChatQueue();
 		if (!client.ready() || !client.config().showOriginalOnAlt) return;
 		boolean now = AltState.down();
 		if (now == altDown) return;

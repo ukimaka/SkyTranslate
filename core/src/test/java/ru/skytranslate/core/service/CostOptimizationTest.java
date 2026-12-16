@@ -152,4 +152,19 @@ class CostOptimizationTest {
 		assertFalse(TranslationService.compactKind(TranslationKind.LORE_LINE));
 		assertFalse(TranslationService.compactKind(TranslationKind.CHAT_SYSTEM));
 	}
+
+	@Test
+	void chatPromptIsShorterThanFullButKeepsRules() {
+		BaseData b = new BaseData();
+		b.glossary.add(new GlossaryTerm("Magic Find", "Магическое везение", "APPROVED", false, ""));
+		b.rebuildTermIndex();
+		var hints = b.findTermHints("Magic Find");
+		String full = LlmPrompt.systemPrompt(b, hints);
+		String chat = LlmPrompt.systemPromptChat(hints);
+		assertTrue(chat.length() < full.length() - 500, "чат-промпт должен быть короче полного: " + chat.length() + " vs " + full.length());
+		assertTrue(chat.contains("JSON"));
+		assertTrue(chat.contains("magic find => Магическое везение"));
+		assertTrue(chat.contains("ты"));
+		assertFalse(chat.contains("Глоссарий"));
+	}
 }

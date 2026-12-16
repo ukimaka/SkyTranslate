@@ -139,6 +139,12 @@ def prepare(mod_version: str, data_version: str, skip_build: bool) -> dict:
 - **База переводов:** {data_version} (`{dm['asset']}`, SHA-256 `{dm['sha256']}`)
 - **Собрано:** {datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace('+00:00','Z')}
 
+## Что нового в alpha.4
+
+- **Компактный промпт для чата:** системные объявления и чат игроков переводятся средним контрактом (770 символов вместо 2 002; без правил про предметы/абзацы/вики). Живой замер: объявления входа `[MVP+] … slid into the lobby!` — **323–335 prompt + 17–30 completion** вместо 754 prompt (−56%).
+- **Батчинг чата:** системные сообщения и чат игроков копятся 220 мс тишины (максимум 800 мс, до 12 строк) и уходят одним запросом. Пачка Watchdog/серия системных строк платит за системный промпт один раз; одиночные сообщения уходят через 220 мс. Политика покрыта тестами `ChatBatchPolicyTest`; NPC-реплики и квесты по-прежнему переводятся сразу с контекстом истории NPC.
+- 54 теста, 0 падений.
+
 ## Что нового в alpha.3
 
 - **Компактный промпт для коротких подписей:** имена предметов/мобов, заголовки меню, редкости, зачарования, локации и таблички переводятся с коротким контрактом — системный промпт 2 002 → 716 символов. В живом тесте: «Recipe Book» → «Книга рецептов» — 337 prompt + 14 completion (раньше заголовок меню стоил 788 prompt); имя моба — 297 prompt (раньше ~750).
@@ -257,7 +263,7 @@ def main() -> int:
     ap.add_argument("--skip-data", action="store_true", help="не публиковать data-релиз (уже опубликован)")
     ap.add_argument("--repo", default="ukimaka/SkyTranslate")
     args = ap.parse_args()
-    mod_version = args.version or read_prop("mod_version", "0.1.0-alpha.3")
+    mod_version = args.version or read_prop("mod_version", "0.1.0-alpha.4")
     if args.data_version:
         data_version = args.data_version
     else:
