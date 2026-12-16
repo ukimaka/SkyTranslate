@@ -7,6 +7,7 @@ import net.fabricmc.fabric.api.client.command.v2.FabricClientCommandSource;
 import net.minecraft.client.Minecraft;
 import net.minecraft.network.chat.Component;
 import ru.skytranslate.core.update.DataUpdater;
+import ru.skytranslate.core.validate.BaseValidator;
 
 import java.nio.file.Files;
 import java.nio.file.Path;
@@ -35,6 +36,25 @@ public final class SkyTranslateCommand {
 							+ " • способностей: " + client.base().abilities.size() + " • статов: " + client.base().stats.size()
 							+ " • глоссарий: " + client.base().glossary.size());
 					feedback(ctx.getSource(), client.service().statusSummary());
+					try {
+						BaseValidator.Report r = BaseValidator.validate(client.base());
+						Path file = client.configDir().resolve("check-report.txt");
+						Files.writeString(file, r.text() + "\n", java.nio.charset.StandardCharsets.UTF_8);
+						feedback(ctx.getSource(), "Проверка базы: " + r.summary() + " → " + file);
+					} catch (Exception e) {
+						feedback(ctx.getSource(), "Ошибка проверки базы: " + e.getMessage());
+					}
+					return 1;
+				}))
+				.then(ClientCommands.literal("report").executes(ctx -> {
+					try {
+						BaseValidator.Report r = BaseValidator.validate(client.base());
+						Path file = client.configDir().resolve("check-report.txt");
+						Files.writeString(file, r.text() + "\n", java.nio.charset.StandardCharsets.UTF_8);
+						feedback(ctx.getSource(), "Отчёт: " + file + " (" + r.summary() + ")");
+					} catch (Exception e) {
+						feedback(ctx.getSource(), "Ошибка: " + e.getMessage());
+					}
 					return 1;
 				}))
 				.then(ClientCommands.literal("missing").executes(ctx -> {

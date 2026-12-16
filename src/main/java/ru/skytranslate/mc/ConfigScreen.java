@@ -10,6 +10,7 @@ import ru.skytranslate.core.config.Config;
 import ru.skytranslate.core.data.GlossaryTerm;
 import ru.skytranslate.core.data.ItemEntry;
 import ru.skytranslate.core.service.TranslationService;
+import ru.skytranslate.core.validate.BaseValidator;
 import ru.skytranslate.mc.ui.ActionButton;
 import ru.skytranslate.mc.ui.ChoiceWidget;
 import ru.skytranslate.mc.ui.ConfirmDialog;
@@ -563,7 +564,7 @@ public final class ConfigScreen extends Screen {
 				setFlash("Ошибка загрузки базы: " + e.getMessage());
 			}
 		});
-		action("Проверить базу", "Быстрая проверка: пустые ручные переводы, дубли, подозрительные строки. Полный отчёт появится в следующей сборке.", 100, "Проверить", () -> {
+		action("Проверить базу", "Проверка без перезагрузки: пустые/латинские ручные строки, дубли, статусы, род, глоссарий, статы, способности. Отчёт пишется в config/skytranslate/check-report.txt.", 100, "Проверить", () -> {
 			setFlash(checkBaseShort());
 		});
 		section("Сборщик непереведённого");
@@ -602,14 +603,14 @@ public final class ConfigScreen extends Screen {
 	}
 
 	private String checkBaseShort() {
-		int wiki = 0, emptyManual = 0, latinRu = 0;
-		for (ItemEntry e : client.base().byName.values()) {
-			if (e.isNameManual() && e.ruName.isBlank()) emptyManual++;
-			if (e.isNameManual() && e.ruName.matches(".*[A-Za-z].*")) latinRu++;
+		try {
+			BaseValidator.Report r = BaseValidator.validate(client.base());
+			Path file = client.configDir().resolve("check-report.txt");
+			Files.writeString(file, r.text() + "\n", java.nio.charset.StandardCharsets.UTF_8);
+			return "Проверка базы: " + r.summary() + " • отчёт: " + file;
+		} catch (Exception e) {
+			return "Ошибка проверки базы: " + e.getMessage();
 		}
-		for (String ru : client.base().stats.values()) if (ru != null && ru.matches(".*[A-Za-z].*")) latinRu++;
-		for (String ru : client.base().abilities.values()) if (ru != null && ru.matches(".*[A-Za-z].*")) latinRu++;
-		return "База: пустых ручных имён — " + emptyManual + "; латиница в ручных строках — " + latinRu + ".";
 	}
 
 	private void buildAdvanced() {
