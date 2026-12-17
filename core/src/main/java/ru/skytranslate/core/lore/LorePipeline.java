@@ -24,6 +24,18 @@ public final class LorePipeline {
 		return s == null || s.isBlank();
 	}
 
+	/**
+	 * Заголовок способности/бонуса для группы «Способности». Не считаем способностью
+	 * описательные строки «Click to ...» / «Click on ...».
+	 */
+	public static boolean isAbilityHeader(String plain) {
+		if (plain == null) return false;
+		String s = plain.trim();
+		if (s.isEmpty()) return false;
+		if (s.matches("(?i)^Click\\s+(to|on|for|here)\\b.*$")) return false;
+		return ABILITY_HEADER.matcher(s).matches();
+	}
+
 	/** Строка, которую нельзя сливать с соседями в абзац. */
 	public static boolean isStandalone(String plain) {
 		if (plain == null) return true;

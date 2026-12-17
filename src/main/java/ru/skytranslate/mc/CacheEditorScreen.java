@@ -13,6 +13,7 @@ import ru.skytranslate.mc.ui.CacheRow;
 import ru.skytranslate.mc.ui.ChoiceWidget;
 import ru.skytranslate.mc.ui.ConfirmDialog;
 import ru.skytranslate.mc.ui.Theme;
+import ru.skytranslate.mc.ui.UiDraw;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -68,7 +69,7 @@ public final class CacheEditorScreen extends Screen {
 		addRenderableWidget(search);
 
 		filterWidget = new ChoiceWidget(panelX + 302, panelY + 36, 100,
-				new String[]{"Все", "Ручные", "LLM"}, new String[]{"ALL", "USER", "LLM"},
+				new String[]{"Все", "Ручные", "Нейросеть"}, new String[]{"ALL", "USER", "LLM"},
 				() -> filter, v -> { filter = v; page = 0; rebuildList(); });
 		addRenderableWidget(filterWidget);
 
@@ -94,9 +95,9 @@ public final class CacheEditorScreen extends Screen {
 		int by = detailY + 230;
 		int bw = 82;
 		saveBtn = new ActionButton(detailX, by, bw, 16, "Сохранить", this::saveSelected);
-		autoBtn = new ActionButton(detailX + bw + 6, by, 66, 16, "К auto", this::resetToAuto);
-		deleteBtn = new ActionButton(detailX + bw + 6 + 72, by, 66, 16, "Удалить", this::deleteSelected);
-		retryBtn = new ActionButton(detailX + bw + 6 + 72 + 72, by, 74, 16, "Заново", this::retrySelected);
+		autoBtn = new ActionButton(detailX + bw + 6, by, 112, 16, "К автоматическому", this::resetToAuto);
+		deleteBtn = new ActionButton(detailX + bw + 6 + 118, by, 76, 16, "Удалить", this::deleteSelected);
+		retryBtn = new ActionButton(detailX + bw + 6 + 118 + 82, by, 76, 16, "Заново", this::retrySelected);
 		addRenderableWidget(saveBtn);
 		addRenderableWidget(autoBtn);
 		addRenderableWidget(deleteBtn);
@@ -104,7 +105,7 @@ public final class CacheEditorScreen extends Screen {
 
 		backBtn = new ActionButton(panelX + 12, panelY + panelH - 24, 82, 18, "Назад", () -> {
 			Minecraft mc = Minecraft.getInstance();
-			if (mc != null) mc.setScreenAndShow(new ConfigScreen(client, 4));
+			if (mc != null) mc.setScreenAndShow(new ConfigScreen(client, 3));
 		});
 		addRenderableWidget(backBtn);
 		rebuildList();
@@ -177,13 +178,13 @@ public final class CacheEditorScreen extends Screen {
 		StoredTranslation sel = selected();
 		if (sel == null) return;
 		String text = editor.getValue() == null ? "" : editor.getValue().trim();
-		if (text.isEmpty()) { setStatus("Пустой перевод не сохранён — используй «Удалить»."); return; }
+		if (text.isEmpty()) { setStatus("Пустой перевод не сохранён — используйте «Удалить»."); return; }
 		TranslationKind kind = TranslationKind.fromId(sel.kind());
-		if (kind == null) { setStatus("Неизвестный тип строки: " + sel.kind()); return; }
+		if (kind == null) { setStatus("Неизвестный тип строки — сохранение невозможно."); return; }
 		if (client.service().saveUser(kind, sel.sourceText(), text)) {
 			StoredTranslation u = findEntry(kind.id, sel.sourceText(), true);
 			if (u != null) selectedKey = u.cacheKey();
-			setStatus("Сохранено как ручная правка (USER).");
+			setStatus("Сохранено как ручная правка.");
 			rebuildList();
 		} else {
 			setStatus("Не удалось сохранить.");
@@ -198,7 +199,7 @@ public final class CacheEditorScreen extends Screen {
 		client.service().forget(kind, sel.sourceText());
 		StoredTranslation a = findEntry(kind.id, sel.sourceText(), false);
 		selectedKey = a == null ? null : a.cacheKey();
-		setStatus(a == null ? "Ручная правка удалена; auto/база отсутствуют." : "Ручная правка удалена; показан auto-перевод.");
+		setStatus(a == null ? "Ручная правка удалена; автоматического перевода и базы нет." : "Ручная правка удалена; показан автоматический перевод.");
 		rebuildList();
 	}
 
@@ -209,7 +210,7 @@ public final class CacheEditorScreen extends Screen {
 		if (kind == null) return;
 		client.service().deleteEntry(kind, sel.sourceText());
 		selectedKey = null;
-		setStatus("Запись удалена (user + auto). При следующем показе строка будет переведена заново.");
+		setStatus("Запись удалена (ручная правка и автоматический перевод). При следующем показе строка будет переведена заново.");
 		rebuildList();
 	}
 
@@ -221,7 +222,7 @@ public final class CacheEditorScreen extends Screen {
 		Minecraft mc = Minecraft.getInstance();
 		if (mc == null) return;
 		if (sel.isUser()) {
-			mc.setScreenAndShow(new ConfirmDialog(client, "Удалить ручную правку и запросить новый перевод LLM?", () -> {
+			mc.setScreenAndShow(new ConfirmDialog(client, "Удалить ручную правку и запросить новый перевод нейросети?", () -> {
 				doRetry(kind, sel.sourceText());
 				Minecraft m = Minecraft.getInstance();
 				if (m != null) m.setScreenAndShow(new CacheEditorScreen(client));
@@ -279,13 +280,13 @@ public final class CacheEditorScreen extends Screen {
 		g.fill(listX - 4, listY - 4, listX + listW + 4, listY - 3, Theme.BORDER);
 		if (view.isEmpty()) {
 			g.text(font, "Ничего не найдено", listX + 12, listY + 14, Theme.TEXT_MUTED, false);
-			g.text(font, "Измени поиск или фильтр.", listX + 12, listY + 28, Theme.TEXT_MUTED, false);
+			g.text(font, "Измените поиск или фильтр.", listX + 12, listY + 28, Theme.TEXT_MUTED, false);
 		}
 		// Детали
 		g.fill(detailX - 8, listY - 4, detailX - 7, listY + PAGE_SIZE * ROW_H + 4, Theme.BORDER);
 		StoredTranslation sel = selected();
 		if (sel == null) {
-			g.text(font, "Выбери запись слева", detailX, detailY + 16, Theme.TEXT_MUTED, false);
+			g.text(font, "Выберите запись слева", detailX, detailY + 16, Theme.TEXT_MUTED, false);
 			g.text(font, "Поиск идёт по оригиналу и переводу.", detailX, detailY + 30, Theme.TEXT_MUTED, false);
 		} else {
 			g.text(font, "Оригинал", detailX, detailY, Theme.ACCENT, true);
@@ -297,9 +298,10 @@ public final class CacheEditorScreen extends Screen {
 			}
 			if (src.size() > 4) g.text(font, "…", detailX, yy, Theme.TEXT_MUTED, false);
 			g.text(font, "Перевод", detailX, detailY + 66, Theme.ACCENT, true);
-			g.text(font, "Тип: " + sel.kind() + "  •  " + (sel.isUser() ? "ручная правка" : "LLM auto") + "  •  " + (sel.model() == null || sel.model().isBlank() ? "" : sel.model()), detailX, detailY + 190, Theme.TEXT_MUTED, false);
-			g.text(font, "Сохранить = ручная правка (USER); К auto = убрать её.", detailX, detailY + 202, Theme.TEXT_MUTED, false);
-			g.text(font, "Удалить = сброс user+auto; Заново = удалить и спросить LLM.", detailX, detailY + 213, Theme.TEXT_MUTED, false);
+			String model = sel.model() == null || sel.model().isBlank() ? "" : "  •  " + sel.model();
+			g.text(font, UiDraw.trim(font, "Тип: " + kindRu(sel.kind()) + "  •  " + (sel.isUser() ? "ручная правка" : "автоматический перевод") + model, detailW), detailX, detailY + 190, Theme.TEXT_MUTED, false);
+			g.text(font, UiDraw.trim(font, "Сохранить — ручная правка; «К автоматическому» — убрать.", detailW), detailX, detailY + 202, Theme.TEXT_MUTED, false);
+			g.text(font, UiDraw.trim(font, "«Удалить» — сбросить всё; «Заново» — спросить нейросеть.", detailW), detailX, detailY + 213, Theme.TEXT_MUTED, false);
 		}
 		if (!status.isBlank() && System.currentTimeMillis() < statusUntil) {
 			g.text(font, status, panelX + 104, panelY + panelH - 20, Theme.WARN, false);
@@ -309,12 +311,41 @@ public final class CacheEditorScreen extends Screen {
 		super.extractRenderState(g, mouseX, mouseY, delta);
 	}
 
+	/** Понятное русское название вида строки для строки «Тип». */
+	private static String kindRu(String id) {
+		return switch (id == null ? "" : id) {
+			case "item_name" -> "название предмета";
+			case "item_lore", "lore_line" -> "описание предмета";
+			case "ability" -> "способность";
+			case "stat" -> "характеристика";
+			case "enchantment" -> "зачарование";
+			case "reforge" -> "рефордж";
+			case "rarity" -> "редкость";
+			case "ui" -> "интерфейс";
+			case "menu_title" -> "заголовок меню";
+			case "sidebar" -> "scoreboard";
+			case "tab" -> "список игроков";
+			case "action_bar" -> "строка над хотбаром";
+			case "title" -> "титр";
+			case "boss_bar" -> "босс-бар";
+			case "npc_name" -> "имя NPC";
+			case "mob_name" -> "имя моба";
+			case "location" -> "название локации";
+			case "sign" -> "табличка";
+			case "chat_npc" -> "сообщение NPC";
+			case "chat_system" -> "системное сообщение";
+			case "quest" -> "квест";
+			case "player_chat" -> "сообщение игрока";
+			default -> id == null || id.isBlank() ? "строка" : id;
+		};
+	}
+
 	@Override
 	public boolean isPauseScreen() { return false; }
 
 	@Override
 	public void onClose() {
 		Minecraft mc = Minecraft.getInstance();
-		if (mc != null) mc.setScreenAndShow(new ConfigScreen(client, 4));
+		if (mc != null) mc.setScreenAndShow(new ConfigScreen(client, 3));
 	}
 }

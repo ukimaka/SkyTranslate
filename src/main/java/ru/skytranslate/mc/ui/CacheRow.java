@@ -20,7 +20,7 @@ public final class CacheRow extends AbstractWidget {
 	private final Runnable action;
 
 	public CacheRow(int x, int y, int width, String source, String translation, boolean user, BooleanSupplier selected, Runnable action) {
-		this(x, y, width, source, translation, user, user ? "ручн." : "LLM", selected, action);
+		this(x, y, width, source, translation, user, user ? "ручн." : "нейросеть", selected, action);
 	}
 
 	public CacheRow(int x, int y, int width, String source, String translation, boolean user, String badge, BooleanSupplier selected, Runnable action) {
@@ -51,9 +51,9 @@ public final class CacheRow extends AbstractWidget {
 			g.fill(x, y, x + width, y + height, 0xFF20242D);
 		}
 		g.fill(x, y + height - 1, x + width, y + height, 0xFF20242D);
-		String src = trim(font, source.replace('\n', ' '), width - 46);
-		g.text(font, src, x + 8, y + 5, Theme.TEXT, false);
 		int bw = font.width(this.badge);
+		String src = trim(font, source.replace('\n', ' '), width - bw - 22);
+		g.text(font, src, x + 8, y + 5, Theme.TEXT, false);
 		g.text(font, this.badge, x + width - bw - 6, y + 5, user ? Theme.GREEN : Theme.TEXT_MUTED, false);
 		String tr = trim(font, translation.replace('\n', ' '), width - 16);
 		g.text(font, tr, x + 8, y + 18, Theme.TEXT_DIM, false);

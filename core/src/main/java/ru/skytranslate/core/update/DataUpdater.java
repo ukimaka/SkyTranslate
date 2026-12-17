@@ -54,6 +54,14 @@ public final class DataUpdater {
 	}
 
 	public Outcome checkAndUpdate() {
+		return checkAndUpdate(false);
+	}
+
+	/**
+	 * @param force true — скачать и применить data-релиз с GitHub даже если версия та же
+	 *              (кнопка «Обновить базу переводов»); false — только если версия новее (автообновление).
+	 */
+	public Outcome checkAndUpdate(boolean force) {
 		try {
 			String api = cfg.update.apiBase == null || cfg.update.apiBase.isBlank() ? "https://api.github.com" : cfg.update.apiBase.trim();
 			while (api.endsWith("/")) api = api.substring(0, api.length() - 1);
@@ -102,7 +110,7 @@ public final class DataUpdater {
 			if (assetUrl == null) assetUrl = fallbackZipUrl;
 			if (assetUrl == null) return new Outcome(false, false, "В релизе нет ZIP-ассета", null, currentVersionText, null);
 			String expectedSha = m.has("sha256") ? m.get("sha256").getAsString().trim().toLowerCase(Locale.ROOT) : "";
-			if (version <= currentVersion && !(version == 0 && currentVersion == 0)) {
+			if (!force && version <= currentVersion && !(version == 0 && currentVersion == 0)) {
 				cfg.update.lastCheckEpoch = Instant.now().getEpochSecond();
 				return new Outcome(false, true, "База актуальна (версия " + version + ")", null, currentVersionText, null);
 			}
@@ -146,7 +154,7 @@ public final class DataUpdater {
 				}
 				cfg.update.lastCheckEpoch = Instant.now().getEpochSecond();
 				cfg.update.installedVersion = Long.toString(version);
-				return new Outcome(true, false, "База обновлена до версии " + version + " (бэкап: " + (old == null ? "—" : old.getFileName()) + ")", loaded, Long.toString(version), baseDir);
+				return new Outcome(true, false, "База переводов обновлена: версия " + version + " (бэкап: " + (old == null ? "—" : old.getFileName()) + ")", loaded, Long.toString(version), baseDir);
 			} finally {
 				try { if (Files.exists(staging)) deleteTree(staging); } catch (Exception ignored) { }
 			}

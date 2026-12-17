@@ -23,7 +23,7 @@ public final class SkyTranslateCommand {
 				.executes(ctx -> { client.requestOpenConfig(0); return 1; })
 				.then(ClientCommands.literal("config").executes(ctx -> { client.requestOpenConfig(0); return 1; }))
 				.then(ClientCommands.literal("help").executes(ctx -> {
-					feedback(ctx.getSource(), "/skytranslate — открыть настройки; config — то же; reload — перечитать базу; check — сводка + отчёт проверки базы; report — только отчёт; dump — debug-дамп; missing — счётчик непереведённого; export — экспорт CSV; cache — статистика кэша; cache clear — очистить auto; update — проверить data-релиз; help — эта справка.");
+					feedback(ctx.getSource(), "/skytranslate — открыть настройки; config — то же; reload — перечитать базу; check — сводка + отчёт проверки базы; report — только отчёт; dump — диагностический дамп; missing — счётчик непереведённого; export — экспорт CSV; cache — статистика кэша; cache clear — очистить автоматические переводы; update — проверить обновление базы; help — эта справка.");
 					return 1;
 				}))
 				.then(ClientCommands.literal("reload").executes(ctx -> {
@@ -53,7 +53,7 @@ public final class SkyTranslateCommand {
 				.then(ClientCommands.literal("dump").executes(ctx -> {
 					try {
 						Path file = DebugDump.write(client);
-						feedback(ctx.getSource(), "Debug-дамп (локально; может содержать тексты предметов/чата): " + file);
+						feedback(ctx.getSource(), "Диагностический дамп (локально; может содержать тексты предметов и чата): " + file);
 					} catch (Exception e) {
 						feedback(ctx.getSource(), "Ошибка дампа: " + e.getMessage());
 					}
@@ -89,15 +89,15 @@ public final class SkyTranslateCommand {
 				.then(ClientCommands.literal("cache")
 						.then(ClientCommands.literal("clear").executes(ctx -> {
 							int n = client.store().clearAuto();
-							feedback(ctx.getSource(), "Удалено auto-переводов: " + n);
+							feedback(ctx.getSource(), "Удалено автоматических переводов: " + n);
 							return 1;
 						}))
 						.executes(ctx -> {
-							feedback(ctx.getSource(), "Кэш: " + client.store().count() + " (auto " + client.store().countAuto() + ")");
+							feedback(ctx.getSource(), "Кэш: " + client.store().count() + " (автоматических " + client.store().countAuto() + ")");
 							return 1;
 						}))
 				.then(ClientCommands.literal("update").executes(ctx -> {
-					feedback(ctx.getSource(), "Проверяю data-релиз GitHub…");
+					feedback(ctx.getSource(), "Проверяю обновление базы на GitHub…");
 					FabricClientCommandSource src = ctx.getSource();
 					Thread t = new Thread(() -> {
 						DataUpdater.Outcome o = client.checkUpdatesNow(true);

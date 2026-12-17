@@ -10,4 +10,7 @@ import org.spongepowered.asm.mixin.gen.Accessor;
 public interface KeyMappingAccessor {
 	@Accessor("key")
 	InputConstants.Key skytranslate$getKey();
+
+	@Accessor("key")
+	void skytranslate$setKey(InputConstants.Key key);
 }

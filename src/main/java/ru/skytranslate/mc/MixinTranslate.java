@@ -9,19 +9,12 @@ import ru.skytranslate.core.service.TranslationService;
 public final class MixinTranslate {
 	private MixinTranslate() {}
 
+	/**
+	 * Старые отдельные переключатели поверхностей удалены из интерфейса: решение «переводить или нет»
+	 * принимает TranslationService.groupEnabled() по дереву групп. Исключение — Alt (ниже).
+	 */
 	public static boolean surfaceEnabled(SkyTranslateClient c, TranslationKind kind) {
-		var s = c.config().surfaces;
-		return switch (kind) {
-			case MENU_TITLE -> s.menus;
-			case SIDEBAR -> s.sidebar;
-			case TAB -> s.tab;
-			case ACTION_BAR -> s.actionBar;
-			case TITLE -> s.titles;
-			case BOSS_BAR -> s.bossBar;
-			case NPC_NAME, MOB_NAME -> s.entityNames;
-			case SIGN -> s.signs;
-			default -> true;
-		};
+		return true;
 	}
 
 	/** Вернуть переведённый Component или оригинал (pending/ошибка/Alt). */
@@ -31,10 +24,18 @@ public final class MixinTranslate {
 			SkyTranslateClient c = SkyTranslateClient.instance();
 			if (c == null || !c.ready() || !c.active() || c.config() == null || !c.config().enabled) return original;
 			if (!surfaceEnabled(c, kind)) return original;
-			if (c.config().showOriginalOnAlt && AltState.down()) return original;
+			if (AltState.down()) return original;
 			String plain = original.getString();
 			if (plain == null || plain.isBlank()) return original;
+			// Названия локаций на scoreboard / action bar / крупных надписях идут через группу
+			// «Названия локаций»: при выключенной группе остаются оригинальными (даже в scoreboard).
+			if (kind == TranslationKind.SIDEBAR || kind == TranslationKind.ACTION_BAR || kind == TranslationKind.TITLE) {
+				try {
+					if (c.service().base() != null && c.service().base().isLocationLine(plain)) kind = TranslationKind.LOCATION;
+				} catch (Throwable ignored) { }
+			}
 			if (kind == TranslationKind.SIDEBAR && isPureDateOrTime(plain)) return original;
+			if (kind == TranslationKind.TAB) return TabTranslator.translate(c, original);
 			TranslationService.Result r = c.service().translate(kind, plain);
 			if (r == null || r.pending() || !r.translated() || r.text() == null || r.text().isBlank()) return original;
 			if (r.text().equals(plain)) return original;

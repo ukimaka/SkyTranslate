@@ -8,7 +8,10 @@ import net.minecraft.client.gui.narration.NarrationElementOutput;
 import net.minecraft.client.input.MouseButtonEvent;
 import net.minecraft.network.chat.Component;
 
-/** Небольшая кнопка действия в стиле Skyblocker. */
+/**
+ * Кнопка действия в тёмном стиле Skyblocker: прямоугольник с тонкой рамкой и лёгким бликом.
+ * Используется редакторами кэша/глоссария, диалогом подтверждения и экраном глубокого перевода.
+ */
 public final class ActionButton extends AbstractWidget {
 	private final String label;
 	private final Runnable action;
@@ -16,11 +19,11 @@ public final class ActionButton extends AbstractWidget {
 	private final int textColor;
 
 	public ActionButton(int x, int y, int width, String label, Runnable action) {
-		this(x, y, width, 16, label, action, 0xFF252A34, Theme.TEXT);
+		this(x, y, width, 16, label, action, Theme.BUTTON_BG, Theme.TEXT);
 	}
 
 	public ActionButton(int x, int y, int width, int height, String label, Runnable action) {
-		this(x, y, width, height, label, action, 0xFF252A34, Theme.TEXT);
+		this(x, y, width, height, label, action, Theme.BUTTON_BG, Theme.TEXT);
 	}
 
 	public ActionButton(int x, int y, int width, int height, String label, Runnable action, int fill, int textColor) {
@@ -41,17 +44,17 @@ public final class ActionButton extends AbstractWidget {
 		Font font = Minecraft.getInstance().font;
 		boolean hover = isHovered() && active;
 		int x = getX(), y = getY();
-		g.fill(x, y, x + width, y + height, hover ? 0xFF343A48 : fill);
-		g.fill(x, y, x + width, y + 1, hover ? Theme.ACCENT : Theme.BORDER);
-		g.fill(x, y + height - 1, x + width, y + height, Theme.BORDER);
-		String l = label;
+		int bg = hover ? UiDraw.mix(fill, 0xFFFFFFFF, 0.14f) : fill;
+		int border = UiDraw.mix(fill, 0xFFFFFFFF, hover ? 0.44f : 0.24f);
+		g.fill(x, y, x + width, y + height, bg);
+		g.fill(x, y, x + width, y + 1, border);
+		g.fill(x, y + height - 1, x + width, y + height, border);
+		g.fill(x, y, x + 1, y + height, border);
+		g.fill(x + width - 1, y, x + width, y + height, border);
+		g.fill(x + 1, y + 1, x + width - 1, y + 2, UiDraw.mix(bg, 0xFFFFFFFF, 0.10f));
+		String l = UiDraw.trim(font, label, width - 8);
 		int tw = font.width(l);
-		if (tw > width - 8) {
-			while (l.length() > 4 && font.width(l + "…") > width - 8) l = l.substring(0, l.length() - 1);
-			l = l + "…";
-			tw = font.width(l);
-		}
-		g.text(font, l, x + (width - tw) / 2, y + (height - 8) / 2, active ? (hover ? 0xFFFFFFFF : textColor) : Theme.TEXT_MUTED, false);
+		g.text(font, l, x + (width - tw) / 2, y + (height - 8) / 2, active ? textColor : Theme.TEXT_MUTED, false);
 	}
 
 	@Override

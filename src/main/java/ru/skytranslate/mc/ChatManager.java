@@ -50,7 +50,8 @@ public final class ChatManager {
 	/** Вызывается из Fabric ClientReceiveMessageEvents.MODIFY_GAME. */
 	public Component onMessage(Component message, boolean overlay) {
 		if (message == null || overlay || client == null || !client.ready() || !client.active()) return message;
-		if (!client.config().surfaces.chat) return message;
+		var grp = client.config().groups;
+		if (grp == null) return message;
 		try {
 			String plain = TextNormalizer.clean(message.getString());
 			if (plain.isBlank()) return message;
@@ -58,11 +59,9 @@ public final class ChatManager {
 			if (ChatClassifier.isLobbyJoin(plain)) return message;
 			ChatClassifier.Parts p = ChatClassifier.classify(plain);
 			boolean hoverOnly = false;
-			if (p.kind() == ChatClassifier.ChatKind.PLAYER) {
-				String mode = client.config().chat.playerMode == null ? "OFF" : client.config().chat.playerMode.toUpperCase(java.util.Locale.ROOT);
-				if (!mode.equals("ALL") && !mode.equals("HOVER")) return message;
-				hoverOnly = mode.equals("HOVER");
-			}
+			if (p.kind() == ChatClassifier.ChatKind.PLAYER && !grp.playerMessages) return message;
+			if (p.kind() == ChatClassifier.ChatKind.SYSTEM && !grp.systemMessages) return message;
+			if ((p.kind() == ChatClassifier.ChatKind.NPC || p.kind() == ChatClassifier.ChatKind.QUEST) && !grp.npcDialogue) return message;
 			if (p.body() == null || p.body().isBlank()) return message;
 			TranslationKind kind = switch (p.kind()) {
 				case NPC -> TranslationKind.CHAT_NPC;
@@ -144,14 +143,18 @@ public final class ChatManager {
 		if (client.config().debug) SkyTranslateMod.LOGGER.info("Chat batch: {} messages -> {} ready, {} waiting", batch.size(), ready, waiting);
 	}
 
+	/**
+	 * Контекст для перевода реплики NPC: по умолчанию (вкладки «Чат» больше нет) отправляется
+	 * весь накопленный диалог с текущим NPC, без прежнего ограничения в 8 реплик. Ограничение 200
+	 * строк оставлено только как страховка от бесконечного роста памяти за очень долгую сессию.
+	 */
 	private String context(ChatClassifier.Parts p) {
 		if (p.kind() == ChatClassifier.ChatKind.NPC && p.npcName() != null && !p.npcName().isBlank()) {
 			Deque<String> dq = npcHistory.computeIfAbsent(p.npcName(), k -> new ArrayDeque<>());
 			StringBuilder b = new StringBuilder("Предыдущие реплики NPC ").append(p.npcName()).append(":\n");
 			for (String s : dq) b.append("- ").append(s).append('\n');
 			dq.addLast(p.body());
-			int max = Math.max(0, Math.min(8, client.config().chat.contextLines));
-			while (dq.size() > Math.max(1, max)) dq.removeFirst();
+			while (dq.size() > 200) dq.removeFirst();
 			return b.toString();
 		}
 		return "Hypixel SkyBlock chat, тип: " + p.kind();
@@ -215,7 +218,7 @@ public final class ChatManager {
 	/** Вызывать каждый клиентский тик: переключает hover оригинала при изменении Alt. */
 	public void tick() {
 		if (client.ready()) flushChatQueue();
-		if (!client.ready() || !client.config().showOriginalOnAlt) return;
+		if (!client.ready()) return;
 		boolean now = AltState.down();
 		if (now == altDown) return;
 		altDown = now;

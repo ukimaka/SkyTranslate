@@ -41,6 +41,7 @@ class WikiRagTest {
 	@Test
 	void autoModeAddsWikiContextAndOnDemandSkipsIt(@TempDir Path dir) throws Exception {
 		Config cfg = new Config();
+		cfg.llmEnabled = true;
 		cfg.wiki.enabled = true;
 		cfg.wiki.mode = "AUTO";
 		AtomicInteger wikiSearchCalls = new AtomicInteger();
@@ -90,7 +91,9 @@ class WikiRagTest {
 		TranslationStore store = null;
 		TranslationService svc = null;
 		try {
-			cfg.provider.baseUrl = "http://127.0.0.1:" + server.getAddress().getPort();
+			cfg.providers.active = "custom";
+			cfg.providers.custom.baseUrl = "http://127.0.0.1:" + server.getAddress().getPort();
+			cfg.providers.custom.model = "test-model";
 			store = new TranslationStore(dir.resolve("skytranslate.db"), dir.resolve("native"));
 			WikiClient wiki = new WikiClient(cfg, store, "http://127.0.0.1:" + server.getAddress().getPort() + "/api.php");
 			svc = new TranslationService(new BaseData(), store, cfg, new LlmClient(cfg, () -> "test-key"));

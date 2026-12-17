@@ -101,12 +101,12 @@ public final class TranslationService {
 	public void setWiki(WikiClient wiki) { this.wiki = wiki; }
 
 	public boolean llmUsable() {
-		if (!config.llmEnabled || config.safeMode) {
-			if (config.safeMode && config.llmEnabled) {
-				// safe mode разрешает только локальные провайдеры
-				String url = config.provider.baseUrl == null ? "" : config.provider.baseUrl.toLowerCase(Locale.ROOT);
-				if (!(url.contains("localhost") || url.contains("127.0.0.1"))) return false;
-			} else return false;
+		if (!config.llmEnabled) return false;
+		if (config.safeMode) {
+			// Безопасный режим разрешает только локальные провайдеры.
+			var preset = config.activePreset();
+			String url = preset == null || preset.baseUrl == null ? "" : preset.baseUrl.toLowerCase(Locale.ROOT);
+			if (!(url.contains("localhost") || url.contains("127.0.0.1"))) return false;
 		}
 		if (!llm.isConfigured()) return false;
 		long[] u = store.usageToday();
@@ -146,13 +146,16 @@ public final class TranslationService {
 				out.add(new Result(source, Origin.ORIGINAL, false, q.kind().id, source));
 				continue;
 			}
+			// Группа проверяется ПЕРВОЙ: выключенная группа отключает и ручные переводы,
+			// и базу, и кэш нейросети — всё остаётся оригиналом.
+			if (!groupEnabled(q.kind())) {
+				out.add(new Result(source, Origin.ORIGINAL, false, q.kind().id, source));
+				continue;
+			}
+			// Готовое: ручная правка USER -> ручная база/глоссарий (без нейросети).
 			Result r = lookupReady(b, q, source);
 			if (r != null) {
 				out.add(r);
-				continue;
-			}
-			if (!groupEnabled(q.kind())) {
-				out.add(new Result(source, Origin.ORIGINAL, false, q.kind().id, source));
 				continue;
 			}
 			// Чистые числа/символы, Roman numerals и уже русский текст переводить не нужно — не тратим запрос.
@@ -162,13 +165,26 @@ public final class TranslationService {
 			}
 			MaskedText mask = maskFor(q.kind(), source);
 			String llmKey = q.kind().id + "|v" + CACHE_VERSION + "|" + TextNormalizer.normalizeKey(mask.masked);
-			StoredTranslation cached = store.get(llmKey);
-			if (cached != null && !cached.isUser()) {
+			// Уже сохранённые переводы из кэша показываются и при выключенном нейросетевом переводе:
+			// выключатель запрещает новые обращения к нейросети, но не прячет готовые переводы.
+			// (Ручные правки/база/глоссарий проверены выше; выключенная группа отсекает всё раньше.)
+			StoredTranslation cached = null;
+			for (String ck : cacheKeysFor(q.kind(), llmKey, mask)) {
+				StoredTranslation st = store.get(ck);
+				if (st != null && !st.isUser()) { cached = st; break; }
+			}
+			if (cached != null) {
 				String restored = mask.restore(cached.translation());
 				if (restored != null) {
 					out.add(new Result(restored, Origin.LLM, false, q.kind().id, source));
 					continue;
 				}
+			}
+			// Нейросетевой перевод выключен: новых запросов нет, незнакомые строки остаются оригиналом.
+			if (!config.llmEnabled) {
+				out.add(new Result(source, Origin.ORIGINAL, false, q.kind().id, source));
+				recordMissingOnce(q.kind(), source, surface, llmKey);
+				continue;
 			}
 			long until = failedUntil.getOrDefault(llmKey, 0L);
 			if (until > System.currentTimeMillis()) {
@@ -177,7 +193,7 @@ public final class TranslationService {
 				recordMissingOnce(q.kind(), source, surface, llmKey);
 				continue;
 			}
-			// Нет готового перевода: оригинал + задача в LLM (если разрешено)
+			// Нет готового перевода: оригинал + задача в нейросеть (если разрешено)
 			out.add(new Result(source, Origin.PENDING, true, q.kind().id, source));
 			int idx = out.size() - 1;
 			unresolvedIdx.add(idx);
@@ -187,16 +203,13 @@ public final class TranslationService {
 		}
 		if (!unresolvedQueries.isEmpty()) {
 			boolean canLlm = llmUsable();
-			if (!canLlm || !config.llmEnabled) {
+			if (!canLlm) {
 				// Оригинал и сборщик непереведённого
 				for (int j = 0; j < unresolvedQueries.size(); j++) {
 					Query q = unresolvedQueries.get(j);
 					int idx = unresolvedIdx.get(j);
 					out.set(idx, new Result(q.text(), Origin.ORIGINAL, false, q.kind().id, q.text()));
 					recordMissingOnce(q.kind(), q.text(), surface, llmKeys.get(j));
-				}
-				if (config.llmEnabled && !canLlm && llm.isConfigured()) {
-					// причина: бюджет/ключ/safe mode — уже отражена в lastError/budgetExceeded
 				}
 			} else {
 				// Собираем батчи, соблюдая лимиты; дубликаты llmKey отправляем один раз.
@@ -224,13 +237,33 @@ public final class TranslationService {
 		return out;
 	}
 
-	/** Готовые переводы: USER -> база -> KEEP/REVIEW. */
+	/**
+	 * Ключи кэша для чтения: основной и совместимые со старыми версиями.
+	 * Раньше имена NPC/голограмм и все строки тултипа (включая способности) кэшировались
+	 * под mob_name/lore_line; после разделения видов переводы из старого кэша должны
+	 * оставаться доступными (в том числе при выключенной нейросети).
+	 */
+	private static java.util.List<String> cacheKeysFor(TranslationKind kind, String llmKey, MaskedText mask) {
+		java.util.List<String> keys = new java.util.ArrayList<>(3);
+		keys.add(llmKey);
+		String suffix = "|v" + CACHE_VERSION + "|" + TextNormalizer.normalizeKey(mask.masked);
+		switch (kind) {
+			case NPC_NAME -> keys.add("mob_name" + suffix);
+			case MOB_NAME -> keys.add("npc_name" + suffix);
+			case ABILITY, STAT -> keys.add("lore_line" + suffix);
+			case LORE_LINE -> { keys.add("ability" + suffix); keys.add("stat" + suffix); }
+			default -> { }
+		}
+		return keys;
+	}
+
+	/** Готовые ручные переводы: USER -> база -> KEEP/REVIEW. Нейросеть/кэш здесь не участвуют. */
 	private Result lookupReady(BaseData b, Query q, String source) {
+		// Выключенная группа отключает даже ручные правки и базу.
+		if (!groupEnabled(q.kind())) return new Result(source, Origin.ORIGINAL, false, q.kind().id, source);
 		String literalKey = q.kind().id + "|" + TextNormalizer.normalizeKey(source);
 		StoredTranslation user = store.getUser(literalKey);
 		if (user != null) return new Result(user.translation(), Origin.USER, false, q.kind().id, source);
-
-		if (!groupEnabled(q.kind())) return new Result(source, Origin.ORIGINAL, false, q.kind().id, source);
 
 		// Точное совпадение строки с ручным термином: не зависим от LLM и склонения.
 		String exactTerm = b.lookupTermExact(source);
@@ -251,7 +284,9 @@ public final class TranslationService {
 		} else if (q.kind() == TranslationKind.ITEM_LORE || q.kind() == TranslationKind.LORE_LINE) {
 			baseRu = b.lookupLoreLine(source);
 		} else if (q.kind() == TranslationKind.ABILITY) {
-			baseRu = b.lookupAbility(source);
+			// Только точное название способности: заголовок «Ability: …» переводится целиком
+			// нейросетью/кэшем, чтобы не потерять префикс и остальной текст строки.
+			baseRu = b.lookupAbilityExact(source);
 		} else if (q.kind() == TranslationKind.STAT) {
 			baseRu = b.lookupStat(source);
 		} else if (q.kind() == TranslationKind.NPC_NAME) {
@@ -275,7 +310,6 @@ public final class TranslationService {
 			baseRu = b.lookupUi(source);
 		}
 		if (baseRu != null && !baseRu.isBlank()) {
-			// Ручной перевод (MANUAL) и ванильные UI-строки не трогаем даже при forceLlmEverything.
 			return new Result(baseRu, Origin.BASE, false, q.kind().id, source);
 		}
 		if (baseReview && config.showReview) {
@@ -284,8 +318,9 @@ public final class TranslationService {
 			String review = reviewBase(b, q, source);
 			if (review != null) return new Result(review, Origin.BASE, false, q.kind().id, source);
 		}
-		// Ванильные названия из языковых файлов игры (предметы/мобы/эффекты в UI): только если в ручной базе нет записи/KEEP/REVIEW.
-		if (baseRu == null && !baseKeep && !baseReview && config.groups.vanillaNames
+		// Ванильные названия из языковых файлов игры (предметы/мобы/эффекты в UI): всегда,
+		// если в ручной базе нет записи/KEEP/REVIEW. Отдельного переключателя больше нет.
+		if (baseRu == null && !baseKeep && !baseReview
 				&& (q.kind() == TranslationKind.ITEM_NAME || q.kind() == TranslationKind.MOB_NAME
 				|| q.kind() == TranslationKind.UI)) {
 			String vanilla = b.lookupVanilla(source);
@@ -293,7 +328,7 @@ public final class TranslationService {
 				return new Result(vanilla, Origin.BASE, false, q.kind().id, source);
 			}
 		}
-		if (baseKeep && !(config.forceLlmEverything && llmUsable())) {
+		if (baseKeep) {
 			return new Result(source, Origin.ORIGINAL, false, q.kind().id, source);
 		}
 		return null; // нужен LLM
@@ -618,21 +653,28 @@ public final class TranslationService {
 
 	public boolean groupEnabled(TranslationKind kind) {
 		Config.Groups g = config.groups;
+		if (g == null) return true;
 		return switch (kind) {
+			// Предметы
 			case ITEM_NAME -> g.itemNames;
+			case STAT -> g.itemStats;
 			case ITEM_LORE, LORE_LINE -> g.itemLore;
 			case ABILITY -> g.abilities;
-			case ENCHANTMENT -> g.enchantments;
-			case REFORGE -> g.reforges;
-			case STAT -> g.stats;
-			case RARITY -> g.rarities;
-			case UI, MENU_TITLE, SIDEBAR, TAB, ACTION_BAR, TITLE, BOSS_BAR, SIGN -> g.ui;
-			case NPC_NAME -> g.npcs;
-			case MOB_NAME -> g.mobs;
-			case LOCATION -> g.locations;
+			// Чат
 			case CHAT_NPC, QUEST -> g.npcDialogue;
+			case PLAYER_CHAT -> g.playerMessages;
 			case CHAT_SYSTEM -> g.systemMessages;
-			case PLAYER_CHAT -> !"OFF".equalsIgnoreCase(config.chat.playerMode);
+			// Сущности
+			case MOB_NAME -> g.mobs;
+			case NPC_NAME -> g.npcs;
+			// Другое
+			case MENU_TITLE -> g.containerTitles;
+			case BOSS_BAR -> g.bossBar;
+			case SIGN -> g.signs;
+			case LOCATION -> g.locations;
+			// Внутренние/всегда включённые виды: scoreboard, tab, action bar, крупные надписи,
+			// зачарования/редкости/перековки и ванильные UI-названия (эффекты и т.п.).
+			case UI, SIDEBAR, TAB, ACTION_BAR, TITLE, ENCHANTMENT, REFORGE, RARITY -> true;
 		};
 	}
 
@@ -685,7 +727,7 @@ public final class TranslationService {
 
 	public String statusSummary() {
 		long[] u = store.usageToday();
-		return "LLM: " + (llmUsable() ? "готов" : (config.llmEnabled ? (llm.isConfigured() ? (budgetExceeded ? "бюджет исчерпан" : "недоступен") : "нет ключа") : "выключен"))
+		return "Нейросеть: " + (llmUsable() ? "готова" : (config.llmEnabled ? (llm.isConfigured() ? (budgetExceeded ? "лимит исчерпан" : "недоступна") : "нет ключа") : "выключена"))
 				+ " • запросов сегодня: " + u[0] + " • токенов: " + (u[1] + u[2])
 				+ " • кэш: " + store.count() + " • непереведённых: " + store.missingCount()
 				+ (lastError.isBlank() ? "" : " • ошибка: " + lastError);

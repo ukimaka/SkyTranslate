@@ -92,7 +92,7 @@ public final class GlossaryEditorScreen extends Screen {
 		termRu.setHint(Component.literal("Русский перевод"));
 		addRenderableWidget(termRu);
 		keepChoice = new ChoiceWidget(detailX, detailY + 94, 150,
-				new String[]{"Переводить", "KEEP (не переводить)"}, new String[]{"TRANSLATE", "KEEP"},
+				new String[]{"Переводить", "Не переводить"}, new String[]{"TRANSLATE", "KEEP"},
 				() -> keepValue ? "KEEP" : "TRANSLATE", v -> keepValue = "KEEP".equals(v));
 		addRenderableWidget(keepChoice);
 		notes = new EditBox(font, detailX, detailY + 134, detailW, 16, Component.empty());
@@ -107,7 +107,7 @@ public final class GlossaryEditorScreen extends Screen {
 
 		backBtn = new ActionButton(panelX + 12, panelY + panelH - 24, 82, 18, "Назад", () -> {
 			Minecraft mc = Minecraft.getInstance();
-			if (mc != null) mc.setScreenAndShow(new ConfigScreen(client, 5));
+			if (mc != null) mc.setScreenAndShow(new ConfigScreen(client, 3));
 		});
 		newBtn = new ActionButton(panelX + 100, panelY + panelH - 24, 92, 18, "Новый термин", () -> startNew());
 		addRenderableWidget(backBtn);
@@ -149,7 +149,7 @@ public final class GlossaryEditorScreen extends Screen {
 		int end = Math.min(view.size(), start + PAGE_SIZE);
 		for (int i = start; i < end; i++) {
 			final TermView t = view.get(i);
-			CacheRow row = new CacheRow(listX, listY + (i - start) * ROW_H, listW, t.en(), t.keep() ? "KEEP" : t.ru(), t.user(), t.user() ? "польз." : "база",
+			CacheRow row = new CacheRow(listX, listY + (i - start) * ROW_H, listW, t.en(), t.keep() ? "не переводить" : t.ru(), t.user(), t.user() ? "польз." : "база",
 					() -> !newMode && t.key().equals(selectedKey),
 					() -> select(t));
 			rows.add(row);
@@ -219,8 +219,8 @@ public final class GlossaryEditorScreen extends Screen {
 		String en = termEn.getValue() == null ? "" : termEn.getValue().trim();
 		String ru = termRu.getValue() == null ? "" : termRu.getValue().trim();
 		String nt = notes.getValue() == null ? "" : notes.getValue().trim();
-		if (en.isEmpty()) { setStatus("Укажи английский термин."); return; }
-		if (!keepValue && ru.isEmpty()) { setStatus("Для перевода нужен русский текст (или выбери KEEP)."); return; }
+		if (en.isEmpty()) { setStatus("Укажите английский термин."); return; }
+		if (!keepValue && ru.isEmpty()) { setStatus("Для перевода нужен русский текст (или выберите «Не переводить»)."); return; }
 		if (client.store().putUserGlossary(new UserGlossaryTerm(en, ru, keepValue, nt))) {
 			try { client.reloadBase(); } catch (Exception e) { setStatus("Термин сохранён, но база не перезагрузилась: " + e.getMessage()); return; }
 			newMode = false;
@@ -236,7 +236,7 @@ public final class GlossaryEditorScreen extends Screen {
 			rebuildList();
 			TermView t = findTerm(en);
 			if (t != null) select(t);
-			setStatus("Сохранено. Старые auto не переписаны — при необходимости очисти auto-кэш.");
+			setStatus("Сохранено. Старые автоматические переводы не переписаны — при необходимости очистите кэш.");
 		} else {
 			setStatus("Не удалось сохранить термин.");
 		}
@@ -288,21 +288,21 @@ public final class GlossaryEditorScreen extends Screen {
 		g.fill(listX - 4, listY - 4, listX + listW + 4, listY - 3, Theme.BORDER);
 		if (view.isEmpty()) {
 			g.text(font, "Ничего не найдено", listX + 12, listY + 14, Theme.TEXT_MUTED, false);
-			g.text(font, "Измени поиск или фильтр.", listX + 12, listY + 28, Theme.TEXT_MUTED, false);
+			g.text(font, "Измените поиск или фильтр.", listX + 12, listY + 28, Theme.TEXT_MUTED, false);
 		}
 		g.fill(detailX - 8, listY - 4, detailX - 7, listY + PAGE_SIZE * ROW_H + 4, Theme.BORDER);
 		boolean has = newMode || selectedKey != null;
 		if (!has) {
-			g.text(font, "Выбери термин слева или нажми «Новый термин».", detailX, detailY + 16, Theme.TEXT_MUTED, false);
-			g.text(font, "Правка базы создаёт перекрытие; CSV не меняется.", detailX, detailY + 30, Theme.TEXT_MUTED, false);
+			g.text(font, "Выберите термин слева или нажмите «Новый термин».", detailX, detailY + 16, Theme.TEXT_MUTED, false);
+			g.text(font, "Правка базы создаёт перекрытие; файлы базы не меняются.", detailX, detailY + 30, Theme.TEXT_MUTED, false);
 		} else {
-			g.text(font, "Термин (EN)" + (newMode ? " — новый" : ""), detailX, detailY, Theme.ACCENT, true);
-			g.text(font, "Перевод (RU)", detailX, detailY + 40, Theme.ACCENT, true);
+			g.text(font, "Английский термин" + (newMode ? " — новый" : ""), detailX, detailY, Theme.ACCENT, true);
+			g.text(font, "Русский перевод", detailX, detailY + 40, Theme.ACCENT, true);
 			g.text(font, "Режим", detailX, detailY + 80, Theme.ACCENT, true);
 			g.text(font, "Заметка", detailX, detailY + 120, Theme.ACCENT, true);
-			g.text(font, "Пользовательский слой в SQLite перекрывает базу.", detailX, detailY + 212, Theme.TEXT_MUTED, false);
-			g.text(font, "Старые auto-переводы не переписываются.", detailX, detailY + 224, Theme.TEXT_MUTED, false);
-			g.text(font, "KEEP — не переводить; «Переводить» — использовать RU.", detailX, detailY + 236, Theme.TEXT_MUTED, false);
+			g.text(font, "Пользовательские правки перекрывают базу.", detailX, detailY + 212, Theme.TEXT_MUTED, false);
+			g.text(font, "Старые автоматические переводы не переписываются.", detailX, detailY + 224, Theme.TEXT_MUTED, false);
+			g.text(font, "«Не переводить» — оставить термин как есть.", detailX, detailY + 236, Theme.TEXT_MUTED, false);
 		}
 		if (!status.isBlank() && System.currentTimeMillis() < statusUntil) {
 			String st = status;
@@ -322,6 +322,6 @@ public final class GlossaryEditorScreen extends Screen {
 	@Override
 	public void onClose() {
 		Minecraft mc = Minecraft.getInstance();
-		if (mc != null) mc.setScreenAndShow(new ConfigScreen(client, 5));
+		if (mc != null) mc.setScreenAndShow(new ConfigScreen(client, 3));
 	}
 }

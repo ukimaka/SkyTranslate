@@ -28,16 +28,22 @@ public final class LlmClient {
 	private final Config config;
 	private final Supplier<String> apiKeySupplier;
 	private final HttpClient http;
-	private final boolean deepSeek;
 
 	public LlmClient(Config config, Supplier<String> apiKeySupplier) {
 		this.config = config;
 		this.apiKeySupplier = apiKeySupplier;
-		this.deepSeek = config.provider.baseUrl != null && config.provider.baseUrl.toLowerCase().contains("deepseek");
 		this.http = HttpClient.newBuilder()
 				.connectTimeout(Duration.ofSeconds(15))
 				.followRedirects(HttpClient.Redirect.NORMAL)
 				.build();
+	}
+
+	private Config.ProviderPreset preset() {
+		return config.activePreset();
+	}
+
+	private static boolean isDeepSeek(Config.ProviderPreset p) {
+		return p != null && p.baseUrl != null && p.baseUrl.toLowerCase(java.util.Locale.ROOT).contains("deepseek");
 	}
 
 	public boolean isConfigured() {
@@ -45,16 +51,27 @@ public final class LlmClient {
 		return key != null && !key.isBlank();
 	}
 
-	public String model() { return config.provider.model; }
+	public String model() {
+		Config.ProviderPreset p = preset();
+		return p == null || p.model == null ? "" : p.model;
+	}
 
-	/** Проверка подключения: GET /models. Возвращает человекочитаемый результат. */
+	/** Проверка подключения активного провайдера. */
 	public String checkConnection() {
-		String key = apiKeySupplier.get();
-		if (key == null || key.isBlank()) return "API-ключ не задан";
+		return checkConnection(preset(), apiKeySupplier.get());
+	}
+
+	/**
+	 * Проверка произвольного провайдера (карточка в настройках): GET /models; если endpoint
+	 * не поддерживает список моделей (например, Gemini OpenAI-совместимый), делаем минимальный
+	 * пробный запрос к /chat/completions. Ключ не попадает в сообщения об ошибках.
+	 */
+	public String checkConnection(Config.ProviderPreset provider, String key) {
+		if (key == null || key.isBlank()) return "Ключ API не задан";
+		if (provider == null) return "Провайдер не выбран";
 		try {
-			String base = config.provider.baseUrl == null ? "" : config.provider.baseUrl.trim();
-			if (base.isEmpty()) base = "https://api.deepseek.com";
-			while (base.endsWith("/")) base = base.substring(0, base.length() - 1);
+			String base = cleanBase(provider.baseUrl);
+			if (base.isEmpty()) return "Не указан адрес API";
 			String modelsUrl = base.endsWith("/chat/completions") ? base.substring(0, base.length() - "/chat/completions".length()) + "/models" : base + "/models";
 			HttpRequest req = HttpRequest.newBuilder(URI.create(modelsUrl))
 					.timeout(Duration.ofSeconds(15))
@@ -63,17 +80,40 @@ public final class LlmClient {
 					.header("User-Agent", "SkyTranslate/0.1")
 					.GET().build();
 			HttpResponse<String> resp = http.send(req, HttpResponse.BodyHandlers.ofString(StandardCharsets.UTF_8));
-			if (resp.statusCode() / 100 != 2) return userError(resp.statusCode(), resp.body());
-			java.util.List<String> ids = new java.util.ArrayList<>();
-			try {
-				JsonObject o = JsonParser.parseString(resp.body()).getAsJsonObject();
-				if (o.has("data") && o.get("data").isJsonArray()) {
-					for (JsonElement el : o.getAsJsonArray("data")) {
-						if (el.isJsonObject() && el.getAsJsonObject().has("id")) ids.add(el.getAsJsonObject().get("id").getAsString());
+			if (resp.statusCode() / 100 == 2) {
+				java.util.List<String> ids = new java.util.ArrayList<>();
+				try {
+					JsonObject o = JsonParser.parseString(resp.body()).getAsJsonObject();
+					if (o.has("data") && o.get("data").isJsonArray()) {
+						for (JsonElement el : o.getAsJsonArray("data")) {
+							if (el.isJsonObject() && el.getAsJsonObject().has("id")) ids.add(el.getAsJsonObject().get("id").getAsString());
+						}
 					}
+				} catch (Exception ignored) { }
+				String mdl = provider.model == null ? "" : provider.model.trim();
+				if (!ids.isEmpty() && !mdl.isEmpty() && ids.stream().noneMatch(id -> id.equalsIgnoreCase(mdl))) {
+					return "Подключение работает, но модели «" + mdl + "» нет в списке. Доступны: " + trim(String.join(", ", ids), 220);
 				}
-			} catch (Exception ignored) { }
-			return "Подключение работает" + (ids.isEmpty() ? "" : ". Доступные модели: " + String.join(", ", ids));
+				return "Подключение работает" + (ids.isEmpty() ? "" : ". Доступные модели: " + trim(String.join(", ", ids), 220));
+			}
+			// Некоторые OpenAI-совместимые API (Gemini) не отдают /models — проверяем пробным запросом.
+			if (resp.statusCode() == 404 || resp.statusCode() == 405 || resp.statusCode() == 400 || resp.statusCode() == 501) {
+				String mdl = provider.model == null ? "" : provider.model.trim();
+				if (mdl.isEmpty()) return "Не указана модель";
+				String payload = "{\"model\":\"" + mdl.replace("\\", "\\\\").replace("\"", "\\\"") + "\",\"messages\":[{\"role\":\"user\",\"content\":\"ping\"}],\"max_tokens\":1,\"stream\":false}";
+				HttpRequest probe = HttpRequest.newBuilder(URI.create(endpoint(provider)))
+						.timeout(Duration.ofSeconds(20))
+						.header("Content-Type", "application/json")
+						.header("Authorization", "Bearer " + key)
+						.header("Accept", "application/json")
+						.header("User-Agent", "SkyTranslate/0.1")
+						.POST(HttpRequest.BodyPublishers.ofString(payload, StandardCharsets.UTF_8))
+						.build();
+				HttpResponse<String> pr = http.send(probe, HttpResponse.BodyHandlers.ofString(StandardCharsets.UTF_8));
+				if (pr.statusCode() / 100 == 2) return "Подключение работает: модель отвечает";
+				return userError(pr.statusCode(), pr.body());
+			}
+			return userError(resp.statusCode(), resp.body());
 		} catch (InterruptedException e) {
 			Thread.currentThread().interrupt();
 			return "Проверка прервана";
@@ -82,26 +122,38 @@ public final class LlmClient {
 		}
 	}
 
-	public String endpoint() {
-		String base = config.provider.baseUrl == null ? "" : config.provider.baseUrl.trim();
-		if (base.isEmpty()) base = "https://api.deepseek.com";
+	private static String cleanBase(String raw) {
+		String base = raw == null ? "" : raw.trim();
 		while (base.endsWith("/")) base = base.substring(0, base.length() - 1);
+		return base;
+	}
+
+	private static String endpoint(Config.ProviderPreset provider) {
+		String base = cleanBase(provider == null ? "" : provider.baseUrl);
+		if (base.isEmpty()) return "";
 		if (base.endsWith("/chat/completions")) return base;
 		return base + "/chat/completions";
+	}
+
+	public String endpoint() {
+		return endpoint(preset());
 	}
 
 	/** Один батч-запрос. Блокирующий; вызывать только из executor. */
 	public LlmBatchResult translate(List<LlmItem> items, String context, String systemPrompt) {
 		if (items.isEmpty()) return new LlmBatchResult(true, Map.of(), 0, 0, "", 200);
 		String key = apiKeySupplier.get();
-		if (key == null || key.isBlank()) return LlmBatchResult.error("API-ключ не задан", 0);
+		if (key == null || key.isBlank()) return LlmBatchResult.error("Ключ API не задан", 0);
+		Config.ProviderPreset preset = preset();
+		String ep = endpoint(preset);
+		if (ep.isEmpty()) return LlmBatchResult.error("Не указан адрес API", 0);
 		String userJson = buildUserJson(items, context);
-		String payload = buildPayload(systemPrompt, userJson);
+		String payload = buildPayload(systemPrompt, userJson, preset);
 		String lastError = "";
 		int lastStatus = 0;
 		for (int attempt = 0; attempt < 2; attempt++) {
 			try {
-				HttpRequest req = HttpRequest.newBuilder(URI.create(endpoint()))
+				HttpRequest req = HttpRequest.newBuilder(URI.create(ep))
 						.timeout(Duration.ofSeconds(Math.max(5, config.provider.timeoutSeconds)))
 						.header("Content-Type", "application/json")
 						.header("Authorization", "Bearer " + key)
@@ -146,13 +198,16 @@ public final class LlmClient {
 	/** Один обычный запрос к модели (без JSON-контракта). Блокирующий; только из фонового потока. */
 	public CompletionResult complete(String systemPrompt, String userPrompt, int maxTokens) {
 		String key = apiKeySupplier.get();
-		if (key == null || key.isBlank()) return new CompletionResult(false, "", 0, 0, "API-ключ не задан", 0);
-		String payload = buildPlainPayload(systemPrompt, userPrompt, maxTokens);
+		if (key == null || key.isBlank()) return new CompletionResult(false, "", 0, 0, "Ключ API не задан", 0);
+		Config.ProviderPreset preset = preset();
+		String ep = endpoint(preset);
+		if (ep.isEmpty()) return new CompletionResult(false, "", 0, 0, "Не указан адрес API", 0);
+		String payload = buildPlainPayload(systemPrompt, userPrompt, maxTokens, preset);
 		String lastError = "";
 		int lastStatus = 0;
 		for (int attempt = 0; attempt < 2; attempt++) {
 			try {
-				HttpRequest req = HttpRequest.newBuilder(URI.create(endpoint()))
+				HttpRequest req = HttpRequest.newBuilder(URI.create(ep))
 						.timeout(Duration.ofSeconds(Math.max(10, config.provider.timeoutSeconds)))
 						.header("Content-Type", "application/json")
 						.header("Authorization", "Bearer " + key)
@@ -211,9 +266,9 @@ public final class LlmClient {
 		return new CompletionResult(false, "", 0, 0, lastError.isEmpty() ? "Провайдер недоступен" : lastError, lastStatus);
 	}
 
-	private String buildPlainPayload(String systemPrompt, String userPrompt, int maxTokens) {
+	private String buildPlainPayload(String systemPrompt, String userPrompt, int maxTokens, Config.ProviderPreset preset) {
 		JsonObject root = new JsonObject();
-		root.addProperty("model", config.provider.model);
+		root.addProperty("model", preset == null || preset.model == null ? "" : preset.model);
 		root.addProperty("temperature", Math.min(0.6, Math.max(0.0, config.provider.temperature + 0.1)));
 		root.addProperty("max_tokens", Math.max(128, Math.min(4000, maxTokens)));
 		root.addProperty("stream", false);
@@ -227,7 +282,7 @@ public final class LlmClient {
 		user.addProperty("content", userPrompt);
 		messages.add(user);
 		root.add("messages", messages);
-		if (deepSeek) {
+		if (isDeepSeek(preset)) {
 			JsonObject thinking = new JsonObject();
 			thinking.addProperty("type", "disabled");
 			root.add("thinking", thinking);
@@ -250,9 +305,9 @@ public final class LlmClient {
 		return root.toString();
 	}
 
-	private String buildPayload(String systemPrompt, String userJson) {
+	private String buildPayload(String systemPrompt, String userJson, Config.ProviderPreset preset) {
 		JsonObject root = new JsonObject();
-		root.addProperty("model", config.provider.model);
+		root.addProperty("model", preset == null || preset.model == null ? "" : preset.model);
 		root.addProperty("temperature", config.provider.temperature);
 		root.addProperty("max_tokens", config.provider.maxTokens);
 		root.addProperty("stream", false);
@@ -266,7 +321,7 @@ public final class LlmClient {
 		user.addProperty("content", userJson);
 		messages.add(user);
 		root.add("messages", messages);
-		if (deepSeek) {
+		if (isDeepSeek(preset)) {
 			JsonObject thinking = new JsonObject();
 			thinking.addProperty("type", "disabled");
 			root.add("thinking", thinking);
@@ -342,7 +397,7 @@ public final class LlmClient {
 	}
 
 	private static String userError(int status, String body) {
-		if (status == 401 || status == 403) return "Неверный API-ключ или нет доступа (HTTP " + status + ")";
+		if (status == 401 || status == 403) return "Неверный ключ API или нет доступа (HTTP " + status + ")";
 		if (status == 429) return "Лимит запросов провайдера (HTTP 429)";
 		if (status == 400) {
 			String detail = "";

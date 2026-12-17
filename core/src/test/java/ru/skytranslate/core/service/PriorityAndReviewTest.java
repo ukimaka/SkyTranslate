@@ -68,9 +68,10 @@ class PriorityAndReviewTest {
 	}
 
 	@Test
-	void forceLlmBypassesKeepButNeverManualAndRespectsBudget(@TempDir Path dir) throws Exception {
+	void keepStaysOriginalAndManualWinsEvenWhenLlmEnabled(@TempDir Path dir) throws Exception {
 		Config cfg = new Config();
-		cfg.forceLlmEverything = true;
+		cfg.llmEnabled = true;
+		cfg.forceLlmEverything = true; // устаревшее поле: больше не обходит KEEP и не влияет на ручные
 		HttpServer server = HttpServer.create(new InetSocketAddress("127.0.0.1", 0), 0);
 		server.createContext("/chat/completions", ex -> {
 			try {
@@ -79,7 +80,7 @@ class PriorityAndReviewTest {
 				String user = req.getAsJsonArray("messages").get(1).getAsJsonObject().get("content").getAsString();
 				JsonObject u = JsonParser.parseString(user).getAsJsonObject();
 				JsonObject tr = new JsonObject();
-				for (var el : u.getAsJsonArray("items")) tr.addProperty(el.getAsJsonObject().get("id").getAsString(), "LLM-перевод");
+				for (var el : u.getAsJsonArray("items")) tr.addProperty(el.getAsJsonObject().get("id").getAsString(), "Перевод нейросети");
 				JsonObject root = new JsonObject();
 				JsonObject msg = new JsonObject(); msg.addProperty("role", "assistant"); msg.addProperty("content", "{\"translations\":" + tr + "}");
 				JsonArray choices = new JsonArray(); JsonObject ch = new JsonObject(); ch.add("message", msg); choices.add(ch); root.add("choices", choices);
@@ -94,43 +95,41 @@ class PriorityAndReviewTest {
 		TranslationStore store = null;
 		TranslationService svc = null;
 		try {
-			cfg.provider.baseUrl = "http://127.0.0.1:" + server.getAddress().getPort();
+			cfg.providers.active = "custom";
+			cfg.providers.custom.baseUrl = "http://127.0.0.1:" + server.getAddress().getPort();
+			cfg.providers.custom.model = "test-model";
 			store = new TranslationStore(dir.resolve("f.db"), dir.resolve("native"));
 			svc = new TranslationService(base(), store, cfg, new LlmClient(cfg, () -> "test-key"));
-			CountDownLatch latch = new CountDownLatch(1);
-			svc.setListener(ev -> latch.countDown());
+			// KEEP — осознанный отказ от перевода: LLM его не трогает, даже если включён и forceLlmEverything=true.
 			var keep = svc.translate(TranslationKind.ITEM_NAME, "Keeper");
-			assertTrue(keep.pending(), "forceLlmEverything должен отправить KEEP в LLM");
-			assertTrue(latch.await(10, TimeUnit.SECONDS), "LLM ответ; lastError=" + svc.lastError());
-			var translated = svc.translate(TranslationKind.ITEM_NAME, "Keeper");
-			assertEquals("LLM-перевод", translated.text());
-			assertEquals(TranslationService.Origin.LLM, translated.origin());
+			assertEquals("Keeper", keep.text());
+			assertEquals(TranslationService.Origin.ORIGINAL, keep.origin());
+			assertFalse(keep.pending());
 
-			// Ручной перевод при forceLlmEverything не затрагивается.
+			// Ручной перевод базы остаётся ручным.
 			var man = svc.translate(TranslationKind.ITEM_NAME, "Manual Item");
 			assertEquals("Ручной предмет", man.text());
 			assertEquals(TranslationService.Origin.BASE, man.origin());
 
-			// Ручная правка пользователя тоже важнее LLM и force.
+			// Ручная правка пользователя важнее нейросети.
 			assertTrue(svc.saveUser(TranslationKind.ITEM_NAME, "Manual Item", "Правка пользователя"));
 			var user = svc.translate(TranslationKind.ITEM_NAME, "Manual Item");
 			assertEquals("Правка пользователя", user.text());
 			assertEquals(TranslationService.Origin.USER, user.origin());
 
-			// Бюджет исчерпан: force больше не обходит KEEP, но ручные/пользовательские остаются.
-			cfg.provider.dailyRequests = 1;
-			store.addUsage(1, 0, 0);
-			assertFalse(svc.llmUsable(), "дневной лимит запросов должен быть исчерпан");
-			var keep2 = svc.translate(TranslationKind.ITEM_NAME, "Keeper");
-			assertEquals("Keeper", keep2.text(), "при исчерпанном бюджете KEEP остаётся оригиналом");
-			var user2 = svc.translate(TranslationKind.ITEM_NAME, "Manual Item");
-			assertEquals("Правка пользователя", user2.text());
-			var man2 = svc.translate(TranslationKind.ITEM_NAME, "Manual Item");
-			assertEquals("Правка пользователя", man2.text());
+			// Незнакомая строка уходит в нейросеть и переводится (проверяем, что стенд вообще работает).
+			CountDownLatch latch = new CountDownLatch(1);
+			svc.setListener(ev -> { if (ev.kind() == TranslationKind.CHAT_SYSTEM) latch.countDown(); });
+			var unknown = svc.translate(TranslationKind.CHAT_SYSTEM, "Unknown system line");
+			assertTrue(latch.await(10, TimeUnit.SECONDS), "ответ нейросети; lastError=" + svc.lastError());
+			var unknown2 = svc.translate(TranslationKind.CHAT_SYSTEM, "Unknown system line");
+			assertEquals("Перевод нейросети", unknown2.text(), "lastError=" + svc.lastError());
+			assertEquals(TranslationService.Origin.LLM, unknown2.origin());
 		} finally {
 			if (svc != null) svc.close();
 			if (store != null) store.close();
 			server.stop(0);
 		}
 	}
+
 }

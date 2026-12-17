@@ -8,6 +8,7 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
+import java.util.Set;
 
 /** Загруженная база переводов: предметы, NPC/мобы/локации, статы, способности, глоссарий. */
 public final class BaseData {
@@ -44,6 +45,67 @@ public final class BaseData {
 	public final Map<String, String> pretranslatedExact = new LinkedHashMap<>();
 	public final List<String> warnings = new ArrayList<>();
 
+	/** Частые названия локаций SkyBlock, даже если отдельного CSV локаций пока нет в базе. */
+	private static final Set<String> KNOWN_LOCATIONS = Set.of(
+			"private island", "garden", "hub", "the hub", "skyblock hub", "main lobby", "lobby",
+			"crimson isle", "crimson island", "crystal hollows", "dwarven mines", "the end", "end",
+			"spider's den", "spiders den", "gold mine", "deep caverns", "barn", "mushroom desert",
+			"the park", "park", "jerry's workshop", "jerrys workshop", "rift", "the rift", "galatea",
+			"backwater bayou", "bayou", "lotus atoll", "torrhus canyon", "dungeon hub", "catacombs",
+			"the catacombs", "kuudra", "golemforge", "golemheart mine", "coal mine", "golden mines",
+			"forge", "village", "bazaar", "auction house", "sirius shack", "wizard tower", "tavern",
+			"farm", "cocoa bean farm", "nether wart farm", "pumpkin farm", "sugar cane farm",
+			"colosseum", "wilderness", "ruins", "howling cave", "dragons nest", "obsidian sanctuary",
+			"gunpowder mines", "lapis quarry", "pigmen's den", "slimehill", "diamond reserve",
+			"royal mines", "mountain", "birch park", "spruce woods", "dark thicket", "jungle island",
+			"savanna", "desert", "tundra", "cave", "island", "your island", "coop island");
+
+	/**
+	 * Похоже ли строка на название локации (для группы «Названия локаций»): точное имя из базы/известного
+	 * списка, «⏣ Garden», «Area: Garden», «Location: Private Island» и т.п.
+	 */
+	public boolean isLocationLine(String raw) {
+		try {
+			String clean = TextNormalizer.clean(raw == null ? "" : raw).trim();
+			if (clean.isEmpty()) return false;
+			if (checkLocation(clean)) return true;
+			// «Area: Garden», «Location: Garden», «Island: Garden»
+			java.util.regex.Matcher m = java.util.regex.Pattern.compile("(?i)^(?:area|location|island|zone)\\s*:\\s*(.+)$").matcher(clean);
+			if (m.matches() && checkLocation(m.group(1).trim())) return true;
+			// Убираем иконки/эмодзи по краям: «⏣ Garden», «✦ The Rift ✦»
+			String core = clean.replaceAll("^[^\\p{L}\\p{N}]+", "").replaceAll("[^\\p{L}\\p{N}]+$", "").trim();
+			if (!core.equals(clean) && checkLocation(core)) return true;
+			// «Garden — ...» / «Garden (Coop)»
+			int sep = indexOfSeparator(core);
+			if (sep > 0) {
+				String head = core.substring(0, sep).trim();
+				if (checkLocation(head)) return true;
+			}
+			return false;
+		} catch (Throwable t) {
+			return false;
+		}
+	}
+
+	private boolean checkLocation(String s) {
+		if (s == null) return false;
+		String key = TextNormalizer.normalizeKey(s);
+		if (key.isEmpty()) return false;
+		if (locationByName.containsKey(key)) return true;
+		String plain = s.toLowerCase(Locale.ROOT).trim();
+		if (KNOWN_LOCATIONS.contains(plain)) return true;
+		return KNOWN_LOCATIONS.contains(key);
+	}
+
+	private static int indexOfSeparator(String s) {
+		int best = -1;
+		for (String sep : new String[]{" — ", " - ", " (", ":"}) {
+			int i = s.indexOf(sep);
+			if (i > 0 && (best < 0 || i < best)) best = i;
+		}
+		return best;
+	}
+
 	public ItemEntry findItemByName(String name) {
 		if (name == null || name.isBlank()) return null;
 		return itemsByName.get(TextNormalizer.normalizeKey(name));
@@ -75,6 +137,15 @@ public final class BaseData {
 		String k = TextNormalizer.normalizeKey(en);
 		String u = userTermOverrides.get(k);
 		return u != null ? u : stats.get(k);
+	}
+
+	/** Точное совпадение строки с названием способности (без поиска подстроки). */
+	public String lookupAbilityExact(String raw) {
+		String k = TextNormalizer.normalizeKey(raw);
+		if (k.isEmpty()) return null;
+		String u = userTermOverrides.get(k);
+		if (u != null) return u;
+		return abilities.get(k);
 	}
 
 	public String lookupAbility(String raw) {

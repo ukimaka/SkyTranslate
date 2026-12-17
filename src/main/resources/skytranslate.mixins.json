@@ -13,9 +13,12 @@
 		"EntityRendererMixin",
 		"SignEditScreenMixin",
 		"MobEffectMixin",
-		"ItemStackTooltipMixin"
+		"ItemStackTooltipMixin",
+		"CustomScoreboardMixin",
+		"SkyblockAddonsRenderColumnMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1
-	}
+	},
+	"plugin": "ru.skytranslate.mixin.SkyTranslateMixinPlugin"
 }

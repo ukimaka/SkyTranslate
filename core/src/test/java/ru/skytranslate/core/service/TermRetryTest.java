@@ -30,6 +30,7 @@ class TermRetryTest {
 		BaseData base = new BaseData();
 		base.pretranslatedTerms = List.of(Map.entry("hyperion", "Гиперион"));
 		Config cfg = new Config();
+		cfg.llmEnabled = true;
 		AtomicInteger calls = new AtomicInteger();
 		AtomicReference<String> secondSystem = new AtomicReference<>();
 		HttpServer server = HttpServer.create(new InetSocketAddress("127.0.0.1", 0), 0);
@@ -67,7 +68,9 @@ class TermRetryTest {
 		TranslationStore store = null;
 		TranslationService svc = null;
 		try {
-			cfg.provider.baseUrl = "http://127.0.0.1:" + server.getAddress().getPort();
+			cfg.providers.active = "custom";
+			cfg.providers.custom.baseUrl = "http://127.0.0.1:" + server.getAddress().getPort();
+			cfg.providers.custom.model = "test-model";
 			store = new TranslationStore(dir.resolve("skytranslate.db"), dir.resolve("native"));
 			svc = new TranslationService(base, store, cfg, new LlmClient(cfg, () -> "test-key"));
 			CountDownLatch latch = new CountDownLatch(1);

@@ -59,7 +59,10 @@ class CostOptimizationTest {
 		});
 		server.start();
 		Config cfg = new Config();
-		cfg.provider.baseUrl = "http://127.0.0.1:" + server.getAddress().getPort();
+		cfg.llmEnabled = true;
+		cfg.providers.active = "custom";
+			cfg.providers.custom.baseUrl = "http://127.0.0.1:" + server.getAddress().getPort();
+			cfg.providers.custom.model = "test-model";
 		TranslationStore store = null;
 		TranslationService svc = null;
 		try {
@@ -88,6 +91,7 @@ class CostOptimizationTest {
 	@Test
 	void triviaAndRussianAreNotSentToLlm(@TempDir Path dir) throws Exception {
 		Config cfg = new Config();
+		cfg.llmEnabled = true;
 		TranslationStore store = null;
 		TranslationService svc = null;
 		try {

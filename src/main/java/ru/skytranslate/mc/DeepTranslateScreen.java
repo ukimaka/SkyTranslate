@@ -138,7 +138,7 @@ public final class DeepTranslateScreen extends Screen {
 				}
 			} catch (Throwable ignored) { }
 			if (!client.service().llmUsable()) {
-				error = "LLM недоступен: " + (client.config().llmEnabled ? "проверь ключ, лимиты и safe mode в настройках." : "LLM-перевод выключен.");
+				error = "Нейросеть недоступна: " + (client.config().llmEnabled ? "проверьте ключ, лимиты и безопасный режим в настройках." : "нейросетевой перевод выключен.");
 				status = "Не удалось выполнить";
 				loading = false;
 				finish(src, "");
@@ -167,7 +167,7 @@ public final class DeepTranslateScreen extends Screen {
 				status = "Готово" + (wikiCtx.isBlank() ? " (без вики)" : " (с контекстом вики)");
 				error = "";
 			} else {
-				error = cr.error() == null || cr.error().isBlank() ? "Не удалось получить ответ LLM" : cr.error();
+				error = cr.error() == null || cr.error().isBlank() ? "Не удалось получить ответ нейросети" : cr.error();
 				status = "Ошибка";
 			}
 			loading = false;

@@ -3,54 +3,82 @@ package ru.skytranslate.core.config;
 /**
  * Пользовательские настройки SkyTranslate. Хранятся в config/skytranslate/config.json.
  * Поля намеренно простые: Gson сериализует их напрямую, а экран настроек меняет значения.
+ *
+ * <p>Старые поля (surfaces, chat.playerMode, provider.baseUrl/model/apiKey, forceLlmEverything)
+ * оставлены только для чтения прежних конфигов и миграции; новый интерфейс работает с
+ * {@link Groups}, {@link Providers} и {@link Keys}.</p>
  */
 public final class Config {
+	/** Версия схемы настроек; 0 — старый конфиг до alpha.8, 1 — актуальный. */
+	public int schema = 0;
+
 	public boolean enabled = true;
 	public boolean safeMode = false;
-	/** Переводить и вне SkyBlock (по умолчанию только на Hypixel SkyBlock). */
+	/** Устарело: переводить везде больше нельзя, мод работает только на Hypixel. */
 	public boolean translateEverywhere = false;
-	/** Показывать оригинал при удержании Alt (tooltip'ы, чат-hover и быстрые поверхности). */
+	/** Устарело: показ оригинала по Alt работает всегда (клавиша настраивается в Keys). */
 	public boolean showOriginalOnAlt = true;
-	/** Разрешить LLM-fallback для строк, отсутствующих в ручной базе. */
-	public boolean llmEnabled = true;
 	/**
-	 * «Переводить всё через LLM»: LLM переводит также KEEP/REVIEW и прочие не-ручные записи.
-	 * Ручные переводы (MANUAL/TRANSLATED) не затрагиваются никогда.
+	 * «Включить Нейросетевой перевод» — главный выключатель нейросети.
+	 * По умолчанию выключен: работают только ручные переводы из базы.
+	 * При включении не затрагивает ручные переводы, подтверждённые в базе.
 	 */
+	public boolean llmEnabled = false;
+	/** Устарело: «Переводить всё через LLM» удалено из интерфейса и больше не действует. */
 	public boolean forceLlmEverything = false;
-	/** Показывать непроверенные переводы (REVIEW). Пользователь просил скрывать по умолчанию. */
+	/** Показывать непроверенные переводы (REVIEW). */
 	public boolean showReview = false;
-	/** Собирать встреченные строки без перевода для экспорта переводчику. */
+	/** Собирать встреченные строки без перевода (скрытый сбор для отладки). */
 	public boolean collectMissing = true;
 	public boolean debug = false;
 
 	public Groups groups = new Groups();
+	/** Устарело: отдельные поверхности заменены деревом групп. */
 	public Surfaces surfaces = new Surfaces();
+	/** Устарело: сообщения игроков теперь в groups.playerMessages; контекст NPC всегда полный. */
 	public Chat chat = new Chat();
+	/** Общие параметры нейросети (температура, лимиты, таймаут) и устаревшие поля провайдера. */
 	public Provider provider = new Provider();
+	/** Настройки провайдеров по отдельности: активный + адрес/модель/ключ каждого. */
+	public Providers providers = new Providers();
 	public Update update = new Update();
 	public Limits limits = new Limits();
 	public Wiki wiki = new Wiki();
+	public Keys keys = new Keys();
 
+	/** Группы перевода — то, что показывает раскрывающееся дерево во вкладке «Группы перевода». */
 	public static final class Groups {
+		// Предметы
 		public boolean itemNames = true;
+		public boolean itemStats = true;
 		public boolean itemLore = true;
 		public boolean abilities = true;
+		// Чат
+		public boolean npcDialogue = true;
+		public boolean playerMessages = false;
+		public boolean systemMessages = true;
+		// Сущности
+		public boolean mobs = true;
+		public boolean npcs = true;
+		// Другое
+		public boolean otherModsMenus = true;
+		public boolean containerTitles = true;
+		public boolean bossBar = true;
+		public boolean signs = true;
+		public boolean locations = true;
+
+		// Устаревшие поля старых конфигов (не показываются в интерфейсе).
 		public boolean abilityLore = true;
 		public boolean enchantments = true;
 		public boolean reforges = true;
 		public boolean stats = true;
 		public boolean skills = true;
-		public boolean npcs = true;
-		public boolean mobs = true;
-		public boolean locations = true;
 		public boolean rarities = true;
 		public boolean ui = true;
 		public boolean vanillaNames = true;
-		public boolean npcDialogue = true;
-		public boolean systemMessages = true;
 	}
 
+	/** Устаревшие отдельные переключатели поверхностей; оставлены для чтения старых конфигов. */
 	public static final class Surfaces {
 		public boolean tooltips = true;
 		public boolean chat = true;
@@ -65,12 +93,14 @@ public final class Config {
 	}
 
 	public static final class Chat {
-		/** OFF — не переводить игроков; ALL — заменять текст переводом; HOVER — оригинал остаётся, перевод показывается в hover. */
+		/** Устарело: OFF/ALL/HOVER; теперь groups.playerMessages (вкл. — переводить, выкл. — нет). */
 		public String playerMode = "OFF";
 		public boolean hoverOriginal = true;
+		/** Устарело: контекст диалога с NPC теперь всегда полный. */
 		public int contextLines = 3;
 	}
 
+	/** Общие параметры нейросети. Устаревшие baseUrl/model/apiKey остаются для миграции старых конфигов. */
 	public static final class Provider {
 		public String baseUrl = "https://api.deepseek.com";
 		public String apiKey = "";
@@ -78,23 +108,89 @@ public final class Config {
 		public double temperature = 0.2;
 		public int maxTokens = 1500;
 		public int timeoutSeconds = 45;
-		public int dailyRequests = 500;
-		public int dailyTokens = 2_000_000;
+		/** 0 — без ограничений. */
+		public int dailyRequests = 0;
+		/** 0 — без ограничений. */
+		public int dailyTokens = 0;
+	}
+
+	/** Настройки одного провайдера. */
+	public static final class ProviderPreset {
+		public String baseUrl = "";
+		public String model = "";
+		public String apiKey = "";
+
+		public ProviderPreset() { }
+
+		public ProviderPreset(String baseUrl, String model, String apiKey) {
+			this.baseUrl = baseUrl;
+			this.model = model;
+			this.apiKey = apiKey;
+		}
+	}
+
+	/** Провайдеры по отдельности. active — id выбранного провайдера. */
+	public static final class Providers {
+		public String active = "gemini";
+		public ProviderPreset gemini = new ProviderPreset("https://generativelanguage.googleapis.com/v1beta/openai", "gemini-2.5-flash", "");
+		public ProviderPreset grok = new ProviderPreset("https://api.x.ai/v1", "grok-4-1-fast-non-reasoning", "");
+		public ProviderPreset chatgpt = new ProviderPreset("https://api.openai.com/v1", "gpt-4.1-mini", "");
+		public ProviderPreset deepseek = new ProviderPreset("https://api.deepseek.com", "deepseek-flash", "");
+		public ProviderPreset openrouter = new ProviderPreset("https://openrouter.ai/api/v1", "google/gemini-2.5-flash", "");
+		public ProviderPreset custom = new ProviderPreset("", "", "");
+
+		/** Восстановить отсутствующие/пустые значения после чтения старого или частичного JSON. */
+		public void ensureDefaults() {
+			if (active == null || active.isBlank()) active = "gemini";
+			gemini = ensure("gemini", gemini, "https://generativelanguage.googleapis.com/v1beta/openai", "gemini-2.5-flash");
+			grok = ensure("grok", grok, "https://api.x.ai/v1", "grok-4-1-fast-non-reasoning");
+			chatgpt = ensure("chatgpt", chatgpt, "https://api.openai.com/v1", "gpt-4.1-mini");
+			deepseek = ensure("deepseek", deepseek, "https://api.deepseek.com", "deepseek-flash");
+			openrouter = ensure("openrouter", openrouter, "https://openrouter.ai/api/v1", "google/gemini-2.5-flash");
+			if (custom == null) custom = new ProviderPreset("", "", "");
+			if (custom.baseUrl == null) custom.baseUrl = "";
+			if (custom.model == null) custom.model = "";
+			if (custom.apiKey == null) custom.apiKey = "";
+			if (byId(active) == null) active = "gemini";
+		}
+
+		private static ProviderPreset ensure(String id, ProviderPreset p, String url, String model) {
+			if (p == null) p = new ProviderPreset(url, model, "");
+			if (p.baseUrl == null || p.baseUrl.isBlank()) p.baseUrl = url;
+			if (p.model == null || p.model.isBlank()) p.model = model;
+			if (p.apiKey == null) p.apiKey = "";
+			return p;
+		}
+
+		public ProviderPreset byId(String id) {
+			if (id == null) return null;
+			return switch (id) {
+				case "gemini" -> gemini;
+				case "grok" -> grok;
+				case "chatgpt" -> chatgpt;
+				case "deepseek" -> deepseek;
+				case "openrouter" -> openrouter;
+				case "custom" -> custom;
+				default -> null;
+			};
+		}
 	}
 
 	public static final class Update {
+		/** Автообновление базы переводов (не мода). */
 		public boolean autoUpdate = true;
 		public int intervalHours = 24;
 		public String repo = "ukimaka/SkyTranslate-data";
 		public String apiBase = "https://api.github.com";
 		public long lastCheckEpoch = 0L;
 		public String installedVersion = "";
+		/** Репозиторий кода для предупреждения о новой версии мода в чате. */
+		public String modRepo = "ukimaka/SkyTranslate";
 	}
 
 	public static final class Wiki {
-		/** Использовать вики сообщества как контекст (Deep translate; в будущем — RAG для описаний). */
 		public boolean enabled = true;
-		/** OFF | ON_DEMAND | AUTO | ALWAYS. Deep translate использует вики при любом режиме кроме OFF. */
+		/** OFF | ON_DEMAND | AUTO | ALWAYS. */
 		public String mode = "AUTO";
 		public int maxPages = 2;
 		public int timeoutSeconds = 12;
@@ -106,5 +202,99 @@ public final class Config {
 		public int maxBatchItems = 40;
 		public int maxBatchChars = 6000;
 		public int memoryLruSize = 5000;
+	}
+
+	/** Клавиши, которые не хранятся в стандартных настройках управления Minecraft. */
+	public static final class Keys {
+		/**
+		 * Клавиша показа оригинала: -1 — Alt (левая/правая, по умолчанию), -2 — не задана,
+		 * иначе код клавиши InputConstants/GLFW.
+		 */
+		public int originalKey = -1;
+	}
+
+	/** Эффективный активный провайдер. */
+	public ProviderPreset activePreset() {
+		if (providers == null) {
+			providers = new Providers();
+		}
+		providers.ensureDefaults();
+		ProviderPreset p = providers.byId(providers.active);
+		if (p == null) {
+			providers.active = "gemini";
+			p = providers.gemini;
+		}
+		return p;
+	}
+
+	public ProviderPreset preset(String id) {
+		if (providers == null) providers = new Providers();
+		providers.ensureDefaults();
+		return providers.byId(id);
+	}
+
+	/** Миграция старого конфига (schema 0) в актуальную схему. Идемпотентна. */
+	public void migrate() {
+		if (providers == null) providers = new Providers();
+		providers.ensureDefaults();
+		if (schema >= 1) return;
+
+		// 1. Провайдер: старые baseUrl/model/apiKey переносим в подходящую карточку.
+		if (provider == null) provider = new Provider();
+		String legacyUrl = provider.baseUrl == null ? "" : provider.baseUrl.trim();
+		String targetId = providerIdForUrl(legacyUrl);
+		ProviderPreset target = providers.byId(targetId);
+		if (target != null) {
+			if (!legacyUrl.isEmpty()) target.baseUrl = legacyUrl;
+			if (provider.model != null && !provider.model.isBlank()) target.model = provider.model.trim();
+			if (provider.apiKey != null && !provider.apiKey.isBlank()) target.apiKey = provider.apiKey.trim();
+			providers.active = targetId;
+		}
+		provider.apiKey = "";
+		// старые дефолтные лимиты 500/2 000 000 -> без ограничений (0)
+		if (provider.dailyRequests == 500) provider.dailyRequests = 0;
+		if (provider.dailyTokens == 2_000_000) provider.dailyTokens = 0;
+
+		// 2. Группы: переносим выключенные старые поверхности в новые группы.
+		if (groups == null) groups = new Groups();
+		if (surfaces != null) {
+			if (!surfaces.menus) groups.containerTitles = false;
+			if (!surfaces.bossBar) groups.bossBar = false;
+			if (!surfaces.signs) groups.signs = false;
+			if (!surfaces.entityNames) {
+				groups.mobs = false;
+				groups.npcs = false;
+			}
+		}
+		if (chat != null && chat.playerMode != null && !"OFF".equalsIgnoreCase(chat.playerMode.trim())) {
+			groups.playerMessages = true;
+		}
+		// 3. Удалённые/скрытые переключатели и новый главный выключатель нейросети.
+		// Старый llmEnabled=true (в прежних версиях он был включён по умолчанию) не переносится:
+		// в alpha.8 нейросетевой перевод по умолчанию выключен, пользователь включает его сам
+		// и видит предупреждение о качестве; ручные переводы из базы и ключи сохраняются.
+		llmEnabled = false;
+		translateEverywhere = false;
+		forceLlmEverything = false;
+		collectMissing = true;
+		showOriginalOnAlt = true;
+		if (keys == null) keys = new Keys();
+		if (keys.originalKey == 0) keys.originalKey = -1;
+		if (update == null) update = new Update();
+		if (update.modRepo == null || update.modRepo.isBlank()) update.modRepo = "ukimaka/SkyTranslate";
+		if (wiki == null) wiki = new Wiki();
+		if (limits == null) limits = new Limits();
+		providers.ensureDefaults();
+		schema = 1;
+	}
+
+	private static String providerIdForUrl(String url) {
+		String u = url == null ? "" : url.toLowerCase(java.util.Locale.ROOT);
+		if (u.contains("deepseek")) return "deepseek";
+		if (u.contains("generativelanguage") || u.contains("gemini")) return "gemini";
+		if (u.contains("api.x.ai") || u.contains("x.ai")) return "grok";
+		if (u.contains("openrouter")) return "openrouter";
+		if (u.contains("api.openai.com")) return "chatgpt";
+		return "custom";
 	}
 }

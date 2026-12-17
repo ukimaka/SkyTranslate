@@ -35,6 +35,7 @@ class MockLlmServiceTest {
 		org.junit.jupiter.api.Assumptions.assumeTrue(Files.isDirectory(dataDir));
 		BaseData base = BaseLoader.loadDirectory(dataDir);
 		Config cfg = new Config();
+		cfg.llmEnabled = true;
 		AtomicReference<String> requestBody = new AtomicReference<>();
 		HttpServer server = HttpServer.create(new InetSocketAddress("127.0.0.1", 0), 0);
 		server.createContext("/chat/completions", ex -> {
@@ -80,7 +81,9 @@ class MockLlmServiceTest {
 		TranslationStore store = null;
 		TranslationService svc = null;
 		try {
-			cfg.provider.baseUrl = "http://127.0.0.1:" + server.getAddress().getPort();
+			cfg.providers.active = "custom";
+			cfg.providers.custom.baseUrl = "http://127.0.0.1:" + server.getAddress().getPort();
+			cfg.providers.custom.model = "test-model";
 			store = new TranslationStore(dir.resolve("skytranslate.db"), dir.resolve("native"));
 			LlmClient llm = new LlmClient(cfg, () -> "test-key");
 			svc = new TranslationService(base, store, cfg, llm);

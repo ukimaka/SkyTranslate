@@ -32,9 +32,11 @@ public final class TooltipTranslator {
 
 	public static void onTooltip(SkyTranslateClient client, ItemStack stack, List<Component> lines) {
 		if (client == null || !client.ready() || stack == null || stack.isEmpty() || lines == null || lines.isEmpty()) return;
-		if (!client.active() || !client.config().surfaces.tooltips) return;
+		if (!client.active() || client.config() == null || !client.config().enabled) return;
 		HoverCapture.update(stack);
-		if (client.config().showOriginalOnAlt && AltState.down()) return;
+		if (AltState.down()) return;
+		var grp = client.config().groups;
+		if (grp == null) return;
 		try {
 			BaseData base = client.service().base();
 			String namePlain = TextNormalizer.clean(stack.getHoverName().getString());
@@ -54,40 +56,72 @@ public final class TooltipTranslator {
 			List<Unit> units = new ArrayList<>();
 			List<Integer> paraIdx = new ArrayList<>();
 			List<String> paraText = new ArrayList<>();
+			final TranslationKind[] paraKind = {TranslationKind.LORE_LINE};
 			Runnable flush = () -> {
 				if (!paraIdx.isEmpty()) {
-					units.add(Unit.paragraph(new ArrayList<>(paraIdx), new ArrayList<>(paraText)));
+					units.add(Unit.paragraph(new ArrayList<>(paraIdx), new ArrayList<>(paraText), paraKind[0]));
 					paraIdx.clear();
 					paraText.clear();
 				}
 			};
 			int nameIdx = -1;
+			boolean abilityContext = false;
+			java.util.Set<Integer> skippedIdx = new HashSet<>();
 			for (int i = 0; i < lines.size(); i++) {
 				Component line = lines.get(i);
-				if (line == null) { flush.run(); continue; }
+				if (line == null) { flush.run(); abilityContext = false; continue; }
 				String plain = TextNormalizer.clean(line.getString());
-				if (plain.isBlank()) { flush.run(); continue; }
+				if (plain.isBlank()) { flush.run(); abilityContext = false; continue; }
 				String k = TextNormalizer.normalizeKey(plain);
-				if (k.isEmpty()) { flush.run(); continue; }
+				if (k.isEmpty()) { flush.run(); abilityContext = false; continue; }
 				if (k.equals(nameKey) && nameIdx < 0) {
 					flush.run();
+					abilityContext = false;
 					nameIdx = i;
-					units.add(Unit.name(i, plain));
+					if (grp.itemNames) units.add(Unit.name(i, plain));
+					else skippedIdx.add(i);
 					continue;
 				}
-				if (!loreKeys.contains(k)) { flush.run(); continue; }
-				// Ручные статы из базы: не отправляем в LLM, собираем сразу.
-				String composed = tryBaseStatLine(base, plain);
-				if (composed != null) {
+				if (!loreKeys.contains(k)) { flush.run(); abilityContext = false; continue; }
+				boolean standalone = LorePipeline.isStandalone(plain);
+				TranslationKind cat = classifyLore(base, plain);
+				if (cat == TranslationKind.STAT) {
+					// Ручные статы из базы: не отправляем в LLM, собираем сразу.
+					String composed = tryBaseStatLine(base, plain);
+					if (composed != null) {
+						flush.run();
+						abilityContext = false;
+						if (grp.itemStats) lines.set(i, ComponentTranslator.rebuild(line, composed, false, null));
+						else skippedIdx.add(i);
+						continue;
+					}
+					if (!grp.itemStats) { flush.run(); abilityContext = false; skippedIdx.add(i); continue; }
 					flush.run();
-					lines.set(i, ComponentTranslator.rebuild(line, composed, false, null));
+					abilityContext = false;
+					units.add(Unit.single(i, plain, TranslationKind.STAT));
 					continue;
 				}
-				// Абзац описания — группируем; статы/заголовки/зачарования/редкости — по отдельности.
-				if (LorePipeline.isStandalone(plain)) {
+				if (cat == TranslationKind.ABILITY) {
 					flush.run();
-					units.add(Unit.single(i, plain));
+					abilityContext = true;
+					if (!grp.abilities) { skippedIdx.add(i); continue; }
+					units.add(Unit.single(i, plain, TranslationKind.ABILITY));
+					continue;
+				}
+				// Описание/способности: выключенная группа оставляет строки оригинальными,
+				// включая ручные переводы базы. Строки-продолжения после заголовка способности
+				// относятся к блоку способности (например, её описание и стоимость).
+				TranslationKind lineKind = abilityContext ? TranslationKind.ABILITY : TranslationKind.LORE_LINE;
+				if (standalone) {
+					flush.run();
+					abilityContext = false;
+					if (!grp.itemLore) { skippedIdx.add(i); continue; }
+					units.add(Unit.single(i, plain, TranslationKind.LORE_LINE));
 				} else {
+					boolean enabled = lineKind == TranslationKind.ABILITY ? grp.abilities : grp.itemLore;
+					if (!enabled) { flush.run(); skippedIdx.add(i); continue; }
+					if (!paraIdx.isEmpty() && paraKind[0] != lineKind) flush.run();
+					paraKind[0] = lineKind;
 					paraIdx.add(i);
 					paraText.add(plain);
 				}
@@ -97,7 +131,7 @@ public final class TooltipTranslator {
 
 			List<TranslationService.Query> queries = new ArrayList<>();
 			for (Unit u : units) {
-				queries.add(new TranslationService.Query(u.name ? TranslationKind.ITEM_NAME : TranslationKind.LORE_LINE, u.text, itemId));
+				queries.add(new TranslationService.Query(u.kind, u.text, itemId));
 			}
 			// Контекст — только имя предмета и строки, которые НЕ уходят на перевод (например, статы из базы).
 			// Раньше сюда дублировался весь lore (до 1400 символов), хотя те же строки уже лежат в items запроса.
@@ -105,7 +139,7 @@ public final class TooltipTranslator {
 			for (Unit u : units) sentIdx.addAll(u.indices);
 			StringBuilder residual = new StringBuilder();
 			for (int i = 0; i < lines.size() && residual.length() < 500; i++) {
-				if (sentIdx.contains(i) || lines.get(i) == null) continue;
+				if (sentIdx.contains(i) || skippedIdx.contains(i) || lines.get(i) == null) continue;
 				String s = TextNormalizer.clean(lines.get(i).getString());
 				if (s.isBlank()) continue;
 				if (residual.length() > 0) residual.append('\n');
@@ -145,29 +179,44 @@ public final class TooltipTranslator {
 	}
 
 	private static final class Unit {
-		final boolean name;
+		final TranslationKind kind;
 		final List<Integer> indices;
 		final List<String> originals;
 		final String text;
 
-		private Unit(boolean name, List<Integer> indices, List<String> originals, String text) {
-			this.name = name;
+		private Unit(TranslationKind kind, List<Integer> indices, List<String> originals, String text) {
+			this.kind = kind;
 			this.indices = indices;
 			this.originals = originals;
 			this.text = text;
 		}
 
 		static Unit name(int index, String text) {
-			return new Unit(true, List.of(index), List.of(text), text);
+			return new Unit(TranslationKind.ITEM_NAME, List.of(index), List.of(text), text);
 		}
 
-		static Unit single(int index, String text) {
-			return new Unit(false, List.of(index), List.of(text), text);
+		static Unit single(int index, String text, TranslationKind kind) {
+			return new Unit(kind, List.of(index), List.of(text), text);
 		}
 
-		static Unit paragraph(List<Integer> indices, List<String> originals) {
-			return new Unit(false, indices, originals, LorePipeline.joinParagraph(originals));
+		static Unit paragraph(List<Integer> indices, List<String> originals, TranslationKind kind) {
+			return new Unit(kind, indices, originals, LorePipeline.joinParagraph(originals));
 		}
+	}
+
+	/**
+	 * Категория строки описания для групп «Характеристики / Описание / Способности».
+	 * Характеристика — короткая строка «Стат: значение», где метка есть в таблице статов базы.
+	 * Способность — заголовок способности/бонуса или строка, найденная в таблице способностей.
+	 */
+	private static TranslationKind classifyLore(BaseData base, String plain) {
+		try {
+			Matcher m = STAT_LINE.matcher(plain);
+			if (m.matches() && base.lookupStat(m.group(2).trim()) != null) return TranslationKind.STAT;
+			if (LorePipeline.isAbilityHeader(plain)) return TranslationKind.ABILITY;
+			if (LorePipeline.isStandalone(plain) && base.lookupAbility(plain) != null) return TranslationKind.ABILITY;
+		} catch (Throwable ignored) { }
+		return TranslationKind.LORE_LINE;
 	}
 
 	private static String itemId(ItemStack stack) {

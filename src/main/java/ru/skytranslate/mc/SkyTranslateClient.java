@@ -34,6 +34,7 @@ import java.nio.file.Files;
 import java.util.Map;
 import java.nio.file.Path;
 import java.util.Locale;
+import java.util.function.Consumer;
 
 /** Точка сборки клиентской части: конфиг, база, кэш, LLM, хуки. */
 public final class SkyTranslateClient {
@@ -56,6 +57,7 @@ public final class SkyTranslateClient {
 	private volatile int pendingOpenConfig = -1;
 	private volatile String updateStatus = "";
 	private final Object updateLock = new Object();
+	private final Map<String, String> providerChecks = new java.util.concurrent.ConcurrentHashMap<>();
 
 	private SkyTranslateClient(Path gameDir) {
 		this.gameDir = gameDir;
@@ -114,12 +116,18 @@ public final class SkyTranslateClient {
 		menuKey = KeyMappingHelper.registerKeyMapping(new KeyMapping("key.skytranslate.menu", InputConstants.KEY_F8, KeyMapping.Category.MISC));
 		deepKey = KeyMappingHelper.registerKeyMapping(new KeyMapping("key.skytranslate.deep", InputConstants.KEY_H, KeyMapping.Category.MISC));
 		ClientCommandRegistrationCallback.EVENT.register((dispatcher, registryAccess) -> SkyTranslateCommand.register(dispatcher, this));
+		ModUpdateNotifier.register(this);
 		// Ресурсы (языковые файлы) доступны только после reload ResourceManager; boot() происходит раньше.
 		ClientLifecycleEvents.CLIENT_STARTED.register(mc -> loadVanillaNames());
 		ClientTickEvents.END_CLIENT_TICK.register(mc -> {
 			if (!initialized) return;
 			try {
-				if (menuKey != null && menuKey.consumeClick()) openConfig();
+				// Клики клавиш всегда «съедаем», но действия выполняем только вне открытых экранов:
+				// иначе переназначение F8/H в настройках тут же переоткрывало бы меню/глубокий перевод.
+				boolean menuClicked = menuKey != null && menuKey.consumeClick();
+				boolean deepClicked = deepKey != null && deepKey.consumeClick();
+				boolean noScreen = mc.gui == null || mc.gui.screen() == null;
+				if (menuClicked && noScreen) openConfig();
 				if (pendingOpenConfig >= 0) {
 					int cat = pendingOpenConfig;
 					pendingOpenConfig = -1;
@@ -127,7 +135,7 @@ public final class SkyTranslateClient {
 				}
 				if (chat != null) chat.tick();
 				// H в мире/без экрана — через KeyMapping; в экранах контейнеров — через ScreenKeyboardEvents ниже.
-				if (deepKey != null && deepKey.consumeClick()) tryDeepTranslate(mc);
+				if (deepClicked && noScreen) tryDeepTranslate(mc);
 			} catch (Throwable t) {
 				SkyTranslateMod.LOGGER.warn("Tick hook failed: {}", t.toString());
 			}
@@ -171,13 +179,128 @@ public final class SkyTranslateClient {
 		SkyTranslateMod.LOGGER.info("SkyTranslate hooks registered");
 	}
 
-	private int deepKeyCode() {
+	// ---- Клавиши настроек (Основное → Клавиши) ----
+
+	public int menuKeyCode() {
+		return keyCode(menuKey, InputConstants.KEY_F8);
+	}
+
+	public void setMenuKeyCode(int code) {
+		applyKeyCode(menuKey, code);
+	}
+
+	public void resetMenuKey() {
+		applyKeyCode(menuKey, InputConstants.KEY_F8);
+	}
+
+	public int deepKeyCode() {
+		return keyCode(deepKey, InputConstants.KEY_H);
+	}
+
+	public void setDeepKeyCode(int code) {
+		applyKeyCode(deepKey, code);
+	}
+
+	public void resetDeepKey() {
+		applyKeyCode(deepKey, InputConstants.KEY_H);
+	}
+
+	private static int keyCode(KeyMapping km, int def) {
 		try {
-			InputConstants.Key k = ((KeyMappingAccessor) deepKey).skytranslate$getKey();
-			return k == null ? InputConstants.KEY_H : k.getValue();
+			if (km == null) return def;
+			InputConstants.Key k = ((KeyMappingAccessor) km).skytranslate$getKey();
+			return k == null ? def : k.getValue();
 		} catch (Throwable ignored) {
-			return InputConstants.KEY_H;
+			return def;
 		}
+	}
+
+	private static void applyKeyCode(KeyMapping km, int code) {
+		try {
+			if (km == null) return;
+			InputConstants.Key key = code < 0 ? InputConstants.UNKNOWN : InputConstants.Type.KEYBOARD.getOrCreate(code);
+			((KeyMappingAccessor) km).skytranslate$setKey(key);
+			Minecraft mc = Minecraft.getInstance();
+			if (mc != null && mc.options != null) mc.options.save();
+		} catch (Throwable t) {
+			SkyTranslateMod.LOGGER.warn("Keybind update failed: {}", t.toString());
+		}
+	}
+
+	/** Клавиша показа оригинала: -1 Alt, -2 не задана, иначе код клавиатуры. */
+	public int originalKeyCode() {
+		try {
+			if (config != null && config.keys != null) return config.keys.originalKey;
+		} catch (Throwable ignored) { }
+		return -1;
+	}
+
+	public void setOriginalKeyCode(int code) {
+		if (config == null) return;
+		if (config.keys == null) config.keys = new Config.Keys();
+		config.keys.originalKey = code;
+		if (configManager != null) configManager.save();
+	}
+
+	public void resetOriginalKey() {
+		setOriginalKeyCode(-1);
+	}
+
+	// ---- Провайдеры нейросети (вкладка «Нейросеть») ----
+
+	/** Есть ли сохранённый/подставленный ключ у провайдера (для подсказки поля ключа). */
+	public boolean providerHasKey(String providerId) {
+		try {
+			return configManager != null && configManager.hasApiKey(providerId);
+		} catch (Throwable ignored) {
+			return false;
+		}
+	}
+
+	/** Строка статуса для карточки провайдера. */
+	public String providerStatus(String providerId) {
+		try {
+			String key = configManager == null ? "" : configManager.resolveApiKey(providerId);
+			if (key == null || key.isBlank()) return "Ключ не задан";
+			boolean active = config != null && config.providers != null && providerId != null && providerId.equals(config.providers.active);
+			if (!active) return "Ключ сохранён";
+			String check = providerChecks.get(providerId);
+			if (check != null && !check.isBlank()) return check;
+			return service != null ? service.statusSummary() : "Ключ сохранён";
+		} catch (Throwable t) {
+			return "Ключ не задан";
+		}
+	}
+
+	/**
+	 * Проверить подключение выбранного провайдера в фоне (кнопка «Проверить подключение»).
+	 * Использует текущие значения cfg.providers.<id> (адрес/модель) и сохранённый/подставленный ключ.
+	 */
+	public void checkProvider(String providerId, Consumer<String> callback) {
+		Config.ProviderPreset p = config == null ? null : config.preset(providerId);
+		Config.ProviderPreset copy = p == null ? new Config.ProviderPreset("", "", "") : new Config.ProviderPreset(p.baseUrl, p.model, p.apiKey);
+		String key = configManager == null ? "" : configManager.resolveApiKey(providerId);
+		if (key == null || key.isBlank()) {
+			String msg = "Ключ API не задан";
+			providerChecks.put(providerId == null ? "" : providerId, msg);
+			if (callback != null) callback.accept(msg);
+			return;
+		}
+		Thread t = new Thread(() -> {
+			String res;
+			try {
+				res = service != null && service.llm() != null ? service.llm().checkConnection(copy, key) : "Сервис перевода ещё не готов";
+			} catch (Throwable e) {
+				res = "Нет связи: " + (e.getMessage() == null ? e.getClass().getSimpleName() : e.getMessage());
+			}
+			if (providerId != null) providerChecks.put(providerId, res);
+			final String out = res;
+			Minecraft mc = Minecraft.getInstance();
+			if (mc != null) mc.execute(() -> { if (callback != null) callback.accept(out); });
+			else if (callback != null) callback.accept(out);
+		}, "SkyTranslate-check-" + providerId);
+		t.setDaemon(true);
+		t.start();
 	}
 
 	private void tryDeepTranslate(Minecraft mc) {
@@ -254,11 +377,14 @@ public final class SkyTranslateClient {
 			if (manual) updateStatus = "Проверяю обновления…";
 			try {
 				DataUpdater updater = new DataUpdater(config, configDir, base == null ? "0" : base.dataVersion);
-				DataUpdater.Outcome o = updater.checkAndUpdate();
+				// Ручной режим (кнопка «Обновить базу переводов») скачивает свежий data-релиз с GitHub
+				// даже если версия та же; автообновление — только когда вышла новая версия.
+				DataUpdater.Outcome o = updater.checkAndUpdate(manual);
 				if (o.updated() && o.base() != null) {
 					this.base = o.base();
 					if (this.service != null) this.service.reloadBase(this.base);
 					config.update.installedVersion = o.version() == null ? "" : o.version();
+					reloadRuntimePrompt();
 					SkyTranslateMod.LOGGER.info("Data base updated to {} ({} items)", base.dataVersion, base.itemsByName.size());
 				}
 				updateStatus = o.message();
@@ -291,31 +417,50 @@ public final class SkyTranslateClient {
 		t.start();
 	}
 
-	/** Сбросить настройки к значениям по умолчанию; API-ключ, кэш, база, глоссарий и заметки об обновлении сохраняются. */
+	/** Сбросить настройки к значениям по умолчанию; ключи API, кэш, база, глоссарий и заметки об обновлении сохраняются. */
 	public void resetConfigToDefaults() {
 		try {
+			Config old = config;
 			Config d = new Config();
-			d.provider.apiKey = config.provider.apiKey;
-			d.update.lastCheckEpoch = config.update.lastCheckEpoch;
-			d.update.installedVersion = config.update.installedVersion;
+			d.schema = 1;
+			// Ключи всех провайдеров и выбранный провайдер не сбрасываем — пользователю не придётся вставлять ключ заново.
+			if (old != null && old.providers != null) {
+				old.providers.ensureDefaults();
+				d.providers.ensureDefaults();
+				d.providers.active = old.providers.active == null ? d.providers.active : old.providers.active;
+				for (String id : new String[]{"gemini", "grok", "chatgpt", "deepseek", "openrouter", "custom"}) {
+					Config.ProviderPreset op = old.providers.byId(id);
+					Config.ProviderPreset dp = d.providers.byId(id);
+					if (op != null && dp != null) dp.apiKey = op.apiKey == null ? "" : op.apiKey;
+				}
+			}
+			if (old != null && old.update != null) {
+				d.update.lastCheckEpoch = old.update.lastCheckEpoch;
+				d.update.installedVersion = old.update.installedVersion;
+			}
+			config.schema = 1;
 			config.enabled = d.enabled;
 			config.safeMode = d.safeMode;
-			config.translateEverywhere = d.translateEverywhere;
-			config.showOriginalOnAlt = d.showOriginalOnAlt;
+			config.translateEverywhere = false;
+			config.showOriginalOnAlt = true;
 			config.llmEnabled = d.llmEnabled;
-			config.forceLlmEverything = d.forceLlmEverything;
+			config.forceLlmEverything = false;
 			config.showReview = d.showReview;
-			config.collectMissing = d.collectMissing;
+			config.collectMissing = true;
 			config.debug = d.debug;
 			config.groups = d.groups;
 			config.surfaces = d.surfaces;
 			config.chat = d.chat;
 			config.provider = d.provider;
+			config.providers = d.providers;
 			config.update = d.update;
 			config.limits = d.limits;
 			config.wiki = d.wiki;
+			config.keys = d.keys;
+			resetMenuKey();
+			resetDeepKey();
 			if (configManager != null) configManager.save();
-			SkyTranslateMod.LOGGER.info("Config reset to defaults (api key preserved)");
+			SkyTranslateMod.LOGGER.info("Config reset to defaults (api keys preserved)");
 		} catch (Throwable t) {
 			SkyTranslateMod.LOGGER.warn("Config reset failed: {}", t.toString());
 		}
@@ -324,16 +469,20 @@ public final class SkyTranslateClient {
 	public String updateStatus() { return updateStatus; }
 
 	public boolean ready() { return initialized && service != null && chat != null; }
+
+	/** Мод работает только на серверах Hypixel (переключателя «Переводить везде» больше нет). */
 	public boolean active() {
 		if (config == null) return false;
-		if (config.translateEverywhere) return true;
 		try {
 			Minecraft mc = Minecraft.getInstance();
 			if (mc == null) return false;
-			ServerData sd = mc.getCurrentServer();
-			if (sd != null && sd.ip != null && sd.ip.toLowerCase(Locale.ROOT).contains("hypixel")) return true;
+			return isHypixelServer(mc.getCurrentServer());
 		} catch (Throwable ignored) { }
 		return false;
+	}
+
+	public static boolean isHypixelServer(ServerData sd) {
+		return sd != null && sd.ip != null && sd.ip.toLowerCase(Locale.ROOT).contains("hypixel");
 	}
 
 	public Config config() { return config; }

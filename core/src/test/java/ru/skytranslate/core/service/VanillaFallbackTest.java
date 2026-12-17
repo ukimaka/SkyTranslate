@@ -13,7 +13,7 @@ import static org.junit.jupiter.api.Assertions.*;
 
 class VanillaFallbackTest {
 	@Test
-	void vanillaNamesAreUsedOnlyWithoutManualBaseAndRespectToggle(@TempDir Path dir) throws Exception {
+	void vanillaNamesAreUsedWithoutManualBaseAndNoToggle(@TempDir Path dir) throws Exception {
 		BaseData b = new BaseData();
 		b.vanillaNames.put("diamond sword", "Алмазный меч");
 		b.vanillaNames.put("cobblestone", "Булыжник");
@@ -35,13 +35,19 @@ class VanillaFallbackTest {
 			var e = svc.translate(TranslationKind.UI, "Night Vision");
 			assertEquals("Ночное зрение", e.text());
 			assertEquals(TranslationService.Origin.BASE, e.origin());
-			// Отключили группу — ванильный fallback не используется (LLM без ключа -> оригинал).
+			// Отдельного переключателя «Ванильные названия» больше нет: fallback работает всегда,
+			// пока не выключена группа предметов.
 			cfg.groups.vanillaNames = false;
+			var still = svc.translate(TranslationKind.ITEM_NAME, "Cobblestone");
+			assertEquals("Булыжник", still.text(), "старое поле vanillaNames игнорируется");
+			assertEquals(TranslationService.Origin.BASE, still.origin());
+			// Выключенная группа предметов отключает и ванильный fallback.
+			cfg.groups.itemNames = false;
 			var off = svc.translate(TranslationKind.ITEM_NAME, "Cobblestone");
 			assertEquals("Cobblestone", off.text());
 			assertEquals(TranslationService.Origin.ORIGINAL, off.origin());
+			cfg.groups.itemNames = true;
 			// Ручное название приоритетнее ванильного.
-			cfg.groups.vanillaNames = true;
 			b.pretranslatedExact.put("diamond sword", "Тестовый меч");
 			b.pretranslatedTerms = java.util.List.of(java.util.Map.entry("diamond sword", "Тестовый меч"));
 			var manual = svc.translate(TranslationKind.ITEM_NAME, "Diamond Sword");
