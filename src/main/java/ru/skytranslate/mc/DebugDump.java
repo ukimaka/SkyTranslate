@@ -19,14 +19,14 @@ import java.util.List;
 
 /**
  * Локальный debug-дамп для багрепортов: версии, конфиг без API-ключа, счётчики, последние непереведённые,
- * последний наведённый предмет/строка чата, расход LLM. Пишется только по команде/кнопке в skytranslate/dumps/.
+ * последний наведённый предмет/строка чата, расход LLM. Пишется только по команде/кнопке в skytranslate-cache/dumps/.
  * Содержимое может включать тексты предметов/чата — не публикуй дамп без просмотра.
  */
 public final class DebugDump {
 	private DebugDump() {}
 
 	public static Path write(SkyTranslateClient client) throws Exception {
-		Path dir = client.gameDir().resolve("skytranslate").resolve("dumps");
+		Path dir = client.cacheDir().resolve("dumps");
 		Files.createDirectories(dir);
 		String name = "dump-" + LocalDateTime.now().format(DateTimeFormatter.ofPattern("yyyyMMdd-HHmmss")) + ".json";
 		Path file = dir.resolve(name);

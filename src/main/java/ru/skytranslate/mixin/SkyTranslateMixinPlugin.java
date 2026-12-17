@@ -9,8 +9,8 @@ import java.util.List;
 import java.util.Set;
 
 /**
- * Необязательные совместимости: миксин CustomScoreboard подключается только если мод
- * Custom Scoreboard действительно установлен, иначе игра без него не должна падать.
+ * Необязательные совместимости: миксины Custom Scoreboard и SkyblockAddons подключаются
+ * только если соответствующий мод действительно установлен, иначе игра без него не должна падать.
  */
 public final class SkyTranslateMixinPlugin implements IMixinConfigPlugin {
 	@Override
@@ -21,19 +21,16 @@ public final class SkyTranslateMixinPlugin implements IMixinConfigPlugin {
 
 	@Override
 	public boolean shouldApplyMixin(String targetClassName, String mixinClassName) {
-		if (mixinClassName != null && mixinClassName.endsWith("CustomScoreboardMixin")) {
-			try {
+		if (mixinClassName == null) return true;
+		try {
+			if (mixinClassName.endsWith("CustomScoreboardMixin")) {
 				return FabricLoader.getInstance().isModLoaded("customscoreboard");
-			} catch (Throwable ignored) {
-				return false;
 			}
-		}
-		if (mixinClassName != null && mixinClassName.contains("SkyblockAddons")) {
-			try {
+			if (mixinClassName.contains("SkyblockAddons")) {
 				return FabricLoader.getInstance().isModLoaded("skyblockaddons");
-			} catch (Throwable ignored) {
-				return false;
 			}
+		} catch (Throwable ignored) {
+			return false;
 		}
 		return true;
 	}

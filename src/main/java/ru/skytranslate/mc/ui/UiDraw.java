@@ -44,60 +44,94 @@ public final class UiDraw {
 	}
 
 	/**
-	 * Тумблер: тёмная дорожка 48×8 с тремя тиками, цветной бегунок 9×12 с тёмной рамкой
-	 * и маленькой тенью. Выключен — красный бегунок слева; включён — зелёный справа и
-	 * зелёная заливка до края дорожки. Рисуется в прямоугольнике 48×14.
+	 * Тумблер 48×14 в точности по палитре MoulConfig (bar.png / toggle_on.png / toggle_off.png):
+	 * тёмная дорожка #282828 с рамкой #151517, тенью #09090b и тремя насечками; бегунок 8×14
+	 * (видимая часть 12×14 с прозрачными полями) с ходом 0..36: зелёный #5ac54f/#33984b — вкл,
+	 * красный #c42430/#891e2b — выкл.
 	 */
 	public static void toggle(GuiGraphicsExtractor g, int x, int y, boolean on, boolean hover) {
-		int ty = y + 3;
-		g.fill(x, ty, x + TOGGLE_W, ty + 8, 0xFF151517);
-		g.fill(x + 1, ty + 1, x + TOGGLE_W - 1, ty + 7, 0xFF282828);
-		for (int tx : new int[]{11, 23, 35}) {
-			g.fill(x + tx, ty + 2, x + tx + 1, ty + 6, 0xFF151517);
-		}
-		int knobX = on ? x + 36 : x + 2;
-		if (on) {
-			g.fill(x + 45, ty + 2, x + 47, ty + 6, hover ? 0xFF6AD95E : 0xFF5AC54F);
-		} else {
-			g.fill(x + 1, ty + 2, x + 2, ty + 6, hover ? 0xFFD93644 : 0xFFC42430);
-		}
-		// Тень под бегунком (один пиксель вправо-вниз), без полос над/под дорожкой.
-		g.fill(knobX + 1, y + 2, knobX + 10, y + 14, 0xFF08080E);
-		// Тёмная рамка бегунка.
-		g.fill(knobX, y + 1, knobX + 9, y + 13, 0xFF15171D);
-		int base = on ? (hover ? 0xFF6AD95E : 0xFF5AC54F) : (hover ? 0xFFD93644 : 0xFFC42430);
-		int light = on ? 0xFF93EE86 : 0xFFEE606B;
-		int dark = on ? 0xFF33984B : 0xFF8B1E2B;
-		g.fill(knobX + 1, y + 2, knobX + 8, y + 12, base);
-		g.fill(knobX + 1, y + 2, knobX + 8, y + 3, light);
-		g.fill(knobX + 1, y + 11, knobX + 8, y + 12, dark);
+		// Дорожка: видимая часть y+2..y+12.
+		g.fill(x, y + 2, x + 48, y + 3, 0xFF151517);
+		g.fill(x, y + 3, x + 1, y + 10, 0xFF151517);
+		g.fill(x + 47, y + 3, x + 48, y + 10, 0xFF151517);
+		g.fill(x + 1, y + 3, x + 47, y + 10, 0xFF282828);
+		for (int tx : new int[]{11, 23, 35}) g.fill(x + tx, y + 4, x + tx + 1, y + 9, 0xFF151517);
+		g.fill(x, y + 10, x + 48, y + 11, 0xFF151517);
+		g.fill(x, y + 11, x + 48, y + 12, 0xFF09090b);
+		// Бегунок 12×14: 2 px прозрачных полей с боков, видимая часть 8×14.
+		int kx = x + 2 + (on ? 36 : 0);
+		int base = on ? 0xFF33984b : 0xFF891e2b;
+		int light = on ? (hover ? 0xFF7BE06E : 0xFF5ac54f) : (hover ? 0xFFD93644 : 0xFFc42430);
+		g.fill(kx, y, kx + 8, y + 1, 0xFF151517);
+		g.fill(kx, y + 1, kx + 1, y + 2, 0xFF151517);
+		g.fill(kx + 1, y + 1, kx + 7, y + 2, base);
+		g.fill(kx + 7, y + 1, kx + 8, y + 2, 0xFF151517);
+		g.fill(kx, y + 2, kx + 1, y + 12, 0xFF151517);
+		g.fill(kx + 7, y + 2, kx + 8, y + 12, 0xFF151517);
+		g.fill(kx + 1, y + 2, kx + 7, y + 12, base);
+		g.fill(kx + 2, y + 2, kx + 6, y + 12, light);
+		g.fill(kx, y + 12, kx + 8, y + 13, 0xFF151517);
+		g.fill(kx, y + 13, kx + 8, y + 14, 0xFF09090b);
 	}
 
 	/**
-	 * Дорожка слайдера с тиками, заполнением слева до бегунка и квадратным бегунком.
-	 * Рисуется в прямоугольнике шириной trackW и высотой 16.
+	 * Слайдер 40×16 по палитре MoulConfig: тёмная дорожка #282828/#353535 с рамкой #151517,
+	 * 4 деления, зелёный бегунок 8×16 (#5ac54f/#33984b). trackW — ширина дорожки (обычно 40).
+	 * Значение рисуется отдельно слева от дорожки.
 	 */
 	public static void sliderTrack(GuiGraphicsExtractor g, int x, int y, int trackW, double t, boolean hover, boolean dragging) {
 		t = Math.max(0.0, Math.min(1.0, t));
-		int ty = y + 4;
-		g.fill(x, ty, x + trackW, ty + 8, 0xFF151517);
-		g.fill(x + 1, ty + 1, x + trackW - 1, ty + 7, 0xFF282828);
-		int knobX = x + (int) Math.round((trackW - 9) * t);
-		int fillRight = Math.max(x + 1, Math.min(x + trackW - 1, knobX + 4));
-		int fill = (hover || dragging) ? 0xFF45C4DC : 0xFF2F9FB5;
-		g.fill(x + 1, ty + 1, fillRight, ty + 7, fill);
-		for (int i = 1; i < 8; i++) {
-			int tx = x + 1 + (int) Math.round((trackW - 2) * (i / 8.0));
-			g.fill(tx, ty + 2, tx + 1, ty + 6, 0xFF151517);
+		int w = Math.max(24, trackW);
+		int knobX = x + (int) Math.round((w - 8) * t);
+		// Дорожка: видимая часть y+4..y+12.
+		g.fill(x, y + 4, x + w, y + 5, 0xFF151517);
+		g.fill(x, y + 5, x + 1, y + 10, 0xFF151517);
+		g.fill(x + w - 1, y + 5, x + w, y + 10, 0xFF151517);
+		g.fill(x + 1, y + 5, x + w - 1, y + 10, 0xFF282828);
+		int fillRight = Math.max(x + 1, Math.min(x + w - 1, knobX + 4));
+		g.fill(x + 1, y + 5, fillRight, y + 10, 0xFF353535);
+		// 4 деления (насечки 2×4).
+		for (int i = 1; i < 4; i++) {
+			int tx = x + (int) Math.round(w * (i / 4.0));
+			int tc = tx <= fillRight ? 0xFF282828 : 0xFF353535;
+			g.fill(tx, y + 6, tx + 2, y + 10, tc);
 		}
-		g.fill(knobX + 1, y + 2, knobX + 10, y + 16, 0xFF08080E);
-		g.fill(knobX, y + 1, knobX + 9, y + 15, 0xFF15171D);
-		int inner = (hover || dragging) ? 0xFFFFFFFF : 0xFFE8EAF0;
-		g.fill(knobX + 1, y + 2, knobX + 8, y + 14, inner);
-		g.fill(knobX + 1, y + 2, knobX + 8, y + 3, 0xFFFFFFFF);
-		g.fill(knobX + 1, y + 13, knobX + 8, y + 14, 0xFFB8BCC8);
-		if (dragging) {
-			g.fill(knobX + 4, y + 5, knobX + 5, y + 11, Theme.CYAN_DARK);
+		g.fill(x, y + 10, x + w, y + 11, 0xFF151517);
+		g.fill(x, y + 11, x + w, y + 12, 0xFF09090b);
+		// Бегунок 8×16.
+		g.fill(knobX, y, knobX + 8, y + 15, 0xFF151517);
+		g.fill(knobX + 2, y + 1, knobX + 6, y + 14, 0xFF33984b);
+		g.fill(knobX + 3, y + 2, knobX + 5, y + 13, hover || dragging ? 0xFF7BE06E : 0xFF5ac54f);
+		g.fill(knobX, y + 15, knobX + 8, y + 16, 0xFF09090b);
+	}
+
+	/** Классическая «каменная» кнопка Minecraft 48×16: #c6c6c6, чёрная рамка, белый верх/лево, #585658 низ/право, тёмный текст #303030. */
+	public static void classicButton(GuiGraphicsExtractor g, Font font, int x, int y, int w, int h, String label, boolean hover) {
+		g.fill(x, y, x + w, y + h, 0xFF000000);
+		int body = hover ? 0xFFD8D8D8 : 0xFFC6C6C6;
+		g.fill(x + 1, y + 1, x + w - 1, y + h - 1, body);
+		g.fill(x + 1, y + 1, x + w - 1, y + 2, 0xFFFFFFFF);
+		g.fill(x + 1, y + 1, x + 2, y + h - 1, 0xFFFFFFFF);
+		g.fill(x + 1, y + h - 2, x + w - 1, y + h - 1, 0xFF585658);
+		g.fill(x + w - 2, y + 1, x + w - 1, y + h - 1, 0xFF585658);
+		String l = trim(font, label == null ? "" : label, w - 8);
+		g.text(font, l, x + (w - font.width(l)) / 2, y + (h - 8) / 2, hover ? 0xFF1E1E1E : 0xFF303030, false);
+	}
+
+	/** Треугольник аккордеона (7–8 px): вниз — раскрыт, вправо — свёрнут; как drawOpenCloseTriangle в MoulConfig. */
+	public static void triangle(GuiGraphicsExtractor g, int x, int y, int size, boolean open, int color) {
+		if (open) {
+			for (int r = 0; r < size; r++) {
+				int inset = r / 2;
+				g.fill(x + inset, y + r, x + size - inset, y + r + 1, color);
+			}
+		} else {
+			for (int r = 0; r < size; r++) {
+				double dist = Math.abs(r - (size - 1) / 2.0);
+				int wd = (int) Math.round((1.0 - dist / (size / 2.0)) * size);
+				wd = Math.max(1, Math.min(size, wd));
+				g.fill(x, y + r, x + wd, y + r + 1, color);
+			}
 		}
 	}
 
@@ -166,34 +200,44 @@ public final class UiDraw {
 		g.fill(x + 2, y + 2, x + 3, y + 3, color);
 	}
 
-	/** Иконка поиска (лупа) 16×16: кольцо и ручка. */
+	/**
+	 * Цветная пиксельная лупа как в Skyblocker: голубое стекло с бликами, тёмная окантовка
+	 * и золотая ручка вниз-влево. Размер 18×18; при наведении или открытом поиске
+	 * подсвечивается прямоугольной подложкой.
+	 */
 	public static void magnifier(GuiGraphicsExtractor g, int x, int y, boolean hover, boolean active) {
-		int c = active ? Theme.CYAN : (hover ? 0xFFFFFFFF : 0xFFA8BFD2);
-		int cx = x + 6, cy = y + 6;
-		disc(g, cx, cy, 5, c);
-		disc(g, cx, cy, 3, Theme.PANEL);
-		for (int i = 0; i < 5; i++) {
-			g.fill(x + 9 + i, y + 9 + i, x + 11 + i, y + 11 + i, c);
+		if (hover || active) {
+			int bg = active ? 0xFF2A2A35 : 0xFF26262F;
+			int bd = active ? Theme.CYAN : 0xFF45455A;
+			g.fill(x - 3, y - 2, x + 21, y + 20, bg);
+			g.fill(x - 3, y - 2, x + 21, y - 1, bd);
+			g.fill(x - 3, y + 19, x + 21, y + 20, bd);
+			g.fill(x - 3, y - 2, x - 2, y + 20, bd);
+			g.fill(x + 20, y - 2, x + 21, y + 20, bd);
 		}
+		int dark = 0xFF17171D;
+		int gold = hover ? 0xFFD9A94A : 0xFFB8862F;
+		int goldLight = hover ? 0xFFF2CC72 : 0xFFD9A94A;
+		// Золотая ручка: сначала тёмная окантовка, затем золото с бликом.
+		for (int i = 0; i <= 5; i++) {
+			int hx = x + 7 - i, hy = y + 10 + i;
+			g.fill(hx - 2, hy - 2, hx + 3, hy + 3, dark);
+		}
+		for (int i = 0; i <= 5; i++) {
+			int hx = x + 7 - i, hy = y + 10 + i;
+			g.fill(hx - 1, hy - 1, hx + 2, hy + 2, gold);
+			g.fill(hx - 1, hy - 1, hx + 1, hy, goldLight);
+		}
+		// Стекло: тёмная окантовка, голубой ободок, светлое стекло и белые блики.
+		int cx = x + 11, cy = y + 6;
+		disc(g, cx, cy, 6, dark);
+		disc(g, cx, cy, 5, hover ? 0xFF8FD4E4 : 0xFF6FB8C9);
+		disc(g, cx, cy, 4, 0xFFB9E8F4);
+		disc(g, cx - 1, cy - 1, 2, 0xFFE9FBFF);
+		g.fill(cx - 3, cy - 3, cx - 1, cy - 2, 0xFFFFFFFF);
+		g.fill(cx - 2, cy - 2, cx, cy - 1, 0xFFFFFFFF);
+		g.fill(cx + 1, cy + 1, cx + 3, cy + 2, 0xFFFFFFFF);
+		g.fill(cx + 2, cy + 2, cx + 3, cy + 3, 0xFFFFFFFF);
 	}
 
-	/** Белая булавка-декор в верхней плашке. */
-	public static void pin(GuiGraphicsExtractor g, int x, int y, int color) {
-		g.fill(x + 2, y, x + 8, y + 1, color);
-		g.fill(x + 1, y + 1, x + 9, y + 5, color);
-		g.fill(x + 2, y + 5, x + 8, y + 6, color);
-		g.fill(x + 4, y + 6, x + 6, y + 8, color);
-		g.fill(x + 5, y + 8, x + 6, y + 12, color);
-	}
-
-	/** Зелёный кружок с белой галочкой-декор в верхней плашке. */
-	public static void greenBadge(GuiGraphicsExtractor g, int x, int y) {
-		int cx = x + 6, cy = y + 6;
-		disc(g, cx, cy, 6, 0xFF3B9A47);
-		disc(g, cx, cy, 5, 0xFF4CAF50);
-		g.fill(x + 2, y + 6, x + 4, y + 8, 0xFFFFFFFF);
-		g.fill(x + 4, y + 7, x + 6, y + 9, 0xFFFFFFFF);
-		g.fill(x + 6, y + 6, x + 8, y + 8, 0xFFFFFFFF);
-		g.fill(x + 8, y + 4, x + 10, y + 6, 0xFFFFFFFF);
-	}
 }

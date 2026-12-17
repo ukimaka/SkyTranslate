@@ -64,15 +64,14 @@ public final class ConfigScreen extends Screen {
 	private static final int K_INFO = 7;
 	private static final int K_GROUP = 8;
 	private static final int K_PROVIDER = 9;
+	private static final int K_ACCORDION = 10;
 
-	// Геометрия
-	private static final int CARD_PAD = 16;
-	private static final int CARD_BODY_TOP = 26;
-	private static final int CARD_BOTTOM = 8;
-	private static final int CARD_GAP = 8;
-	private static final int SECTION_H = 24;
-	private static final int HEADER_H = 22;
-	private static final int FOOTER_H = 26;
+	// Метрики MoulConfig v4 (Skyblocker 6.12.0-beta.2): карточка минимум 55 (53 тело + 2 тень), шаг +5.
+	private static final int CARD_BODY_MIN = 53;
+	private static final int CARD_SHADOW = 2;
+	private static final int CARD_GAP = 5;
+	private static final int ACCORDION_H = 20;
+	private static final int TAB_STEP = 15;
 
 	private final SkyTranslateClient client;
 	private final Config cfg;
@@ -83,20 +82,21 @@ public final class ConfigScreen extends Screen {
 	private long flashUntil = 0L;
 
 	private int panelX, panelY, panelW, panelH;
-	private int innerX, innerY, innerW, innerH;
+	private int guiScale = 2;
+	private int pad = 10;
+	// Внешние панели (как в Skyblocker/MoulConfig): слева категории 140 px, справа контент.
+	private int sideOuterX, sideOuterY, sideOuterW, sideOuterH;
+	private int conX, conY, conW, conH;
+	// Внутренние тёмные вставки: список категорий и блок опций.
 	private int sidebarX, sidebarY, sidebarW, sidebarH;
-	private int bodyTop, footerTop, bodyBottom;
-	private int contentX, contentW;
 	private int wellX, wellY, wellW, wellH;
 	private int cardX, cardW;
 	private int magX, magY;
-	private int doneX, doneY;
-	private static final int DONE_W = 88;
-	private static final int DONE_H = 20;
 
 	private final List<Card> cards = new ArrayList<>();
 	private final List<StyledEditBox> contentFields = new ArrayList<>();
 	private final Set<String> expandedGroups = new HashSet<>(List.of(GROUP_IDS));
+	private final Set<String> expandedAccordions = new HashSet<>();
 	private final Map<String, String> providerFlash = new HashMap<>();
 	private final Map<String, Long> providerFlashUntil = new HashMap<>();
 	private boolean providersInitialized = false;
@@ -221,6 +221,9 @@ public final class ConfigScreen extends Screen {
 		// текстовое поле
 		StyledEditBox box;
 
+		// аккордеон-секция
+		String accordionId = "";
+
 		// группа-дерево
 		String groupId = "";
 		List<TreeChild> children = List.of();
@@ -264,15 +267,18 @@ public final class ConfigScreen extends Screen {
 		draggingSlider = null;
 		draggingScrollbar = false;
 
-		searchBox = new StyledEditBox(font, 0, 0, 120, 20, Component.empty());
+		searchBox = new StyledEditBox(font, 0, 0, 120, 18, Component.empty());
 		searchBox.setMaxLength(80);
-		searchBox.setHint(Component.literal("Поиск по настройкам…"));
-		searchBox.setValue(searchQuery == null ? "" : searchQuery);
+		searchBox.setHint(Component.literal("Поиск…"));
+		searchBox.setValueFromStart(searchQuery);
 		searchBox.setResponder(v -> {
 			searchQuery = v == null ? "" : v;
-			if (!suppressSearchRebuild && category >= 0) rebuildContent();
+			if (!suppressSearchRebuild && category >= 0) {
+				positionSearchBox();
+				rebuildContent();
+			}
 		});
-		searchBox.visible = searchOpen;
+		searchBox.visible = false;
 		addRenderableWidget(searchBox);
 		rebuildContent();
 		positionSearchBox();
@@ -302,60 +308,62 @@ public final class ConfigScreen extends Screen {
 	// ---- Раскладка окна ----
 
 	private void computeLayout() {
-		int maxW = Math.max(320, width - 12);
-		panelW = Math.min(maxW, 900);
-		if (panelW > width - 4) panelW = width - 4;
-		int maxH = Math.max(240, height - 12);
-		panelH = Math.min(maxH, 560);
-		if (panelH > height - 4) panelH = height - 4;
+		// Точные метрики MoulConfigEditor: окно 500×400 (min(width-100/scale, 500)), pad = 20/max(2,scale).
+		int scale = 2;
+		Minecraft mc = Minecraft.getInstance();
+		if (mc != null && mc.getWindow() != null) scale = Math.max(2, mc.getWindow().getGuiScale());
+		guiScale = scale;
+		pad = 20 / scale;
+		int margin = Math.max(12, 100 / scale);
+		panelW = Math.max(120, Math.min(500, width - margin));
+		panelH = Math.max(120, Math.min(400, height - margin));
 		panelX = (width - panelW) / 2;
 		panelY = (height - panelH) / 2;
 
-		innerX = panelX + 4;
-		innerY = panelY + 4;
-		innerW = panelW - 8;
-		innerH = panelH - 8;
+		// Внешние панели тела: слева 140 px (x+4..x+144), справа x+149..x+panelW-5, y+29..y+panelH-5.
+		sideOuterX = panelX + 4;
+		sideOuterY = panelY + 29;
+		sideOuterW = 140;
+		sideOuterH = panelH - 34;
+		conX = panelX + 149;
+		conY = sideOuterY;
+		conW = panelW - 154;
+		conH = sideOuterH;
 
-		bodyTop = innerY + HEADER_H + 4;
-		footerTop = innerY + innerH - FOOTER_H;
-		bodyBottom = footerTop - 4;
+		// Внутренние вставки: отступ pad, верх y+49+pad, низ panelH-5-pad.
+		sidebarX = panelX + 4 + pad;
+		sidebarY = panelY + 49 + pad;
+		sidebarW = Math.max(60, 140 - 2 * pad);
+		sidebarH = Math.max(40, panelH - 54 - 2 * pad);
+		wellX = panelX + 149 + pad;
+		wellY = panelY + 49 + pad;
+		wellW = Math.max(80, panelW - 154 - 2 * pad);
+		wellH = Math.max(40, panelH - 54 - 2 * pad);
 
-		sidebarX = innerX + 8;
-		sidebarY = bodyTop;
-		sidebarW = Math.max(116, Math.min(176, Math.round(panelW * 0.23f)));
-		sidebarH = Math.max(40, bodyBottom - bodyTop);
+		// Карточки: ширина innerW-20, x=innerLeft+5; полоса прокрутки справа 5/3 px.
+		cardX = wellX + 5;
+		cardW = Math.max(100, wellW - 20);
 
-		contentX = sidebarX + sidebarW + 12;
-		int contentRight = innerX + innerW - 8;
-		contentW = Math.max(120, contentRight - contentX);
-
-		wellX = contentX - 4;
-		wellW = contentW + 8;
-		wellY = bodyTop + 26;
-		wellH = Math.max(40, bodyBottom - wellY);
-
-		// Карточки с тенью-рамкой 4–5 px; слева отступ до рамки панели, справа — полоса прокрутки.
-		cardX = wellX + 15;
-		cardW = Math.max(140, wellW - 40);
-
-		magX = contentX + contentW - 18;
-		magY = bodyTop + 4;
-
-		doneX = innerX + innerW - 12 - DONE_W;
-		doneY = footerTop + (FOOTER_H - DONE_H) / 2;
+		// Лупа: (innerRight-20, innerTop-(20+pad)/2-9).
+		magX = wellX + wellW - 20;
+		magY = wellY - (20 + pad) / 2 - 9;
 	}
 
 	private int tabHeight() {
-		return Math.max(13, Math.min(24, (sidebarH - 40) / CATEGORIES.length));
+		return TAB_STEP;
 	}
 
 	private void positionSearchBox() {
 		if (searchBox == null) return;
-		placeField(searchBox, contentX, bodyTop + 3, Math.max(100, contentW - 28), 20);
-		searchBox.visible = searchOpen;
+		boolean visible = searchOpen || (searchQuery != null && !searchQuery.isEmpty());
+		searchBox.visible = visible;
+		if (!visible) return;
+		int right = wellX + wellW - 25;
+		int textW = font.width(searchQuery == null ? "" : searchQuery);
+		int w = Math.max(searchOpen ? 70 : 44, Math.min(200, textW + 22));
+		w = Math.min(w, Math.max(44, right - (wellX + 8)));
+		placeField(searchBox, right - w, magY, w, 18);
 	}
-
-	// ---- Сборка содержимого ----
 
 	private void rebuildContent() {
 		if (getFocused() != null && getFocused() != searchBox) setFocused(null);
@@ -369,7 +377,19 @@ public final class ConfigScreen extends Screen {
 
 	private void buildContent() {
 		cards.clear();
-		switch (category) {
+		if (searching()) {
+			// Поиск по ВСЕМ категориям: каждая категория со своим заголовком, аккордеоны раскрыты.
+			for (int cat = 0; cat < CATEGORIES.length; cat++) {
+				section(CATEGORIES[cat]);
+				buildCategory(cat);
+			}
+		} else {
+			buildCategory(category);
+		}
+	}
+
+	private void buildCategory(int cat) {
+		switch (cat) {
 			case 0 -> buildGeneral();
 			case 1 -> buildGroups();
 			case 2 -> buildNeural();
@@ -382,16 +402,21 @@ public final class ConfigScreen extends Screen {
 	private void filterContent() {
 		String q = searchQuery == null ? "" : searchQuery.trim().toLowerCase(Locale.ROOT);
 		if (q.isEmpty()) return;
+		String[] words = q.split("\\s+");
 		List<Card> keep = new ArrayList<>();
 		for (int i = 0; i < cards.size(); i++) {
 			Card c = cards.get(i);
 			if (c.kind == K_SECTION) {
 				boolean any = false;
 				for (int j = i + 1; j < cards.size() && cards.get(j).kind != K_SECTION; j++) {
-					if (cardMatches(cards.get(j), q)) { any = true; break; }
+					Card n = cards.get(j);
+					if (n.kind == K_GROUP ? groupMatches(n, words) : cardMatches(n, words)) { any = true; break; }
 				}
 				if (any) keep.add(c);
-			} else if (cardMatches(c, q)) {
+			} else if (c.kind == K_GROUP) {
+				Card g = filterGroup(c, words);
+				if (g != null) keep.add(g);
+			} else if (cardMatches(c, words)) {
 				keep.add(c);
 			}
 		}
@@ -399,23 +424,61 @@ public final class ConfigScreen extends Screen {
 			Card c = new Card();
 			c.kind = K_INFO;
 			c.title = "Ничего не найдено";
-			c.desc = "По запросу «" + searchQuery.trim() + "» ничего нет. Измените запрос или откройте другую вкладку.";
+			c.desc = "По запросу «" + searchQuery.trim() + "» ничего нет. Измените запрос.";
 			keep.add(c);
 		}
 		cards.clear();
 		cards.addAll(keep);
 	}
 
-	private boolean cardMatches(Card c, String q) {
+	private static boolean containsAll(String text, String[] words) {
+		String lower = text == null ? "" : text.toLowerCase(Locale.ROOT);
+		for (String w : words) {
+			if (w != null && !w.isEmpty() && !lower.contains(w)) return false;
+		}
+		return true;
+	}
+
+	private static String childText(TreeChild ch) {
+		return (ch.label == null ? "" : ch.label) + " " + (ch.desc == null ? "" : ch.desc);
+	}
+
+	private static String groupText(Card c) {
 		StringBuilder b = new StringBuilder();
-		b.append(c.title).append(' ').append(c.desc).append(' ').append(c.searchExtra).append(' ').append(c.buttonLabel);
+		b.append(c.title == null ? "" : c.title).append(' ').append(c.desc == null ? "" : c.desc).append(' ')
+				.append(c.searchExtra == null ? "" : c.searchExtra);
+		for (TreeChild ch : c.children) b.append(' ').append(childText(ch));
+		return b.toString();
+	}
+
+	private static boolean groupMatches(Card c, String[] words) {
+		return containsAll(groupText(c), words);
+	}
+
+	private static Card filterGroup(Card c, String[] words) {
+		String self = (c.title == null ? "" : c.title) + " " + (c.desc == null ? "" : c.desc) + " " + (c.searchExtra == null ? "" : c.searchExtra);
+		boolean titleMatch = containsAll(self, words);
+		List<TreeChild> keep = new ArrayList<>();
+		for (TreeChild ch : c.children) {
+			if (titleMatch || containsAll(childText(ch), words)) keep.add(ch);
+		}
+		if (keep.isEmpty()) return null;
+		c.children = keep;
+		c.expanded = true;
+		return c;
+	}
+
+	private boolean cardMatches(Card c, String[] words) {
+		StringBuilder b = new StringBuilder();
+		b.append(c.title == null ? "" : c.title).append(' ').append(c.desc == null ? "" : c.desc).append(' ')
+				.append(c.searchExtra == null ? "" : c.searchExtra).append(' ').append(c.buttonLabel == null ? "" : c.buttonLabel);
 		if (c.kind == K_GROUP) {
-			for (TreeChild ch : c.children) b.append(' ').append(ch.label).append(' ').append(ch.desc);
+			for (TreeChild ch : c.children) b.append(' ').append(childText(ch));
 		}
 		if (c.kind == K_CHOICE) {
 			for (String l : c.choiceLabels) b.append(' ').append(l);
 		}
-		return b.toString().toLowerCase(Locale.ROOT).contains(q);
+		return containsAll(b.toString(), words);
 	}
 
 	private boolean fieldUsed(StyledEditBox b) {
@@ -455,6 +518,20 @@ public final class ConfigScreen extends Screen {
 		return c;
 	}
 
+	private boolean accOpen(String id) {
+		return searching() || expandedAccordions.contains(id);
+	}
+
+	private void accordion(String id, String label) {
+		if (searching()) return;
+		Card c = new Card();
+		c.kind = K_ACCORDION;
+		c.accordionId = id;
+		c.title = label;
+		c.expanded = expandedAccordions.contains(id);
+		cards.add(c);
+	}
+
 	private Card info(String title, String desc) {
 		Card c = new Card();
 		c.kind = K_INFO;
@@ -471,6 +548,7 @@ public final class ConfigScreen extends Screen {
 		c.desc = nz(desc);
 		c.getBool = get;
 		c.setBool = set;
+		c.searchExtra = "выключить";
 		cards.add(c);
 		return c;
 	}
@@ -534,6 +612,7 @@ public final class ConfigScreen extends Screen {
 		c.title = title;
 		c.desc = nz(desc);
 		c.keyType = keyType;
+		c.searchExtra = "клавиша клавиши";
 		cards.add(c);
 		return c;
 	}
@@ -545,7 +624,7 @@ public final class ConfigScreen extends Screen {
 		c.title = title;
 		c.desc = nz(desc);
 		c.fixedW = width;
-		c.box = createField(maxLen, safe(get == null ? "" : get.get()), hint, 20, set);
+		c.box = createField(maxLen, safe(get == null ? "" : get.get()), hint, 16, set);
 		cards.add(c);
 		return c;
 	}
@@ -555,8 +634,8 @@ public final class ConfigScreen extends Screen {
 		c.kind = K_GROUP;
 		c.groupId = id;
 		c.title = title;
-		c.children = List.of(children);
-		c.expanded = expandedGroups.contains(id);
+		c.children = new ArrayList<>(List.of(children));
+		c.expanded = searching() || expandedGroups.contains(id);
 		cards.add(c);
 		return c;
 	}
@@ -574,7 +653,8 @@ public final class ConfigScreen extends Screen {
 		StyledEditBox box = new StyledEditBox(font, 0, 0, 100, height, Component.empty());
 		placeField(box, 0, 0, 100, height);
 		box.setMaxLength(Math.max(8, maxLen));
-		box.setValue(value == null ? "" : value);
+		// Длинные значения (адрес API, модель, репозиторий) показываем с начала, а не с конца.
+		box.setValueFromStart(value);
 		box.setHint(Component.literal(hint == null ? "" : hint));
 		box.setResponder(v -> {
 			if (onText != null) onText.accept(v == null ? "" : v);
@@ -587,8 +667,9 @@ public final class ConfigScreen extends Screen {
 	}
 
 	private static void placeField(StyledEditBox b, int x, int y, int w, int h) {
-		int iw = Math.max(20, w - 12);
-		b.setX(x + 6);
+		// Стиль MoulConfig: текст с отступом 4 px, рамка 1 px по внешнему прямоугольнику.
+		int iw = Math.max(20, w - 8);
+		b.setX(x + 4);
 		b.setY(y);
 		b.setWidth(iw);
 		b.setHeight(h);
@@ -599,104 +680,111 @@ public final class ConfigScreen extends Screen {
 
 	private void buildGeneral() {
 		toggle("Включить мод", "", () -> cfg.enabled, v -> cfg.enabled = v);
-		toggle("Показывать непроверенные переводы", "Показывать записи базы, ещё не прошедшие проверку. Обычно они скрыты.", () -> cfg.showReview, v -> cfg.showReview = v);
-		section("Клавиши");
-		key("Меню настроек", "", 0);
-		key("Глубокий перевод", deepKeyDescription(), 1);
-		key("Alt — показать оригинал", "", 2);
-		section("Сброс");
-		button("Сбросить настройки", "Вернуть все настройки к значениям по умолчанию. Ключи API, кэш, база, глоссарий и ручные правки сохранятся.", "Сбросить", 3, 104, () -> confirm("Сброс настроек", "Сбросить настройки мода к значениям по умолчанию?", () -> {
-			client.resetConfigToDefaults();
-			setFlash("Настройки сброшены к значениям по умолчанию.");
-		}, null));
+		toggle("Показывать непроверенные переводы", "", () -> cfg.showReview, v -> cfg.showReview = v);
+		accordion("keys", "Клавиши");
+		if (accOpen("keys")) {
+			key("Меню настроек", "", 0);
+			key("Глубокий перевод", deepKeyDescription(), 1);
+			key("Alt — показать оригинал", "", 2);
+		}
+		accordion("reset", "Сброс");
+		if (accOpen("reset")) {
+			button("Сбросить настройки", "", "Сбросить", 3, 0, () -> confirm("Сброс настроек", "Сбросить настройки мода к значениям по умолчанию? Ключи API, кэш, база, глоссарий и ручные правки сохранятся.", () -> {
+				client.resetConfigToDefaults();
+				setFlash("Настройки сброшены к значениям по умолчанию.");
+			}, null));
+		}
 	}
 
 	private String deepKeyDescription() {
 		int code = client.deepKeyCode();
-		String key = code <= 0 ? "" : KeyNames.keyName(code);
-		String start = key.isEmpty()
-				? "Клавиша не назначена. Назначьте её кнопкой «Изменить»: нейросеть переведёт название и описание предмета с контекстом вики, разберёт термины и пояснит механику."
-				: "Наведите курсор на предмет и нажмите " + key + ": нейросеть переведёт название и описание предмета с контекстом вики, разберёт термины и пояснит механику.";
-		return start + " В открытом чате — Alt и эта же клавиша. Работает при включённом нейросетевом переводе.";
+		if (code <= 0) return "Клавиша не назначена. Назначьте её, чтобы запускать глубокий перевод.";
+		String key = KeyNames.keyName(code);
+		return "Наведите курсор и нажмите " + key + "; в чате — Alt+" + key + ".";
 	}
 
 	// ---- Вкладка «Группы перевода» ----
 
 	private void buildGroups() {
-		info("Что переводить", "Выключенная группа полностью отключает перевод: нейросеть, база и ручные правки для неё не применяются.");
+		info("Что переводить", "Выключенная группа отключает перевод: нейросеть, базу и ручные правки.");
 		group("items", "Предметы",
-				tc("Название", "Имена предметов в подсказках, меню, аукционе и других окнах.", () -> cfg.groups.itemNames, v -> cfg.groups.itemNames = v),
-				tc("Характеристики", "Характеристики (статы) предметов: сила, защита, бонусы и прочие числа в описании.", () -> cfg.groups.itemStats, v -> cfg.groups.itemStats = v),
-				tc("Описание", "Текстовое описание предмета под характеристиками: механика, условия, подсказки.", () -> cfg.groups.itemLore, v -> cfg.groups.itemLore = v),
-				tc("Способности", "Названия и описания способностей предметов и оружия.", () -> cfg.groups.abilities, v -> cfg.groups.abilities = v));
+				tc("Название", "", () -> cfg.groups.itemNames, v -> cfg.groups.itemNames = v),
+				tc("Характеристики", "", () -> cfg.groups.itemStats, v -> cfg.groups.itemStats = v),
+				tc("Описание", "", () -> cfg.groups.itemLore, v -> cfg.groups.itemLore = v),
+				tc("Способности", "", () -> cfg.groups.abilities, v -> cfg.groups.abilities = v));
 		group("chat", "Чат",
-				tc("Сообщения NPC", "Реплики NPC, квестовые диалоги и подсказки.", () -> cfg.groups.npcDialogue, v -> cfg.groups.npcDialogue = v),
-				tcConfirm("Сообщения игроков", "Текст, который пишут игроки в чате. При включении он отправляется провайдеру нейросети.", () -> cfg.groups.playerMessages, v -> cfg.groups.playerMessages = v,
+				tc("Сообщения NPC", "", () -> cfg.groups.npcDialogue, v -> cfg.groups.npcDialogue = v),
+				tcConfirm("Сообщения игроков", "Текст игроков отправляется провайдеру нейросети.", () -> cfg.groups.playerMessages, v -> cfg.groups.playerMessages = v,
 						"Сообщения игроков", "Перевод сообщений игроков отправляет их текст провайдеру нейросети. Продолжить?"),
-				tc("Системные сообщения", "Объявления сервера, награды, предупреждения и служебные строки.", () -> cfg.groups.systemMessages, v -> cfg.groups.systemMessages = v));
+				tc("Системные сообщения", "", () -> cfg.groups.systemMessages, v -> cfg.groups.systemMessages = v));
 		group("entities", "Сущности",
-				tc("Имена мобов", "Имена мобов. Ники игроков не переводятся.", () -> cfg.groups.mobs, v -> cfg.groups.mobs = v),
-				tc("Имена NPC", "Имена NPC и голограмм над ними. Ники игроков не переводятся.", () -> cfg.groups.npcs, v -> cfg.groups.npcs = v));
+				tc("Имена мобов", "", () -> cfg.groups.mobs, v -> cfg.groups.mobs = v),
+				tc("Имена NPC", "", () -> cfg.groups.npcs, v -> cfg.groups.npcs = v));
 		group("other", "Другое",
-				tc("Переводить меню других модов", "Строки меню сторонних модов, в том числе Custom Scoreboard.", () -> cfg.groups.otherModsMenus, v -> cfg.groups.otherModsMenus = v),
-				tc("Названия контейнеров меню", "Заголовки сундуков, инвентарей и других контейнеров.", () -> cfg.groups.containerTitles, v -> cfg.groups.containerTitles = v),
-				tc("Босс-бар", "Название и текст полосы босса вверху экрана.", () -> cfg.groups.bossBar, v -> cfg.groups.bossBar = v),
-				tc("Таблички", "Текст на табличках в мире. Текст, введённый игроком, не переводится.", () -> cfg.groups.signs, v -> cfg.groups.signs = v),
-				tc("Названия локаций", "Названия локаций в интерфейсе. Если выключено, они не переводятся даже в scoreboard.", () -> cfg.groups.locations, v -> cfg.groups.locations = v));
+				tc("Переводить меню других модов", "В том числе Custom Scoreboard.", () -> cfg.groups.otherModsMenus, v -> cfg.groups.otherModsMenus = v),
+				tc("Названия контейнеров меню", "", () -> cfg.groups.containerTitles, v -> cfg.groups.containerTitles = v),
+				tc("Босс-бар", "", () -> cfg.groups.bossBar, v -> cfg.groups.bossBar = v),
+				tc("Таблички", "Текст игрока не переводится.", () -> cfg.groups.signs, v -> cfg.groups.signs = v),
+				tc("Названия локаций", "Если выключено, не переводятся даже в scoreboard.", () -> cfg.groups.locations, v -> cfg.groups.locations = v));
 	}
 
 	// ---- Вкладка «Нейросеть» ----
 
 	private void buildNeural() {
-		Config.Providers providers = ensureProviders();
-		String active = activeProviderId();
+		ensureProviders();
 		if (!providersInitialized) {
 			providersInitialized = true;
-			expandedProvider = providerExists(active) ? active : "gemini";
+			expandedProvider = null;
 		}
 		if (expandedProvider != null && !providerExists(expandedProvider)) expandedProvider = null;
 
 		toggleConfirm("Включить Нейросетевой перевод",
-				"Ручные переводы из базы и уже сохранённые переводы из кэша остаются; нейросеть переводит то, чего нет в базе и кэше. Если выключено, новые запросы к нейросети не отправляются.",
+				"При выключении новые запросы не отправляются; база и кэш остаются.",
 				() -> cfg.llmEnabled, v -> cfg.llmEnabled = v,
 				"Включить нейросетевой перевод?", "Автоматический перевод нейросетью может быть плохого качества. Продолжить?");
 
-		section("Провайдеры");
-		for (String id : PROVIDER_IDS) buildProviderCard(id);
+		accordion("providers", "Провайдеры");
+		if (accOpen("providers")) {
+			for (String id : PROVIDER_IDS) buildProviderCard(id);
+		}
 
-		section("Глубокая настройка");
-		slider("Температура", "Насколько свободно нейросеть выбирает формулировки: меньше — стабильнее, больше — разнообразнее. Рекомендуется 0,2.", 0, 1, 0.05,
-				() -> cfg.provider.temperature, v -> cfg.provider.temperature = v,
-				v -> String.format(Locale.ROOT, "%.2f", v).replace('.', ','));
-		slider("Токенов на ответ", "Максимальная длина ответа нейросети в токенах.", 256, 4096, 64,
-				() -> cfg.provider.maxTokens, v -> cfg.provider.maxTokens = (int) Math.round(v),
-				v -> String.valueOf((int) Math.round(v)));
-		slider("Запросов в день", "Сколько запросов к нейросети разрешено за сутки. 0 — без ограничений; после исчерпания лимита мод работает по базе и кэшу.", 0, 2000, 50,
-				() -> cfg.provider.dailyRequests, v -> cfg.provider.dailyRequests = (int) Math.round(v),
-				v -> { int n = (int) Math.round(v); return n == 0 ? "без ограничений" : String.valueOf(n); });
-		slider("Токенов в день", "Суммарный расход токенов за сутки: запрос и ответ. 0 — без ограничений.", 0, 4_000_000, 100_000,
-				() -> cfg.provider.dailyTokens, v -> cfg.provider.dailyTokens = (int) Math.round(v),
-				v -> { int n = (int) Math.round(v); return n == 0 ? "без ограничений" : String.format(Locale.ROOT, "%,d", n).replace(',', ' '); });
-		slider("Размер очереди", "Сколько задач перевода может ждать в очереди одновременно.", 8, 256, 8,
-				() -> cfg.limits.maxQueue, v -> cfg.limits.maxQueue = (int) Math.round(v),
-				v -> String.valueOf((int) Math.round(v)));
-		slider("Строк в запросе", "Максимум строк в одном запросе к нейросети.", 1, 60, 1,
-				() -> cfg.limits.maxBatchItems, v -> cfg.limits.maxBatchItems = (int) Math.round(v),
-				v -> String.valueOf((int) Math.round(v)));
-		slider("Символов в запросе", "Максимум символов в одном запросе к нейросети.", 500, 12000, 250,
-				() -> cfg.limits.maxBatchChars, v -> cfg.limits.maxBatchChars = (int) Math.round(v),
-				v -> String.valueOf((int) Math.round(v)));
-		info("Стиль и agents.md", "Файл: " + client.configDir().resolve("agents.md") + ". Если создать этот файл, его текст добавляется к системному указанию для нейросети: стиль перевода, обращение, предпочтения. Перечитывается при запуске и после обновления базы.");
+		accordion("deep", "Глубокая настройка");
+		if (accOpen("deep")) {
+			slider("Температура", "Меньше — стабильнее, больше — разнообразнее.", 0, 1, 0.05,
+					() -> cfg.provider.temperature, v -> cfg.provider.temperature = v,
+					v -> String.format(Locale.ROOT, "%.2f", v).replace('.', ','));
+			slider("Токенов на ответ", "", 256, 4096, 64,
+					() -> cfg.provider.maxTokens, v -> cfg.provider.maxTokens = (int) Math.round(v),
+					v -> String.valueOf((int) Math.round(v)));
+			slider("Запросов в день", "0 — без ограничений.", 0, 2000, 50,
+					() -> cfg.provider.dailyRequests, v -> cfg.provider.dailyRequests = (int) Math.round(v),
+					v -> String.valueOf((int) Math.round(v)));
+			slider("Токенов в день", "0 — без ограничений.", 0, 4_000_000, 100_000,
+					() -> cfg.provider.dailyTokens, v -> cfg.provider.dailyTokens = (int) Math.round(v),
+					v -> String.valueOf((int) Math.round(v)));
+			slider("Размер очереди", "", 8, 256, 8,
+					() -> cfg.limits.maxQueue, v -> cfg.limits.maxQueue = (int) Math.round(v),
+					v -> String.valueOf((int) Math.round(v)));
+			slider("Строк в запросе", "", 1, 60, 1,
+					() -> cfg.limits.maxBatchItems, v -> cfg.limits.maxBatchItems = (int) Math.round(v),
+					v -> String.valueOf((int) Math.round(v)));
+			slider("Символов в запросе", "", 500, 12000, 250,
+					() -> cfg.limits.maxBatchChars, v -> cfg.limits.maxBatchChars = (int) Math.round(v),
+					v -> String.valueOf((int) Math.round(v)));
+			info("Стиль и agents.md", "Файл: " + client.configDir().resolve("agents.md") + ". Текст дополняет указания нейросети.");
+		}
 
-		section("Вики-контекст");
-		toggle("Использовать вики", "Брать выдержки из hypixelskyblock.minecraft.wiki для глубокого перевода (H).", () -> cfg.wiki.enabled, v -> cfg.wiki.enabled = v);
-		choice("Режим вики", "Автоматически — выдержки добавляются к переводу описаний и диалогов; по запросу — только к глубокому переводу; всегда — ко всем переводам; выключено — вики не используется.", 150,
-				new String[]{"Автоматически", "По запросу", "Всегда", "Выключено"},
-				new String[]{"AUTO", "ON_DEMAND", "ALWAYS", "OFF"},
-				() -> cfg.wiki.mode, v -> cfg.wiki.mode = v);
-		slider("Статей вики", "Сколько статей вики добавлять в контекст глубокого перевода.", 1, 4, 1,
-				() -> cfg.wiki.maxPages, v -> cfg.wiki.maxPages = (int) Math.round(v),
-				v -> String.valueOf((int) Math.round(v)));
+		accordion("wiki", "Вики-контекст");
+		if (accOpen("wiki")) {
+			toggle("Использовать вики", "Брать выдержки из hypixelskyblock.minecraft.wiki для глубокого перевода (H).", () -> cfg.wiki.enabled, v -> cfg.wiki.enabled = v);
+			choice("Режим вики", "Авто — когда нужен контекст; по запросу — только для H; всегда — везде.", 80,
+					new String[]{"Авто", "По запросу", "Всегда", "Выкл."},
+					new String[]{"AUTO", "ON_DEMAND", "ALWAYS", "OFF"},
+					() -> cfg.wiki.mode, v -> cfg.wiki.mode = v);
+			slider("Статей вики", "", 1, 4, 1,
+					() -> cfg.wiki.maxPages, v -> cfg.wiki.maxPages = (int) Math.round(v),
+					v -> String.valueOf((int) Math.round(v)));
+		}
 	}
 
 	private Config.Providers ensureProviders() {
@@ -756,20 +844,20 @@ public final class ConfigScreen extends Screen {
 		c.kind = K_PROVIDER;
 		c.providerId = id;
 		c.title = providerTitle(id);
-		c.searchExtra = "провайдер нейросеть адрес api модель ключ api проверить подключение очистить ключ использовать выбран статус "
+		c.searchExtra = "провайдер адрес api модель ключ проверить подключение очистить использовать выбран статус "
 				+ safe(p.baseUrl) + " " + safe(p.model);
 		c.providerExpanded = id.equals(expandedProvider);
 		if (c.providerExpanded) {
-			String keyHint = client.providerHasKey(id) ? "Ключ сохранён; введите новый" : "Вставьте ключ API";
-			c.provUrl = createField(300, safe(p.baseUrl), "https://…", 20, v -> {
+			// Поле ключа пустое и без подсказки: сохранённый ключ не показываем и не подсказываем «введите новый».
+			c.provUrl = createField(300, safe(p.baseUrl), "https://…", 16, v -> {
 				Config.ProviderPreset q = cfg.preset(id);
 				if (q != null) q.baseUrl = v == null ? "" : v.trim();
 			});
-			c.provModel = createField(120, safe(p.model), "Название модели", 20, v -> {
+			c.provModel = createField(120, safe(p.model), "Название модели", 16, v -> {
 				Config.ProviderPreset q = cfg.preset(id);
 				if (q != null) q.model = v == null ? "" : v.trim();
 			});
-			c.provKey = createField(256, "", keyHint, 20, v -> {
+			c.provKey = createField(256, "", "", 16, v -> {
 				Config.ProviderPreset q = cfg.preset(id);
 				if (q != null && v != null && !v.isBlank()) q.apiKey = v.trim();
 			});
@@ -801,7 +889,7 @@ public final class ConfigScreen extends Screen {
 				|| l.contains("fail") || l.contains("exception") || l.contains("таймаут") || l.contains("превыш") || l.contains("отклон")) return 0xFFE88A8A;
 		if (l.contains("лимит") || l.contains("выключена")) return 0xFFE6B566;
 		if (l.contains("готова") || l.contains("сохранён") || l.contains("работает") || l.contains("успешн") || l.contains("подключен") || l.contains("доступн")) return 0xFF8FD98A;
-		return 0xFFBFC0CA;
+		return 0xFFC0C0C0;
 	}
 
 	private void updateProviderStatusCard(String id, String text) {
@@ -845,31 +933,31 @@ public final class ConfigScreen extends Screen {
 	// ---- Вкладка «Кэш» ----
 
 	private void buildCache() {
-		button("Очистить автоматические переводы", "Удалить автоматические переводы нейросети из кэша. Ручные правки, база и глоссарий остаются. При следующем показе строки будут переведены заново.", "Очистить", 3, 104,
-				() -> confirm("Очистить автоматические переводы", "Удалить все автоматические переводы нейросети из кэша?", () -> {
+		button("Очистить автоматические переводы", "", "Очистить", 3, 0,
+				() -> confirm("Очистить автоматические переводы", "Удалить все автоматические переводы нейросети из кэша? Ручные правки, база и глоссарий сохранятся.", () -> {
 					try {
 						client.store().clearAuto();
 						setFlash("Автоматические переводы очищены.");
 					} catch (Throwable e) {
 						setFlash("Не удалось очистить кэш: " + e.getMessage());
 					}
-				}, null));
-		button("Экспорт кэша", "Сохранить все переводы и ручные правки в JSON-файл в каталоге skytranslate/exports (резервная копия или перенос).", "Экспорт", 0, 104, () -> {
+				}, null)).searchExtra = "кэш удалить очистка";
+		button("Экспорт кэша", "", "Экспорт", 0, 0, () -> {
 			try {
-				Path dir = client.gameDir().resolve("skytranslate").resolve("exports");
+				Path dir = client.cacheDir().resolve("exports");
 				Files.createDirectories(dir);
 				String name = "cache-" + LocalDateTime.now().format(DateTimeFormatter.ofPattern("yyyyMMdd-HHmmss")) + ".json";
 				Path file = dir.resolve(name);
 				int n = client.store().exportCacheJson(file);
-				setFlash("Экспортировано записей: " + n + " • " + file.getFileName() + " (skytranslate/exports)");
+				setFlash("Экспортировано записей: " + n + " • " + file.getFileName());
 			} catch (Exception e) {
 				setFlash("Не удалось экспортировать кэш: " + e.getMessage());
 			}
 		});
-		button("Импорт кэша", "Загрузить последний файл cache-*.json из skytranslate/exports. Ручные правки важнее автоматических переводов.", "Импорт", 0, 104, () -> {
+		button("Импорт кэша", "", "Импорт", 0, 0, () -> {
 			String msg;
 			try {
-				Path dir = client.gameDir().resolve("skytranslate").resolve("exports");
+				Path dir = client.cacheDir().resolve("exports");
 				if (!Files.isDirectory(dir)) {
 					msg = "Нет каталога exports — сначала сделайте экспорт.";
 				} else {
@@ -891,15 +979,15 @@ public final class ConfigScreen extends Screen {
 			}
 			setFlash(msg);
 		});
-		button("Редактор кэша", "Поиск, просмотр и ручная правка сохранённых переводов; сброс к автоматическому переводу, удаление и повторный запрос нейросети.", "Открыть", 0, 104, () -> {
+		button("Редактор кэша", "", "Открыть", 0, 0, () -> {
 			Minecraft mc = Minecraft.getInstance();
 			if (mc != null) mc.setScreenAndShow(new CacheEditorScreen(client));
 		});
-		button("Редактор Глоссария", "Просмотр базы терминов и пользовательских правок, добавление и удаление переопределений.", "Открыть", 0, 104, () -> {
+		button("Редактор Глоссария", "", "Открыть", 0, 0, () -> {
 			Minecraft mc = Minecraft.getInstance();
 			if (mc != null) mc.setScreenAndShow(new GlossaryEditorScreen(client));
 		});
-		button("Обновить базу переводов", "Скачать свежую базу переводов из GitHub-репозитория и применить её. Ручные правки, кэш и глоссарий сохраняются. Ход обновления показывается внизу окна.", "Обновить", 0, 104, this::updateBaseNow);
+		button("Обновить базу переводов", "Скачать свежую базу с GitHub; правки, кэш и глоссарий сохраняются.", "Обновить", 0, 0, this::updateBaseNow);
 	}
 
 	private void updateBaseNow() {
@@ -933,47 +1021,57 @@ public final class ConfigScreen extends Screen {
 	// ---- Вкладка «Дополнительно» ----
 
 	private void buildAdvanced() {
-		section("Обновление базы переводов");
-		toggle("Автообновление базы переводов", "При запуске и раз в указанный интервал проверять GitHub-репозиторий и применять свежую базу переводов. Обновляется база переводов, а не сам мод.", () -> cfg.update.autoUpdate, v -> cfg.update.autoUpdate = v);
-		slider("Интервал проверки", "Как часто проверять обновления базы переводов, в часах.", 1, 72, 1,
-				() -> cfg.update.intervalHours, v -> cfg.update.intervalHours = (int) Math.round(v),
-				v -> ((int) Math.round(v)) + " ч");
-		text("Репозиторий базы", "Репозиторий GitHub с выпусками базы переводов (владелец/название).", 230, 100, "ukimaka/SkyTranslate-data",
-				() -> cfg.update.repo, v -> cfg.update.repo = v == null ? "" : v.trim());
+		accordion("update", "Обновление базы переводов");
+		if (accOpen("update")) {
+			toggle("Автообновление базы переводов", "", () -> cfg.update.autoUpdate, v -> cfg.update.autoUpdate = v);
+			slider("Интервал проверки", "", 1, 72, 1,
+					() -> cfg.update.intervalHours, v -> cfg.update.intervalHours = (int) Math.round(v),
+					v -> ((int) Math.round(v)) + " ч");
+			text("Репозиторий базы", "", 220, 100, "ukimaka/SkyTranslate-data",
+					() -> cfg.update.repo, v -> cfg.update.repo = v == null ? "" : v.trim());
+		}
 
-		section("Безопасность и отладка");
-		toggle("Безопасный режим", "Разрешить запросы только к нейросети на этом же компьютере (localhost). Внешние адреса отключаются.", () -> cfg.safeMode, v -> cfg.safeMode = v);
-		toggle("Отладка", "Подробные записи в журнал мода. Ключи API и текст чата в журнал не попадают.", () -> cfg.debug, v -> cfg.debug = v);
-		button("Диагностический дамп", "Сохранить JSON-файл для описания ошибки: версии, настройки без ключей API, счётчики и последние непереведённые строки. Файл может содержать текст — проверьте его перед отправкой.", "Сделать", 0, 104, () -> {
-			try {
-				Path file = DebugDump.write(client);
-				setFlash("Диагностический дамп: " + file);
-			} catch (Exception e) {
-				setFlash("Не удалось создать дамп: " + e.getMessage());
-			}
-		});
+		accordion("security", "Безопасность и отладка");
+		if (accOpen("security")) {
+			toggle("Безопасный режим", "Запросы только к нейросети на этом компьютере (localhost).", () -> cfg.safeMode, v -> cfg.safeMode = v);
+			toggle("Отладка", "", () -> cfg.debug, v -> cfg.debug = v);
+			button("Диагностический дамп", "JSON с версиями и настройками без ключей; может содержать текст.", "Сделать", 0, 0, () -> {
+				try {
+					Path file = DebugDump.write(client);
+					setFlash("Диагностический дамп: " + file.getFileName());
+				} catch (Exception e) {
+					setFlash("Не удалось создать дамп: " + e.getMessage());
+				}
+			});
+		}
 
-		section("Файлы");
-		info("Конфиг", "Файл настроек: " + client.configManager().file());
-		info("Кэш и экспорт", "Каталог: " + client.gameDir().resolve("skytranslate"));
+		accordion("files", "Файлы");
+		if (accOpen("files")) {
+			info("Конфиг", "Файл настроек: " + client.configManager().file());
+			info("Кэш и экспорт", "Каталог: " + client.cacheDir());
+		}
 	}
 
 	// ---- Вкладка «О моде» ----
 
 	private void buildAbout() {
 		info("Версия", SkyTranslateMod.VERSION + " • Minecraft 26.3 • Fabric");
-		info("Назначение", "Полная русская локализация Hypixel SkyBlock. Текст переводится только при отрисовке; оригинальные данные игры и сервера не изменяются.");
-		info("Лицензия", "Код и база переводов — MIT. Английские ключи и часть данных основаны на NEU-REPO (MIT). Hypixel SkyBlock — товарный знак Hypixel Inc.; проект не связан с Hypixel.");
+		info("Назначение", "Русская локализация Hypixel SkyBlock. Текст переводится только при отрисовке; данные игры не изменяются.");
+		info("Лицензия", "Код и база переводов — MIT; часть данных — NEU-REPO (MIT). Hypixel SkyBlock — товарный знак Hypixel Inc.; проект не связан с Hypixel.");
 
-		section("Ссылки");
-		button("GitHub (код)", "Исходный код мода и инструментов.", "Открыть", 0, 104, () -> openUrl("https://github.com/ukimaka/SkyTranslate"));
-		button("GitHub (база)", "Переводы, глоссарий и выпуски базы.", "Открыть", 0, 104, () -> openUrl("https://github.com/ukimaka/SkyTranslate-data"));
+		accordion("links", "Ссылки");
+		if (accOpen("links")) {
+			button("GitHub (код)", "", "Открыть", 0, 0, () -> openUrl("https://github.com/ukimaka/SkyTranslate"));
+			button("GitHub (база)", "", "Открыть", 0, 0, () -> openUrl("https://github.com/ukimaka/SkyTranslate-data"));
+		}
 
-		section("Благодарности");
-		button("Hypixel SkyBlock Wiki", "Вики сообщества: справочные материалы и контекст для переводов.", "Открыть", 0, 104, () -> openUrl("https://hypixelskyblock.minecraft.wiki/"));
-		info("NEU-REPO", "Английские названия и описания предметов (лицензия MIT).");
-		info("Сообщество", "Проекты Skyblocker и SkyHanni — ориентир по интерфейсу и совместимости; Hypixel — за саму игру.");
-		info("Дисклеймер", "Мод не содержит внутриигровых покупок, не собирает персональные данные и не отправляет ничего, кроме текста для перевода, выбранному провайдеру нейросети.");
+		accordion("thanks", "Благодарности");
+		if (accOpen("thanks")) {
+			button("Hypixel SkyBlock Wiki", "", "Открыть", 0, 0, () -> openUrl("https://hypixelskyblock.minecraft.wiki/"));
+			info("NEU-REPO", "Английские названия и описания предметов (MIT).");
+			info("Сообщество", "Skyblocker и SkyHanni — ориентир по интерфейсу и совместимости.");
+			info("Дисклеймер", "Без внутриигровых покупок и сбора персональных данных; наружу отправляется только текст для перевода выбранному провайдеру нейросети.");
+		}
 	}
 
 	private void openUrl(String url) {
@@ -1044,6 +1142,8 @@ public final class ConfigScreen extends Screen {
 		ns.providersInitialized = providersInitialized;
 		ns.expandedGroups.clear();
 		ns.expandedGroups.addAll(expandedGroups);
+		ns.expandedAccordions.clear();
+		ns.expandedAccordions.addAll(expandedAccordions);
 		ns.providerFlash.putAll(providerFlash);
 		ns.providerFlashUntil.putAll(providerFlashUntil);
 		ns.flash = flash;
@@ -1053,51 +1153,69 @@ public final class ConfigScreen extends Screen {
 	}
 
 	private void selectCategory(int idx) {
-		if (idx < 0 || idx >= CATEGORIES.length || idx == category) return;
+		if (idx < 0 || idx >= CATEGORIES.length) return;
+		boolean wasSearch = searchOpen || (searchQuery != null && !searchQuery.isEmpty());
+		if (idx == category && !wasSearch) return;
 		category = idx;
 		scroll = 0;
 		popup = null;
 		keyCapture = -1;
 		draggingSlider = null;
 		draggingScrollbar = false;
+		if (wasSearch) clearSearchState(false);
 		rebuildContent();
+		positionSearchBox();
 	}
 
-	// ---- Поиск ----
+	// ---- Поиск (глобальный, как в MoulConfig: по всем категориям) ----
 
-	private void toggleSearch() {
-		searchOpen = !searchOpen;
+	private boolean searching() {
+		return searchQuery != null && !searchQuery.trim().isEmpty();
+	}
+
+	/** Фокус на поиск: клик по лупе / Ctrl+F. Поле показывается inline слева от лупы. */
+	private void focusSearch() {
+		searchOpen = true;
+		positionSearchBox();
 		if (searchBox != null) {
-			positionSearchBox();
-			if (searchOpen) {
-				setFocused(searchBox);
+			setFocused(searchBox);
+			if (searchQuery != null && !searchQuery.isEmpty()) {
 				searchBox.moveCursorToEnd(false);
+				searchBox.setHighlightPos(searchBox.getValue().length());
 			} else {
-				if (getFocused() == searchBox) setFocused(null);
-				clearSearchQuery();
+				searchBox.moveCursorToStart(false);
+				searchBox.setHighlightPos(0);
 			}
 		}
 	}
 
-	private void closeSearch() {
-		searchOpen = false;
-		if (searchBox != null) {
-			positionSearchBox();
-			if (getFocused() == searchBox) setFocused(null);
-		}
-		clearSearchQuery();
-	}
-
-	private void clearSearchQuery() {
-		boolean had = searchQuery != null && !searchQuery.isEmpty();
+	private void clearSearchState(boolean keepOpen) {
 		searchQuery = "";
-		if (had) {
-			if (searchBox != null) {
-				suppressSearchRebuild = true;
-				searchBox.setValue("");
-				suppressSearchRebuild = false;
-			}
-			rebuildContent();
+		if (searchBox != null) {
+			suppressSearchRebuild = true;
+			searchBox.setValue("");
+			suppressSearchRebuild = false;
+		}
+		searchOpen = keepOpen;
+		if (!keepOpen && getFocused() == searchBox) setFocused(null);
+	}
+
+	/** ПКМ по лупе: очистить и закрыть поиск, вернуться к текущей вкладке. */
+	private void clearSearchAndClose() {
+		clearSearchState(false);
+		rebuildContent();
+		positionSearchBox();
+	}
+
+	/** ПКМ по полю: очистить, оставить фокус для нового запроса. */
+	private void clearSearchKeepFocus() {
+		clearSearchState(true);
+		rebuildContent();
+		positionSearchBox();
+		if (searchBox != null) {
+			setFocused(searchBox);
+			searchBox.moveCursorToStart(false);
+			searchBox.setHighlightPos(0);
 		}
 	}
 
@@ -1184,9 +1302,10 @@ public final class ConfigScreen extends Screen {
 			keyCapture = c.keyType;
 			rebuildContent();
 		}));
-		items.add(new PopupItem("Убрать", true, false, () -> clearKey(c.keyType)));
 		items.add(new PopupItem("Сбросить", false, false, () -> resetKey(c.keyType)));
-		openPopup(items, c.ctrlX, c.ctrlY + 24, Math.max(112, c.ctrlW));
+		// «Убрать» — всегда последним пунктом, красным.
+		items.add(new PopupItem("Убрать", true, false, () -> clearKey(c.keyType)));
+		openPopup(items, c.ctrlX, c.ctrlY + 18, Math.max(112, c.ctrlW));
 	}
 
 	private void openChoiceMenu(Card c) {
@@ -1201,7 +1320,7 @@ public final class ConfigScreen extends Screen {
 				save();
 			}));
 		}
-		openPopup(items, c.ctrlX, c.ctrlY + 24, Math.max(150, c.ctrlW));
+		openPopup(items, c.ctrlX, c.ctrlY + 16, Math.max(96, 80));
 	}
 
 	// ---- Перенос текста ----
@@ -1247,33 +1366,32 @@ public final class ConfigScreen extends Screen {
 	private void layoutContent() {
 		totalH = 0;
 		if (!cards.isEmpty()) {
-			int base = wellY + 12;
+			int base = wellY + 5;
 			for (int pass = 0; pass < 3; pass++) {
 				int y = base - scroll;
 				int sum = 0;
 				for (Card c : cards) {
 					c.x = cardX;
 					c.w = cardW;
-					if (c.kind == K_SECTION) {
+					int step;
+					if (c.kind == K_ACCORDION || c.kind == K_SECTION) {
 						c.y = y;
-						c.h = SECTION_H;
-						y += c.h;
-						sum += c.h;
+						c.h = ACCORDION_H;
+						step = c.h + CARD_SHADOW + 3;
 					} else if (c.kind == K_GROUP) {
 						layoutGroup(c, y);
-						y += c.h + CARD_GAP;
-						sum += c.h + CARD_GAP;
+						step = c.h + (c.expanded ? CARD_SHADOW + CARD_GAP : CARD_SHADOW + 3);
 					} else if (c.kind == K_PROVIDER) {
 						layoutProvider(c, y);
-						y += c.h + CARD_GAP;
-						sum += c.h + CARD_GAP;
+						step = c.h + (c.providerExpanded ? CARD_SHADOW + CARD_GAP : CARD_SHADOW + 3);
 					} else {
 						layoutSimple(c, y);
-						y += c.h + CARD_GAP;
-						sum += c.h + CARD_GAP;
+						step = c.h + CARD_SHADOW + CARD_GAP;
 					}
+					y += step;
+					sum += step;
 				}
-				totalH = sum + 12;
+				totalH = sum + 10;
 				int max = Math.max(0, totalH - wellH);
 				if (scroll > max) {
 					scroll = max;
@@ -1283,9 +1401,10 @@ public final class ConfigScreen extends Screen {
 				break;
 			}
 		}
+		int clipX0 = wellX + 1, clipY0 = wellY + 1, clipX1 = wellX + wellW - 1, clipY1 = wellY + wellH - 1;
 		for (StyledEditBox b : contentFields) {
-			boolean vis = b.outerX() >= wellX && b.outerX() + b.outerW() <= wellX + wellW
-					&& b.outerY() >= wellY && b.outerY() + b.outerH() <= wellY + wellH;
+			boolean vis = b.outerX() >= clipX0 && b.outerX() + b.outerW() <= clipX1
+					&& b.outerY() >= clipY0 && b.outerY() + b.outerH() <= clipY1;
 			b.visible = vis;
 			if (!vis && getFocused() == b) setFocused(null);
 		}
@@ -1295,78 +1414,48 @@ public final class ConfigScreen extends Screen {
 		c.x = cardX;
 		c.w = cardW;
 		c.y = y;
-		int pad = CARD_PAD;
-		int bodyTop = y + CARD_BODY_TOP;
-		int controlW;
-		int controlH;
-		switch (c.kind) {
-			case K_TOGGLE -> {
-				controlW = UiDraw.TOGGLE_W;
-				controlH = UiDraw.TOGGLE_H;
-			}
-			case K_SLIDER -> {
-				controlW = 206;
-				controlH = UiDraw.SLIDER_H;
-			}
-			case K_KEY -> {
-				controlW = 128;
-				controlH = 20;
-			}
-			case K_BUTTON -> {
-				controlW = Math.max(80, Math.min(c.fixedW <= 0 ? 100 : c.fixedW, c.w - pad * 2));
-				controlH = 20;
-			}
-			case K_CHOICE -> {
-				controlW = Math.max(100, Math.min(c.fixedW <= 0 ? 140 : c.fixedW, c.w - pad * 2));
-				controlH = 20;
-			}
-			case K_TEXT -> {
-				controlW = Math.max(100, Math.min(c.fixedW <= 0 ? 220 : c.fixedW, c.w - pad * 2));
-				controlH = 20;
-			}
-			default -> {
-				controlW = 0;
-				controlH = 0;
-			}
-		}
-		c.ctrlW = controlW;
-		c.ctrlH = controlH;
-
+		int w = c.w;
+		// Описание: x = x+5+w/3, ширина 2w/3-10 (≈199 при карточке 314), первая строка y+22.
+		c.descX = c.x + 5 + w / 3;
+		int descW = Math.max(30, w * 2 / 3 - 10);
 		if (c.kind == K_INFO) {
-			c.descLines = wrapText(c.desc, c.w - pad * 2);
-			c.descX = c.x + pad;
-			c.descY = bodyTop;
-			int lines = Math.max(1, c.descLines.size());
-			c.h = CARD_BODY_TOP + lines * 10 + CARD_BOTTOM;
+			c.descLines = wrapText(c.desc, descW);
+			c.descY = y + 22;
+			c.ctrlW = 0;
+			c.ctrlH = 0;
+			c.h = CARD_BODY_MIN + Math.max(0, c.descLines.size() - 3) * 10;
 			return;
 		}
-
-		int fullW = c.w - pad * 2;
-		boolean hasDesc = c.desc != null && !c.desc.isEmpty();
-		int sideW = fullW - controlW - 14;
-		boolean side = hasDesc && sideW >= 160;
-		List<String> lines = hasDesc ? wrapText(c.desc, side ? sideW : fullW) : List.of();
-		int linesH = lines.size() * 10;
-		int bodyH;
-		if (side) {
-			bodyH = Math.max(controlH, linesH);
-			c.ctrlX = c.x + pad;
-			c.ctrlY = bodyTop + (bodyH - controlH) / 2;
-			c.descX = c.x + pad + controlW + 14;
-			c.descY = bodyTop + (bodyH - linesH) / 2;
+		c.descLines = (c.desc != null && !c.desc.isEmpty()) ? wrapText(c.desc, descW) : List.of();
+		c.descY = y + 22;
+		// Управление: x+10, ширина w/3-10 (≈94), по вертикали центр в области y+30..y+h-15 (≈y+35).
+		int areaX = c.x + 10;
+		int areaW = Math.max(30, w / 3 - 10);
+		int ctrlW;
+		int ctrlH;
+		switch (c.kind) {
+			case K_TOGGLE -> { ctrlW = 48; ctrlH = 14; }
+			case K_SLIDER -> { ctrlW = 84; ctrlH = 16; } // значение 40 + зазор 4 + дорожка 40
+			case K_KEY -> { ctrlW = 72; ctrlH = 16; }
+			case K_BUTTON -> {
+				ctrlW = Math.max(48, Math.min(areaW, font.width(c.buttonLabel == null ? "" : c.buttonLabel) + 16));
+				ctrlH = 16;
+			}
+			case K_CHOICE -> { ctrlW = 80; ctrlH = 14; }
+			case K_TEXT -> { ctrlW = Math.max(100, Math.min(220, w - 20)); ctrlH = 16; }
+			default -> { ctrlW = 0; ctrlH = 0; }
+		}
+		c.ctrlW = ctrlW;
+		c.ctrlH = ctrlH;
+		if (c.kind == K_TEXT) {
+			c.ctrlX = c.x + 10;
+			c.ctrlY = y + 27;
+			if (c.box != null) placeField(c.box, c.ctrlX, c.ctrlY, ctrlW, 16);
 		} else {
-			bodyH = controlH + (lines.isEmpty() ? 0 : 6 + linesH);
-			c.ctrlX = c.x + pad;
-			c.ctrlY = bodyTop;
-			c.descX = c.x + pad;
-			c.descY = bodyTop + controlH + 6;
+			c.ctrlX = areaX + Math.max(0, (areaW - ctrlW) / 2);
+			c.ctrlY = y + 35 - ctrlH / 2;
 		}
-		c.descLines = lines;
-		c.h = CARD_BODY_TOP + bodyH + CARD_BOTTOM;
-
-		if (c.kind == K_TEXT && c.box != null) {
-			placeField(c.box, c.ctrlX, c.ctrlY, c.ctrlW, 20);
-		}
+		c.h = CARD_BODY_MIN + Math.max(0, c.descLines.size() - 3) * 10;
 	}
 
 	private void layoutGroup(Card c, int y) {
@@ -1375,28 +1464,28 @@ public final class ConfigScreen extends Screen {
 		c.y = y;
 		c.childLayouts.clear();
 		if (!c.expanded) {
-			c.h = 28;
+			c.h = ACCORDION_H;
 			return;
 		}
-		int cy = y + 30;
-		int textW = Math.max(80, c.w - 100);
+		int cy = y + 21;
+		int textW = Math.max(80, c.w - 72 - 14);
 		for (TreeChild ch : c.children) {
 			List<String> lines = wrapText(ch.desc, textW);
 			int rowH = 8 + 10 + (lines.isEmpty() ? 0 : 2 + lines.size() * 10) + 8;
 			ChildLayout l = new ChildLayout();
 			l.y = cy;
 			l.h = rowH;
-			l.toggleX = c.x + 20;
+			l.toggleX = c.x + 14;
 			l.toggleY = cy + 6;
-			l.labelX = c.x + 80;
+			l.labelX = c.x + 72;
 			l.labelY = cy + 8;
-			l.descX = c.x + 80;
+			l.descX = c.x + 72;
 			l.descY = cy + 20;
 			l.descLines = lines;
 			c.childLayouts.add(l);
 			cy += rowH;
 		}
-		c.h = (cy - y) + 6;
+		c.h = (cy - y) + 4;
 	}
 
 	private void layoutProvider(Card c, int y) {
@@ -1405,22 +1494,21 @@ public final class ConfigScreen extends Screen {
 		c.y = y;
 		c.buttons.clear();
 		if (!c.providerExpanded) {
-			c.h = 28;
+			c.h = ACCORDION_H;
 			return;
 		}
-		int padX = 20;
-		int fieldX = c.x + 108;
-		int fieldW = Math.max(80, c.w - 108 - padX);
-		int bodyTop = y + 34;
+		int fieldX = c.x + 86;
+		int fieldW = Math.max(80, c.w - 86 - 12);
+		int bodyTop = y + 26;
 		StyledEditBox[] boxes = {c.provUrl, c.provModel, c.provKey};
 		for (int i = 0; i < boxes.length; i++) {
 			StyledEditBox b = boxes[i];
-			if (b != null) placeField(b, fieldX, bodyTop + i * 26 + 3, fieldW, 20);
+			if (b != null) placeField(b, fieldX, bodyTop + i * 24, fieldW, 16);
 		}
-		int buttonsTop = bodyTop + 3 * 26 + 6;
+		int buttonsTop = bodyTop + 3 * 24 + 6;
 		String id = c.providerId;
 		boolean isActive = id != null && id.equals(activeProviderId());
-		c.buttons.add(new Btn("Проверить подключение", 1, () -> startProviderCheck(id)));
+		c.buttons.add(new Btn("Проверить", 1, () -> startProviderCheck(id)));
 		c.buttons.add(new Btn("Очистить ключ", 3, () -> confirm("Очистить ключ API", "Удалить сохранённый ключ API для «" + providerShortTitle(id) + "»? Ключ можно ввести заново.", () -> {
 			Config.ProviderPreset q = cfg.preset(id);
 			if (q != null) q.apiKey = "";
@@ -1432,40 +1520,39 @@ public final class ConfigScreen extends Screen {
 		if (isActive) c.buttons.add(new Btn("Выбран", 2, () -> { }));
 		else c.buttons.add(new Btn("Использовать", 2, () -> setActiveProvider(id)));
 
-		int x0 = c.x + padX;
-		int maxRight = c.x + c.w - padX;
-		int gap = 8;
+		int x0 = c.x + 12;
+		int maxRight = c.x + c.w - 12;
+		int gap = 6;
 		int cx = x0;
 		int rowY = buttonsTop;
 		for (Btn b : c.buttons) {
-			b.w = Math.max(76, font.width(b.label) + 28);
-			b.h = 20;
+			b.w = Math.max(48, font.width(b.label) + 16);
+			b.h = 16;
 			if (cx > x0 && cx + b.w > maxRight) {
 				cx = x0;
-				rowY += 24;
+				rowY += 20;
 			}
 			b.x = cx;
 			b.y = rowY;
 			cx += b.w + gap;
 		}
-		int btnBottom = rowY + 20;
-		int statusY = btnBottom + 9;
+		int btnBottom = rowY + 16;
+		int statusY = btnBottom + 8;
 		c.statusY = statusY;
-		// Под статус зарезервированы две строки: сводка активного провайдера бывает длинной.
-		c.h = (statusY + 20 + 10) - y;
+		// Под статус резервируем две строки.
+		c.h = (statusY + 20 + 6) - y;
 	}
 
 	private void updateSliderFromMouse(Card c, double mx) {
 		if (c == null || c.setNum == null) return;
-		double t = (mx - (c.ctrlX + 4)) / Math.max(1, UiDraw.SLIDER_TRACK_W - 8);
+		int trackX = c.ctrlX + 44;
+		double t = (mx - (trackX + 4)) / 32.0;
 		t = Math.max(0.0, Math.min(1.0, t));
-		double v = c.min + t * (c.max - c.min);
-		if (c.step > 0) v = Math.round(v / c.step) * c.step;
-		v = Math.max(c.min, Math.min(c.max, v));
-		c.setNum.accept(v);
+		double raw = c.min + t * (c.max - c.min);
+		double stepped = c.step <= 0 ? raw : c.min + Math.round((raw - c.min) / c.step) * c.step;
+		stepped = Math.max(c.min, Math.min(c.max, stepped));
+		c.setNum.accept(stepped);
 	}
-
-	// ---- Прокрутка ----
 
 	private int maxScroll() {
 		return Math.max(0, totalH - wellH);
@@ -1479,26 +1566,58 @@ public final class ConfigScreen extends Screen {
 		}
 	}
 
+	private int scrollTrackY() {
+		return wellY + 5;
+	}
+
+	private int scrollTrackH() {
+		return Math.max(1, wellH - 10);
+	}
+
 	private int scrollThumbH() {
-		int trackH = Math.max(1, wellH - 12);
-		return Math.max(24, Math.min(trackH, (int) Math.round(trackH * (wellH / (double) Math.max(1, totalH)))));
+		int trackH = scrollTrackH();
+		if (totalH <= wellH) return trackH;
+		return Math.max(16, Math.min(trackH - 2, (int) Math.round((trackH - 2) * (wellH / (double) Math.max(1, totalH)))));
 	}
 
 	private int scrollThumbY() {
-		int trackY = wellY + 6;
-		int trackH = Math.max(1, wellH - 12);
+		int trackY = scrollTrackY();
+		int trackH = scrollTrackH();
 		int thumbH = scrollThumbH();
 		int max = maxScroll();
 		double t = max <= 0 ? 0 : Math.max(0, Math.min(1, scroll / (double) max));
-		return trackY + (int) Math.round((trackH - thumbH) * t);
+		if (totalH <= wellH) return trackY;
+		return trackY + 1 + (int) Math.round((trackH - 2 - thumbH) * t);
 	}
 
 	// ---- Отрисовка ----
 
 	@Override
 	public void extractBackground(GuiGraphicsExtractor g, int mouseX, int mouseY, float delta) {
-		g.fill(0, 0, width, height, Theme.BG_DIM);
-		g.fillGradient(0, 0, width, height, 0x90101218, 0xC0080A0E);
+		// Затемнение фона как в MoulConfig: тёплый полупрозрачный градиент.
+		g.fillGradient(0, 0, width, height, 0x80101010, 0x90101010);
+	}
+
+	/** Прямоугольник в стиле MoulConfig: графит #202026, светлая грань сверху/слева (#303036), тёмная снизу/справа (#101016), тень 2 px. */
+	private void drawDarkRect(GuiGraphicsExtractor g, int x, int y, int w, int h, boolean shadow) {
+		if (shadow) {
+			g.fill(x + w, y + 2, x + w + 2, y + h + 2, 0x70000000);
+			g.fill(x + 2, y + h, x + w, y + h + 2, 0x70000000);
+		}
+		g.fill(x, y, x + w, y + h, Theme.PANEL);
+		g.fill(x, y, x + w, y + 1, 0xFF303036);
+		g.fill(x, y, x + 1, y + h, 0xFF303036);
+		g.fill(x + w - 1, y + 1, x + w, y + h, 0xFF101016);
+		g.fill(x + 1, y + h - 1, x + w - 1, y + h, 0xFF101016);
+	}
+
+	/** Тёмная вставка (список категорий / блок опций): фон #17171D, тёмные грани слева/сверху и светлая справа/снизу. */
+	private void drawInsetBox(GuiGraphicsExtractor g, int x, int y, int w, int h, int rightBottom) {
+		g.fill(x, y, x + w, y + h, 0xFF17171D);
+		g.fill(x, y, x + 1, y + h, 0xFF08080E);
+		g.fill(x + 1, y, x + w, y + 1, 0xFF08080E);
+		g.fill(x + w - 1, y + 1, x + w, y + h, rightBottom);
+		g.fill(x + 1, y + h - 1, x + w - 1, y + h, rightBottom);
 	}
 
 	private void drawBorder(GuiGraphicsExtractor g, int x, int y, int w, int h, int color) {
@@ -1512,136 +1631,136 @@ public final class ConfigScreen extends Screen {
 	public void extractRenderState(GuiGraphicsExtractor g, int mouseX, int mouseY, float delta) {
 		boolean interactive = popup == null && keyCapture < 0;
 
-		// Тень окна и само окно
-		g.fill(panelX + 2, panelY + 3, panelX + panelW + 2, panelY + panelH + 3, 0x90000000);
-		g.fill(panelX, panelY, panelX + panelW, panelY + panelH, Theme.PANEL);
-		drawBorder(g, panelX, panelY, panelW, panelH, Theme.BORDER);
+		// Окно 500×400: графит с бевелом и тенью 2 px; без отдельной внутренней рамки.
+		drawDarkRect(g, panelX, panelY, panelW, panelH, true);
 
-		// Внутренняя рамка
-		g.fill(innerX, innerY, innerX + innerW, innerY + innerH, Theme.PANEL);
-		drawBorder(g, innerX, innerY, innerW, innerH, Theme.BORDER);
-
-		// Верхняя плашка: версия + название по центру, иконки справа
+		// Плашка заголовка x+4..x+xSize-5, y+5..y+25; название по центру, #A0A0A0, без тени.
+		drawDarkRect(g, panelX + 4, panelY + 5, panelW - 9, 20, false);
 		String head = SkyTranslateMod.VERSION + " SkyTranslate";
 		int hw = font.width(head);
-		g.text(font, head, innerX + (innerW - hw) / 2, innerY + 7, 0xFFD8D8E0, false);
-		UiDraw.greenBadge(g, innerX + innerW - 46, innerY + 5);
-		UiDraw.pin(g, innerX + innerW - 24, innerY + 6, 0xFFE8EAF0);
-		g.fill(innerX + 1, innerY + HEADER_H, innerX + innerW - 1, innerY + HEADER_H + 1, 0xFF101016);
+		g.text(font, head, panelX + (panelW - hw) / 2, panelY + 11, 0xFFA0A0A0, false);
 
-		// Левая панель категорий
+		// Внешние панели: категории 140 px (x+4..x+144) и контент (x+149..x+panelW-5), y+29..y+panelH-5.
+		drawDarkRect(g, sideOuterX, sideOuterY, sideOuterW, sideOuterH, false);
+		drawDarkRect(g, conX, conY, conW, conH, false);
+
+		// Внутренние вставки: #17171D, рамки #08080E/#28282E (категории) и #08080E/#303036 (контент).
+		drawInsetBox(g, sidebarX, sidebarY, sidebarW, sidebarH, 0xFF28282E);
+		drawInsetBox(g, wellX, wellY, wellW, wellH, 0xFF303036);
+
 		drawSidebar(g, mouseX, mouseY, interactive);
 
-		// Лупа над карточками
-		boolean magHover = interactive && inRect(mouseX, mouseY, magX - 2, magY - 2, 20, 20);
-		UiDraw.magnifier(g, magX, magY, magHover, searchOpen);
+		// Цветная лупа в правом верхнем углу панели контента; поле поиска — inline слева от неё.
+		boolean searchActive = searchOpen || (searchQuery != null && !searchQuery.isEmpty());
+		boolean magHover = interactive && inRect(mouseX, mouseY, magX - 3, magY - 2, 24, 22);
+		UiDraw.magnifier(g, magX, magY, magHover, searchActive);
 
-		// Врезная панель содержимого: тот же графит, что у окна, тонкая рамка и тень,
-		// карточки приподняты над ней за счёт многослойной тёмной рамки-тени.
-		g.fill(wellX - 1, wellY, wellX, wellY + wellH + 1, 0xFF101016);
-		g.fill(wellX, wellY + wellH, wellX + wellW + 1, wellY + wellH + 1, 0xFF101016);
-		g.fill(wellX, wellY, wellX + wellW, wellY + wellH, Theme.PANEL);
-		drawBorder(g, wellX, wellY, wellW, wellH, Theme.BORDER);
-		// Полоса прокрутки: тёмная вертикальная дорожка справа внутри панели.
-		g.fill(wellX + wellW - 15, wellY + 1, wellX + wellW - 1, wellY + wellH - 1, 0xFF17171D);
-
-		// Карточки (обрезаются по области прокрутки)
-		g.enableScissor(wellX, wellY, wellX + wellW, wellY + wellH);
+		// Карточки обрезаются по внутреннему блоку опций.
+		g.enableScissor(wellX + 1, wellY + 1, wellX + wellW - 1, wellY + wellH - 1);
 		for (Card c : cards) drawCard(g, c, mouseX, mouseY, interactive);
 		g.disableScissor();
 
-		// Полоса прокрутки
 		drawScrollbar(g, mouseX, mouseY, interactive);
-
-		// Футер
-		drawFooter(g, mouseX, mouseY, interactive);
-
-		// Поля ввода (EditBox) поверх карточек
+		drawToast(g);
 		super.extractRenderState(g, mouseX, mouseY, delta);
-
-		// Всплывающее меню — поверх всего
 		drawPopup(g, mouseX, mouseY);
 	}
 
 	private void drawSidebar(GuiGraphicsExtractor g, int mouseX, int mouseY, boolean interactive) {
-		g.fill(sidebarX - 2, sidebarY, sidebarX, sidebarY + sidebarH + 2, 0xFF08080E);
-		g.fill(sidebarX, sidebarY + sidebarH, sidebarX + sidebarW + 2, sidebarY + sidebarH + 2, 0xFF08080E);
-		g.fill(sidebarX, sidebarY, sidebarX + sidebarW, sidebarY + sidebarH, Theme.SIDEBAR);
-		drawBorder(g, sidebarX, sidebarY, sidebarW, sidebarH, Theme.SIDEBAR_BORDER);
+		// «Категории»: центр x+74, y+44; цвет #A368EF, без тени.
 		String cap = "Категории";
 		int cw = font.width(cap);
-		g.text(font, cap, sidebarX + (sidebarW - cw) / 2, sidebarY + 12, Theme.ACCENT, false);
-		int tabH = tabHeight();
+		g.text(font, cap, panelX + 74 - cw / 2, panelY + 40, Theme.ACCENT, false);
+
+		// Скроллбар категорий слева внутри вставки: трек 5 px #101010, бегунок 3 px #303030, рисуется всегда.
+		int trackX = sidebarX + 2;
+		int trackY = sidebarY + 6;
+		int trackH = Math.max(1, sidebarH - 12);
+		g.fill(trackX, trackY, trackX + 5, trackY + trackH, 0xFF101010);
+		g.fill(trackX + 1, trackY + 1, trackX + 4, trackY + trackH - 1, 0xFF303030);
+
+		// Строки категорий: шаг 15, первый центр y+70 (текст y+66), центр x+75, невыбранный #AAAAAA.
 		for (int i = 0; i < CATEGORIES.length; i++) {
-			int ty = sidebarY + 34 + i * tabH;
+			int rowTop = panelY + 62 + i * TAB_STEP;
+			int textY = rowTop + 4;
 			boolean active = i == category;
 			String label = CATEGORIES[i];
 			int lw = font.width(label);
-			int tx = sidebarX + (sidebarW - lw) / 2;
-			int textY = ty + (tabH - 8) / 2;
-			boolean hover = interactive && inRect(mouseX, mouseY, sidebarX, ty, sidebarW, tabH);
+			int tx = panelX + 75 - lw / 2;
+			boolean hover = interactive && inRect(mouseX, mouseY, sidebarX, rowTop, sidebarW, TAB_STEP);
 			if (active) {
 				g.text(font, label, tx, textY, Theme.CYAN, false);
-				int uy = textY + 10;
-				if (uy < ty + tabH) g.fill(tx, uy, tx + lw, uy + 1, Theme.CYAN);
+				g.fill(tx, textY + 10, tx + lw, textY + 12, Theme.CYAN);
 			} else {
-				if (hover) g.fill(sidebarX + 10, ty + 1, sidebarX + sidebarW - 10, ty + tabH - 1, 0xFF1E1E27);
-				g.text(font, label, tx, textY, hover ? 0xFFFFFFFF : 0xFFB9BCC7, false);
+				if (hover) g.fill(sidebarX + 10, rowTop + 1, sidebarX + sidebarW - 8, rowTop + TAB_STEP - 1, 0xFF22222C);
+				g.text(font, label, tx, textY, hover ? 0xFFFFFFFF : Theme.TAB_INACTIVE, false);
 			}
 		}
 	}
 
 	private void drawScrollbar(GuiGraphicsExtractor g, int mouseX, int mouseY, boolean interactive) {
-		if (totalH <= wellH || wellH <= 0) return;
 		int trackX = wellX + wellW - 10;
-		int trackY = wellY + 6;
-		int trackH = Math.max(1, wellH - 12);
+		int trackY = scrollTrackY();
+		int trackH = scrollTrackH();
+		g.fill(trackX, trackY, trackX + 5, trackY + trackH, 0xFF101010);
 		int thumbH = scrollThumbH();
 		int thumbY = scrollThumbY();
-		g.fill(trackX, trackY, trackX + 4, trackY + trackH, 0xFF0E0E13);
-		boolean hover = interactive && inRect(mouseX, mouseY, trackX - 4, trackY, 12, trackH);
-		int col = draggingScrollbar ? Theme.CYAN : (hover ? 0xFF5A5A6E : 0xFF3C3C48);
-		g.fill(trackX, thumbY, trackX + 4, thumbY + thumbH, col);
+		boolean hover = interactive && inRect(mouseX, mouseY, trackX - 4, trackY, 14, trackH);
+		int col = draggingScrollbar ? Theme.CYAN : (hover ? 0xFF4A4A5A : 0xFF303030);
+		g.fill(trackX + 1, thumbY, trackX + 4, thumbY + thumbH, col);
 	}
 
-	private void drawFooter(GuiGraphicsExtractor g, int mouseX, int mouseY, boolean interactive) {
-		g.fill(innerX + 1, footerTop, innerX + innerW - 1, footerTop + 1, 0xFF101016);
-		g.text(font, "Автосохранение", innerX + 12, footerTop + 9, Theme.TEXT_MUTED, false);
-		int fx = innerX + 12 + font.width("Автосохранение") + 16;
-		int maxFlash = Math.max(40, doneX - 12 - fx);
+	/** Короткое сообщение (флеш / подсказка захвата клавиши) поверх низа блока опций; места не резервирует. */
+	private void drawToast(GuiGraphicsExtractor g) {
+		String msg;
+		int color;
 		if (keyCapture >= 0) {
-			g.text(font, UiDraw.trim(font, "Нажмите нужную клавишу. Esc — отмена", maxFlash), fx, footerTop + 9, Theme.CYAN, false);
+			msg = "Нажмите нужную клавишу. Esc — отмена";
+			color = Theme.CYAN;
 		} else if (!flash.isBlank() && System.currentTimeMillis() < flashUntil) {
-			g.text(font, UiDraw.trim(font, flash, maxFlash), fx, footerTop + 9, flashColor(flash), false);
+			msg = flash;
+			color = flashColor(flash);
+		} else {
+			return;
 		}
-		boolean hover = interactive && inRect(mouseX, mouseY, doneX, doneY, DONE_W, DONE_H);
-		UiDraw.button(g, font, doneX, doneY, DONE_W, DONE_H, "Готово", 2, hover);
+		String t = UiDraw.trim(font, msg, wellW - 40);
+		int tw = font.width(t);
+		int x = wellX + (wellW - tw) / 2;
+		int y = wellY + wellH - 19;
+		g.fill(x - 6, y - 4, x + tw + 6, y + 12, 0xE0101016);
+		g.fill(x - 6, y - 4, x + tw + 6, y - 3, 0xFF303036);
+		g.fill(x - 6, y + 11, x + tw + 6, y + 12, 0xFF101016);
+		g.text(font, t, x, y, color, false);
 	}
 
 	private void drawCard(GuiGraphicsExtractor g, Card c, int mouseX, int mouseY, boolean interactive) {
-		if (c.y >= wellY + wellH || c.y + c.h <= wellY) return;
+		if (c.y + 2 >= wellY + wellH || c.y + c.h <= wellY) return;
 		if (c.kind == K_SECTION) {
+			// Заголовок категории в результатах поиска: пурпурный слева + тонкая линия.
 			String t = c.title;
 			int tw = font.width(t);
-			int tx = c.x + (c.w - tw) / 2;
-			int ty = c.y + 8;
-			g.text(font, t, tx, ty, Theme.SECTION_TEXT, false);
-			int lineY = ty + 3;
-			g.fill(tx - 18, lineY, tx - 8, lineY + 1, Theme.SECTION_LINE);
-			g.fill(tx + tw + 8, lineY, tx + tw + 18, lineY + 1, Theme.SECTION_LINE);
+			g.text(font, t, c.x + 4, c.y + 6, Theme.ACCENT, false);
+			g.fill(c.x + 4 + tw + 8, c.y + 10, c.x + c.w - 4, c.y + 11, Theme.SECTION_LINE);
 			return;
 		}
-		boolean inWell = interactive && inRect(mouseX, mouseY, wellX, wellY, wellW, wellH);
-		boolean activeProv = c.kind == K_PROVIDER && c.providerId != null && c.providerId.equals(activeProviderId());
-		int border = activeProv ? Theme.ACTIVE_PROVIDER_BORDER : Theme.CARD_BORDER;
 
-		// Многослойная тень-рамка как в Skyblocker: чёрный контур, тёмно-серый пояс, внутренняя тень.
-		g.fill(c.x - 4, c.y - 4, c.x + c.w + 5, c.y + c.h + 5, 0xFF08080E);
-		g.fill(c.x - 3, c.y - 3, c.x + c.w + 4, c.y + c.h + 4, 0xFF17171D);
-		g.fill(c.x - 1, c.y - 1, c.x + c.w + 2, c.y + c.h + 2, 0xFF0B0B10);
+		// Карточка MoulConfig: #202026, светлая грань #303036 сверху/слева, тёмная #101016 снизу/справа, тень 2 px.
+		g.fill(c.x + c.w, c.y + 2, c.x + c.w + 2, c.y + c.h + 2, 0x70000000);
+		g.fill(c.x + 2, c.y + c.h, c.x + c.w, c.y + c.h + 2, 0x70000000);
 		g.fill(c.x, c.y, c.x + c.w, c.y + c.h, Theme.CARD);
-		drawBorder(g, c.x, c.y, c.w, c.h, border);
+		g.fill(c.x, c.y, c.x + c.w, c.y + 1, 0xFF303036);
+		g.fill(c.x, c.y, c.x + 1, c.y + c.h, 0xFF303036);
+		g.fill(c.x + c.w - 1, c.y + 1, c.x + c.w, c.y + c.h, 0xFF101016);
+		g.fill(c.x + 1, c.y + c.h - 1, c.x + c.w - 1, c.y + c.h, 0xFF101016);
 
+		boolean inWell = interactive && inRect(mouseX, mouseY, wellX, wellY, wellW, wellH);
+		if (c.kind == K_ACCORDION) {
+			boolean hover = inWell && inRect(mouseX, mouseY, c.x, c.y, c.w, c.h);
+			if (hover) g.fill(c.x + 1, c.y + 1, c.x + c.w - 1, c.y + c.h - 1, 0xFF25252F);
+			UiDraw.triangle(g, c.x + 6, c.y + 6, 8, c.expanded, 0xFFFFFFFF);
+			g.text(font, UiDraw.trim(font, c.title, c.w - 24), c.x + 18, c.y + 6, hover ? 0xFFE0E0E0 : 0xFFC0C0C0, false);
+			return;
+		}
 		if (c.kind == K_GROUP) {
 			drawGroup(g, c, mouseX, mouseY, inWell);
 			return;
@@ -1651,14 +1770,13 @@ public final class ConfigScreen extends Screen {
 			return;
 		}
 
-		// Заголовок карточки по центру и тонкая внутренняя линия
-		String t = UiDraw.trim(font, c.title, c.w - 32);
-		int tw = font.width(t);
-		g.text(font, t, c.x + (c.w - tw) / 2, c.y + 6, Theme.TITLE_TEXT, false);
-		g.fill(c.x + 14, c.y + 18, c.x + c.w - 14, c.y + 19, Theme.CARD_DIVIDER);
+		// Заголовок по центру (центр y+10 → текст y+6), #E0E0E0 с тенью; разделитель y+16 #404040.
+		String t = UiDraw.trim(font, c.title, c.w - 10);
+		g.text(font, t, c.x + (c.w - font.width(t)) / 2, c.y + 6, 0xFFE0E0E0, true);
+		g.fill(c.x + 10, c.y + 16, c.x + c.w - 10, c.y + 17, 0xFF404040);
 
 		if (c.kind == K_INFO) {
-			drawLines(g, c.descLines, c.descX, c.descY, Theme.DESC_TEXT);
+			drawLines(g, c.descLines, c.descX, c.descY, 0xFFC0C0C0);
 			return;
 		}
 
@@ -1667,14 +1785,16 @@ public final class ConfigScreen extends Screen {
 			case K_TOGGLE -> UiDraw.toggle(g, c.ctrlX, c.ctrlY, c.getBool != null && c.getBool.getAsBoolean(), hover);
 			case K_SLIDER -> {
 				boolean dragging = draggingSlider == c;
-				boolean slHover = inWell && inRect(mouseX, mouseY, c.ctrlX - 4, c.ctrlY - 2, UiDraw.SLIDER_TRACK_W + 8, 20);
+				int trackX = c.ctrlX + 44;
+				boolean slHover = inWell && inRect(mouseX, mouseY, trackX - 4, c.ctrlY - 2, 48, 20);
 				double v = c.getNum == null ? c.min : c.getNum.getAsDouble();
 				double tt = (v - c.min) / Math.max(1e-9, c.max - c.min);
-				UiDraw.sliderTrack(g, c.ctrlX, c.ctrlY, UiDraw.SLIDER_TRACK_W, tt, slHover, dragging);
 				String val = c.fmt == null ? "" : c.fmt.apply(v);
-				g.text(font, UiDraw.trim(font, val, 86), c.ctrlX + 120, c.ctrlY + 4, (slHover || dragging) ? 0xFFFFFFFF : 0xFFE0E0E6, false);
+				String vt = UiDraw.trim(font, val, 40);
+				g.text(font, vt, c.ctrlX + 40 - font.width(vt), c.ctrlY + 4, (slHover || dragging) ? 0xFFE0E0E0 : 0xFFC0C0C0, false);
+				UiDraw.sliderTrack(g, trackX, c.ctrlY, 40, tt, slHover, dragging);
 			}
-			case K_BUTTON -> UiDraw.button(g, font, c.ctrlX, c.ctrlY, c.ctrlW, 20, c.buttonLabel, c.buttonStyle, hover);
+			case K_BUTTON -> UiDraw.classicButton(g, font, c.ctrlX, c.ctrlY, c.ctrlW, 16, c.buttonLabel, hover);
 			case K_CHOICE -> {
 				String cur = c.getStr == null ? "" : c.getStr.get();
 				int idx = 0;
@@ -1685,23 +1805,23 @@ public final class ConfigScreen extends Screen {
 					}
 				}
 				String lab = c.choiceLabels.length == 0 ? "" : c.choiceLabels[Math.min(idx, c.choiceLabels.length - 1)];
-				UiDraw.buttonBg(g, c.ctrlX, c.ctrlY, c.ctrlW, 20, 0, hover);
-				g.text(font, UiDraw.trim(font, lab, c.ctrlW - 28), c.ctrlX + 9, c.ctrlY + 6, 0xFFE8E8EE, false);
-				UiDraw.chevronDown(g, c.ctrlX + c.ctrlW - 14, c.ctrlY + 9, hover ? 0xFFFFFFFF : 0xFFA8A8B8);
+				g.fill(c.ctrlX, c.ctrlY, c.ctrlX + 80, c.ctrlY + 14, hover ? 0xFF26262E : 0xFF202026);
+				g.fill(c.ctrlX, c.ctrlY, c.ctrlX + 80, c.ctrlY + 1, 0xFFFFFFFF);
+				g.fill(c.ctrlX, c.ctrlY + 13, c.ctrlX + 80, c.ctrlY + 14, 0xFFFFFFFF);
+				g.fill(c.ctrlX, c.ctrlY, c.ctrlX + 1, c.ctrlY + 14, 0xFFFFFFFF);
+				g.fill(c.ctrlX + 79, c.ctrlY, c.ctrlX + 80, c.ctrlY + 14, 0xFFFFFFFF);
+				g.text(font, UiDraw.trim(font, lab, 80 - 18), c.ctrlX + 3, c.ctrlY + 3, 0xFFA0A0A0, false);
+				UiDraw.triangle(g, c.ctrlX + 80 - 10, c.ctrlY + 4, 6, true, 0xFFD0D0D0);
 			}
 			case K_KEY -> {
 				boolean capturing = keyCapture == c.keyType;
 				int code = capturing ? 0 : keyCodeFor(c.keyType);
-				String name = capturing ? "Нажмите клавишу…" : keyDisplay(c.keyType, code);
-				boolean unset = !capturing && keyUnset(c.keyType, code);
-				UiDraw.buttonBg(g, c.ctrlX, c.ctrlY, c.ctrlW, 20, capturing ? 1 : 0, hover && !capturing);
-				int tc = capturing ? 0xFFEAFFFF : (unset ? 0xFF9A9AA8 : 0xFFE8E8EE);
-				int nw = font.width(name);
-				g.text(font, name, c.ctrlX + (c.ctrlW - nw) / 2, c.ctrlY + 6, tc, false);
+				String name = capturing ? "Нажмите…" : keyDisplay(c.keyType, code);
+				UiDraw.classicButton(g, font, c.ctrlX, c.ctrlY, c.ctrlW, 16, name, hover && !capturing);
 			}
 			default -> { }
 		}
-		drawLines(g, c.descLines, c.descX, c.descY, Theme.DESC_TEXT);
+		drawLines(g, c.descLines, c.descX, c.descY, 0xFFC0C0C0);
 	}
 
 	private void drawLines(GuiGraphicsExtractor g, List<String> lines, int x, int y, int color) {
@@ -1714,75 +1834,71 @@ public final class ConfigScreen extends Screen {
 	}
 
 	private void drawGroup(GuiGraphicsExtractor g, Card c, int mouseX, int mouseY, boolean inWell) {
-		boolean headerHover = inWell && inRect(mouseX, mouseY, c.x, c.y, c.w, 28);
-		if (headerHover) g.fill(c.x + 1, c.y + 1, c.x + c.w - 1, c.y + 27, 0xFF25252F);
-		UiDraw.chevron(g, c.x + 15, c.y + 11, c.expanded, c.expanded ? Theme.CYAN : 0xFFB8B8C6);
-		String t = c.title;
-		int tw = font.width(t);
-		g.text(font, t, c.x + (c.w - tw) / 2, c.y + 10, c.expanded ? 0xFFF2F2F6 : 0xFFE2E2E8, false);
+		boolean headerHover = inWell && inRect(mouseX, mouseY, c.x, c.y, c.w, 20);
+		if (headerHover) g.fill(c.x + 1, c.y + 1, c.x + c.w - 1, c.y + 19, 0xFF25252F);
+		UiDraw.triangle(g, c.x + 6, c.y + 6, 8, c.expanded, 0xFFFFFFFF);
+		String t = UiDraw.trim(font, c.title, c.w - 90);
+		g.text(font, t, c.x + 18, c.y + 6, headerHover ? 0xFFE0E0E0 : 0xFFC0C0C0, false);
 		int enabled = 0;
 		for (TreeChild ch : c.children) if (ch.get != null && ch.get.getAsBoolean()) enabled++;
 		String cnt = enabled + " / " + c.children.size();
-		g.text(font, cnt, c.x + c.w - 20 - font.width(cnt), c.y + 10, 0xFF83838F, false);
+		g.text(font, cnt, c.x + c.w - 10 - font.width(cnt), c.y + 6, 0xFF8A8A98, false);
 		if (!c.expanded) return;
-		g.fill(c.x + 14, c.y + 28, c.x + c.w - 14, c.y + 29, Theme.CARD_DIVIDER);
+		g.fill(c.x + 10, c.y + 20, c.x + c.w - 10, c.y + 21, 0xFF404040);
 		for (int i = 0; i < c.childLayouts.size() && i < c.children.size(); i++) {
 			ChildLayout l = c.childLayouts.get(i);
 			TreeChild ch = c.children.get(i);
-			boolean rowHover = inWell && inRect(mouseX, mouseY, c.x + 8, l.y, c.w - 16, l.h);
-			if (rowHover) g.fill(c.x + 8, l.y, c.x + c.w - 8, l.y + l.h, 0xFF262630);
+			boolean rowHover = inWell && inRect(mouseX, mouseY, c.x + 6, l.y, c.w - 12, l.h);
+			if (rowHover) g.fill(c.x + 6, l.y, c.x + c.w - 6, l.y + l.h, 0xFF262630);
 			boolean tHover = inWell && inRect(mouseX, mouseY, l.toggleX - 4, l.toggleY - 4, 56, 24);
 			UiDraw.toggle(g, l.toggleX, l.toggleY, ch.get != null && ch.get.getAsBoolean(), tHover);
-			g.text(font, ch.label, l.labelX, l.labelY, rowHover ? 0xFFFFFFFF : 0xFFE4E4EA, false);
-			drawLines(g, l.descLines, l.descX, l.descY, Theme.DESC_TEXT);
-			if (i < c.childLayouts.size() - 1) g.fill(c.x + 20, l.y + l.h - 1, c.x + c.w - 20, l.y + l.h, 0xFF2B2B35);
+			g.text(font, ch.label, l.labelX, l.labelY, rowHover ? 0xFFFFFFFF : 0xFFE0E0E0, false);
+			drawLines(g, l.descLines, l.descX, l.descY, 0xFFC0C0C0);
+			if (i < c.childLayouts.size() - 1) g.fill(c.x + 14, l.y + l.h - 1, c.x + c.w - 14, l.y + l.h, 0xFF2B2B35);
 		}
 	}
 
 	private void drawProvider(GuiGraphicsExtractor g, Card c, int mouseX, int mouseY, boolean inWell) {
 		boolean active = c.providerId != null && c.providerId.equals(activeProviderId());
-		boolean headerHover = inWell && inRect(mouseX, mouseY, c.x, c.y, c.w, 28);
-		if (headerHover) g.fill(c.x + 1, c.y + 1, c.x + c.w - 1, c.y + 27, 0xFF25252F);
-		UiDraw.chevron(g, c.x + 15, c.y + 11, c.providerExpanded, c.providerExpanded ? Theme.CYAN : 0xFFB8B8C6);
-		String t = UiDraw.trim(font, c.title, c.w - 118);
-		int tw = font.width(t);
-		g.text(font, t, c.x + (c.w - tw) / 2, c.y + 10, active ? Theme.ACTIVE_PROVIDER_TEXT : 0xFFE8E8EE, false);
+		boolean headerHover = inWell && inRect(mouseX, mouseY, c.x, c.y, c.w, 20);
+		if (headerHover) g.fill(c.x + 1, c.y + 1, c.x + c.w - 1, c.y + 19, 0xFF25252F);
+		UiDraw.triangle(g, c.x + 6, c.y + 6, 8, c.providerExpanded, 0xFFFFFFFF);
+		String t = UiDraw.trim(font, c.title, c.w - 100);
+		g.text(font, t, c.x + 18, c.y + 6, headerHover ? 0xFFE0E0E0 : 0xFFC0C0C0, false);
 		if (active) {
 			String tag = "Активен";
-			g.text(font, tag, c.x + c.w - 20 - font.width(tag), c.y + 10, Theme.CYAN, false);
+			g.text(font, tag, c.x + c.w - 10 - font.width(tag), c.y + 6, Theme.CYAN, false);
 		}
 		if (!c.providerExpanded) return;
-		g.fill(c.x + 14, c.y + 28, c.x + c.w - 14, c.y + 29, Theme.CARD_DIVIDER);
-		int bodyTop = c.y + 34;
+		g.fill(c.x + 10, c.y + 20, c.x + c.w - 10, c.y + 21, 0xFF404040);
+		int bodyTop = c.y + 26;
 		String[] labels = {"Адрес API", "Модель", "Ключ API"};
 		for (int i = 0; i < 3; i++) {
-			g.text(font, labels[i], c.x + 20, bodyTop + i * 26 + 9, 0xFFC9CAD3, false);
+			g.text(font, labels[i], c.x + 12, bodyTop + i * 24 + 4, 0xFFC0C0C0, false);
 		}
 		for (Btn b : c.buttons) {
 			boolean hov = inWell && inRect(mouseX, mouseY, b.x, b.y, b.w, b.h);
-			UiDraw.button(g, font, b.x, b.y, b.w, b.h, b.label, b.style, hov);
+			UiDraw.classicButton(g, font, b.x, b.y, b.w, b.h, b.label, hov);
 		}
 		String st = c.statusText == null || c.statusText.isBlank() ? "Ключ не задан" : c.statusText;
-		List<String> sl = wrapText("Статус: " + st, c.w - 40);
+		List<String> sl = wrapText("Статус: " + st, c.w - 24);
 		if (sl.size() > 2) {
 			sl = new ArrayList<>(sl.subList(0, 2));
-			sl.set(1, UiDraw.trim(font, sl.get(1) + "…", c.w - 40));
+			sl.set(1, UiDraw.trim(font, sl.get(1) + "…", c.w - 24));
 		}
-		drawLines(g, sl, c.x + 20, c.statusY, statusColor(st));
+		drawLines(g, sl, c.x + 12, c.statusY, statusColor(st));
 	}
 
 	private void drawPopup(GuiGraphicsExtractor g, int mouseX, int mouseY) {
 		if (popup == null) return;
 		int h = popup.items.size() * 18 + 6;
-		g.fill(popup.x + 2, popup.y + 2, popup.x + popup.w + 2, popup.y + h + 2, 0xA0000000);
-		g.fill(popup.x, popup.y, popup.x + popup.w, popup.y + h, Theme.POPUP_BG);
-		drawBorder(g, popup.x, popup.y, popup.w, h, Theme.POPUP_BORDER);
+		drawDarkRect(g, popup.x, popup.y, popup.w, h, true);
 		for (int i = 0; i < popup.items.size(); i++) {
 			PopupItem it = popup.items.get(i);
 			int iy = popup.y + 3 + i * 18;
 			boolean hover = inRect(mouseX, mouseY, popup.x, iy, popup.w, 18);
 			if (hover) {
-				g.fill(popup.x + 1, iy, popup.x + popup.w - 1, iy + 18, Theme.POPUP_HOVER);
+				g.fill(popup.x + 1, iy, popup.x + popup.w - 1, iy + 18, 0xFF2C2C3A);
 				g.fill(popup.x + 1, iy, popup.x + 3, iy + 18, it.danger ? Theme.RED : Theme.CYAN);
 			}
 			int tc = it.danger ? (hover ? 0xFFFFB3B9 : 0xFFFF9AA2) : (it.selected ? Theme.CYAN : (hover ? 0xFFFFFFFF : 0xFFE6E6EC));
@@ -1820,30 +1936,45 @@ public final class ConfigScreen extends Screen {
 		}
 		if (keyCapture >= 0) return true;
 
-		// Клик по видимому полю ввода — отдаём EditBox (фокус, курсор, выделение).
-		if (searchOpen && searchBox != null && searchBox.visible && searchBox.contains(mx, my)) {
-			return super.mouseClicked(event, doubled);
+		// Поле поиска: ЛКМ — фокус/курсор, ПКМ — очистить (фокус остаётся).
+		if (searchBox != null && searchBox.visible && searchBox.contains(mx, my)) {
+			if (button == 3) {
+				clearSearchKeepFocus();
+				return true;
+			}
+			if (button == 1) {
+				searchOpen = true;
+				positionSearchBox();
+				return super.mouseClicked(event, doubled);
+			}
+			return true;
 		}
 		for (StyledEditBox b : contentFields) {
 			if (b.visible && b.contains(mx, my)) {
-				return super.mouseClicked(event, doubled);
+				if (button == 1) return super.mouseClicked(event, doubled);
+				return true;
 			}
 		}
 		if (getFocused() != null) setFocused(null);
-		if (button != 1) return true;
-
-		// Лупа
-		if (inRect(mx, my, magX - 2, magY - 2, 20, 20)) {
-			toggleSearch();
-			return true;
+		// Потеря фокуса при пустом запросе прячет inline-поле; непустой запрос оставляет результаты.
+		if (searchOpen && (searchQuery == null || searchQuery.isEmpty())) {
+			searchOpen = false;
+			positionSearchBox();
 		}
 
-		// Вкладки слева
+		// Лупа: ЛКМ — фокус на поиск, ПКМ — очистить и закрыть.
+		if (inRect(mx, my, magX - 3, magY - 2, 24, 22)) {
+			if (button == 3) clearSearchAndClose();
+			else if (button == 1) focusSearch();
+			return true;
+		}
+		if (button != 1) return true;
+
+		// Вкладки слева: шаг 15, первый центр y+70 (строка с y+62).
 		if (inRect(mx, my, sidebarX, sidebarY, sidebarW, sidebarH)) {
-			int tabH = tabHeight();
-			int startY = sidebarY + 34;
+			int startY = panelY + 62;
 			if (my >= startY) {
-				int idx = (int) Math.floor((my - startY) / Math.max(1, tabH));
+				int idx = (int) Math.floor((my - startY) / (double) TAB_STEP);
 				if (idx >= 0 && idx < CATEGORIES.length) {
 					selectCategory(idx);
 					return true;
@@ -1852,16 +1983,10 @@ public final class ConfigScreen extends Screen {
 			return true;
 		}
 
-		// «Готово»
-		if (inRect(mx, my, doneX, doneY, DONE_W, DONE_H)) {
-			closeScreen();
-			return true;
-		}
-
 		// Полоса прокрутки
 		if (totalH > wellH && inRect(mx, my, wellX + wellW - 18, wellY, 18, wellH)) {
-			int trackY = wellY + 6;
-			int trackH = Math.max(1, wellH - 12);
+			int trackY = scrollTrackY() + 1;
+			int trackH = Math.max(1, scrollTrackH() - 2);
 			int thumbH = scrollThumbH();
 			int thumbY = scrollThumbY();
 			if (my >= thumbY && my < thumbY + thumbH) {
@@ -1887,8 +2012,17 @@ public final class ConfigScreen extends Screen {
 
 	private boolean handleCardClick(Card c, double mx, double my) {
 		if (c.kind == K_SECTION || c.kind == K_INFO) return false;
+		if (c.kind == K_ACCORDION) {
+			if (inRect(mx, my, c.x, c.y, c.w, c.h)) {
+				if (expandedAccordions.contains(c.accordionId)) expandedAccordions.remove(c.accordionId);
+				else expandedAccordions.add(c.accordionId);
+				rebuildContent();
+				return true;
+			}
+			return false;
+		}
 		if (c.kind == K_GROUP) {
-			if (inRect(mx, my, c.x, c.y, c.w, 28)) {
+			if (inRect(mx, my, c.x, c.y, c.w, 20)) {
 				boolean open = !c.expanded;
 				c.expanded = open;
 				if (open) expandedGroups.add(c.groupId);
@@ -1925,7 +2059,7 @@ public final class ConfigScreen extends Screen {
 			return false;
 		}
 		if (c.kind == K_PROVIDER) {
-			if (inRect(mx, my, c.x, c.y, c.w, 28)) {
+			if (inRect(mx, my, c.x, c.y, c.w, 20)) {
 				expandedProvider = c.providerExpanded ? null : c.providerId;
 				rebuildContent();
 				return true;
@@ -1964,7 +2098,7 @@ public final class ConfigScreen extends Screen {
 			return false;
 		}
 		if (c.kind == K_SLIDER) {
-			if (inRect(mx, my, c.ctrlX - 4, c.ctrlY - 3, UiDraw.SLIDER_TRACK_W + 8, c.ctrlH + 6)) {
+			if (inRect(mx, my, c.ctrlX + 40, c.ctrlY - 2, 48, c.ctrlH + 4)) {
 				draggingSlider = c;
 				updateSliderFromMouse(c, mx);
 				save();
@@ -1973,21 +2107,21 @@ public final class ConfigScreen extends Screen {
 			return false;
 		}
 		if (c.kind == K_BUTTON) {
-			if (inRect(mx, my, c.ctrlX, c.ctrlY, c.ctrlW, 20)) {
+			if (inRect(mx, my, c.ctrlX, c.ctrlY, c.ctrlW, 16)) {
 				if (c.action != null) c.action.run();
 				return true;
 			}
 			return false;
 		}
 		if (c.kind == K_CHOICE) {
-			if (inRect(mx, my, c.ctrlX, c.ctrlY, c.ctrlW, 20)) {
+			if (inRect(mx, my, c.ctrlX, c.ctrlY, 80, 14)) {
 				openChoiceMenu(c);
 				return true;
 			}
 			return false;
 		}
 		if (c.kind == K_KEY) {
-			if (inRect(mx, my, c.ctrlX, c.ctrlY, c.ctrlW, 20)) {
+			if (inRect(mx, my, c.ctrlX, c.ctrlY, c.ctrlW, 16)) {
 				openKeyMenu(c);
 				return true;
 			}
@@ -2004,8 +2138,8 @@ public final class ConfigScreen extends Screen {
 			return true;
 		}
 		if (draggingScrollbar) {
-			int trackY = wellY + 6;
-			int trackH = Math.max(1, wellH - 12);
+			int trackY = scrollTrackY() + 1;
+			int trackH = Math.max(1, scrollTrackH() - 2);
 			int thumbH = scrollThumbH();
 			double t = (event.y() - trackY - scrollbarDragOffset) / Math.max(1, trackH - thumbH);
 			setScroll((int) Math.round(Math.max(0.0, Math.min(1.0, t)) * maxScroll()));
@@ -2030,7 +2164,7 @@ public final class ConfigScreen extends Screen {
 	public boolean mouseScrolled(double mouseX, double mouseY, double scrollX, double scrollY) {
 		if (popup != null || keyCapture >= 0) return true;
 		if (inRect(mouseX, mouseY, wellX, wellY, wellW, wellH)) {
-			int step = (int) Math.round(scrollY * 36);
+			int step = (int) Math.round(scrollY * 24);
 			if (step != 0) setScroll(scroll - step);
 			return true;
 		}
@@ -2057,8 +2191,12 @@ public final class ConfigScreen extends Screen {
 			// Пока открыто меню выбора, клавиатура не должна менять фокус и вводить текст в поля.
 			return true;
 		}
-		if (key == InputConstants.KEY_ESCAPE && searchOpen) {
-			closeSearch();
+		if (event.hasControlDown() && key == InputConstants.KEY_F) {
+			focusSearch();
+			return true;
+		}
+		if (key == InputConstants.KEY_ESCAPE && (searchOpen || searching())) {
+			clearSearchAndClose();
 			return true;
 		}
 		if (key == InputConstants.KEY_RETURN) {

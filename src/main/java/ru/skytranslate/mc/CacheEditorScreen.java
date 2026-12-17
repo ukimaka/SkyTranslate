@@ -163,6 +163,8 @@ public final class CacheEditorScreen extends Screen {
 		} else {
 			editor.setValue("");
 		}
+		// Длинный перевод показываем с начала, а не прокрученным к концу.
+		editor.setScrollAmount(0);
 		saveBtn.active = has;
 		autoBtn.active = has && sel.isUser();
 		deleteBtn.active = has;

@@ -102,7 +102,13 @@ public final class TextMasker {
 				}
 				if (any) {
 					boolean hadSuffix = false, hadPercent = false;
-					if (j < len && "kKmMbBtT".indexOf(clean.charAt(j)) >= 0) { j++; hadSuffix = true; }
+					// Суффикс k/M/B/T — только если после него НЕ идёт буква/цифра: иначе «7th» (порядковый
+					// номер дня в Custom Scoreboard) превращалось в «7t» + «h», а «m109BP» — в «109B» + «P».
+					if (j < len && "kKmMbBtT".indexOf(clean.charAt(j)) >= 0
+							&& (j + 1 >= len || !Character.isLetterOrDigit(clean.charAt(j + 1)))) {
+						j++;
+						hadSuffix = true;
+					}
 					if (j < len && clean.charAt(j) == '%') { j++; hadPercent = true; }
 					String num = clean.substring(start, j);
 					// Малые целые 1..99 без суффиксов/% оставляем цифрами: LLM согласует род/число

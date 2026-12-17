@@ -21,9 +21,10 @@ public final class Theme {
 	// Текст
 	public static final int TEXT = 0xFFE8E8EE;
 	public static final int TEXT_DIM = 0xFFC0C0C6;
-	public static final int TEXT_MUTED = 0xFF8A8A98;
-	public static final int TITLE_TEXT = 0xFFE6E6EC;
-	public static final int DESC_TEXT = 0xFFBFC0CA;
+	public static final int TEXT_MUTED = 0xFF8C8C98;
+	public static final int TAB_INACTIVE = 0xFFAAAAAA;
+	public static final int TITLE_TEXT = 0xFFE0E0E0;
+	public static final int DESC_TEXT = 0xFFC0C0C0;
 
 	// Акценты
 	public static final int ACCENT = 0xFFA368EF;
@@ -38,7 +39,7 @@ public final class Theme {
 	// Содержимое экрана настроек
 	public static final int CARD = 0xFF202026;
 	public static final int CARD_BORDER = 0xFF303036;
-	public static final int CARD_DIVIDER = 0xFF3D3D47;
+	public static final int CARD_DIVIDER = 0xFF404040;
 	public static final int CARD_SHADOW = 0xFF07070C;
 	public static final int WELL = 0xFF0B0B11;
 	public static final int WELL_BORDER = 0xFF1C1C25;

@@ -68,7 +68,7 @@ public final class GlossaryEditorScreen extends Screen {
 		search = new EditBox(font, panelX + 12, panelY + 36, 280, 16, Component.empty());
 		search.setHint(Component.literal("Поиск термина или перевода…"));
 		search.setMaxLength(160);
-		search.setValue(query);
+		setFieldFromStart(search, query);
 		search.setResponder(v -> { query = v == null ? "" : v; page = 0; rebuildList(); });
 		addRenderableWidget(search);
 
@@ -172,9 +172,9 @@ public final class GlossaryEditorScreen extends Screen {
 			if (!newMode) {
 				TermView t = findTerm(selectedKey);
 				if (t != null) {
-					if (!termEn.getValue().equals(t.en())) termEn.setValue(t.en());
-					if (!termRu.getValue().equals(t.ru())) termRu.setValue(t.keep() && t.ru().isBlank() ? "" : t.ru());
-					if (notes.getValue() == null || !notes.getValue().equals(t.notes())) notes.setValue(t.notes());
+					if (!termEn.getValue().equals(t.en())) setFieldFromStart(termEn, t.en());
+					if (!termRu.getValue().equals(t.ru())) setFieldFromStart(termRu, t.keep() && t.ru().isBlank() ? "" : t.ru());
+					if (notes.getValue() == null || !notes.getValue().equals(t.notes())) setFieldFromStart(notes, t.notes());
 					keepValue = t.keep();
 					deleteBtn.active = t.user();
 				}
@@ -193,9 +193,9 @@ public final class GlossaryEditorScreen extends Screen {
 	private void select(TermView t) {
 		newMode = false;
 		selectedKey = t.key();
-		termEn.setValue(t.en());
-		termRu.setValue(t.ru());
-		notes.setValue(t.notes());
+		setFieldFromStart(termEn, t.en());
+		setFieldFromStart(termRu, t.ru());
+		setFieldFromStart(notes, t.notes());
 		keepValue = t.keep();
 		applyVisibility();
 	}
@@ -203,11 +203,18 @@ public final class GlossaryEditorScreen extends Screen {
 	private void startNew() {
 		newMode = true;
 		selectedKey = null;
-		termEn.setValue("");
-		termRu.setValue("");
-		notes.setValue("");
+		setFieldFromStart(termEn, "");
+		setFieldFromStart(termRu, "");
+		setFieldFromStart(notes, "");
 		keepValue = false;
 		applyVisibility();
+	}
+
+	/** Заполнить поле так, чтобы курсор и прокрутка стояли в начале, а не в конце текста. */
+	private static void setFieldFromStart(EditBox box, String value) {
+		box.setValue(value == null ? "" : value);
+		box.moveCursorToStart(false);
+		box.setHighlightPos(0);
 	}
 
 	private void setStatus(String s) {
@@ -226,7 +233,7 @@ public final class GlossaryEditorScreen extends Screen {
 			newMode = false;
 			selectedKey = en.toLowerCase(Locale.ROOT);
 			query = "";
-			search.setValue("");
+			setFieldFromStart(search, "");
 			filter = "ALL";
 			// Перейти на страницу с сохранённым термином.
 			List<TermView> all = allTerms();
@@ -252,9 +259,9 @@ public final class GlossaryEditorScreen extends Screen {
 			else {
 				selectedKey = null;
 				newMode = false;
-				termEn.setValue("");
-				termRu.setValue("");
-				notes.setValue("");
+				setFieldFromStart(termEn, "");
+				setFieldFromStart(termRu, "");
+				setFieldFromStart(notes, "");
 			}
 			rebuildList();
 			setStatus(base != null ? "Пользовательский термин удалён; снова действует базовый." : "Пользовательский термин удалён.");

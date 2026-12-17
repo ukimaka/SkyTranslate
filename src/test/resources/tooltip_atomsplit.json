@@ -1,0 +1,525 @@
+{
+ "name": {
+  "italic": false,
+  "text": "Fabled Atomsplit Katana",
+  "color": "light_purple"
+ },
+ "lore": [
+  {
+   "italic": false,
+   "extra": [
+    {
+     "color": "gray",
+     "text": "Damage: "
+    },
+    {
+     "color": "red",
+     "text": "+325 "
+    },
+    {
+     "color": "yellow",
+     "text": "(+20)"
+    }
+   ],
+   "text": ""
+  },
+  {
+   "italic": false,
+   "extra": [
+    {
+     "color": "gray",
+     "text": "Strength: "
+    },
+    {
+     "color": "red",
+     "text": "+195 "
+    },
+    {
+     "color": "yellow",
+     "text": "(+20) "
+    },
+    {
+     "color": "blue",
+     "text": "(+75)"
+    }
+   ],
+   "text": ""
+  },
+  {
+   "italic": false,
+   "extra": [
+    {
+     "color": "gray",
+     "text": "Crit Damage: "
+    },
+    {
+     "color": "blue",
+     "text": "+170% "
+    },
+    {
+     "color": "blue",
+     "text": "(+50%)"
+    }
+   ],
+   "text": ""
+  },
+  {
+   "italic": false,
+   "extra": [
+    {
+     "color": "gray",
+     "text": "Intelligence: "
+    },
+    {
+     "color": "aqua",
+     "text": "+312 "
+    },
+    {
+     "color": "light_purple",
+     "text": "(+12)"
+    }
+   ],
+   "text": ""
+  },
+  {
+   "italic": false,
+   "extra": [
+    {
+     "color": "gray",
+     "text": "Magic Find: "
+    },
+    {
+     "color": "aqua",
+     "text": "+20"
+    }
+   ],
+   "text": ""
+  },
+  {
+   "italic": false,
+   "extra": [
+    {
+     "color": "gray",
+     "text": "Gemstones: "
+    },
+    {
+     "color": "dark_gray",
+     "text": "["
+    },
+    {
+     "color": "dark_gray",
+     "text": ""
+    },
+    {
+     "color": "dark_gray",
+     "text": "] "
+    },
+    {
+     "color": "blue",
+     "text": "["
+    },
+    {
+     "color": "aqua",
+     "text": ""
+    },
+    {
+     "color": "blue",
+     "text": "] "
+    },
+    {
+     "color": "dark_gray",
+     "text": "["
+    },
+    {
+     "color": "dark_gray",
+     "text": ""
+    },
+    {
+     "color": "dark_gray",
+     "text": "]"
+    }
+   ],
+   "text": ""
+  },
+  {
+   "text": ""
+  },
+  {
+   "italic": false,
+   "extra": [
+    {
+     "color": "blue",
+     "text": "Bane of Arthropods V, "
+    },
+    {
+     "color": "blue",
+     "text": "Champion X, "
+    },
+    {
+     "color": "blue",
+     "text": "Cleave V"
+    }
+   ],
+   "text": ""
+  },
+  {
+   "italic": false,
+   "extra": [
+    {
+     "color": "blue",
+     "text": "Critical VI, "
+    },
+    {
+     "color": "blue",
+     "text": "Ender Slayer VI, "
+    },
+    {
+     "color": "blue",
+     "text": "Execute V"
+    }
+   ],
+   "text": ""
+  },
+  {
+   "italic": false,
+   "extra": [
+    {
+     "color": "blue",
+     "text": "Experience III, "
+    },
+    {
+     "color": "blue",
+     "text": "Fire Aspect II, "
+    },
+    {
+     "color": "blue",
+     "text": "First Strike IV"
+    }
+   ],
+   "text": ""
+  },
+  {
+   "italic": false,
+   "extra": [
+    {
+     "color": "blue",
+     "text": "Giant Killer VI, "
+    },
+    {
+     "color": "blue",
+     "text": "Impaling V, "
+    },
+    {
+     "color": "blue",
+     "text": "Lethality V"
+    }
+   ],
+   "text": ""
+  },
+  {
+   "italic": false,
+   "extra": [
+    {
+     "color": "blue",
+     "text": "Life Steal IV, "
+    },
+    {
+     "color": "blue",
+     "text": "Looting VI, "
+    },
+    {
+     "color": "blue",
+     "text": "Scavenger IV"
+    }
+   ],
+   "text": ""
+  },
+  {
+   "italic": false,
+   "extra": [
+    {
+     "color": "blue",
+     "text": "Sharpness VI, "
+    },
+    {
+     "color": "blue",
+     "text": "Smite V, "
+    },
+    {
+     "color": "blue",
+     "text": "Thunderlord V"
+    }
+   ],
+   "text": ""
+  },
+  {
+   "italic": false,
+   "extra": [
+    {
+     "color": "blue",
+     "text": "Vampirism VI, "
+    },
+    {
+     "color": "blue",
+     "text": "Venomous VI"
+    }
+   ],
+   "text": ""
+  },
+  {
+   "text": ""
+  },
+  {
+   "italic": false,
+   "extra": [
+    {
+     "color": "gray",
+     "text": "Deal "
+    },
+    {
+     "color": "green",
+     "text": "+300% "
+    },
+    {
+     "color": "gray",
+     "text": "damage to Endermen"
+    },
+    {
+     "color": "gray",
+     "text": "."
+    }
+   ],
+   "text": ""
+  },
+  {
+   "italic": false,
+   "extra": [
+    {
+     "color": "gray",
+     "text": "Receive "
+    },
+    {
+     "color": "green",
+     "text": "12% "
+    },
+    {
+     "color": "gray",
+     "text": "less damage from"
+    }
+   ],
+   "text": ""
+  },
+  {
+   "italic": false,
+   "extra": [
+    {
+     "color": "gray",
+     "text": "Endermen"
+    },
+    {
+     "color": "gray",
+     "text": " when held."
+    }
+   ],
+   "text": ""
+  },
+  {
+   "italic": false,
+   "extra": [
+    {
+     "color": "gray",
+     "text": "Gain "
+    },
+    {
+     "color": "dark_aqua",
+     "text": "+45☯ Combat Wisdom"
+    },
+    {
+     "color": "gray",
+     "text": " against"
+    }
+   ],
+   "text": ""
+  },
+  {
+   "italic": false,
+   "text": "Endermen.",
+   "color": "gray"
+  },
+  {
+   "text": ""
+  },
+  {
+   "italic": false,
+   "extra": [
+    {
+     "color": "gold",
+     "text": "Ability: Soulcry "
+    },
+    {
+     "color": "yellow",
+     "bold": true,
+     "text": "RIGHT CLICK"
+    }
+   ],
+   "text": ""
+  },
+  {
+   "italic": false,
+   "extra": [
+    {
+     "color": "gray",
+     "text": "Gain "
+    },
+    {
+     "color": "red",
+     "text": "+400 Ferocity "
+    },
+    {
+     "color": "gray",
+     "text": "against Endermen for "
+    },
+    {
+     "color": "green",
+     "text": "4s"
+    }
+   ],
+   "text": ""
+  },
+  {
+   "italic": false,
+   "extra": [
+    {
+     "color": "dark_gray",
+     "text": "Soulflow Cost: "
+    },
+    {
+     "color": "dark_aqua",
+     "text": "2"
+    }
+   ],
+   "text": ""
+  },
+  {
+   "italic": false,
+   "extra": [
+    {
+     "color": "dark_gray",
+     "text": "Mana Cost: "
+    },
+    {
+     "color": "aqua",
+     "text": "180"
+    }
+   ],
+   "text": ""
+  },
+  {
+   "italic": false,
+   "extra": [
+    {
+     "color": "dark_gray",
+     "text": "Cooldown: "
+    },
+    {
+     "color": "green",
+     "text": "4s"
+    }
+   ],
+   "text": ""
+  },
+  {
+   "text": ""
+  },
+  {
+   "italic": false,
+   "text": "Fabled Bonus",
+   "color": "blue"
+  },
+  {
+   "italic": false,
+   "extra": [
+    {
+     "color": "blue",
+     "text": " Crits "
+    },
+    {
+     "color": "gray",
+     "text": "have a chance to deal up to"
+    }
+   ],
+   "text": ""
+  },
+  {
+   "italic": false,
+   "extra": [
+    {
+     "color": "red",
+     "text": "+15% "
+    },
+    {
+     "color": "gray",
+     "text": "more "
+    },
+    {
+     "color": "red",
+     "text": " Damage"
+    },
+    {
+     "color": "gray",
+     "text": "."
+    }
+   ],
+   "text": ""
+  },
+  {
+   "text": ""
+  },
+  {
+   "italic": false,
+   "extra": [
+    {
+     "color": "dark_gray",
+     "bold": true,
+     "text": "* "
+    },
+    {
+     "color": "dark_gray",
+     "text": "Co-op Soulbound "
+    },
+    {
+     "color": "dark_gray",
+     "bold": true,
+     "text": "*"
+    }
+   ],
+   "text": ""
+  },
+  {
+   "italic": false,
+   "extra": [
+    {
+     "color": "light_purple",
+     "obfuscated": true,
+     "bold": true,
+     "text": "a"
+    },
+    {
+     "text": " "
+    },
+    {
+     "color": "light_purple",
+     "bold": true,
+     "text": "MYTHIC SLAYER SWORD "
+    },
+    {
+     "color": "light_purple",
+     "obfuscated": true,
+     "bold": true,
+     "text": "a"
+    }
+   ],
+   "text": ""
+  }
+ ]
+}

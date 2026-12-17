@@ -43,6 +43,8 @@ public final class BaseData {
 	public List<Map.Entry<String, String>> pretranslatedTerms = new ArrayList<>();
 	/** Нормализованное английское имя термина -> русский перевод (для точных строк). */
 	public final Map<String, String> pretranslatedExact = new LinkedHashMap<>();
+	/** Безопасные термины для предперевода внутри английских строк: без цифр/иконок, длинные или многословные. */
+	public List<Map.Entry<String, String>> pretranslateTerms = new ArrayList<>();
 	public final List<String> warnings = new ArrayList<>();
 
 	/** Частые названия локаций SkyBlock, даже если отдельного CSV локаций пока нет в базе. */
@@ -133,10 +135,20 @@ public final class BaseData {
 		return byName.get(key);
 	}
 
+	/**
+	 * Базовые подписи статов, которых нет в CSV (грамматика/UI, не контент предметов):
+	 * «Damage» — обязательный стат оружия, поэтому он должен работать и без нейросети.
+	 */
+	private static final Map<String, String> EXTRA_STATS = Map.of(
+			"damage", "Урон"
+	);
+
 	public String lookupStat(String en) {
 		String k = TextNormalizer.normalizeKey(en);
 		String u = userTermOverrides.get(k);
-		return u != null ? u : stats.get(k);
+		if (u != null) return u;
+		String v = stats.get(k);
+		return v != null ? v : EXTRA_STATS.get(k);
 	}
 
 	/** Точное совпадение строки с названием способности (без поиска подстроки). */
@@ -230,6 +242,9 @@ public final class BaseData {
 		for (Map.Entry<String, String> e : stats.entrySet()) {
 			if (e.getKey().length() >= 3 && e.getValue() != null && !e.getValue().isBlank()) pre.putIfAbsent(e.getKey(), e.getValue());
 		}
+		for (Map.Entry<String, String> e : EXTRA_STATS.entrySet()) {
+			if (e.getValue() != null && !e.getValue().isBlank()) pre.putIfAbsent(e.getKey(), e.getValue());
+		}
 		for (GlossaryTerm t : glossary) {
 			if (t.keep() || t.termEn() == null || t.termRu() == null || t.termRu().isBlank()) continue;
 			String st = t.status() == null ? "" : t.status().trim().toUpperCase(Locale.ROOT);
@@ -255,6 +270,20 @@ public final class BaseData {
 		pretranslatedTerms = preList;
 		pretranslatedExact.clear();
 		pretranslatedExact.putAll(pre);
+		// Кандидаты для предперевода внутри английских строк: только безопасные ASCII-термины без цифр/иконок,
+		// достаточно длинные или многословные. Остальные (короткие общие слова, бренды, фразы с числами)
+		// остаются обычными подсказками TermHint.
+		List<Map.Entry<String, String>> pt = new ArrayList<>();
+		for (Map.Entry<String, String> e : preList) {
+			String en = e.getKey();
+			String ru = e.getValue();
+			if (en == null || ru == null || ru.isBlank() || en.equalsIgnoreCase(ru)) continue;
+			if (!en.matches("[a-z][a-z '&\\-/,.:!?()]*")) continue;
+			if (en.length() < 6 && en.indexOf(' ') < 0) continue;
+			if (ru.indexOf('⟦') >= 0 || ru.indexOf('§') >= 0) continue;
+			pt.add(e);
+		}
+		pretranslateTerms = pt;
 	}
 
 	public String lookupVanilla(String en) {

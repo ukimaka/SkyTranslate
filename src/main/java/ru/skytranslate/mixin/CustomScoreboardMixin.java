@@ -8,6 +8,7 @@ import ru.skytranslate.core.service.TranslationKind;
 import ru.skytranslate.core.service.TranslationService;
 import ru.skytranslate.mc.AltState;
 import ru.skytranslate.mc.ComponentTranslator;
+import ru.skytranslate.mc.MixinTranslate;
 import ru.skytranslate.mc.SkyTranslateClient;
 
 /**
@@ -34,6 +35,18 @@ public abstract class CustomScoreboardMixin {
 			if (AltState.down()) return text;
 			String plain = text.getString();
 			if (plain == null || plain.isBlank()) return text;
+			// Даты/время/код лобби и ссылки не переводим и не пересобираем: сохраняются исходные
+			// пробелы, иконки и форматирование (раньше «12/18/2026 m109dR» превращалось в «м109бР»).
+			if (MixinTranslate.isPureDateOrTime(plain)) return text;
+			// Сезон/день SkyBlock («Early Autumn 7th») — детерминированно, без LLM.
+			String seasonDay = null;
+			try {
+				seasonDay = MixinTranslate.seasonDayRu(plain);
+				if (seasonDay != null) {
+					Component rebuiltDate = ComponentTranslator.rebuild(text, seasonDay, false, null);
+					return rebuiltDate == null ? text : rebuiltDate;
+				}
+			} catch (Throwable ignored) { }
 			TranslationKind kind = TranslationKind.SIDEBAR;
 			try {
 				if (c.service().base() != null && c.service().base().isLocationLine(plain)) kind = TranslationKind.LOCATION;

@@ -44,6 +44,7 @@ public final class SkyTranslateClient {
 	private final Path configDir;
 	private ConfigManager configManager;
 	private Config config;
+	private Path cacheDir;
 	private BaseData base;
 	private TranslationStore store;
 	private TranslationService service;
@@ -54,6 +55,8 @@ public final class SkyTranslateClient {
 	private Map<String, String> vanillaNames = Map.of();
 	private String initError = "";
 	private boolean initialized = false;
+	/** Только для автотестов: считать окружение Hypixel-сервером без запуска игры. */
+	private boolean testActive = false;
 	private volatile int pendingOpenConfig = -1;
 	private volatile String updateStatus = "";
 	private final Object updateLock = new Object();
@@ -62,6 +65,7 @@ public final class SkyTranslateClient {
 	private SkyTranslateClient(Path gameDir) {
 		this.gameDir = gameDir;
 		this.configDir = gameDir.resolve("config").resolve("skytranslate");
+		this.cacheDir = gameDir.resolve(CachePaths.CACHE_DIR_NAME);
 	}
 
 	public static synchronized SkyTranslateClient init() {
@@ -88,8 +92,9 @@ public final class SkyTranslateClient {
 		base = loaded.data();
 		SkyTranslateMod.LOGGER.info("Loaded base {} ({} items by name, {} abilities, {} stats, {} glossary)",
 				base.dataVersion, base.itemsByName.size(), base.abilities.size(), base.stats.size(), base.glossary.size());
-		Path modDir = gameDir.resolve("skytranslate");
-		store = new TranslationStore(modDir.resolve("skytranslate.db"), modDir.resolve("native"));
+		// Кэш/БД/экспорт/дампы живут в skytranslate-cache; старая папка skytranslate мигрирует автоматически.
+		cacheDir = CachePaths.resolve(gameDir);
+		store = new TranslationStore(cacheDir.resolve("skytranslate.db"), cacheDir.resolve("native"));
 		base.applyUserGlossary(store.userGlossaryAll());
 		loadVanillaNames();
 		LlmClient llm = new LlmClient(config, configManager::resolveApiKey);
@@ -472,6 +477,7 @@ public final class SkyTranslateClient {
 
 	/** Мод работает только на серверах Hypixel (переключателя «Переводить везде» больше нет). */
 	public boolean active() {
+		if (testActive) return true;
 		if (config == null) return false;
 		try {
 			Minecraft mc = Minecraft.getInstance();
@@ -494,6 +500,11 @@ public final class SkyTranslateClient {
 	public WikiClient wiki() { return wiki; }
 	public Path gameDir() { return gameDir; }
 	public Path configDir() { return configDir; }
+	/** Папка кэша, экспорта и дампов: <gameDir>/skytranslate-cache (старая skytranslate мигрируется). */
+	public Path cacheDir() { return cacheDir == null ? CachePaths.resolve(gameDir) : cacheDir; }
 	public String initError() { return initError; }
 	public boolean initialized() { return initialized; }
+
+	/** Тестовый шов: включить «активное» окружение без запуска Minecraft. */
+	void setTestActive(boolean value) { this.testActive = value; }
 }

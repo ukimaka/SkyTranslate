@@ -9,6 +9,7 @@ import net.minecraft.world.item.component.ItemLore;
 import ru.skytranslate.SkyTranslateMod;
 import ru.skytranslate.core.data.BaseData;
 import ru.skytranslate.core.lore.LorePipeline;
+import ru.skytranslate.core.lore.ManualLore;
 import ru.skytranslate.core.service.TranslationKind;
 import ru.skytranslate.core.service.TranslationService;
 import ru.skytranslate.core.text.TextNormalizer;
@@ -22,11 +23,17 @@ import java.util.regex.Pattern;
 
 /**
  * Перевод строк item tooltip'а: только имя и lore самого предмета; строки других модов не трогаем.
- * Lore-конвейер: абзацы (несколько строк описания) переводятся одним запросом с контекстом,
- * результат раскладывается обратно по строкам с сохранением стилей; статы/заголовки/списки — отдельно.
+ *
+ * <p>Порядок: (1) ручной слой — статы, заголовки способностей, стоимость/перезарядка, самоцветы,
+ * точные lore-строки базы — применяется сразу и не требует нейросети; (2) остальные строки идут
+ * в {@link TranslationService} (USER → база → кэш → нейросеть). Ручные строки в LLM не отправляются,
+ * а известные термины внутри оставшихся строк предпереводятся в {@link TranslationService}.
+ * Ошибка на одной строке не срывает перевод остальных.</p>
  */
 public final class TooltipTranslator {
 	private static final Pattern STAT_LINE = Pattern.compile("^([^A-Za-z]*)([A-Za-z][A-Za-z /'\\-]{1,42}):\\s*(.*)$");
+	/** Только для диагностических тестов: пробрасывать ошибку вместо тихого лога. */
+	static volatile boolean rethrowForTests = false;
 
 	private TooltipTranslator() {}
 
@@ -35,13 +42,11 @@ public final class TooltipTranslator {
 		if (!client.active() || client.config() == null || !client.config().enabled) return;
 		HoverCapture.update(stack);
 		if (AltState.down()) return;
-		var grp = client.config().groups;
-		if (grp == null) return;
+		String namePlain = "";
+		Set<String> loreKeys = new HashSet<>();
+		String itemId = null;
 		try {
-			BaseData base = client.service().base();
-			String namePlain = TextNormalizer.clean(stack.getHoverName().getString());
-			String nameKey = TextNormalizer.normalizeKey(namePlain);
-			Set<String> loreKeys = new HashSet<>();
+			namePlain = TextNormalizer.clean(stack.getHoverName().getString());
 			ItemLore lore = stack.get(DataComponents.LORE);
 			if (lore != null) {
 				List<Component> all = new ArrayList<>(lore.lines());
@@ -52,7 +57,31 @@ public final class TooltipTranslator {
 					if (!k.isEmpty()) loreKeys.add(k);
 				}
 			}
-			String itemId = itemId(stack);
+		} catch (Throwable t) {
+			SkyTranslateMod.LOGGER.warn("Tooltip metadata extraction failed: {}", t.toString(), t);
+		}
+		try {
+			itemId = itemId(stack);
+		} catch (Throwable t) {
+			SkyTranslateMod.LOGGER.warn("Tooltip item id extraction failed: {}", t.toString());
+		}
+		translateLines(client, namePlain, lines, loreKeys, itemId);
+	}
+
+	/**
+	 * Перевод уже собранного списка строк тултипа (без привязки к ItemStack — используется тестами
+	 * и вызывается из {@link #onTooltip} после извлечения имени/lore предмета).
+	 *
+	 * @param namePlain чистое имя предмета (первая строка тултипа)
+	 * @param loreKeys  нормализованные ключи строк оригинального lore; строки вне этого набора не трогаются
+	 */
+	static void translateLines(SkyTranslateClient client, String namePlain, List<Component> lines, Set<String> loreKeys, String itemId) {
+		BaseData base = client.service().base();
+		var grp = client.config().groups;
+		if (grp == null) return;
+		Set<String> keys = loreKeys == null ? new HashSet<>() : loreKeys;
+		String nameKey = TextNormalizer.normalizeKey(namePlain == null ? "" : namePlain);
+		try {
 			List<Unit> units = new ArrayList<>();
 			List<Integer> paraIdx = new ArrayList<>();
 			List<String> paraText = new ArrayList<>();
@@ -66,7 +95,7 @@ public final class TooltipTranslator {
 			};
 			int nameIdx = -1;
 			boolean abilityContext = false;
-			java.util.Set<Integer> skippedIdx = new HashSet<>();
+			Set<Integer> skippedIdx = new HashSet<>();
 			for (int i = 0; i < lines.size(); i++) {
 				Component line = lines.get(i);
 				if (line == null) { flush.run(); abilityContext = false; continue; }
@@ -82,19 +111,47 @@ public final class TooltipTranslator {
 					else skippedIdx.add(i);
 					continue;
 				}
-				if (!loreKeys.contains(k)) { flush.run(); abilityContext = false; continue; }
+				// Строки, добавленные другими модами (BIN, Champion XP, Museum и т.п.), не входят в оригинальный
+				// lore предмета и не переводятся — чтобы не ломать чужие подсказки.
+				if (!keys.contains(k)) { flush.run(); abilityContext = false; continue; }
 				boolean standalone = LorePipeline.isStandalone(plain);
-				TranslationKind cat = classifyLore(base, plain);
-				if (cat == TranslationKind.STAT) {
-					// Ручные статы из базы: не отправляем в LLM, собираем сразу.
-					String composed = tryBaseStatLine(base, plain);
-					if (composed != null) {
-						flush.run();
-						abilityContext = false;
-						if (grp.itemStats) lines.set(i, ComponentTranslator.rebuild(line, composed, false, null));
-						else skippedIdx.add(i);
-						continue;
+
+				// 1. Ручной слой: база + грамматика. Не требует нейросети, в LLM не отправляется.
+				ManualLore.Result man = ManualLore.translate(base, plain, abilityContext);
+				if (man != null) {
+					flush.run();
+					boolean enabled;
+					String groupLabel;
+					switch (man.category()) {
+						case STATS, GEMSTONES -> { enabled = grp.itemStats; groupLabel = "stats"; }
+						case ABILITY -> { enabled = grp.abilities; groupLabel = "abilities"; }
+						case COST -> {
+							enabled = abilityContext ? grp.abilities : grp.itemLore;
+							groupLabel = abilityContext ? "abilities" : "lore";
+						}
+						default -> { enabled = grp.itemLore; groupLabel = "lore"; }
 					}
+					if (!enabled) {
+						skippedIdx.add(i);
+					} else if (!applyLine(lines, i, man.text(), groupLabel)) {
+						skippedIdx.add(i);
+					}
+					// Контекст блока способности: заголовок/точная способность открывают блок,
+					// стоимость и перезарядка его продолжают; статы/самоцветы/описание — закрывают.
+					if (man.category() == ManualLore.Category.ABILITY) abilityContext = true;
+					else if (man.category() == ManualLore.Category.COST) { /* сохраняем текущий контекст */ }
+					else abilityContext = false;
+					continue;
+				}
+
+				// 2. Не ручное: классифицируем для LLM/кэша.
+				TranslationKind cat = classifyLore(base, plain);
+				if (abilityContext && cat == TranslationKind.LORE_LINE) {
+					// Продолжение описания способности или её неизвестная строка стоимости/перезарядки —
+					// остаётся в блоке «Способности» (группа abilities).
+					if (!standalone || (STAT_LINE.matcher(plain).matches() && plain.indexOf(':') <= 42)) cat = TranslationKind.ABILITY;
+				}
+				if (cat == TranslationKind.STAT) {
 					if (!grp.itemStats) { flush.run(); abilityContext = false; skippedIdx.add(i); continue; }
 					flush.run();
 					abilityContext = false;
@@ -108,9 +165,7 @@ public final class TooltipTranslator {
 					units.add(Unit.single(i, plain, TranslationKind.ABILITY));
 					continue;
 				}
-				// Описание/способности: выключенная группа оставляет строки оригинальными,
-				// включая ручные переводы базы. Строки-продолжения после заголовка способности
-				// относятся к блоку способности (например, её описание и стоимость).
+				// Описание/прочее.
 				TranslationKind lineKind = abilityContext ? TranslationKind.ABILITY : TranslationKind.LORE_LINE;
 				if (standalone) {
 					flush.run();
@@ -130,11 +185,8 @@ public final class TooltipTranslator {
 			if (units.isEmpty()) return;
 
 			List<TranslationService.Query> queries = new ArrayList<>();
-			for (Unit u : units) {
-				queries.add(new TranslationService.Query(u.kind, u.text, itemId));
-			}
-			// Контекст — только имя предмета и строки, которые НЕ уходят на перевод (например, статы из базы).
-			// Раньше сюда дублировался весь lore (до 1400 символов), хотя те же строки уже лежат в items запроса.
+			for (Unit u : units) queries.add(new TranslationService.Query(u.kind, u.text, itemId));
+			// Контекст — только имя предмета и строки, которые НЕ уходят на перевод (например, ручные статы).
 			Set<Integer> sentIdx = new HashSet<>();
 			for (Unit u : units) sentIdx.addAll(u.indices);
 			StringBuilder residual = new StringBuilder();
@@ -145,36 +197,64 @@ public final class TooltipTranslator {
 				if (residual.length() > 0) residual.append('\n');
 				residual.append(s);
 			}
-			StringBuilder ctx = new StringBuilder("Hypixel SkyBlock item tooltip: ").append(namePlain);
+			StringBuilder ctx = new StringBuilder("Hypixel SkyBlock item tooltip: ").append(namePlain == null ? "" : namePlain);
 			if (residual.length() > 0) ctx.append("\nДругие строки предмета:\n").append(residual);
+
 			List<TranslationService.Result> results = client.service().translateBatch(queries, ctx.toString(), "tooltip", null);
-			for (int j = 0; j < units.size(); j++) {
+			if (results == null) return;
+			if (results.size() < units.size()) {
+				SkyTranslateMod.LOGGER.warn("Tooltip batch returned {} result(s) for {} unit(s); applying available", results.size(), units.size());
+			}
+			int count = Math.min(units.size(), results.size());
+			for (int j = 0; j < count; j++) {
 				TranslationService.Result r = results.get(j);
 				if (r == null || r.pending() || !r.translated() || r.text() == null || r.text().isBlank()) continue;
 				Unit u = units.get(j);
-				if (u.indices.size() == 1) {
-					int li = u.indices.get(0);
-					Component orig = lines.get(li);
-					if (orig == null || r.text().equals(orig.getString())) continue;
-					Component rebuilt = ComponentTranslator.rebuild(orig, r.text(), false, null);
-					if (client.config().debug) SkyTranslateMod.LOGGER.info("Tooltip debug: '{}' -> '{}'\n  before={}\n  after={}", TextNormalizer.clean(orig.getString()), r.text(), ComponentTranslator.describe(orig), ComponentTranslator.describe(rebuilt));
-					lines.set(li, rebuilt);
-				} else {
-					List<String> parts = LorePipeline.splitProportional(r.text(), u.originals);
-					for (int q = 0; q < u.indices.size() && q < parts.size(); q++) {
-						String part = parts.get(q);
-						if (part == null || part.isBlank()) continue;
-						int li = u.indices.get(q);
+				try {
+					if (u.indices.size() == 1) {
+						int li = u.indices.get(0);
 						Component orig = lines.get(li);
-						if (orig == null || part.equals(orig.getString())) continue;
-						Component rebuilt = ComponentTranslator.rebuild(orig, part, false, null);
-					if (client.config().debug) SkyTranslateMod.LOGGER.info("Tooltip para debug: '{}' -> '{}'\n  before={}\n  after={}", TextNormalizer.clean(orig.getString()), part, ComponentTranslator.describe(orig), ComponentTranslator.describe(rebuilt));
-					lines.set(li, rebuilt);
+						if (orig == null || r.text().equals(orig.getString())) continue;
+						if (client.config().debug) {
+							SkyTranslateMod.LOGGER.info("Tooltip debug: '{}' -> '{}'", TextNormalizer.clean(orig.getString()), r.text());
+						}
+						applyLine(lines, li, r.text(), u.kind.id);
+					} else {
+						List<String> parts = LorePipeline.splitProportional(r.text(), u.originals);
+						for (int q = 0; q < u.indices.size() && q < parts.size(); q++) {
+							String part = parts.get(q);
+							if (part == null || part.isBlank()) continue;
+							int li = u.indices.get(q);
+							Component orig = lines.get(li);
+							if (orig == null || part.equals(orig.getString())) continue;
+							applyLine(lines, li, part, "paragraph");
+						}
 					}
+				} catch (Throwable t) {
+					if (rethrowForTests) throw new RuntimeException(t);
+					SkyTranslateMod.LOGGER.warn("Tooltip unit rebuild failed: {}", t.toString(), t);
 				}
 			}
 		} catch (Throwable t) {
-			SkyTranslateMod.LOGGER.warn("Tooltip translation failed: {}", t.toString());
+			if (rethrowForTests) throw new RuntimeException(t);
+			SkyTranslateMod.LOGGER.warn("Tooltip translation failed: {}", t.toString(), t);
+		}
+	}
+
+	/** Безопасно пересобрать одну строку: ошибка форматирования не должна срывать остальные строки. */
+	private static boolean applyLine(List<Component> lines, int idx, String translated, String label) {
+		try {
+			if (translated == null || translated.isBlank()) return false;
+			Component orig = lines.get(idx);
+			if (orig == null || translated.equals(orig.getString())) return false;
+			Component rebuilt = ComponentTranslator.rebuild(orig, translated, false, null);
+			if (rebuilt == null) return false;
+			lines.set(idx, rebuilt);
+			return true;
+		} catch (Throwable t) {
+			if (rethrowForTests) throw new RuntimeException(t);
+			SkyTranslateMod.LOGGER.warn("Tooltip line rebuild failed ({}): {}", label, t.toString(), t);
+			return false;
 		}
 	}
 
@@ -205,9 +285,8 @@ public final class TooltipTranslator {
 	}
 
 	/**
-	 * Категория строки описания для групп «Характеристики / Описание / Способности».
-	 * Характеристика — короткая строка «Стат: значение», где метка есть в таблице статов базы.
-	 * Способность — заголовок способности/бонуса или строка, найденная в таблице способностей.
+	 * Категория не-ручной строки: стат (если вдруг не поймал ручной слой), заголовок способности,
+	 * точная способность из базы или обычное описание.
 	 */
 	private static TranslationKind classifyLore(BaseData base, String plain) {
 		try {
@@ -237,17 +316,5 @@ public final class TooltipTranslator {
 			}
 		} catch (Throwable ignored) { }
 		return null;
-	}
-
-	/** "Health: +120" -> "Здоровье: +120" по ручной таблице статов. Возвращает null, если это не стат. */
-	private static String tryBaseStatLine(BaseData base, String plain) {
-		Matcher m = STAT_LINE.matcher(plain);
-		if (!m.matches()) return null;
-		String prefix = m.group(1) == null ? "" : m.group(1);
-		String label = m.group(2).trim();
-		String ru = base.lookupStat(label);
-		if (ru == null || ru.isBlank()) return null;
-		String val = m.group(3).trim();
-		return prefix + ru + (val.isEmpty() ? ":" : ": " + val);
 	}
 }

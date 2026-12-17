@@ -14,6 +14,7 @@ import ru.skytranslate.core.text.MaskedText;
 import ru.skytranslate.core.text.TextMasker;
 import ru.skytranslate.core.text.TermHint;
 import ru.skytranslate.core.text.TermValidator;
+import ru.skytranslate.core.text.TermPretranslator;
 import ru.skytranslate.core.text.TextNormalizer;
 import ru.skytranslate.core.wiki.WikiClient;
 
@@ -138,6 +139,7 @@ public final class TranslationService {
 		// Промежуточные данные для LLM-батча: индекс в out -> (mask, llmKey, query)
 		List<Integer> unresolvedIdx = new ArrayList<>();
 		List<MaskedText> masks = new ArrayList<>();
+		List<MaskedText> requestMasks = new ArrayList<>();
 		List<String> llmKeys = new ArrayList<>();
 		List<Query> unresolvedQueries = new ArrayList<>();
 		for (Query q : queries) {
@@ -176,8 +178,12 @@ public final class TranslationService {
 			if (cached != null) {
 				String restored = mask.restore(cached.translation());
 				if (restored != null) {
-					out.add(new Result(restored, Origin.LLM, false, q.kind().id, source));
-					continue;
+					// Старый кэш мог сохранить «перевод», совпадающий с оригиналом (модель вернула
+					// английское название предмета). Для имён такой кэш не используем — пробуем заново.
+					if (!(isNameKind(q.kind()) && TextNormalizer.clean(restored).equalsIgnoreCase(TextNormalizer.clean(source)))) {
+						out.add(new Result(restored, Origin.LLM, false, q.kind().id, source));
+						continue;
+					}
 				}
 			}
 			// Нейросетевой перевод выключен: новых запросов нет, незнакомые строки остаются оригиналом.
@@ -198,6 +204,18 @@ public final class TranslationService {
 			int idx = out.size() - 1;
 			unresolvedIdx.add(idx);
 			masks.add(mask);
+			// Предперевод: известные ручные термины подставляем по-русски ДО отправки в нейросеть;
+			// модель не переводит их повторно. Плейсхолдеры чисел/KEEP должны совпасть с оригиналом,
+			// иначе предперевод для этой строки отключается (кэш и восстановление остаются корректными).
+			MaskedText reqMask = mask;
+			try {
+				String pre = TermPretranslator.apply(b, source);
+				if (pre != null && !pre.equals(source)) {
+					MaskedText pm = maskFor(q.kind(), pre);
+					if (pm.values().equals(mask.values())) reqMask = pm;
+				}
+			} catch (Throwable ignored) { }
+			requestMasks.add(reqMask);
 			llmKeys.add(llmKey);
 			unresolvedQueries.add(q);
 		}
@@ -223,7 +241,7 @@ public final class TranslationService {
 					if (pendingKeys.containsKey(key)) continue;
 					if (!unique.containsKey(key)) {
 						String id = Integer.toString(unique.size());
-						unique.put(key, new LlmItem(id, q.kind(), masks.get(j).masked));
+						unique.put(key, new LlmItem(id, q.kind(), requestMasks.get(j).masked));
 						maskByKey.put(key, masks.get(j));
 						queryByKey.put(key, q);
 					}
@@ -255,6 +273,11 @@ public final class TranslationService {
 			default -> { }
 		}
 		return keys;
+	}
+
+	/** Имена, для которых английский «перевод», совпавший с оригиналом, считается неудачей. */
+	static boolean isNameKind(TranslationKind kind) {
+		return kind == TranslationKind.ITEM_NAME || kind == TranslationKind.MOB_NAME || kind == TranslationKind.NPC_NAME;
 	}
 
 	/** Готовые ручные переводы: USER -> база -> KEEP/REVIEW. Нейросеть/кэш здесь не участвуют. */
@@ -422,6 +445,7 @@ public final class TranslationService {
 			String extra = "";
 			for (int attempt = 0; attempt < 2; attempt++) {
 				long t0 = System.currentTimeMillis();
+				Set<String> sameNameKeys = new LinkedHashSet<>();
 				LlmBatchResult res = llm.translate(itemsForReq, llmContext, sysBase + extra);
 				store.addUsage(1, res.promptTokens, res.completionTokens);
 				StringBuilder reqKinds = new StringBuilder();
@@ -458,8 +482,16 @@ public final class TranslationService {
 					if (translated != null) translated = TextNormalizer.stripStress(translated);
 					MaskedText mask = maskByKey.get(key);
 					String restored = (translated == null || translated.isBlank() || mask == null) ? null : mask.restore(translated);
+					if (restored != null && isNameKind(item.kind())) {
+						Query srcQ = queryByKey.get(key);
+						String srcText = srcQ == null ? item.maskedText() : srcQ.text();
+						if (TextNormalizer.clean(restored).equalsIgnoreCase(TextNormalizer.clean(srcText))) {
+							sameNameKeys.add(key);
+							restored = null;
+						}
+					}
 					if (restored == null || restored.isBlank()) {
-						invalidByKey.put(key, translated == null ? "модель не вернула строку" : "потеряны/дублированы плейсхолдеры");
+						invalidByKey.put(key, translated == null ? "модель не вернула строку" : (sameNameKeys.contains(key) ? "название осталось на английском" : "потеряны/дублированы плейсхолдеры"));
 						continue;
 					}
 					restoredByKey.put(key, restored);
@@ -468,6 +500,11 @@ public final class TranslationService {
 						String v = miss.en() + " => " + miss.ru();
 						if (violatedSeen.add(v)) { violated.add(v); violatedHints.add(miss); }
 					}
+				}
+				if (!sameNameKeys.isEmpty() && attempt == 0) {
+					LOG.log(Level.INFO, "LLM left {0} name(s) in English; retrying once", sameNameKeys.size());
+					extra = "\nВАЖНО: в предыдущем ответе названия предметов/мобов/NPC остались на английском. Переведи или транслитерируй их по-русски (имена собственные — кириллицей), не оставляй английский текст, кроме KEEP-терминов и аббревиатур вроде SkyBlock. Верни JSON заново для всех id.";
+					continue;
 				}
 				if (!violated.isEmpty() && attempt == 0 && retryWorthy(violatedHints) && invalidByKey.size() < chunk.size()) {
 					LOG.log(Level.INFO, "LLM didn''t use required terms {0}; retrying once with stricter prompt", violated);

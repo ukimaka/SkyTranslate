@@ -1,0 +1,233 @@
+package ru.skytranslate.mc;
+
+import com.google.gson.JsonElement;
+import com.google.gson.JsonObject;
+import com.google.gson.JsonParser;
+import com.mojang.serialization.JsonOps;
+import net.minecraft.ChatFormatting;
+import net.minecraft.SharedConstants;
+import net.minecraft.network.chat.Component;
+import net.minecraft.network.chat.ComponentSerialization;
+import net.minecraft.server.Bootstrap;
+import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.io.TempDir;
+import ru.skytranslate.core.cache.TranslationStore;
+import ru.skytranslate.core.config.Config;
+import ru.skytranslate.core.data.BaseData;
+import ru.skytranslate.core.data.BaseLoader;
+import ru.skytranslate.core.lore.ManualLore;
+import ru.skytranslate.core.llm.LlmClient;
+import ru.skytranslate.core.service.TranslationService;
+import ru.skytranslate.core.text.TextNormalizer;
+
+import java.io.InputStream;
+import java.lang.reflect.Constructor;
+import java.lang.reflect.Field;
+import java.nio.charset.StandardCharsets;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.util.ArrayList;
+import java.util.HashSet;
+import java.util.List;
+import java.util.Set;
+
+import static org.junit.jupiter.api.Assertions.*;
+
+/**
+ * Регрессии ручного слоя тултипа без нейросети: статы, способности, стоимость, самоцветы
+ * должны переводиться из базы, даже если llmEnabled=false; ошибки одной строки не срывают остальные.
+ */
+class TooltipManualTest {
+	private static BaseData BASE;
+	private static boolean bootstrapped = false;
+
+	@BeforeAll
+	static void setup() {
+		if (!bootstrapped) {
+			SharedConstants.tryDetectVersion();
+			Bootstrap.bootStrap();
+			bootstrapped = true;
+		}
+		BASE = BaseLoader.loadDirectory(Path.of("data_snapshot"));
+	}
+
+	private static void set(Object o, String name, Object v) throws Exception {
+		Field f = o.getClass().getDeclaredField(name);
+		f.setAccessible(true);
+		f.set(o, v);
+	}
+
+	private static final class Harness implements AutoCloseable {
+		final SkyTranslateClient client;
+		final Config cfg;
+		final TranslationService svc;
+		final TranslationStore store;
+		final List<Component> lines;
+		final String hoverName;
+
+		Harness(Path dir, boolean llmEnabled) throws Exception {
+			Config cfg = new Config();
+			cfg.llmEnabled = llmEnabled;
+			cfg.safeMode = true;
+			cfg.providers.active = "custom";
+			cfg.providers.custom.baseUrl = "http://127.0.0.1:9";
+			cfg.providers.custom.model = "x";
+			cfg.providers.custom.apiKey = "k";
+			this.cfg = cfg;
+			this.store = new TranslationStore(dir.resolve("skytranslate.db"), dir.resolve("native"));
+			this.svc = new TranslationService(BASE, store, cfg, new LlmClient(cfg, () -> "k"));
+			Constructor<SkyTranslateClient> ctor = SkyTranslateClient.class.getDeclaredConstructor(Path.class);
+			ctor.setAccessible(true);
+			Path game = dir.resolve("game");
+			Files.createDirectories(game.resolve("config/skytranslate"));
+			SkyTranslateClient client = ctor.newInstance(game);
+			set(client, "config", cfg);
+			set(client, "base", BASE);
+			set(client, "store", store);
+			set(client, "service", svc);
+			set(client, "initialized", true);
+			set(client, "testActive", true);
+			this.client = client;
+			Field inst = SkyTranslateClient.class.getDeclaredField("INSTANCE");
+			inst.setAccessible(true);
+			inst.set(null, client);
+
+			JsonObject fixture;
+			try (InputStream in = TooltipManualTest.class.getResourceAsStream("/tooltip_atomsplit.json")) {
+				assertNotNull(in, "нет фикстуры tooltip_atomsplit.json");
+				fixture = JsonParser.parseString(new String(in.readAllBytes(), StandardCharsets.UTF_8)).getAsJsonObject();
+			}
+			Component hover = ComponentSerialization.CODEC.parse(JsonOps.INSTANCE, fixture.get("name")).getOrThrow();
+			this.hoverName = hover.getString();
+			this.lines = new ArrayList<>();
+			this.lines.add(hover);
+			for (JsonElement el : fixture.getAsJsonArray("lore")) {
+				this.lines.add(ComponentSerialization.CODEC.parse(JsonOps.INSTANCE, el).getOrThrow());
+			}
+		}
+
+		void run() {
+			Set<String> keys = new HashSet<>();
+			for (int i = 1; i < lines.size(); i++) {
+				keys.add(TextNormalizer.normalizeKey(TextNormalizer.clean(lines.get(i).getString())));
+			}
+			TooltipTranslator.translateLines(client, hoverName, lines, keys, "ATOMSPLIT_KATANA");
+		}
+
+		String text(int index) { return lines.get(index).getString(); }
+
+		@Override
+		public void close() {
+			try { svc.close(); } catch (Throwable ignored) { }
+			try { store.close(); } catch (Throwable ignored) { }
+		}
+	}
+
+	@Test
+	void manualBaseWorksWithoutNeural(@TempDir Path dir) throws Exception {
+		try (Harness h = new Harness(dir, false)) {
+			h.run();
+			// Статы из базы + Damage (базовая подпись), значения и цвета/иконки на месте.
+			assertEquals("Урон: +325 (+20)", h.text(1), "Damage должен переводиться из базы/подписи без нейросети");
+			assertEquals("Сила: +195 (+20) (+75)", h.text(2));
+			assertEquals("Крит. урон: +170% (+50%)", h.text(3));
+			assertEquals("Интеллект: +312 (+12)", h.text(4));
+			assertEquals("Магическое везение: +20", h.text(5));
+			assertTrue(h.text(6).startsWith("Самоцветы: "), "строка самоцветов: " + h.text(6));
+			assertTrue(h.text(6).contains("\ue00d") && h.text(6).contains("\ue003"), "иконки самоцветов должны сохраниться");
+
+			// Заголовок способности: имя из ability_names.csv + грамматика/клавиша, без нейросети.
+			assertEquals("Способность: Крик души ПКМ", h.text(22), "Soulcry из базы должен переводиться без нейросети");
+			assertEquals("Затраты эфира: 2", h.text(24));
+			assertEquals("Затраты маны: 180\ue003", h.text(25));
+			assertEquals("Перезарядка: 4 с", h.text(26));
+
+			// Проза без ручной базы/кэша остаётся оригиналом (нейросеть выключена).
+			assertEquals("Deal +300% damage to Endermen.", h.text(16));
+			assertEquals("Fabled Bonus", h.text(28));
+		}
+	}
+
+	@Test
+	void abilityHeaderKeepsStyles(@TempDir Path dir) throws Exception {
+		try (Harness h = new Harness(dir, false)) {
+			h.run();
+			int idx = 22;
+			assertEquals("Способность: Крик души ПКМ", h.text(idx));
+			// «ПКМ» должно остаться жёлтым жирным (как RIGHT CLICK), а имя — золотым.
+			String plain = h.text(idx);
+			int pkm = plain.indexOf("ПКМ");
+			assertTrue(pkm >= 0);
+			boolean bold = false;
+			int color = -1;
+			for (ComponentTranslator.Run r : ComponentTranslator.flatten(h.lines.get(idx))) {
+				if (r.text().contains("ПКМ")) {
+					bold = r.style().isBold();
+					color = r.style().getColor() == null ? -1 : r.style().getColor().getValue();
+				}
+			}
+			assertTrue(bold, "ПКМ должно сохранить жирный стиль RIGHT CLICK");
+			assertEquals(0xFFFF55, color, "ПКМ должно сохранить жёлтый цвет RIGHT CLICK");
+		}
+	}
+
+	@Test
+	void groupTogglesDisableManualLines(@TempDir Path dir) throws Exception {
+		try (Harness h = new Harness(dir, false)) {
+			h.cfg.groups.itemStats = false;
+			h.cfg.groups.abilities = false;
+			h.run();
+			assertEquals("Damage: +325 (+20)", h.text(1), "выключенные «Характеристики» отключают и ручные статы");
+			assertEquals("Strength: +195 (+20) (+75)", h.text(2));
+			assertTrue(h.text(6).startsWith("Gemstones: "), "выключенные «Характеристики» отключают и строку самоцветов");
+			assertEquals("Ability: Soulcry RIGHT CLICK", h.text(22), "выключенные «Способности» отключают ручной заголовок");
+			assertEquals("Soulflow Cost: 2", h.text(24));
+			assertEquals("Mana Cost: 180\ue003", h.text(25));
+			assertEquals("Cooldown: 4s", h.text(26));
+		}
+	}
+
+	@Test
+	void itemNameAndProseGoThroughServiceOnlyWhenEnabled(@TempDir Path dir) throws Exception {
+		try (Harness h = new Harness(dir, false)) {
+			h.cfg.groups.itemNames = false;
+			h.cfg.groups.abilities = false;
+			h.cfg.groups.itemStats = false;
+			h.run();
+			assertEquals("Fabled Atomsplit Katana", h.text(0), "имя предмета не трогаем при выключенной группе");
+			assertEquals("Ability: Soulcry RIGHT CLICK", h.text(22));
+		}
+	}
+
+	@Test
+	void mixedEnglishCostLineIsLeftForCacheOrNeural() {
+		// «Cooldown: 2s (per Bloodfrenzy)» нельзя переводить наполовину — иначе получится
+		// «Перезарядка: 2 с (per Bloodfrenzy)»; такая строка уходит в кэш/нейросеть целиком.
+		assertNull(ManualLore.translate(BASE, "Cooldown: 2s (per Bloodfrenzy)", true));
+		ManualLore.Result clean = ManualLore.translate(BASE, "Cooldown: 4s", true);
+		assertNotNull(clean);
+		assertEquals("Перезарядка: 4 с", clean.text());
+	}
+
+	@Test
+	void itemNameRebuildPreservesRarityColorAndItalic() {
+		// Ванильная подсказка выбранного предмета над хотбаром красит имя в цвет редкости и добавляет
+		// курсив для CUSTOM_NAME; после перевода цвет/курсив должны сохраниться.
+		Component original = Component.literal("Abiphone XIII Jade").withStyle(s -> s.withColor(ChatFormatting.AQUA).withItalic(true));
+		Component translated = ComponentTranslator.rebuild(original, "Абифон XIII Джейд", false, null);
+		assertNotNull(translated);
+		assertEquals("Абифон XIII Джейд", translated.getString());
+		boolean sawName = false;
+		for (ComponentTranslator.Run r : ComponentTranslator.flatten(translated)) {
+			if (r.text().contains("Абифон")) {
+				sawName = true;
+				assertNotNull(r.style().getColor(), "цвет редкости должен сохраниться");
+				assertEquals(0x55FFFF, r.style().getColor().getValue(), "RARE/бирюзовый цвет как у оригинала");
+				assertTrue(r.style().isItalic(), "курсив CUSTOM_NAME должен сохраниться");
+			}
+		}
+		assertTrue(sawName, "в пересобранном компоненте должно быть русское имя");
+	}
+}

@@ -76,7 +76,7 @@ public final class SkyTranslateCommand {
 				}))
 				.then(ClientCommands.literal("export").executes(ctx -> {
 					try {
-						Path dir = client.gameDir().resolve("skytranslate").resolve("exports");
+						Path dir = client.cacheDir().resolve("exports");
 						Files.createDirectories(dir);
 						Path file = dir.resolve("missing-" + LocalDateTime.now().format(DateTimeFormatter.ofPattern("yyyyMMdd-HHmmss")) + ".csv");
 						int n = client.store().exportMissing(file);

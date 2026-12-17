@@ -80,4 +80,22 @@ class StressCleanupTest {
 		assertEquals("Кубизм V", m.restore("Куби\u0301зм V"));
 		assertEquals("Привет", TextNormalizer.stripStress("Приве\u0301т"));
 	}
+
+	@Test
+	void ordinalSuffixesAndLobbyCodesAreNotTreatedAsNumberSuffixes() {
+		// Custom Scoreboard: «Early Autumn 7th», «12/18/2026 m109BP».
+		var d = TextMasker.mask("Early Autumn 7th", new BaseData(), false);
+		assertFalse(d.masked.contains("7t"), "7th не должен превращаться в 7t: " + d.masked);
+		assertTrue(d.masked.endsWith("th"), "окончание th должно остаться: " + d.masked);
+		var lobby = TextMasker.mask("12/18/2026 m109BP", new BaseData(), false);
+		assertFalse(lobby.masked.contains("109B"), "109BP не должно резаться на 109B: " + lobby.masked);
+		assertTrue(lobby.masked.endsWith("BP"), "хвост BP должен остаться: " + lobby.masked);
+		// Настоящие суффиксы и время не ломаем.
+		var suffix = TextMasker.mask("Reward: 1k coins, 10M XP, 28h left", new BaseData(), false);
+		assertTrue(suffix.masked.contains("⟦n0⟧"), "1k: " + suffix.masked);
+		assertTrue(suffix.masked.contains("⟦n1⟧"), "10M: " + suffix.masked);
+		assertEquals("⟦n0⟧h", TextMasker.mask("28h", new BaseData(), false).masked, "28h: число в плейсхолдере, h остаётся");
+		var small = TextMasker.mask("Day 1st", new BaseData(), false);
+		assertFalse(small.masked.contains("1s"), "1st не должен стать 1s: " + small.masked);
+	}
 }

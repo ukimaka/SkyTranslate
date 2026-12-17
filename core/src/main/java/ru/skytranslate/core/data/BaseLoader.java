@@ -131,6 +131,8 @@ public final class BaseLoader {
 		});
 		data.pretranslatedTerms = preList;
 		data.pretranslatedExact.putAll(pre);
+		// Индекс предперевода (термины без цифр/иконок) для подстановки в английские строки до LLM.
+		data.rebuildTermIndex();
 	}
 
 	private static String get(CsvReader.Table t, String[] row, String... names) {
