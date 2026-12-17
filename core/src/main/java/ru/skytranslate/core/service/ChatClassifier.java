@@ -18,6 +18,8 @@ public final class ChatClassifier {
 	private static final Pattern CHANNEL = Pattern.compile("^(Guild|Party|Co-op|Coop|Officer|All|From|To|Friend|Friends|Msg|Whisper|Reply|PM|DMs?)\\s*>\\s*(.*)$", Pattern.CASE_INSENSITIVE);
 	private static final Pattern RANKED = Pattern.compile("^\\[([^\\]]{1,28})\\]\\s+([A-Za-z0-9_]{2,16}):\\s?(.*)$");
 	private static final Pattern SIMPLE_NAME = Pattern.compile("^([A-Za-z0-9_]{2,16}):\\s?(.*)$");
+	/** Анонсы входа игроков в лобби: не переводим и не тратим на них LLM-токены. */
+	private static final Pattern LOBBY_JOIN = Pattern.compile("(?i)(?:^|[\\s>])(?:slid into|joined|entered) the lobby!\\s*[<\\s]*$");
 
 	/** Префиксы системных сообщений Hypixel, которые не являются игроками. */
 	private static final String[] SYSTEM_PREFIXES = {
@@ -29,6 +31,17 @@ public final class ChatClassifier {
 	};
 
 	private ChatClassifier() {}
+
+	/**
+	 * Анонс подключения игрока к лобби ("[MVP+] Name slid into the lobby!", "[MVP+] Name joined the lobby!").
+	 * Такие строки не переводим: это служебный шум лобби, а не игровой текст.
+	 */
+	public static boolean isLobbyJoin(String raw) {
+		if (raw == null) return false;
+		String s = raw.replaceAll("\u00a7.", " ").trim();
+		if (s.isEmpty() || s.contains(": ")) return false; // не трогаем чат игроков/NPC с двоеточием
+		return LOBBY_JOIN.matcher(s).find();
+	}
 
 	public static Parts classify(String raw) {
 		if (raw == null) return new Parts(ChatKind.SYSTEM, "", "", "", "");

@@ -8,10 +8,15 @@ import net.minecraft.network.chat.Style;
 import ru.skytranslate.core.text.TextNormalizer;
 
 import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.Collections;
+import java.util.Comparator;
 import java.util.LinkedHashMap;
+import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Optional;
+import java.util.Set;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
@@ -179,7 +184,7 @@ public final class ComponentTranslator {
 		transCore = restoreInteriorIcons(origCore, transCore);
 
 		Style[] origStyles = stylesOf(runs, plain.length());
-		Style[] mapped = mapCoreStyles(origCore, origStyles, lead, transCore);
+		Style[] mapped = mapCoreStyles(origCore, origStyles, lead, plain, transCore);
 
 		MutableComponent out = Component.empty();
 		appendRange(out, runs, 0, lead, stripHover, hoverOriginal);
@@ -418,64 +423,139 @@ public final class ComponentTranslator {
 		return a.key.equals(b.key);
 	}
 
-	private record Anchor(int oStart, int oEnd, int tStart, int tEnd) {}
+	private record Anchor(int oStart, int oEnd, int tStart, int tEnd, int weight) {}
 
-	private static Style[] mapCoreStyles(String origCore, Style[] origStyles, int origOffset, String transCore) {
+	// Служебные слова и частые игровые термины: помогают не «съезжать» цветам, когда порядок/число слов
+	// в переводе отличается от английского (Held Item: → Предмет в руке:, against → против, and → и).
+	private static final Map<String, Set<String>> LEXICAL = lexicalMap();
+
+	private static Map<String, Set<String>> lexicalMap() {
+		Map<String, Set<String>> m = new LinkedHashMap<>();
+		addLex(m, "and", "и", "а");
+		addLex(m, "or", "или", "либо");
+		addLex(m, "against", "против", "напротив");
+		addLex(m, "from", "от", "из");
+		addLex(m, "with", "с", "со");
+		addLex(m, "while", "при", "пока", "когда");
+		addLex(m, "in", "в", "во");
+		addLex(m, "on", "на");
+		addLex(m, "not", "не");
+		addLex(m, "for", "для", "за");
+		addLex(m, "you", "ты", "вы", "тебя", "вас", "тебе", "вам");
+		addLex(m, "your", "твой", "твоя", "твоё", "твои", "твоего", "твоей", "ваши", "ваш", "ваша", "ваше");
+		addLex(m, "this", "этот", "эта", "это", "эти");
+		addLex(m, "grants", "даёт", "дает", "дают");
+		addLex(m, "grant", "даёт", "дает", "дать");
+		addLex(m, "gain", "получай", "получи", "получает", "получать", "даёт", "дает");
+		addLex(m, "gains", "получает", "получают");
+		addLex(m, "costs", "тратит", "стоит", "требуют");
+		addLex(m, "cost", "стоимость", "цена", "тратит");
+		addLex(m, "deal", "наносит", "наноси", "наносить", "нанести");
+		addLex(m, "deals", "наносит", "наносят");
+		addLex(m, "reduces", "снижает", "уменьшает", "сокращает");
+		addLex(m, "reduce", "снижает", "уменьшает", "сокращать");
+		addLex(m, "increases", "увеличивает", "повышает", "усиливает");
+		addLex(m, "increase", "увеличивает", "повышает");
+		addLex(m, "multiply", "умножает", "умножь", "умножить");
+		addLex(m, "multiplies", "умножает");
+		addLex(m, "damage", "урон", "урона", "урону", "уроном");
+		addLex(m, "defense", "защита", "защиты", "защиту", "защитой", "защите");
+		addLex(m, "health", "здоровье", "здоровья", "здоровью", "здоровьем");
+		addLex(m, "strength", "сила", "силы", "силу", "силой", "силе");
+		addLex(m, "speed", "скорость", "скорости", "скоростью");
+		addLex(m, "intelligence", "интеллект", "интеллекта", "интеллекту", "интеллектом");
+		addLex(m, "ferocity", "свирепость", "свирепости", "свирепостью");
+		addLex(m, "mana", "мана", "маны", "ману", "маной");
+		addLex(m, "soulflow", "эфир", "эфира", "эфиру", "эфиром");
+		addLex(m, "cooldown", "перезарядка", "перезарядки", "перезарядку", "перезарядкой");
+		addLex(m, "ability", "способность", "способности", "способностью");
+		addLex(m, "bonus", "бонус", "бонуса", "бонусу", "бонусом", "бонусы");
+		addLex(m, "pet", "питомец", "питомца", "питомцу", "питомцем", "питомцы");
+		addLex(m, "item", "предмет", "предмета", "предмету", "предметом", "предметы");
+		addLex(m, "level", "уровень", "уровня", "уровню", "уровнем", "уровни");
+		addLex(m, "chance", "шанс", "шанса", "шансом");
+		return m;
+	}
+
+	private static void addLex(Map<String, Set<String>> m, String en, String... ru) {
+		m.put(en, Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(ru))));
+	}
+
+	private static final java.util.regex.Pattern LATIN_WORD = java.util.regex.Pattern.compile("[A-Za-z]+");
+	private static final java.util.regex.Pattern CYR_WORD = java.util.regex.Pattern.compile("[\\p{IsCyrillic}]+");
+
+	private static Style[] mapCoreStyles(String origCore, Style[] origStyles, int origOffset, String origFull, String transCore) {
 		Style[] result = new Style[transCore.length()];
 		List<Tok> ot = tokenize(origCore);
 		List<Tok> tt = tokenize(transCore);
 		List<Anchor> anchors = new ArrayList<>();
+		// 1) Числа, латинские имена, иконки — сильные смысловые якоря.
 		int cursor = 0;
 		for (Tok o : ot) {
 			for (int j = cursor; j < tt.size(); j++) {
 				Tok t = tt.get(j);
 				if (keyMatch(o, t)) {
-					anchors.add(new Anchor(o.start, o.end, t.start, t.end));
+					int w = o.kind == K_ICON ? 80 : (o.kind == K_NUM ? 70 : 60);
+					anchors.add(new Anchor(o.start, o.end, t.start, t.end, w));
 					cursor = j + 1;
 					break;
 				}
 			}
 		}
-		// Клавиши (RIGHT CLICK → ПКМ, LEFT CLICK → ЛКМ и т.п.) — отдельные смысловые якоря:
-		// иначе при смене числа слов жирный жёлтый стиль «RIGHT CLICK» наезжает на часть названия способности.
+		// 2) Клавиши (RIGHT CLICK → ПКМ): вес выше, чем у двух латинских токенов.
 		anchors.addAll(keybindAnchors(origCore, transCore));
-		if (!anchors.isEmpty()) {
-			// Убираем пересечения (например, RIGHT CLICK как два латинских токена и как клавиша),
-			// затем сортируем по оригиналу и оставляем монотонную цепочку.
-			List<Anchor> keyAnchors = keybindAnchors(origCore, transCore);
-			List<Anchor> cleaned = new ArrayList<>();
-			for (Anchor a : anchors) {
-				boolean key = keyAnchors.contains(a);
-				if (keyAnchors.contains(a)) continue;
-				cleaned.add(a);
-			}
-			for (Anchor a : keyAnchors) if (!overlapsAny(a.oStart, a.oEnd, cleaned)) cleaned.add(a);
-			cleaned.sort((a, b) -> Integer.compare(a.oStart, b.oStart));
-			List<Anchor> mono = new ArrayList<>();
-			int lastO = -1, lastT = -1;
-			for (Anchor a : cleaned) {
-				if (a.oStart >= lastO && a.tStart >= lastT) {
-					mono.add(a);
-					lastO = a.oEnd;
-					lastT = a.tEnd;
-				}
-			}
-			anchors = mono;
-		}
+		// 3) Служебные слова/термины.
+		anchors.addAll(lexicalAnchors(origCore, transCore));
+		// 4) Пунктуация: двоеточия, скобки, тире, запятые — границы цветовых блоков.
+		anchors.addAll(punctuationAnchors(origCore, transCore, ot, tt));
+		anchors = selectAnchors(anchors);
 		if (anchors.isEmpty()) {
-			fillGapSmart(origStyles, origCore, origOffset, origOffset + origCore.length(), result, transCore, 0, transCore.length());
+			fillGapSmart(origStyles, origFull, origOffset, origOffset + origCore.length(), result, transCore, 0, transCore.length());
 		} else {
 			int oPos = 0, tPos = 0;
 			for (Anchor a : anchors) {
-				fillGapSmart(origStyles, origCore, origOffset + oPos, origOffset + a.oStart, result, transCore, tPos, a.tStart);
+				fillGapSmart(origStyles, origFull, origOffset + oPos, origOffset + a.oStart, result, transCore, tPos, a.tStart);
 				fillAnchor(origStyles, origOffset + a.oStart, origOffset + a.oEnd, result, a.tStart, a.tEnd);
 				oPos = a.oEnd;
 				tPos = a.tEnd;
 			}
-			fillGapSmart(origStyles, origCore, origOffset + oPos, origOffset + origCore.length(), result, transCore, tPos, transCore.length());
+			fillGapSmart(origStyles, origFull, origOffset + oPos, origOffset + origCore.length(), result, transCore, tPos, transCore.length());
 		}
 		for (int i = 0; i < result.length; i++) if (result[i] == null) result[i] = styleAt(origStyles, origOffset);
 		return result;
+	}
+
+	/** Выбрать непересекающуюся монотонную цепочку якорей с максимальным суммарным весом. */
+	private static List<Anchor> selectAnchors(List<Anchor> candidates) {
+		List<Anchor> list = new ArrayList<>();
+		for (Anchor a : candidates) {
+			if (a.oEnd <= a.oStart || a.tEnd <= a.tStart) continue;
+			list.add(a);
+		}
+		list.sort(Comparator.comparingInt((Anchor a) -> a.oStart).thenComparingInt(a -> a.oEnd)
+				.thenComparingInt(a -> a.tStart).thenComparingInt(a -> a.tEnd));
+		int n = list.size();
+		if (n == 0) return List.of();
+		int[] dp = new int[n];
+		int[] prev = new int[n];
+		int best = -1;
+		for (int i = 0; i < n; i++) {
+			Anchor ai = list.get(i);
+			dp[i] = ai.weight;
+			prev[i] = -1;
+			for (int j = 0; j < i; j++) {
+				Anchor aj = list.get(j);
+				if (aj.oEnd <= ai.oStart && aj.tEnd <= ai.tStart && dp[j] + ai.weight > dp[i]) {
+					dp[i] = dp[j] + ai.weight;
+					prev[i] = j;
+				}
+			}
+			if (best < 0 || dp[i] > dp[best]) best = i;
+		}
+		List<Anchor> out = new ArrayList<>();
+		for (int i = best; i >= 0; i = prev[i]) out.add(list.get(i));
+		Collections.reverse(out);
+		return out;
 	}
 
 	private static List<Anchor> keybindAnchors(String origCore, String transCore) {
@@ -488,24 +568,83 @@ public final class ComponentTranslator {
 		while (mt.find()) t.add(new int[]{mt.start(), mt.end()});
 		int n = Math.min(o.size(), t.size());
 		for (int i = 0; i < n; i++) {
-			out.add(new Anchor(o.get(i)[0], o.get(i)[1], t.get(i)[0], t.get(i)[1]));
+			out.add(new Anchor(o.get(i)[0], o.get(i)[1], t.get(i)[0], t.get(i)[1], 150));
 		}
 		return out;
 	}
 
-	private static boolean overlapsAny(int start, int end, List<Anchor> anchors) {
-		for (Anchor a : anchors) if (start < a.oEnd && end > a.oStart) return true;
+	private static List<Anchor> lexicalAnchors(String origCore, String transCore) {
+		List<Anchor> out = new ArrayList<>();
+		List<int[]> ow = new ArrayList<>();
+		List<String> owText = new ArrayList<>();
+		Matcher mo = LATIN_WORD.matcher(origCore);
+		while (mo.find()) {
+			String low = mo.group().toLowerCase(java.util.Locale.ROOT);
+			if (LEXICAL.containsKey(low)) {
+				ow.add(new int[]{mo.start(), mo.end()});
+				owText.add(low);
+			}
+		}
+		if (ow.isEmpty()) return out;
+		List<int[]> tw = new ArrayList<>();
+		List<String> twText = new ArrayList<>();
+		Matcher mt = CYR_WORD.matcher(transCore);
+		while (mt.find()) {
+			tw.add(new int[]{mt.start(), mt.end()});
+			twText.add(mt.group().toLowerCase(java.util.Locale.ROOT));
+		}
+		if (tw.isEmpty()) return out;
+		double oLen = Math.max(1, origCore.length()), tLen = Math.max(1, transCore.length());
+		for (int i = 0; i < ow.size(); i++) {
+			Set<String> ru = LEXICAL.get(owText.get(i));
+			if (ru == null) continue;
+			double of = (ow.get(i)[0] + ow.get(i)[1]) / 2.0 / oLen;
+			for (int j = 0; j < tw.size(); j++) {
+				if (!ru.contains(twText.get(j))) continue;
+				double tf = (tw.get(j)[0] + tw.get(j)[1]) / 2.0 / tLen;
+				int bonus = Math.max(0, 6 - (int) Math.round(Math.abs(of - tf) * 12));
+				out.add(new Anchor(ow.get(i)[0], ow.get(i)[1], tw.get(j)[0], tw.get(j)[1], 35 + bonus));
+			}
+		}
+		return out;
+	}
+
+	private static List<Anchor> punctuationAnchors(String origCore, String transCore, List<Tok> ot, List<Tok> tt) {
+		List<Anchor> out = new ArrayList<>();
+		String punct = ":[]()—–|;,";
+		double oLen = Math.max(1, origCore.length()), tLen = Math.max(1, transCore.length());
+		for (int ci = 0; ci < punct.length(); ci++) {
+			char ch = punct.charAt(ci);
+			int base = switch (ch) {
+				case ':', '[', ']' -> 24;
+				case '(', ')' -> 18;
+				case '—', '–', '|', ';' -> 12;
+				default -> 7; // запятая
+			};
+			List<Integer> op = new ArrayList<>(), tp = new ArrayList<>();
+			for (int i = 0; i < origCore.length(); i++) if (origCore.charAt(i) == ch && !insideToken(ot, i)) op.add(i);
+			for (int i = 0; i < transCore.length(); i++) if (transCore.charAt(i) == ch && !insideToken(tt, i)) tp.add(i);
+			for (int oi : op) {
+				for (int ti : tp) {
+					double of = oi / oLen, tf = ti / tLen;
+					int bonus = Math.max(0, 4 - (int) Math.round(Math.abs(of - tf) * 10));
+					out.add(new Anchor(oi, oi + 1, ti, ti + 1, base + bonus));
+				}
+			}
+		}
+		return out;
+	}
+
+	private static boolean insideToken(List<Tok> toks, int pos) {
+		for (Tok t : toks) if (pos >= t.start && pos < t.end) return true;
 		return false;
 	}
 
 	/**
-	 * Заливка промежутка между якорями. Если в оригинале один стиль — просто он.
-	 * Если стилей несколько:
-	 *  - градиент (много коротких цветовых сегментов) — плавно по символам;
-	 *  - иначе — по словам: каждое переведённое слово получает стиль соответствующего слова оригинала,
-	 *    поэтому цвет не «разрезает» слово пополам («Тво|й»).
+	 * Заливка промежутка между якорями. Один стиль — просто он; градиент — по символам;
+	 * иначе — по смысловым цветовым блокам (целыми словами перевода, без разрезания слова).
 	 */
-	private static void fillGapSmart(Style[] origStyles, String origText, int oStart, int oEnd, Style[] result, String transText, int tStart, int tEnd) {
+	private static void fillGapSmart(Style[] origStyles, String origFull, int oStart, int oEnd, Style[] result, String transText, int tStart, int tEnd) {
 		if (tEnd <= tStart) return;
 		if (oEnd <= oStart) {
 			Style s = styleAt(origStyles, Math.max(0, oStart - 1));
@@ -521,7 +660,7 @@ public final class ComponentTranslator {
 			fillGap(origStyles, oStart, oEnd, result, tStart, tEnd);
 			return;
 		}
-		fillGapByWords(origStyles, origText, oStart, oEnd, result, transText, tStart, tEnd);
+		fillGapByRuns(origStyles, origFull, oStart, oEnd, result, transText, tStart, tEnd);
 	}
 
 	private static boolean hasStyleChange(Style[] styles, int from, int to) {
@@ -543,36 +682,105 @@ public final class ComponentTranslator {
 		return changes >= 3 && len <= (changes + 1) * 2.4;
 	}
 
-	private static void fillGapByWords(Style[] origStyles, String origText, int oStart, int oEnd, Style[] result, String transText, int tStart, int tEnd) {
-		List<int[]> ow = wordSpans(origText, oStart, oEnd);
+	private record RunSeg(Style style, int firstWord, int lastWordExcl) {}
+
+	/** Стиль слова оригинала: по первой букве/цифре (пунктуация не перекрашивает всё слово). */
+	private static Style wordStyle(Style[] styles, String text, int from, int to) {
+		int p = from;
+		while (p < to && !Character.isLetterOrDigit(text.charAt(p))) p++;
+		if (p >= to) p = from;
+		return styleAt(styles, p);
+	}
+
+	/**
+	 * Разбить промежуток на цветовые блоки оригинала и распределить между ними целые слова перевода.
+	 * Границы блоков выравниваются по относительной длине, поэтому цвет не «режется» посреди слова.
+	 */
+	private static void fillGapByRuns(Style[] origStyles, String origFull, int oStart, int oEnd, Style[] result, String transText, int tStart, int tEnd) {
+		List<int[]> ow = wordSpans(origFull, oStart, oEnd);
 		List<int[]> tw = wordSpans(transText, tStart, tEnd);
 		if (ow.isEmpty() || tw.isEmpty()) {
 			fillGap(origStyles, oStart, oEnd, result, tStart, tEnd);
 			return;
 		}
-		for (int i = 0; i < tw.size(); i++) {
-			int chunkStart = i == 0 ? tStart : tw.get(i)[0];
-			int chunkEnd = i + 1 < tw.size() ? tw.get(i + 1)[0] : tEnd;
-			if (chunkEnd <= chunkStart) continue;
-			int oi = (int) Math.floor((i + 0.5) * ow.size() / tw.size());
-			if (oi < 0) oi = 0;
-			if (oi >= ow.size()) oi = ow.size() - 1;
-			int[] owSpan = ow.get(oi);
-			int wordFrom = owSpan[0], wordTo = owSpan[1];
-			if (!hasStyleChange(origStyles, wordFrom, wordTo)) {
-				Style s = styleAt(origStyles, wordFrom);
-				for (int k = chunkStart; k < chunkEnd; k++) result[k] = s;
+		List<RunSeg> runs = new ArrayList<>();
+		for (int i = 0; i < ow.size(); i++) {
+			int[] sp = ow.get(i);
+			Style ws = wordStyle(origStyles, origFull, sp[0], sp[1]);
+			if (!runs.isEmpty() && runs.get(runs.size() - 1).style().equals(ws)) {
+				RunSeg last = runs.get(runs.size() - 1);
+				runs.set(runs.size() - 1, new RunSeg(last.style(), last.firstWord(), i + 1));
 			} else {
-				// Внутри одного слова оригинала несколько стилей — распределяем по символам,
-				// но только в пределах этого слова, без выхода на соседние.
-				int oLen = Math.max(1, wordTo - wordFrom), tLen = chunkEnd - chunkStart;
-				for (int k = 0; k < tLen; k++) {
-					int oi2 = wordFrom + (int) Math.floor((k + 0.5) * oLen / tLen);
-					if (oi2 >= wordTo) oi2 = wordTo - 1;
-					result[chunkStart + k] = styleAt(origStyles, oi2);
+				runs.add(new RunSeg(ws, i, i + 1));
+			}
+		}
+		int R = runs.size(), W = tw.size();
+		if (R == 1) {
+			Style s = runs.get(0).style();
+			for (int k = tStart; k < tEnd; k++) result[k] = s;
+			return;
+		}
+		double oLen = Math.max(1, oEnd - oStart), tLen = Math.max(1, tEnd - tStart);
+		double[] of = new double[R];
+		for (int r = 0; r < R - 1; r++) {
+			int last = runs.get(r).lastWordExcl() - 1;
+			of[r] = (ow.get(last)[1] - oStart) / oLen;
+		}
+		boolean strict = W >= R;
+		final int INF = 1_000_000;
+		int[][] dp = new int[R + 1][W + 1];
+		int[][] prev = new int[R + 1][W + 1];
+		for (int r = 0; r <= R; r++) {
+			Arrays.fill(dp[r], INF);
+			Arrays.fill(prev[r], -1);
+		}
+		dp[0][0] = 0;
+		for (int r = 0; r < R; r++) {
+			for (int j = 0; j <= W; j++) {
+				if (dp[r][j] >= INF) continue;
+				int minK = strict ? j + 1 : j;
+				int maxK = W - (strict ? (R - 1 - r) : 0);
+				for (int k = minK; k <= maxK; k++) {
+					if (r == R - 1 && k != W) continue;
+					int cost = dp[r][j];
+					if (r < R - 1) {
+						double tf = transFrac(tw, tStart, tLen, k);
+						double diff = Math.abs(of[r] - tf);
+						cost += (int) Math.round(diff * diff * 1000);
+					}
+					if (k == j) cost += 250;
+					if (cost < dp[r + 1][k]) {
+						dp[r + 1][k] = cost;
+						prev[r + 1][k] = j;
+					}
 				}
 			}
 		}
+		if (dp[R][W] >= INF) {
+			fillGap(origStyles, oStart, oEnd, result, tStart, tEnd);
+			return;
+		}
+		int[] cut = new int[R + 1];
+		cut[R] = W;
+		for (int r = R - 1; r >= 0; r--) {
+			int j = prev[r + 1][cut[r + 1]];
+			if (j < 0) { fillGap(origStyles, oStart, oEnd, result, tStart, tEnd); return; }
+			cut[r] = j;
+		}
+		for (int r = 0; r < R; r++) {
+			int a = cut[r], b = cut[r + 1];
+			int cs = a == 0 ? tStart : tw.get(a)[0];
+			int ce = b == W ? tEnd : tw.get(b)[0];
+			if (ce <= cs) continue;
+			Style s = runs.get(r).style();
+			for (int k = cs; k < ce; k++) result[k] = s;
+		}
+	}
+
+	private static double transFrac(List<int[]> tw, int tStart, double tLen, int k) {
+		if (k <= 0) return 0;
+		if (k >= tw.size()) return 1;
+		return (tw.get(k - 1)[1] - tStart) / tLen;
 	}
 
 	/** Непробельные токены (слова вместе с пунктуацией) в диапазоне строки. */

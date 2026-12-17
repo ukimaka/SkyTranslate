@@ -54,6 +54,8 @@ public final class ChatManager {
 		try {
 			String plain = TextNormalizer.clean(message.getString());
 			if (plain.isBlank()) return message;
+			// Анонсы входа игроков в лобби не переводим (и не отправляем в LLM).
+			if (ChatClassifier.isLobbyJoin(plain)) return message;
 			ChatClassifier.Parts p = ChatClassifier.classify(plain);
 			boolean hoverOnly = false;
 			if (p.kind() == ChatClassifier.ChatKind.PLAYER) {

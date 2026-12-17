@@ -33,6 +33,23 @@ class ChatClassifierTest {
 			assertEquals(ChatClassifier.ChatKind.SYSTEM, ChatClassifier.classify(s).kind(), s);
 		}
 	}
+	@Test void lobbyJoinAnnouncementsAreSkipped() {
+		for (String s : new String[]{
+				"\u00a7b[MVP\u00a72+\u00a7b] honzagame\u00a7f \u00a76slid into the lobby!",
+				"\u00a7b>\u00a7c>\u00a7a>\u00a7r \u00a76[MVP\u00a70++\u00a76] Velkri\u00a7f \u00a76slid into the lobby! \u00a7a<\u00a7c<\u00a7b<",
+				"[MVP+] 0x800705b4 joined the lobby!",
+				"SomePlayer entered the lobby!"}) {
+			assertTrue(ChatClassifier.isLobbyJoin(s), s);
+		}
+		for (String s : new String[]{
+				"[MVP+] Player: I slid into the lobby!",
+				"[NPC] Penelope: Welcome to the lobby!",
+				"Warping...",
+				"[MVP+] Player: joined the lobby!",
+				"[SkyBlock] A new lobby is opening!"}) {
+			assertFalse(ChatClassifier.isLobbyJoin(s), s);
+		}
+	}
 	@Test void npcNameInBodyIsProtectedOnlyByPrefix() {
 		var p = ChatClassifier.classify("[NPC] Diana: My Griffin's getting hungry.");
 		assertEquals("[NPC] Diana: ", p.prefix());

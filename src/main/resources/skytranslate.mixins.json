@@ -12,7 +12,8 @@
 		"PlayerTabOverlayMixin",
 		"EntityRendererMixin",
 		"SignEditScreenMixin",
-		"MobEffectMixin"
+		"MobEffectMixin",
+		"ItemStackTooltipMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1

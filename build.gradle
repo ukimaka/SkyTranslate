@@ -24,6 +24,13 @@ dependencies {
 	implementation "org.xerial:sqlite-jdbc:${project.sqlite_version}"
 	include "org.xerial:sqlite-jdbc:${project.sqlite_version}"
 	compileOnly files('libs/hypixel-mod-api-1.0.3.jar')
+	testImplementation platform('org.junit:junit-bom:5.13.4')
+	testImplementation 'org.junit.jupiter:junit-jupiter'
+	testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+test {
+	useJUnitPlatform()
 }
 
 loom {
