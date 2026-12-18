@@ -3,8 +3,13 @@
 /backups/
 /screenshots/
 
-# Внутренние заметки и агентские файлы
-/AGENT_DIARY.md
+# Внутренние заметки, агентские файлы и документация: в Git только README,
+# THIRD_PARTY_NOTICES и лицензия (остальные .md остаются локально)
+*.md
+!README.md
+!THIRD_PARTY_NOTICES.md
+!LICENSE.md
+!LICENSE
 /.secrets/
 
 # Сборка
