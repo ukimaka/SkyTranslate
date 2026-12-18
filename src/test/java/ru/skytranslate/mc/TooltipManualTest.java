@@ -380,6 +380,34 @@ class TooltipManualTest {
 	}
 
 	@Test
+	void soulboundLineGetsExtraGapBeforeRarity(@TempDir Path dir) throws Exception {
+		try (Harness h = new Harness(dir, false)) {
+			List<Component> lines = new ArrayList<>(List.of(
+					Component.literal("Safari Belt"),
+					Component.literal("This item can be reforged!"),
+					Component.literal("* Soulbound *"),
+					Component.literal("COMMON BELT")));
+			Set<String> keys = new HashSet<>();
+			for (int i = 1; i < lines.size(); i++) keys.add(TextNormalizer.normalizeKey(TextNormalizer.clean(lines.get(i).getString())));
+			TooltipTranslator.translateLines(h.client, "Safari Belt", lines, keys, null);
+			assertEquals(5, lines.size(), "после soulbound должна появиться пустая строка");
+			assertEquals("", lines.get(3).getString(), "пустая строка идёт между привязкой и редкостью");
+			assertEquals("COMMON BELT", lines.get(4).getString(), "редкость остаётся после отступа");
+
+			// Если пустая строка уже есть — вторую не добавляем.
+			List<Component> already = new ArrayList<>(List.of(
+					Component.literal("Safari Belt"),
+					Component.literal("* Co-op Soulbound *"),
+					Component.empty(),
+					Component.literal("EPIC")));
+			Set<String> keys2 = new HashSet<>();
+			for (int i = 1; i < already.size(); i++) keys2.add(TextNormalizer.normalizeKey(TextNormalizer.clean(already.get(i).getString())));
+			TooltipTranslator.translateLines(h.client, "Safari Belt", already, keys2, null);
+			assertEquals(4, already.size(), "дублировать отступ не нужно");
+		}
+	}
+
+	@Test
 	void loadoutNamesAreNotTranslatedButStaticLabelsAre(@TempDir Path dir) throws Exception {
 		try (Harness h = new Harness(dir, false)) {
 			// Имитируем сохранённые переводы, которые не должны применяться к имени лоудаута.

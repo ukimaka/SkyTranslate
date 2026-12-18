@@ -31,7 +31,7 @@ public abstract class CustomScoreboardMixin {
 			SkyTranslateClient c = SkyTranslateClient.instance();
 			if (c == null || !c.ready() || !c.active() || c.config() == null || !c.config().enabled) return text;
 			var cfg = c.config();
-			if (cfg.groups == null || !cfg.groups.otherModsMenus) return text;
+			if (cfg.groups == null || !cfg.groups.customScoreboard) return text;
 			if (AltState.down()) return text;
 			String plain = text.getString();
 			if (plain == null || plain.isBlank()) return text;

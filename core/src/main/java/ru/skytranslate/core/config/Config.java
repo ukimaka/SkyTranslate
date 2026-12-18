@@ -62,6 +62,8 @@ public final class Config {
 		public boolean npcs = true;
 		// Другое
 		public boolean otherModsMenus = true;
+		/** Отдельный тумблер Custom Scoreboard (раньше входил в otherModsMenus). */
+		public boolean customScoreboard = true;
 		public boolean containerTitles = true;
 		public boolean bossBar = true;
 		public boolean signs = true;
@@ -132,21 +134,24 @@ public final class Config {
 	/** Провайдеры по отдельности. active — id выбранного провайдера. */
 	public static final class Providers {
 		public String active = "gemini";
-		public ProviderPreset gemini = new ProviderPreset("https://generativelanguage.googleapis.com/v1beta/openai", "gemini-2.5-flash", "");
-		public ProviderPreset grok = new ProviderPreset("https://api.x.ai/v1", "grok-4-1-fast-non-reasoning", "");
-		public ProviderPreset chatgpt = new ProviderPreset("https://api.openai.com/v1", "gpt-4.1-mini", "");
+		public ProviderPreset gemini = new ProviderPreset("https://generativelanguage.googleapis.com/v1beta/openai", "gemini-helium", "");
+		public ProviderPreset grok = new ProviderPreset("https://api.x.ai/v1", "grok-4.7", "");
+		public ProviderPreset chatgpt = new ProviderPreset("https://api.openai.com/v1", "gpt-6.3-astra", "");
 		public ProviderPreset deepseek = new ProviderPreset("https://api.deepseek.com", "deepseek-flash", "");
-		public ProviderPreset openrouter = new ProviderPreset("https://openrouter.ai/api/v1", "google/gemini-2.5-flash", "");
+		public ProviderPreset openrouter = new ProviderPreset("https://openrouter.ai/api/v1", "google/gemini-helium", "");
+		/** Локальный OpenAI-совместимый сервер (Ollama, LM Studio, llama.cpp); ключ не требуется. */
+		public ProviderPreset local = new ProviderPreset("http://127.0.0.1:11434/v1", "qwen3.5:9b", "");
 		public ProviderPreset custom = new ProviderPreset("", "", "");
 
 		/** Восстановить отсутствующие/пустые значения после чтения старого или частичного JSON. */
 		public void ensureDefaults() {
 			if (active == null || active.isBlank()) active = "gemini";
-			gemini = ensure("gemini", gemini, "https://generativelanguage.googleapis.com/v1beta/openai", "gemini-2.5-flash");
-			grok = ensure("grok", grok, "https://api.x.ai/v1", "grok-4-1-fast-non-reasoning");
-			chatgpt = ensure("chatgpt", chatgpt, "https://api.openai.com/v1", "gpt-4.1-mini");
+			gemini = ensure("gemini", gemini, "https://generativelanguage.googleapis.com/v1beta/openai", "gemini-helium");
+			grok = ensure("grok", grok, "https://api.x.ai/v1", "grok-4.7");
+			chatgpt = ensure("chatgpt", chatgpt, "https://api.openai.com/v1", "gpt-6.3-astra");
 			deepseek = ensure("deepseek", deepseek, "https://api.deepseek.com", "deepseek-flash");
-			openrouter = ensure("openrouter", openrouter, "https://openrouter.ai/api/v1", "google/gemini-2.5-flash");
+			openrouter = ensure("openrouter", openrouter, "https://openrouter.ai/api/v1", "google/gemini-helium");
+			local = ensure("local", local, "http://127.0.0.1:11434/v1", "qwen3.5:9b");
 			if (custom == null) custom = new ProviderPreset("", "", "");
 			if (custom.baseUrl == null) custom.baseUrl = "";
 			if (custom.model == null) custom.model = "";
@@ -170,6 +175,7 @@ public final class Config {
 				case "chatgpt" -> chatgpt;
 				case "deepseek" -> deepseek;
 				case "openrouter" -> openrouter;
+				case "local" -> local;
 				case "custom" -> custom;
 				default -> null;
 			};
@@ -233,59 +239,71 @@ public final class Config {
 		return providers.byId(id);
 	}
 
-	/** Миграция старого конфига (schema 0) в актуальную схему. Идемпотентна. */
+	/** Миграция конфига (schema 0 → 1 → 2) в актуальную схему. Идемпотентна. */
 	public void migrate() {
 		if (providers == null) providers = new Providers();
 		providers.ensureDefaults();
-		if (schema >= 1) return;
-
-		// 1. Провайдер: старые baseUrl/model/apiKey переносим в подходящую карточку.
-		if (provider == null) provider = new Provider();
-		String legacyUrl = provider.baseUrl == null ? "" : provider.baseUrl.trim();
-		String targetId = providerIdForUrl(legacyUrl);
-		ProviderPreset target = providers.byId(targetId);
-		if (target != null) {
-			if (!legacyUrl.isEmpty()) target.baseUrl = legacyUrl;
-			if (provider.model != null && !provider.model.isBlank()) target.model = provider.model.trim();
-			if (provider.apiKey != null && !provider.apiKey.isBlank()) target.apiKey = provider.apiKey.trim();
-			providers.active = targetId;
-		}
-		provider.apiKey = "";
-		// старые дефолтные лимиты 500/2 000 000 -> без ограничений (0)
-		if (provider.dailyRequests == 500) provider.dailyRequests = 0;
-		if (provider.dailyTokens == 2_000_000) provider.dailyTokens = 0;
-
-		// 2. Группы: переносим выключенные старые поверхности в новые группы.
 		if (groups == null) groups = new Groups();
-		if (surfaces != null) {
-			if (!surfaces.menus) groups.containerTitles = false;
-			if (!surfaces.bossBar) groups.bossBar = false;
-			if (!surfaces.signs) groups.signs = false;
-			if (!surfaces.entityNames) {
-				groups.mobs = false;
-				groups.npcs = false;
+		if (schema < 1) {
+			// 1. Провайдер: старые baseUrl/model/apiKey переносим в подходящую карточку.
+			if (provider == null) provider = new Provider();
+			String legacyUrl = provider.baseUrl == null ? "" : provider.baseUrl.trim();
+			String targetId = providerIdForUrl(legacyUrl);
+			ProviderPreset target = providers.byId(targetId);
+			if (target != null) {
+				if (!legacyUrl.isEmpty()) target.baseUrl = legacyUrl;
+				if (provider.model != null && !provider.model.isBlank()) target.model = provider.model.trim();
+				if (provider.apiKey != null && !provider.apiKey.isBlank()) target.apiKey = provider.apiKey.trim();
+				providers.active = targetId;
 			}
+			provider.apiKey = "";
+			// старые дефолтные лимиты 500/2 000 000 -> без ограничений (0)
+			if (provider.dailyRequests == 500) provider.dailyRequests = 0;
+			if (provider.dailyTokens == 2_000_000) provider.dailyTokens = 0;
+
+			// 2. Группы: переносим выключенные старые поверхности в новые группы.
+			if (surfaces != null) {
+				if (!surfaces.menus) groups.containerTitles = false;
+				if (!surfaces.bossBar) groups.bossBar = false;
+				if (!surfaces.signs) groups.signs = false;
+				if (!surfaces.entityNames) {
+					groups.mobs = false;
+					groups.npcs = false;
+				}
+			}
+			if (chat != null && chat.playerMode != null && !"OFF".equalsIgnoreCase(chat.playerMode.trim())) {
+				groups.playerMessages = true;
+			}
+			// 3. Удалённые/скрытые переключатели и новый главный выключатель нейросети.
+			llmEnabled = false;
+			translateEverywhere = false;
+			forceLlmEverything = false;
+			collectMissing = true;
+			showOriginalOnAlt = true;
+			if (keys == null) keys = new Keys();
+			if (keys.originalKey == 0) keys.originalKey = -1;
+			if (update == null) update = new Update();
+			if (update.modRepo == null || update.modRepo.isBlank()) update.modRepo = "ukimaka/SkyTranslate";
+			if (wiki == null) wiki = new Wiki();
+			if (limits == null) limits = new Limits();
+			schema = 1;
 		}
-		if (chat != null && chat.playerMode != null && !"OFF".equalsIgnoreCase(chat.playerMode.trim())) {
-			groups.playerMessages = true;
+		if (schema < 2) {
+			// Новый отдельный тумблер Custom Scoreboard наследует старое значение «меню других модов».
+			groups.customScoreboard = groups.otherModsMenus;
+			migrateProviderModels(providers);
+			schema = 2;
 		}
-		// 3. Удалённые/скрытые переключатели и новый главный выключатель нейросети.
-		// Старый llmEnabled=true (в прежних версиях он был включён по умолчанию) не переносится:
-		// в alpha.8 нейросетевой перевод по умолчанию выключен, пользователь включает его сам
-		// и видит предупреждение о качестве; ручные переводы из базы и ключи сохраняются.
-		llmEnabled = false;
-		translateEverywhere = false;
-		forceLlmEverything = false;
-		collectMissing = true;
-		showOriginalOnAlt = true;
-		if (keys == null) keys = new Keys();
-		if (keys.originalKey == 0) keys.originalKey = -1;
-		if (update == null) update = new Update();
-		if (update.modRepo == null || update.modRepo.isBlank()) update.modRepo = "ukimaka/SkyTranslate";
-		if (wiki == null) wiki = new Wiki();
-		if (limits == null) limits = new Limits();
-		providers.ensureDefaults();
-		schema = 1;
+	}
+
+	/** Заменить только старые дефолтные модели на актуальные; выбранные вручную модели не трогаем. */
+	private static void migrateProviderModels(Providers p) {
+		if (p == null) return;
+		p.ensureDefaults();
+		if ("gemini-2.5-flash".equals(p.gemini.model)) p.gemini.model = "gemini-helium";
+		if ("grok-4-1-fast-non-reasoning".equals(p.grok.model)) p.grok.model = "grok-4.7";
+		if ("gpt-4.1-mini".equals(p.chatgpt.model)) p.chatgpt.model = "gpt-6.3-astra";
+		if ("google/gemini-2.5-flash".equals(p.openrouter.model)) p.openrouter.model = "google/gemini-helium";
 	}
 
 	private static String providerIdForUrl(String url) {
@@ -295,6 +313,7 @@ public final class Config {
 		if (u.contains("api.x.ai") || u.contains("x.ai")) return "grok";
 		if (u.contains("openrouter")) return "openrouter";
 		if (u.contains("api.openai.com")) return "chatgpt";
+		if (u.contains("127.0.0.1") || u.contains("localhost") || u.contains("11434")) return "local";
 		return "custom";
 	}
 }

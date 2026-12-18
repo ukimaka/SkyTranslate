@@ -112,6 +112,13 @@ public final class ChatManager {
 	/** Отправить накопленную пачку чата одним запросом, когда наступило окно тишины/максимальное ожидание. */
 	private void flushChatQueue() {
 		if (chatQueue.isEmpty() || !client.ready()) return;
+		// Защита от гонки: тумблер сообщений игроков могли выключить, пока пачка ждала отправки.
+		var groups = client.config() == null ? null : client.config().groups;
+		if (groups == null) return;
+		if (!groups.playerMessages && chatQueue.stream().anyMatch(q -> q.kind() == TranslationKind.PLAYER_CHAT)) {
+			chatQueue.removeIf(q -> q.kind() == TranslationKind.PLAYER_CHAT);
+			if (chatQueue.isEmpty()) return;
+		}
 		long now = System.currentTimeMillis();
 		long oldest = chatQueue.get(0).at();
 		long newest = chatQueue.get(chatQueue.size() - 1).at();
@@ -174,6 +181,8 @@ public final class ChatManager {
 
 	private void applyEvent(TranslationService.Event ev) {
 		if (client == null || !client.ready()) return;
+		var groups = client.config() == null ? null : client.config().groups;
+		if (ev.kind() == TranslationKind.PLAYER_CHAT && (groups == null || !groups.playerMessages)) return;
 		List<Pending> hits = new ArrayList<>();
 		for (Pending p : pending) if (p.bodyText().equals(ev.sourceText())) hits.add(p);
 		if (hits.isEmpty()) return;

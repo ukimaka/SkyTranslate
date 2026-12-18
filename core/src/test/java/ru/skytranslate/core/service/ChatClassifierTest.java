@@ -22,6 +22,32 @@ class ChatClassifierTest {
 		assertEquals("[MVP+] SomePlayer: ", p.prefix());
 		assertEquals("hello world", p.body());
 	}
+	@Test void hypixelLevelAndSymbolPlayerChatIsPlayer() {
+		var p = ChatClassifier.classify("[286] Σ [MVP+] DakuV1: but i could be wrong");
+		assertEquals(ChatClassifier.ChatKind.PLAYER, p.kind());
+		assertEquals("[286] Σ [MVP+] DakuV1: ", p.prefix());
+		assertEquals("but i could be wrong", p.body());
+		for (String s : new String[]{
+				"[229] ࿇ [VIP] Livua: shjouldve use leg bee pet",
+				"[339] ⚛ [VIP] Cruyff_1: not for bow damage",
+				"[197] ⚝ [VIP] m0llyrocked: alr bet",
+				"[258] ツ [MVP+] smackspear: tier boost it"}) {
+			assertEquals(ChatClassifier.ChatKind.PLAYER, ChatClassifier.classify(s).kind(), s);
+		}
+		var lvl = ChatClassifier.classify("[286] SomePlayer: hello");
+		assertEquals(ChatClassifier.ChatKind.PLAYER, lvl.kind());
+		assertEquals("hello", lvl.body());
+	}
+	@Test void privateMessagesFromPlayersArePlayer() {
+		var p = ChatClassifier.classify("From [MVP+] DakuV1: hi there");
+		assertEquals(ChatClassifier.ChatKind.PLAYER, p.kind());
+		assertEquals("From [MVP+] DakuV1: ", p.prefix());
+		assertEquals("hi there", p.body());
+	}
+	@Test void rankedSystemPrefixesStaySystem() {
+		assertEquals(ChatClassifier.ChatKind.SYSTEM, ChatClassifier.classify("[SkyBlock] Info: maintenance").kind());
+		assertEquals(ChatClassifier.ChatKind.SYSTEM, ChatClassifier.classify("[Bazaar] Bought 3 items").kind());
+	}
 	@Test void guildChatPreservesChannelAndName() {
 		var p = ChatClassifier.classify("Guild > [VIP] SomePlayer: hello");
 		assertEquals(ChatClassifier.ChatKind.PLAYER, p.kind());

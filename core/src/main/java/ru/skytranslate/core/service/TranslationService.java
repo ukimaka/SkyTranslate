@@ -13,6 +13,7 @@ import ru.skytranslate.core.prompt.LlmPrompt;
 import ru.skytranslate.core.text.MaskedText;
 import ru.skytranslate.core.text.TextMasker;
 import ru.skytranslate.core.text.TermHint;
+import ru.skytranslate.core.text.LeftoverEnglish;
 import ru.skytranslate.core.text.TermValidator;
 import ru.skytranslate.core.text.TermPretranslator;
 import ru.skytranslate.core.text.TextNormalizer;
@@ -40,7 +41,7 @@ import java.util.logging.Logger;
 public final class TranslationService {
 	private static final Logger LOG = Logger.getLogger("SkyTranslate");
 	/** Версия ключа auto-кэша: меняется при смене контракта маскирования/склонений, чтобы старые auto не подмешивались. */
-	public static final String CACHE_VERSION = "3";
+	public static final String CACHE_VERSION = "4";
 	public enum Origin { ORIGINAL, BASE, USER, LLM, PENDING }
 
 	public record Query(TranslationKind kind, String text, String itemId) {
@@ -78,7 +79,7 @@ public final class TranslationService {
 		this.llm = llm;
 		// Контракт промпта изменился (грамматика/предлоги/контекст) — старые машинные переводы
 		// не используем; ручные правки, база и глоссарий остаются. Чистим только auto-записи.
-		try { store.purgeAutoExceptVersion(CACHE_VERSION); } catch (Throwable ignored) { }
+		try { store.purgeAutoExceptVersion(CACHE_VERSION); store.purgeLegacyDeep(); } catch (Throwable ignored) { }
 		this.executor = Executors.newFixedThreadPool(2, r -> {
 			Thread t = new Thread(r, "SkyTranslate-LLM");
 			t.setDaemon(true);
@@ -125,6 +126,30 @@ public final class TranslationService {
 	}
 
 	public Result translate(TranslationKind kind, String text) { return translate(kind, text, null); }
+
+	/**
+	 * Готовый перевод без постановки в очередь LLM: USER → база → кэш. Нужен глубокому переводу,
+	 * чтобы подставить уже принятый вариант названия предмета и не расходиться с тултипом.
+	 */
+	public Result existingTranslation(TranslationKind kind, String text) {
+		String source = text == null ? "" : text;
+		if (source.isBlank() || !groupEnabled(kind)) return null;
+		try {
+			Result ready = lookupReady(base, new Query(kind, source), source);
+			if (ready != null) return ready;
+			MaskedText mask = maskFor(kind, source);
+			String llmKey = kind.id + "|v" + CACHE_VERSION + "|" + TextNormalizer.normalizeKey(mask.masked);
+			for (String ck : cacheKeysFor(kind, llmKey, mask)) {
+				StoredTranslation st = store.get(ck);
+				if (st == null || st.isUser()) continue;
+				String restored = mask.restore(st.translation());
+				if (restored != null && !(isNameKind(kind) && TextNormalizer.clean(restored).equalsIgnoreCase(TextNormalizer.clean(source)))) {
+					return new Result(restored, Origin.LLM, false, kind.id, source);
+				}
+			}
+		} catch (Throwable ignored) { }
+		return null;
+	}
 
 	/**
 	 * Батч: сначала ищем готовое (USER -> база -> LLM-кэш), остальное одним запросом отправляем в LLM.
@@ -183,7 +208,11 @@ public final class TranslationService {
 				if (restored != null) {
 					// Старый кэш мог сохранить «перевод», совпадающий с оригиналом (модель вернула
 					// английское название предмета). Для имён такой кэш не используем — пробуем заново.
-					if (!(isNameKind(q.kind()) && TextNormalizer.clean(restored).equalsIgnoreCase(TextNormalizer.clean(source)))) {
+					boolean sameName = isNameKind(q.kind()) && TextNormalizer.clean(restored).equalsIgnoreCase(TextNormalizer.clean(source));
+					// Старый кэш мог сохранить полупереведённую строку (смесь английского и русского):
+					// не показываем её как готовую, а при включённой нейросети запрашиваем заново.
+					boolean leftover = !sameName && LeftoverEnglish.isBlocking(source, restored, q.kind(), b);
+					if (!sameName && !leftover) {
 						out.add(new Result(restored, Origin.LLM, false, q.kind().id, source));
 						continue;
 					}
@@ -475,6 +504,8 @@ public final class TranslationService {
 				Map<String, String> restoredByKey = new LinkedHashMap<>();
 				Map<String, String> maskedByKey = new LinkedHashMap<>();
 				Map<String, String> invalidByKey = new LinkedHashMap<>();
+				Map<String, List<String>> leftoverByKey = new LinkedHashMap<>();
+				Set<String> blockingLeftover = new LinkedHashSet<>();
 				List<String> violated = new ArrayList<>();
 				List<TermHint> violatedHints = new ArrayList<>();
 				Set<String> violatedSeen = new LinkedHashSet<>();
@@ -499,21 +530,53 @@ public final class TranslationService {
 					}
 					restoredByKey.put(key, restored);
 					maskedByKey.put(key, translated.trim());
+					Query srcQ2 = queryByKey.get(key);
+					String srcForLeft = srcQ2 == null ? item.maskedText() : srcQ2.text();
+					List<String> left = LeftoverEnglish.find(srcForLeft, restored, item.kind(), b);
+					if (!left.isEmpty()) {
+						leftoverByKey.put(key, left);
+						if (LeftoverEnglish.isBlocking(srcForLeft, restored, item.kind(), b)) blockingLeftover.add(key);
+					}
 					for (TermHint miss : TermValidator.missing(restored, requiredByKey.getOrDefault(key, List.of()))) {
 						String v = miss.en() + " => " + miss.ru();
 						if (violatedSeen.add(v)) { violated.add(v); violatedHints.add(miss); }
 					}
 				}
-				if (!sameNameKeys.isEmpty() && attempt == 0) {
-					LOG.log(Level.INFO, "LLM left {0} name(s) in English; retrying once", sameNameKeys.size());
-					extra = "\nВАЖНО: в предыдущем ответе названия предметов/мобов/NPC остались на английском. Переведи или транслитерируй их по-русски (имена собственные — кириллицей), не оставляй английский текст, кроме KEEP-терминов и аббревиатур вроде SkyBlock. Верни JSON заново для всех id.";
+				boolean retrySame = !sameNameKeys.isEmpty();
+				boolean retryTerms = !violated.isEmpty() && retryWorthy(violatedHints);
+				boolean retryLeft = !leftoverByKey.isEmpty();
+				if (attempt == 0 && (retrySame || retryLeft || (retryTerms && invalidByKey.size() < chunk.size()))) {
+					List<String> reasons = new ArrayList<>();
+					if (retrySame) {
+						LOG.log(Level.INFO, "LLM left {0} name(s) in English; retrying once", sameNameKeys.size());
+						reasons.add("названия предметов/мобов/NPC остались на английском — переведи или транслитерируй их по-русски (имена собственные — кириллицей), не оставляй английский текст, кроме KEEP-терминов и аббревиатур вроде SkyBlock");
+					}
+					if (retryTerms) {
+						LOG.log(Level.INFO, "LLM didn''t use required terms {0}; retrying once with stricter prompt", violated);
+						reasons.add("не использованы обязательные термины: " + String.join("; ", violated) + " — используй их в правильной форме (склонение/число допустимо), не заменяй синонимами");
+					}
+					if (retryLeft) {
+						List<String> words = new ArrayList<>();
+						for (List<String> ws : leftoverByKey.values()) for (String w : ws) if (!words.contains(w)) words.add(w);
+						LOG.log(Level.INFO, "LLM left English words in translation {0}; retrying once", words);
+						reasons.add("в переводе остались английские слова: " + String.join(", ", words)
+								+ " — переведи или транслитерируй их по-русски (кроме KEEP-терминов и аббревиатур)");
+					}
+					extra = "\nВАЖНО: в предыдущем ответе " + String.join("; ", reasons) + ". Верни JSON заново для всех id.";
 					continue;
 				}
-				if (!violated.isEmpty() && attempt == 0 && retryWorthy(violatedHints) && invalidByKey.size() < chunk.size()) {
-					LOG.log(Level.INFO, "LLM didn''t use required terms {0}; retrying once with stricter prompt", violated);
-					extra = "\nВАЖНО: в предыдущем ответе не использованы обязательные термины: " + String.join("; ", violated)
-							+ ". Обязательно используй их в правильной форме (склонение/число допустимо), не заменяй синонимами. Верни JSON заново для всех id.";
-					continue;
+				// После второго ответа полупереведённые строки не сохраняем: лучше оставить оригинал,
+				// чем показывать смесь «Take ... less damage ... эндер-мобов».
+				if (!leftoverByKey.isEmpty()) {
+					for (var le : leftoverByKey.entrySet()) {
+						if (!blockingLeftover.contains(le.getKey())) {
+							LOG.log(Level.INFO, "LLM kept single proper name {0}; accepting translation", le.getValue());
+							continue;
+						}
+						invalidByKey.put(le.getKey(), "остались английские слова: " + String.join(", ", le.getValue()));
+						restoredByKey.remove(le.getKey());
+					}
+					if (!blockingLeftover.isEmpty()) LOG.log(Level.WARNING, "LLM leftover English after retry: {0}", blockingLeftover);
 				}
 				if (!violated.isEmpty()) LOG.log(Level.WARNING, "LLM term validation failed after retry: {0}", violated);
 				if (!invalidByKey.isEmpty()) LOG.log(Level.WARNING, "LLM returned no/invalid translation: {0}", invalidByKey);

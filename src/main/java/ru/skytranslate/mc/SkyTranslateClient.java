@@ -256,22 +256,30 @@ public final class SkyTranslateClient {
 	/** Есть ли сохранённый/подставленный ключ у провайдера (для подсказки поля ключа). */
 	public boolean providerHasKey(String providerId) {
 		try {
+			if ("local".equals(providerId)) return true;
 			return configManager != null && configManager.hasApiKey(providerId);
 		} catch (Throwable ignored) {
 			return false;
 		}
 	}
 
+	/** Локальному провайдеру (Ollama/LM Studio/llama.cpp) ключ не нужен. */
+	private boolean providerIsLocal(String providerId, Config.ProviderPreset p) {
+		return "local".equals(providerId) || (p != null && LlmClient.isLocal(p));
+	}
+
 	/** Строка статуса для карточки провайдера. */
 	public String providerStatus(String providerId) {
 		try {
+			Config.ProviderPreset p = config == null ? null : config.preset(providerId);
+			boolean local = providerIsLocal(providerId, p);
 			String key = configManager == null ? "" : configManager.resolveApiKey(providerId);
-			if (key == null || key.isBlank()) return "Ключ не задан";
+			if (!local && (key == null || key.isBlank())) return "Ключ не задан";
 			boolean active = config != null && config.providers != null && providerId != null && providerId.equals(config.providers.active);
-			if (!active) return "Ключ сохранён";
+			if (!active) return local ? "Локальный сервер" : "Ключ сохранён";
 			String check = providerChecks.get(providerId);
 			if (check != null && !check.isBlank()) return check;
-			return service != null ? service.statusSummary() : "Ключ сохранён";
+			return service != null ? service.statusSummary() : (local ? "Готов к проверке" : "Ключ сохранён");
 		} catch (Throwable t) {
 			return "Ключ не задан";
 		}
@@ -284,8 +292,9 @@ public final class SkyTranslateClient {
 	public void checkProvider(String providerId, Consumer<String> callback) {
 		Config.ProviderPreset p = config == null ? null : config.preset(providerId);
 		Config.ProviderPreset copy = p == null ? new Config.ProviderPreset("", "", "") : new Config.ProviderPreset(p.baseUrl, p.model, p.apiKey);
+		boolean local = providerIsLocal(providerId, copy);
 		String key = configManager == null ? "" : configManager.resolveApiKey(providerId);
-		if (key == null || key.isBlank()) {
+		if (!local && (key == null || key.isBlank())) {
 			String msg = "Ключ API не задан";
 			providerChecks.put(providerId == null ? "" : providerId, msg);
 			if (callback != null) callback.accept(msg);

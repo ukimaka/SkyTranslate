@@ -769,8 +769,9 @@ public final class ComponentTranslator {
 		}
 		for (int r = 0; r < R; r++) {
 			int a = cut[r], b = cut[r + 1];
-			int cs = a == 0 ? tStart : tw.get(a)[0];
-			int ce = b == W ? tEnd : tw.get(b)[0];
+			// a/b могут быть 0 или W (пустой цветовой блок при W < R) — не выходим за границы tw.
+			int cs = a <= 0 ? tStart : (a >= W ? tEnd : tw.get(a)[0]);
+			int ce = b <= 0 ? tStart : (b >= W ? tEnd : tw.get(b)[0]);
 			if (ce <= cs) continue;
 			Style s = runs.get(r).style();
 			for (int k = cs; k < ce; k++) result[k] = s;

@@ -101,6 +101,9 @@ public final class TooltipTranslator {
 			List<String> plainLines = new ArrayList<>(lines.size());
 			for (Component c : lines) plainLines.add(c == null ? "" : TextNormalizer.clean(c.getString()));
 			boolean protectLoadoutName = LoadoutTooltip.isLoadoutIcon(namePlain, plainLines, onLoadoutScreen);
+			// Позиции soulbound-строк: после них добавим пустую строку перед редкостью.
+			List<Integer> soulboundAfter = new ArrayList<>();
+			for (int i = 0; i < plainLines.size(); i++) if (LorePipeline.isSoulboundLine(plainLines.get(i))) soulboundAfter.add(i);
 			List<Unit> units = new ArrayList<>();
 			List<Integer> paraIdx = new ArrayList<>();
 			List<String> paraText = new ArrayList<>();
@@ -239,7 +242,7 @@ public final class TooltipTranslator {
 				}
 			}
 			flush.run();
-			if (units.isEmpty()) return;
+			if (units.isEmpty()) { insertSoulboundSpacing(lines, soulboundAfter); return; }
 
 			List<TranslationService.Query> queries = new ArrayList<>();
 			for (Unit u : units) queries.add(new TranslationService.Query(u.kind, u.text, itemId));
@@ -292,9 +295,32 @@ public final class TooltipTranslator {
 					SkyTranslateMod.LOGGER.warn("Tooltip unit rebuild failed: {}", t.toString(), t);
 				}
 			}
+			insertSoulboundSpacing(lines, soulboundAfter);
 		} catch (Throwable t) {
 			if (rethrowForTests) throw new RuntimeException(t);
 			SkyTranslateMod.LOGGER.warn("Tooltip translation failed: {}", t.toString(), t);
+		}
+	}
+
+	/**
+	 * Добавить пустую строку после soulbound-строки (если следующая строка не пустая).
+	 * У редкости «ОБЫЧНЫЙ / ЭПИЧЕСКИЙ / ЛЕГЕНДАРНЫЙ» буква «Й» с краткой сверху иначе визуально
+	 * касается строки «* Привязано к кооперативу *» / «* Привязан к душе *». Только для предметов
+	 * с эффектом привязки; вставка идёт после всех переводов, поэтому индексы unit'ов не ломаются.
+	 */
+	private static void insertSoulboundSpacing(List<Component> lines, List<Integer> soulboundAfter) {
+		if (lines == null || soulboundAfter == null || soulboundAfter.isEmpty()) return;
+		for (int k = soulboundAfter.size() - 1; k >= 0; k--) {
+			int i = soulboundAfter.get(k);
+			if (i < 0 || i >= lines.size() - 1) continue;
+			Component next = lines.get(i + 1);
+			String nextText = next == null ? "" : TextNormalizer.clean(next.getString());
+			if (nextText.isBlank()) continue;
+			try {
+				lines.add(i + 1, Component.empty());
+			} catch (Throwable ignored) {
+				// Неизменяемый список (нестандартный рендерер) — просто пропускаем отступ.
+			}
 		}
 	}
 
@@ -304,7 +330,16 @@ public final class TooltipTranslator {
 			if (translated == null || translated.isBlank()) return false;
 			Component orig = lines.get(idx);
 			if (orig == null || translated.equals(orig.getString())) return false;
-			Component rebuilt = ComponentTranslator.rebuild(orig, translated, false, null);
+			Component rebuilt;
+			try {
+				rebuilt = ComponentTranslator.rebuild(orig, translated, false, null);
+			} catch (Throwable styleError) {
+				if (rethrowForTests) throw styleError;
+				// Ошибка сопоставления стилей не должна оставлять строку английской: показываем перевод
+				// с базовым стилем оригинала (цвет/курсив), пусть и без идеальной раскраски.
+				SkyTranslateMod.LOGGER.warn("Tooltip style rebuild failed ({}), using base style: {}", label, styleError.toString());
+				rebuilt = Component.literal(translated).withStyle(orig.getStyle());
+			}
 			if (rebuilt == null) return false;
 			lines.set(idx, rebuilt);
 			return true;

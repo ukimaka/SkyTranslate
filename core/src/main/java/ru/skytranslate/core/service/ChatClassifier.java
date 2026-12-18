@@ -16,7 +16,12 @@ public final class ChatClassifier {
 	private static final Pattern NPC = Pattern.compile("^\\[(NPC|BOSS)]\\s+([^:]{1,64}):\\s?(.*)$");
 	private static final Pattern OBJECTIVE = Pattern.compile("^(?:New\\s+)?Objective:\\s*(.*)$", Pattern.CASE_INSENSITIVE);
 	private static final Pattern CHANNEL = Pattern.compile("^(Guild|Party|Co-op|Coop|Officer|All|From|To|Friend|Friends|Msg|Whisper|Reply|PM|DMs?)\\s*>\\s*(.*)$", Pattern.CASE_INSENSITIVE);
-	private static final Pattern RANKED = Pattern.compile("^\\[([^\\]]{1,28})\\]\\s+([A-Za-z0-9_]{2,16}):\\s?(.*)$");
+	/** Hypixel: [уровень] [символ] [ранг] Ник: сообщение; ранг/символ могут отсутствовать. */
+	private static final Pattern RANKED = Pattern.compile("^(?:\\[\\d{1,4}\\]\\s*)?(?:[^\\x00-\\x7F]+\\s*)?\\[([^\\]]{1,28})\\]\\s+(?:[^\\x00-\\x7F]+\\s*)?([A-Za-z0-9_]{2,16}):\\s?(.*)$");
+	/** [286] Ник: сообщение — без ранга/символа. */
+	private static final Pattern LEVEL_NAME = Pattern.compile("^(?:\\[\\d{1,4}\\]\\s*)(?:[^\\x00-\\x7F]+\\s*)?([A-Za-z0-9_]{2,16}):\\s?(.*)$");
+	/** Личные сообщения: From/To [ранг] Ник: текст. */
+	private static final Pattern PRIVATE_MSG = Pattern.compile("^(From|To|Msg|Whisper|PM|DM)\\s+(?:\\[[^\\]]{1,28}\\]\\s+)?([A-Za-z0-9_]{2,16}):\\s?(.*)$");
 	private static final Pattern SIMPLE_NAME = Pattern.compile("^([A-Za-z0-9_]{2,16}):\\s?(.*)$");
 	/** Анонсы входа игроков в лобби: не переводим и не тратим на них LLM-токены. */
 	private static final Pattern LOBBY_JOIN = Pattern.compile("(?i)(?:^|[\\s>])(?:slid into|joined|entered) the lobby!\\s*[<\\s]*$");
@@ -73,6 +78,16 @@ public final class ChatClassifier {
 		if (m.matches() && !isSystemPrefix(m.group(1))) {
 			String prefix = s.substring(0, s.length() - m.group(3).length());
 			return new Parts(ChatKind.PLAYER, prefix, m.group(3), "", "RANKED");
+		}
+		m = LEVEL_NAME.matcher(s);
+		if (m.matches() && !isSystemPrefix(m.group(1))) {
+			String prefix = s.substring(0, s.length() - m.group(2).length());
+			return new Parts(ChatKind.PLAYER, prefix, m.group(2), "", "LEVEL_NAME");
+		}
+		m = PRIVATE_MSG.matcher(s);
+		if (m.matches()) {
+			String prefix = s.substring(0, s.length() - m.group(3).length());
+			return new Parts(ChatKind.PLAYER, prefix, m.group(3), "", "PRIVATE");
 		}
 		// Гильдия/пати без ">": "[Guild] Name: ..." и т.п. — не трогаем системные [SkyBlock].
 		m = SIMPLE_NAME.matcher(s);

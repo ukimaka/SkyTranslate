@@ -34,7 +34,7 @@ public final class ConfigManager {
 		}
 		if (config == null) {
 			config = new Config();
-			config.schema = 1;
+			config.schema = 2;
 			if (config.providers != null) config.providers.ensureDefaults();
 		} else {
 			boolean oldSchema = config.schema < 1;
@@ -106,8 +106,9 @@ public final class ConfigManager {
 		} catch (Throwable ignored) { }
 	}
 
-	/** Есть ли хоть какой-то ключ у провайдера (поле, env или legacy-файл). */
+	/** Есть ли хоть какой-то ключ у провайдера (поле, env или legacy-файл); локальному серверу ключ не нужен. */
 	public boolean hasApiKey(String providerId) {
+		if ("local".equals(providerId)) return true;
 		return !resolveApiKey(providerId).isBlank();
 	}
 

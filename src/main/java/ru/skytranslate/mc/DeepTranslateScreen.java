@@ -89,9 +89,9 @@ public final class DeepTranslateScreen extends Screen {
 		try {
 			MessageDigest md = MessageDigest.getInstance("SHA-256");
 			byte[] d = md.digest(src.getBytes(StandardCharsets.UTF_8));
-			return "deep|" + HexFormat.of().formatHex(d, 0, 16);
+			return "deep:v2:" + HexFormat.of().formatHex(d, 0, 16);
 		} catch (Exception e) {
-			return "deep|" + Integer.toHexString(src.hashCode());
+			return "deep:v2:" + Integer.toHexString(src.hashCode());
 		}
 	}
 
@@ -149,8 +149,30 @@ public final class DeepTranslateScreen extends Screen {
 				StringBuilder srcAll = new StringBuilder(name == null ? "" : name).append('\n');
 				if (lore != null) for (String l : lore) srcAll.append(l == null ? "" : l).append('\n');
 				var hints = client.base() == null ? java.util.List.<ru.skytranslate.core.text.TermHint>of() : client.base().findTermHints(srcAll.toString());
-				String userPrompt = isChat ? DeepPrompt.userChat(name, wikiCtx, hints) : DeepPrompt.user(name, lore, wikiCtx, hints);
+				String acceptedName = null;
+				if (!isChat && name != null && !name.isBlank()) {
+					try {
+						var old = client.service().existingTranslation(ru.skytranslate.core.service.TranslationKind.ITEM_NAME, name);
+						if (old != null && old.translated() && old.text() != null && !old.text().isBlank()
+								&& !old.text().equalsIgnoreCase(name) && old.text().codePoints().anyMatch(cp -> cp >= 0x0400 && cp <= 0x04FF)) {
+							acceptedName = old.text();
+						}
+					} catch (Throwable ignored) { }
+				}
+				String userPrompt = isChat ? DeepPrompt.userChat(name, wikiCtx, hints) : DeepPrompt.user(name, lore, wikiCtx, hints, acceptedName);
 				cr = client.service().llm().complete(DeepPrompt.system(), userPrompt, 1100);
+				// Название в первой строке ПЕРЕВОДА должно совпасть с уже принятым переводом тултипа;
+				// если модель всё равно написала другой вариант — один раз повторяем с жёстким напоминанием.
+				if (cr.ok() && !isChat && acceptedName != null && !DeepPrompt.acceptedNameUsed(cr.text(), acceptedName)) {
+					try {
+						String strict = userPrompt + "\n\nВАЖНО: в предыдущем ответе первая строка ПЕРЕВОДА не совпала с принятым названием. Напиши в первой строке ПЕРЕВОДА дословно «" + acceptedName + "» и используй только этот вариант в тексте и в ТЕРМИНАХ.";
+						LlmClient.CompletionResult again = client.service().llm().complete(DeepPrompt.system(), strict, 1100);
+						if (again != null) {
+							client.store().addUsage(1, again.promptTokens(), again.completionTokens());
+							if (again.ok()) cr = again;
+						}
+					} catch (Throwable ignored) { }
+				}
 			} catch (Throwable e) {
 				cr = new LlmClient.CompletionResult(false, "", 0, 0, "Ошибка: " + e.getMessage(), 0);
 			}

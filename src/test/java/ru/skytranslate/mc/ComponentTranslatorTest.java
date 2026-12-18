@@ -99,6 +99,22 @@ class ComponentTranslatorTest {
 	}
 
 	@Test
+	void rebuildDoesNotFailWhenColorRunsOutnumberWords() {
+		// Регрессия: IndexOutOfBoundsException в fillGapByRuns, из-за которой первая строка абзаца
+		// (например, «Take 29.4% less damage from …») оставалась английской.
+		Component orig = Component.empty()
+				.append(Component.literal("Take ").withStyle(color(ChatFormatting.GRAY)))
+				.append(Component.literal("29.4%").withStyle(color(ChatFormatting.GREEN)))
+				.append(Component.literal(" less damage ").withStyle(color(ChatFormatting.GRAY)))
+				.append(Component.literal("from ").withStyle(color(ChatFormatting.RED)))
+				.append(Component.literal("X").withStyle(color(ChatFormatting.AQUA)));
+		Component out = assertDoesNotThrow(() -> ComponentTranslator.rebuild(orig, "Получаемый 29.4% урон X", false, null));
+		assertNotNull(out);
+		assertEquals("Получаемый 29.4% урон X", out.getString());
+		assertTrue(out.getString().contains("урон"), "перевод не должен теряться");
+	}
+
+	@Test
 	void sidebarLeadingSpacesAndParagraphIndentSurvive() {
 		Component ends = Component.literal(" Ends In: 28h");
 		Component out = ComponentTranslator.rebuild(ends, "Окончание через: 28 ч", false, null);

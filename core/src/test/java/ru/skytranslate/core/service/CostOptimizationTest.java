@@ -119,7 +119,8 @@ class CostOptimizationTest {
 		String withoutHints = LlmPrompt.systemPrompt(b);
 		assertFalse(withoutHints.contains("Глоссарий"), "полный глоссарий не должен уходить в каждый запрос");
 		assertFalse(withoutHints.contains("Магическое везение"));
-		assertTrue(withoutHints.length() < 2200, "системный промпт должен быть компактным: " + withoutHints.length());
+		// + правила простого языка и склонения терминов в alpha 0.2; промпт остаётся компактным (~650 токенов).
+		assertTrue(withoutHints.length() < 2500, "системный промпт должен быть компактным: " + withoutHints.length());
 		var hints = b.findTermHints("Use Magic Find near Kuudra's Dragons");
 		assertTrue(hints.stream().anyMatch(h -> h.en().equals("magic find")), "термин должен попасть в подсказки: " + hints);
 		assertTrue(hints.stream().anyMatch(h -> h.en().equals("kuudra")), "притяжательное Kuudra's должно находиться: " + hints);
@@ -146,8 +147,22 @@ class CostOptimizationTest {
 		assertFalse(full.contains("безлично или императивом"), "старая формулировка, разрешавшая «Умножь», убрана");
 		assertTrue(full.contains("наковальн") && full.contains("на 30%") && full.contains("не «в 30%»"),
 				"правила «в/на» и процентов должны быть в промпте");
+		assertTrue(full.contains("просто и понятно") && full.contains("развёртываемый") && full.contains("рысканье"),
+				"запрет заумных слов и канцеляризмов");
+		assertTrue(full.contains("согласуй их падеж") && full.contains("Удачи охотника"),
+				"предпереведённые термины можно склонять по контексту");
 		String deep = ru.skytranslate.core.prompt.DeepPrompt.system();
 		assertTrue(deep.contains("3-м лице") && deep.contains("наковальн") && deep.contains("на 30%"));
+		assertTrue(deep.contains("просто и понятно") && deep.contains("рысканье") && deep.contains("развёртываемый"));
+		assertTrue(deep.contains("согласованы") && deep.contains("Уже принятый перевод названия")
+				&& deep.contains("Не оставляй в ПЕРЕВОДЕ английские"), "согласованность названия и терминов в глубоком переводе");
+		String hint = ru.skytranslate.core.prompt.DeepPrompt.user("Plasmaflux Power Orb", java.util.List.of("Orb Buff: Plasmaflux"), "", java.util.List.of(), "Сфера силы плазменного потока");
+		assertTrue(hint.contains("Уже принятый перевод названия: Сфера силы плазменного потока"), hint);
+		String good = "ПЕРЕВОД:\nСфера силы плазменного потока\nСпособность: Активировать ПКМ\n\nТЕРМИНЫ:\n- Power Orb — Сфера силы плазменного потока\n";
+		assertTrue(ru.skytranslate.core.prompt.DeepPrompt.acceptedNameUsed(good, "Сфера силы плазменного потока"));
+		String bad = "ПЕРЕВОД:\nСфера силы Plasmaflux\nСпособность: Активировать ПКМ\n\nТЕРМИНЫ:\n- Power Orb — Сфера силы\n";
+		assertFalse(ru.skytranslate.core.prompt.DeepPrompt.acceptedNameUsed(bad, "Сфера силы плазменного потока"));
+		assertTrue(ru.skytranslate.core.prompt.DeepPrompt.acceptedNameUsed(bad, ""));
 	}
 
 	@Test

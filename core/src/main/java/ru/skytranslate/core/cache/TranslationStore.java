@@ -392,6 +392,21 @@ public final class TranslationStore implements AutoCloseable {
 		return out;
 	}
 
+	/** Удалить старый кэш глубокого перевода (ключи deep|...); новый формат — deep:v2:.... */
+	public synchronized int purgeLegacyDeep() {
+		int n = 0;
+		try (Statement st = conn.createStatement()) {
+			n = st.executeUpdate("DELETE FROM translations WHERE source='LLM' AND kind='deep' AND cache_key NOT LIKE 'deep:v2:%'");
+		} catch (SQLException e) {
+			return 0;
+		}
+		if (n > 0) memory.entrySet().removeIf(e -> {
+			StoredTranslation t = e.getValue();
+			return t != null && !t.isUser() && "deep".equals(t.kind()) && t.cacheKey() != null && !t.cacheKey().startsWith("deep:v2:");
+		});
+		return n;
+	}
+
 	/** Удалить auto-переводы старых версий ключа (после смены контракта промпта); ручные правки не трогаются. */
 	public synchronized int purgeAutoExceptVersion(String version) {
 		String keep = "|v" + version + "|";

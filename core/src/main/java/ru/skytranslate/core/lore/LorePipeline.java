@@ -37,6 +37,13 @@ public final class LorePipeline {
 		return ABILITY_HEADER.matcher(s).matches();
 	}
 
+	private static final Pattern SOULBOUND_LINE = Pattern.compile("(?i)^\\s*\\*+\\s*(?:co-?op\\s+)?soulbound\\s*\\*+\\s*$");
+
+	/** Строка «* Soulbound *» / «* Co-op Soulbound *»: после неё добавляем пустую строку, чтобы «Й» редкости не касалась её. */
+	public static boolean isSoulboundLine(String plain) {
+		return plain != null && SOULBOUND_LINE.matcher(plain).matches();
+	}
+
 	/**
 	 * Строка-список зачарований: «Sharpness V» или «Flowstate III, Compact IX, Cleave V».
 	 * Нужна для строк, которые добавляют другие моды (SkyHanni enchant parsing): они не входят

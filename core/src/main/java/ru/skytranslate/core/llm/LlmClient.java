@@ -46,7 +46,20 @@ public final class LlmClient {
 		return p != null && p.baseUrl != null && p.baseUrl.toLowerCase(java.util.Locale.ROOT).contains("deepseek");
 	}
 
+	/** Локальный OpenAI-совместимый сервер (Ollama/LM Studio/llama.cpp): ключ не требуется. */
+	public static boolean isLocalUrl(String url) {
+		if (url == null) return false;
+		String u = url.toLowerCase(java.util.Locale.ROOT);
+		return u.contains("127.0.0.1") || u.contains("localhost") || u.contains("[::1]") || u.contains("0.0.0.0");
+	}
+
+	public static boolean isLocal(Config.ProviderPreset p) {
+		return p != null && isLocalUrl(p.baseUrl);
+	}
+
 	public boolean isConfigured() {
+		Config.ProviderPreset p = preset();
+		if (isLocal(p)) return p.baseUrl != null && !p.baseUrl.isBlank();
 		String key = apiKeySupplier.get();
 		return key != null && !key.isBlank();
 	}
@@ -67,18 +80,20 @@ public final class LlmClient {
 	 * пробный запрос к /chat/completions. Ключ не попадает в сообщения об ошибках.
 	 */
 	public String checkConnection(Config.ProviderPreset provider, String key) {
-		if (key == null || key.isBlank()) return "Ключ API не задан";
 		if (provider == null) return "Провайдер не выбран";
+		boolean local = isLocal(provider);
+		if (!local && (key == null || key.isBlank())) return "Ключ API не задан";
 		try {
 			String base = cleanBase(provider.baseUrl);
 			if (base.isEmpty()) return "Не указан адрес API";
 			String modelsUrl = base.endsWith("/chat/completions") ? base.substring(0, base.length() - "/chat/completions".length()) + "/models" : base + "/models";
-			HttpRequest req = HttpRequest.newBuilder(URI.create(modelsUrl))
+			HttpRequest.Builder rb = HttpRequest.newBuilder(URI.create(modelsUrl))
 					.timeout(Duration.ofSeconds(15))
-					.header("Authorization", "Bearer " + key)
 					.header("Accept", "application/json")
 					.header("User-Agent", "SkyTranslate/0.1")
-					.GET().build();
+					.GET();
+			if (key != null && !key.isBlank()) rb.header("Authorization", "Bearer " + key);
+			HttpRequest req = rb.build();
 			HttpResponse<String> resp = http.send(req, HttpResponse.BodyHandlers.ofString(StandardCharsets.UTF_8));
 			if (resp.statusCode() / 100 == 2) {
 				java.util.List<String> ids = new java.util.ArrayList<>();
@@ -101,14 +116,14 @@ public final class LlmClient {
 				String mdl = provider.model == null ? "" : provider.model.trim();
 				if (mdl.isEmpty()) return "Не указана модель";
 				String payload = "{\"model\":\"" + mdl.replace("\\", "\\\\").replace("\"", "\\\"") + "\",\"messages\":[{\"role\":\"user\",\"content\":\"ping\"}],\"max_tokens\":1,\"stream\":false}";
-				HttpRequest probe = HttpRequest.newBuilder(URI.create(endpoint(provider)))
+				HttpRequest.Builder pb = HttpRequest.newBuilder(URI.create(endpoint(provider)))
 						.timeout(Duration.ofSeconds(20))
 						.header("Content-Type", "application/json")
-						.header("Authorization", "Bearer " + key)
 						.header("Accept", "application/json")
 						.header("User-Agent", "SkyTranslate/0.1")
-						.POST(HttpRequest.BodyPublishers.ofString(payload, StandardCharsets.UTF_8))
-						.build();
+						.POST(HttpRequest.BodyPublishers.ofString(payload, StandardCharsets.UTF_8));
+				if (key != null && !key.isBlank()) pb.header("Authorization", "Bearer " + key);
+				HttpRequest probe = pb.build();
 				HttpResponse<String> pr = http.send(probe, HttpResponse.BodyHandlers.ofString(StandardCharsets.UTF_8));
 				if (pr.statusCode() / 100 == 2) return "Подключение работает: модель отвечает";
 				return userError(pr.statusCode(), pr.body());
@@ -143,8 +158,8 @@ public final class LlmClient {
 	public LlmBatchResult translate(List<LlmItem> items, String context, String systemPrompt) {
 		if (items.isEmpty()) return new LlmBatchResult(true, Map.of(), 0, 0, "", 200);
 		String key = apiKeySupplier.get();
-		if (key == null || key.isBlank()) return LlmBatchResult.error("Ключ API не задан", 0);
 		Config.ProviderPreset preset = preset();
+		if ((key == null || key.isBlank()) && !isLocal(preset)) return LlmBatchResult.error("Ключ API не задан", 0);
 		String ep = endpoint(preset);
 		if (ep.isEmpty()) return LlmBatchResult.error("Не указан адрес API", 0);
 		String userJson = buildUserJson(items, context);
@@ -153,14 +168,14 @@ public final class LlmClient {
 		int lastStatus = 0;
 		for (int attempt = 0; attempt < 2; attempt++) {
 			try {
-				HttpRequest req = HttpRequest.newBuilder(URI.create(ep))
+				HttpRequest.Builder rb = HttpRequest.newBuilder(URI.create(ep))
 						.timeout(Duration.ofSeconds(Math.max(5, config.provider.timeoutSeconds)))
 						.header("Content-Type", "application/json")
-						.header("Authorization", "Bearer " + key)
 						.header("Accept", "application/json")
 						.header("User-Agent", "SkyTranslate/0.1")
-						.POST(HttpRequest.BodyPublishers.ofString(payload, StandardCharsets.UTF_8))
-						.build();
+						.POST(HttpRequest.BodyPublishers.ofString(payload, StandardCharsets.UTF_8));
+				if (key != null && !key.isBlank()) rb.header("Authorization", "Bearer " + key);
+				HttpRequest req = rb.build();
 				HttpResponse<String> resp = http.send(req, HttpResponse.BodyHandlers.ofString(StandardCharsets.UTF_8));
 				lastStatus = resp.statusCode();
 				String body = resp.body() == null ? "" : resp.body();
@@ -198,8 +213,8 @@ public final class LlmClient {
 	/** Один обычный запрос к модели (без JSON-контракта). Блокирующий; только из фонового потока. */
 	public CompletionResult complete(String systemPrompt, String userPrompt, int maxTokens) {
 		String key = apiKeySupplier.get();
-		if (key == null || key.isBlank()) return new CompletionResult(false, "", 0, 0, "Ключ API не задан", 0);
 		Config.ProviderPreset preset = preset();
+		if ((key == null || key.isBlank()) && !isLocal(preset)) return new CompletionResult(false, "", 0, 0, "Ключ API не задан", 0);
 		String ep = endpoint(preset);
 		if (ep.isEmpty()) return new CompletionResult(false, "", 0, 0, "Не указан адрес API", 0);
 		String payload = buildPlainPayload(systemPrompt, userPrompt, maxTokens, preset);
@@ -207,14 +222,14 @@ public final class LlmClient {
 		int lastStatus = 0;
 		for (int attempt = 0; attempt < 2; attempt++) {
 			try {
-				HttpRequest req = HttpRequest.newBuilder(URI.create(ep))
+				HttpRequest.Builder rb = HttpRequest.newBuilder(URI.create(ep))
 						.timeout(Duration.ofSeconds(Math.max(10, config.provider.timeoutSeconds)))
 						.header("Content-Type", "application/json")
-						.header("Authorization", "Bearer " + key)
 						.header("Accept", "application/json")
 						.header("User-Agent", "SkyTranslate/0.1")
-						.POST(HttpRequest.BodyPublishers.ofString(payload, StandardCharsets.UTF_8))
-						.build();
+						.POST(HttpRequest.BodyPublishers.ofString(payload, StandardCharsets.UTF_8));
+				if (key != null && !key.isBlank()) rb.header("Authorization", "Bearer " + key);
+				HttpRequest req = rb.build();
 				HttpResponse<String> resp = http.send(req, HttpResponse.BodyHandlers.ofString(StandardCharsets.UTF_8));
 				lastStatus = resp.statusCode();
 				String body = resp.body() == null ? "" : resp.body();

@@ -50,7 +50,7 @@ public final class ConfigScreen extends Screen {
 	private static final String[] CATEGORIES = {
 			"Основное", "Группы перевода", "Нейросеть", "Кэш", "Дополнительно", "О моде"
 	};
-	private static final String[] PROVIDER_IDS = {"gemini", "grok", "chatgpt", "deepseek", "openrouter", "custom"};
+	private static final String[] PROVIDER_IDS = {"gemini", "grok", "chatgpt", "deepseek", "openrouter", "local", "custom"};
 	private static final String[] GROUP_IDS = {"items", "chat", "entities", "other"};
 
 	// Типы карточек
@@ -738,7 +738,8 @@ public final class ConfigScreen extends Screen {
 				tc("Имена мобов", "", () -> cfg.groups.mobs, v -> cfg.groups.mobs = v),
 				tc("Имена NPC", "", () -> cfg.groups.npcs, v -> cfg.groups.npcs = v));
 		group("other", "Другое",
-				tc("Переводить меню других модов", "В том числе Custom Scoreboard.", () -> cfg.groups.otherModsMenus, v -> cfg.groups.otherModsMenus = v),
+				tc("Переводить меню других модов", "В том числе компактный список SkyblockAddons.", () -> cfg.groups.otherModsMenus, v -> cfg.groups.otherModsMenus = v),
+				tc("Custom Scoreboard", "Переводить строки scoreboard этого мода.", () -> cfg.groups.customScoreboard, v -> cfg.groups.customScoreboard = v),
 				tc("Названия контейнеров меню", "", () -> cfg.groups.containerTitles, v -> cfg.groups.containerTitles = v),
 				tc("Босс-бар", "", () -> cfg.groups.bossBar, v -> cfg.groups.bossBar = v),
 				tc("Таблички", "Текст игрока не переводится.", () -> cfg.groups.signs, v -> cfg.groups.signs = v),
@@ -763,6 +764,7 @@ public final class ConfigScreen extends Screen {
 		accordion("providers", "Провайдеры");
 		if (accOpen("providers")) {
 			for (String id : PROVIDER_IDS) buildProviderCard(id);
+			info("Локальная нейросеть", "Ollama, LM Studio или llama.cpp: http://127.0.0.1:11434/v1, модель qwen3.5:9b; ключ не нужен. Для Ollama: ollama pull qwen3.5:9b, затем ollama serve.");
 		}
 
 		accordion("deep", "Глубокая настройка");
@@ -827,6 +829,7 @@ public final class ConfigScreen extends Screen {
 			case "chatgpt" -> "ChatGPT";
 			case "deepseek" -> "DeepSeek";
 			case "openrouter" -> "OpenRouter";
+			case "local" -> "Локальная нейросеть (Ollama)";
 			case "custom" -> "Совместимый с OpenAI";
 			default -> id == null ? "Провайдер" : id;
 		};
@@ -839,6 +842,7 @@ public final class ConfigScreen extends Screen {
 			case "chatgpt" -> "ChatGPT";
 			case "deepseek" -> "DeepSeek";
 			case "openrouter" -> "OpenRouter";
+			case "local" -> "Локальная";
 			case "custom" -> "Совместимый с OpenAI";
 			default -> id == null ? "провайдер" : id;
 		};
@@ -874,10 +878,12 @@ public final class ConfigScreen extends Screen {
 				Config.ProviderPreset q = cfg.preset(id);
 				if (q != null) q.model = v == null ? "" : v.trim();
 			});
-			c.provKey = createField(256, "", "", 16, v -> {
-				Config.ProviderPreset q = cfg.preset(id);
-				if (q != null && v != null && !v.isBlank()) q.apiKey = v.trim();
-			});
+			if (!"local".equals(id)) {
+				c.provKey = createField(256, "", "", 16, v -> {
+					Config.ProviderPreset q = cfg.preset(id);
+					if (q != null && v != null && !v.isBlank()) q.apiKey = v.trim();
+				});
+			}
 		}
 		c.statusText = providerStatusDisplay(id);
 		cards.add(c);
@@ -892,9 +898,9 @@ public final class ConfigScreen extends Screen {
 		}
 		try {
 			String s = client.providerStatus(id);
-			return s == null || s.isBlank() ? "Ключ не задан" : s;
+			return s == null || s.isBlank() ? ("local".equals(id) ? "Сервер не проверен" : "Ключ не задан") : s;
 		} catch (Throwable t) {
-			return "Ключ не задан";
+			return "local".equals(id) ? "Сервер не проверен" : "Ключ не задан";
 		}
 	}
 
@@ -1554,23 +1560,26 @@ public final class ConfigScreen extends Screen {
 		int fieldX = c.x + 86;
 		int fieldW = Math.max(80, c.w - 86 - 12);
 		int bodyTop = y + 26;
-		StyledEditBox[] boxes = {c.provUrl, c.provModel, c.provKey};
+		boolean local = "local".equals(c.providerId);
+		StyledEditBox[] boxes = local ? new StyledEditBox[]{c.provUrl, c.provModel} : new StyledEditBox[]{c.provUrl, c.provModel, c.provKey};
 		for (int i = 0; i < boxes.length; i++) {
 			StyledEditBox b = boxes[i];
 			if (b != null) placeField(b, fieldX, bodyTop + i * 24, fieldW, 16);
 		}
-		int buttonsTop = bodyTop + 3 * 24 + 6;
+		int buttonsTop = bodyTop + boxes.length * 24 + 6;
 		String id = c.providerId;
 		boolean isActive = id != null && id.equals(activeProviderId());
 		c.buttons.add(new Btn("Проверить", 1, () -> startProviderCheck(id)));
-		c.buttons.add(new Btn("Очистить ключ", 3, () -> confirm("Очистить ключ API", "Удалить сохранённый ключ API для «" + providerShortTitle(id) + "»? Ключ можно ввести заново.", () -> {
-			Config.ProviderPreset q = cfg.preset(id);
-			if (q != null) q.apiKey = "";
-			providerFlash.remove(id);
-			providerFlashUntil.remove(id);
-			save();
-			setFlash("Ключ API очищен.");
-		}, null)));
+		if (!local) {
+			c.buttons.add(new Btn("Очистить ключ", 3, () -> confirm("Очистить ключ API", "Удалить сохранённый ключ API для «" + providerShortTitle(id) + "»? Ключ можно ввести заново.", () -> {
+				Config.ProviderPreset q = cfg.preset(id);
+				if (q != null) q.apiKey = "";
+				providerFlash.remove(id);
+				providerFlashUntil.remove(id);
+				save();
+				setFlash("Ключ API очищен.");
+			}, null)));
+		}
 		if (isActive) c.buttons.add(new Btn("Выбран", 2, () -> { }));
 		else c.buttons.add(new Btn("Использовать", 2, () -> setActiveProvider(id)));
 
@@ -1985,15 +1994,16 @@ public final class ConfigScreen extends Screen {
 		if (!c.providerExpanded) return;
 		g.fill(c.x + 10, c.y + 20, c.x + c.w - 10, c.y + 21, 0xFF404040);
 		int bodyTop = c.y + 26;
-		String[] labels = {"Адрес API", "Модель", "Ключ API"};
-		for (int i = 0; i < 3; i++) {
+		boolean local = "local".equals(c.providerId);
+		String[] labels = local ? new String[]{"Адрес API", "Модель"} : new String[]{"Адрес API", "Модель", "Ключ API"};
+		for (int i = 0; i < labels.length; i++) {
 			g.text(font, labels[i], c.x + 12, bodyTop + i * 24 + 4, 0xFFC0C0C0, false);
 		}
 		for (Btn b : c.buttons) {
 			boolean hov = inWell && inRect(mouseX, mouseY, b.x, b.y, b.w, b.h);
 			UiDraw.classicButton(g, font, b.x, b.y, b.w, b.h, b.label, hov);
 		}
-		String st = c.statusText == null || c.statusText.isBlank() ? "Ключ не задан" : c.statusText;
+		String st = c.statusText == null || c.statusText.isBlank() ? (local ? "Сервер не проверен" : "Ключ не задан") : c.statusText;
 		List<String> sl = wrapText("Статус: " + st, c.w - 24);
 		if (sl.size() > 2) {
 			sl = new ArrayList<>(sl.subList(0, 2));

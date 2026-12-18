@@ -41,6 +41,16 @@ class LorePipelineTest {
 	}
 
 	@Test
+	void detectsSoulboundMarkers() {
+		assertTrue(LorePipeline.isSoulboundLine("* Co-op Soulbound *"));
+		assertTrue(LorePipeline.isSoulboundLine("* Soulbound *"));
+		assertTrue(LorePipeline.isSoulboundLine("* Coop Soulbound *"));
+		assertFalse(LorePipeline.isSoulboundLine("* Co-op Soulbound"));
+		assertFalse(LorePipeline.isSoulboundLine("Soulbound item"));
+		assertFalse(LorePipeline.isSoulboundLine(null));
+	}
+
+	@Test
 	void detectsEnchantmentListsIncludingModAddedLines() {
 		assertTrue(LorePipeline.isEnchantmentLine("Sharpness V"));
 		assertTrue(LorePipeline.isEnchantmentLine("Flowstate III, Compact IX, Cleave V"));
