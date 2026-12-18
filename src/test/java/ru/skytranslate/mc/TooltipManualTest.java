@@ -462,4 +462,78 @@ class TooltipManualTest {
 			assertEquals("Текущее имя: Hunting", rename.get(1).getString(), "пользовательское имя в строке Current Name сохраняется");
 		}
 	}
+	@Test
+	void tooltipUsesStyleMarkupEndToEnd(@TempDir Path dir) throws Exception {
+		HttpServer server = HttpServer.create(new InetSocketAddress("127.0.0.1", 0), 0);
+		server.createContext("/chat/completions", ex -> {
+			try {
+				String body = new String(ex.getRequestBody().readAllBytes(), StandardCharsets.UTF_8);
+				JsonObject req = JsonParser.parseString(body).getAsJsonObject();
+				String user = req.getAsJsonArray("messages").get(1).getAsJsonObject().get("content").getAsString();
+				JsonObject u = JsonParser.parseString(user).getAsJsonObject();
+				JsonObject tr = new JsonObject();
+				for (var el : u.getAsJsonArray("items")) {
+					JsonObject it = el.getAsJsonObject();
+					String kind = it.get("kind").getAsString();
+					String text = it.get("text").getAsString();
+					String id = it.get("id").getAsString();
+					if (kind.equals("item_name")) tr.addProperty(id, "Тестовое лассо");
+					else if (text.contains("⟦n0⟧")) tr.addProperty(id,
+							"⟦s0⟧Даёт ⟦/s0⟧⟦s1⟧⟦n0⟧\ue05b удачи охотника⟦/s1⟧⟦s2⟧ при поимке\n⟦/s2⟧⟦s3⟧лесных осколков ⟦/s3⟧⟦s4⟧этим лассо.⟦/s4⟧");
+				}
+				JsonObject root = new JsonObject();
+				JsonObject msg = new JsonObject();
+				msg.addProperty("role", "assistant");
+				msg.addProperty("content", "{\"translations\":" + tr + "}");
+				JsonArray choices = new JsonArray();
+				JsonObject ch = new JsonObject();
+				ch.add("message", msg);
+				choices.add(ch);
+				root.add("choices", choices);
+				JsonObject usage = new JsonObject();
+				usage.addProperty("prompt_tokens", 10);
+				usage.addProperty("completion_tokens", 5);
+				root.add("usage", usage);
+				byte[] out = root.toString().getBytes(StandardCharsets.UTF_8);
+				ex.getResponseHeaders().add("Content-Type", "application/json");
+				ex.sendResponseHeaders(200, out.length);
+				try (OutputStream os = ex.getResponseBody()) { os.write(out); }
+			} catch (Throwable t) { t.printStackTrace(); }
+		});
+		server.start();
+		try (Harness h = new Harness(dir, true, "http://127.0.0.1:" + server.getAddress().getPort())) {
+			CountDownLatch latch = new CountDownLatch(1);
+			h.svc.setListener(ev -> { if (ev.kind() == TranslationKind.LORE_LINE) latch.countDown(); });
+			h.lines.clear();
+			h.lines.add(Component.literal("Test Lasso"));
+			h.lines.add(Component.literal("§7Grants §d+5\ue05b Hunting Fortune §7on"));
+			h.lines.add(Component.literal("§2Forest Shards §7caught with this Lasso."));
+			Set<String> keys = new HashSet<>();
+			for (int i = 1; i < h.lines.size(); i++) {
+				keys.add(TextNormalizer.normalizeKey(TextNormalizer.clean(h.lines.get(i).getString())));
+			}
+			TooltipTranslator.translateLines(h.client, "Test Lasso", h.lines, keys, null);
+			assertTrue(latch.await(10, TimeUnit.SECONDS), "ответ LLM; lastError=" + h.svc.lastError());
+			TooltipTranslator.translateLines(h.client, "Test Lasso", h.lines, keys, null);
+			Component l0 = h.lines.get(1), l1 = h.lines.get(2);
+			assertEquals("Даёт +5\ue05b удачи охотника при поимке", l0.getString());
+			assertEquals("лесных осколков этим лассо.", l1.getString());
+			assertEquals(0xAAAAAA, colorOfWord(l0, "при"));
+			assertEquals(0x00AA00, colorOfWord(l1, "лесных"));
+		} finally {
+			server.stop(0);
+		}
+	}
+
+	private static int colorOfWord(Component c, String word) {
+		String plain = c.getString();
+		int at = plain.indexOf(word);
+		assertTrue(at >= 0, "нет " + word + " в " + plain);
+		int pos = 0;
+		for (ComponentTranslator.Run r : ComponentTranslator.flatten(c)) {
+			if (at >= pos && at < pos + r.text().length()) return r.style().getColor().getValue();
+			pos += r.text().length();
+		}
+		return -1;
+	}
 }

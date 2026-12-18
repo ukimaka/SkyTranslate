@@ -206,7 +206,8 @@ public final class RussianDeclension {
 			Pattern.CASE_INSENSITIVE | Pattern.UNICODE_CASE);
 
 	private static boolean hasTriggerBefore(String full, int matchStart, Case c) {
-		String before = full.substring(Math.max(0, matchStart - 40), matchStart).toLowerCase(Locale.ROOT);
+		String before = StyleMarkup.strip(full.substring(Math.max(0, matchStart - 80), matchStart)).toLowerCase(Locale.ROOT);
+		if (before.length() > 80) before = before.substring(before.length() - 80);
 		if (c == Case.GENITIVE) return RU_GEN_PREFIX.matcher(before).find();
 		if (c == Case.ACCUSATIVE) return RU_ACC_PREFIX.matcher(before).find();
 		return false;
@@ -214,9 +215,10 @@ public final class RussianDeclension {
 
 	private static String adjustCase(String target, String full, int matchStart) {
 		if (target.isEmpty()) return target;
-		int i = matchStart - 1;
-		while (i >= 0 && Character.isWhitespace(full.charAt(i))) i--;
-		boolean sentenceStart = i < 0 || ".!?".indexOf(full.charAt(i)) >= 0;
+		String before = StyleMarkup.strip(full.substring(0, Math.max(0, matchStart)));
+		int i = before.length() - 1;
+		while (i >= 0 && Character.isWhitespace(before.charAt(i))) i--;
+		boolean sentenceStart = i < 0 || ".!?".indexOf(before.charAt(i)) >= 0;
 		return sentenceStart ? upperFirst(target) : lowerFirst(target);
 	}
 

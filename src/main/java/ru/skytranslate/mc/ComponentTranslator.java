@@ -5,6 +5,7 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.HoverEvent;
 import net.minecraft.network.chat.MutableComponent;
 import net.minecraft.network.chat.Style;
+import ru.skytranslate.core.text.StyleMarkup;
 import ru.skytranslate.core.text.TextNormalizer;
 
 import java.util.ArrayList;
@@ -144,6 +145,118 @@ public final class ComponentTranslator {
 	}
 
 	// ------------------------------------------------------------------ rebuild
+
+	/** Результат кодирования исходных строк в стилевую разметку для LLM. */
+	public record StyleMarkupData(String markup, Map<String, Style> styles) {}
+
+	private static final Pattern STYLE_MARKER = Pattern.compile("⟦(/?)s(\\d+)⟧");
+
+	/**
+	 * Закодировать исходные строки в разметку ⟦sN⟧…⟦/sN⟧ (стиль каждого фрагмента хранится по id).
+	 * Возвращает null для «радужных» строк, где смена стиля почти на каждом символе — их
+	 * размечать бессмысленно, останется старая пословная раскраска.
+	 */
+	public static StyleMarkupData encodeMarkup(List<Component> originals) {
+		if (originals == null || originals.isEmpty()) return null;
+		StringBuilder text = new StringBuilder();
+		List<Style> charStyles = new ArrayList<>();
+		Style lastStyle = Style.EMPTY;
+		for (int li = 0; li < originals.size(); li++) {
+			Component c = originals.get(li);
+			if (li > 0) {
+				text.append('\n');
+				charStyles.add(lastStyle);
+			}
+			if (c == null) continue;
+			for (Run r : flatten(c)) {
+				if (r.text().isEmpty()) continue;
+				if (r.text().indexOf('⟦') >= 0 || r.text().indexOf('⟧') >= 0) return null;
+				Style st = r.style() == null ? Style.EMPTY : r.style();
+				for (int i = 0; i < r.text().length(); i++) {
+					text.append(r.text().charAt(i));
+					charStyles.add(st);
+				}
+				lastStyle = st;
+			}
+		}
+		if (text.length() == 0 || charStyles.isEmpty()) return null;
+		int runCount = 1;
+		for (int i = 1; i < charStyles.size(); i++) if (!charStyles.get(i).equals(charStyles.get(i - 1))) runCount++;
+		int totalChars = text.length();
+		if (runCount >= 3 && totalChars <= (runCount + 1) * 1.5) return null; // градиент/радуга
+		Map<String, Style> styles = new LinkedHashMap<>();
+		StringBuilder out = new StringBuilder();
+		int id = 0, start = 0;
+		while (start < charStyles.size()) {
+			int end = start + 1;
+			while (end < charStyles.size() && charStyles.get(end).equals(charStyles.get(start))) end++;
+			String key = "s" + (id++);
+			styles.put(key, charStyles.get(start));
+			out.append('⟦').append(key).append('⟧').append(text, start, end).append("⟦/").append(key).append('⟧');
+			start = end;
+		}
+		return new StyleMarkupData(out.toString(), styles);
+	}
+
+	private record Decoded(String plain, Style[] styles) {}
+
+	private static Decoded decodeMarkup(String markup, Map<String, Style> styles) {
+		StringBuilder plain = new StringBuilder();
+		List<Style> styleList = new ArrayList<>();
+		java.util.ArrayDeque<String> open = new java.util.ArrayDeque<>();
+		String src = TextNormalizer.stripFormatting(markup == null ? "" : markup);
+		Matcher m = STYLE_MARKER.matcher(src);
+		int last = 0;
+		while (m.find()) {
+			appendWithStyle(src, last, m.start(), open, styles, plain, styleList);
+			if (!m.group(1).isEmpty()) {
+				String id = "s" + m.group(2);
+				if (!open.isEmpty() && open.peek().equals(id)) open.pop();
+				else if (!open.isEmpty()) open.pop();
+			} else {
+				open.push("s" + m.group(2));
+			}
+			last = m.end();
+		}
+		appendWithStyle(src, last, src.length(), open, styles, plain, styleList);
+		Style[] arr = new Style[styleList.size()];
+		for (int i = 0; i < arr.length; i++) arr[i] = styleList.get(i) == null ? Style.EMPTY : styleList.get(i);
+		return new Decoded(plain.toString(), arr);
+	}
+
+	private static void appendWithStyle(String src, int from, int to, java.util.ArrayDeque<String> open,
+			Map<String, Style> styles, StringBuilder plain, List<Style> styleList) {
+		if (to <= from || src == null) return;
+		Style st = Style.EMPTY;
+		if (!open.isEmpty() && styles != null) {
+			Style found = styles.get(open.peek());
+			if (found != null) st = found;
+		}
+		for (int i = from; i < to; i++) {
+			plain.append(src.charAt(i));
+			styleList.add(st);
+		}
+	}
+
+	/** Собрать одну строку из стилевой разметки перевода. */
+	public static Component decodeMarkupLine(String markup, Map<String, Style> styles,
+			boolean stripHover, Component hoverOriginal) {
+		Decoded d = decodeMarkup(markup, styles);
+		return componentOf(d.plain(), d.styles(), 0, d.plain().length(), stripHover, hoverOriginal);
+	}
+
+	/** Собрать строки абзаца из стилевой разметки перевода, разбив текст на исходное число строк. */
+	public static List<Component> decodeMarkupParagraph(String markup, Map<String, Style> styles,
+			List<Component> originals, boolean stripHover, Component hoverOriginal) {
+		List<Component> out = new ArrayList<>();
+		Decoded d = decodeMarkup(markup, styles);
+		List<String> origLines = new ArrayList<>();
+		for (Component c : originals) origLines.add(c == null ? "" : TextNormalizer.clean(c.getString()));
+		for (int[] r : splitRanges(d.plain(), origLines)) {
+			out.add(componentOf(d.plain(), d.styles(), r[0], r[1], stripHover, hoverOriginal));
+		}
+		return out;
+	}
 
 	/**
 	 * Пересобрать компонент с переводом, сохранив форматирование.

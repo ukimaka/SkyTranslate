@@ -11,6 +11,7 @@ import ru.skytranslate.core.llm.LlmClient;
 import ru.skytranslate.core.llm.LlmItem;
 import ru.skytranslate.core.prompt.LlmPrompt;
 import ru.skytranslate.core.text.MaskedText;
+import ru.skytranslate.core.text.StyleMarkup;
 import ru.skytranslate.core.text.TextMasker;
 import ru.skytranslate.core.text.TermHint;
 import ru.skytranslate.core.text.AbilityNameConsistency;
@@ -43,11 +44,12 @@ import java.util.logging.Logger;
 public final class TranslationService {
 	private static final Logger LOG = Logger.getLogger("SkyTranslate");
 	/** Версия ключа auto-кэша: меняется при смене контракта маскирования/склонений, чтобы старые auto не подмешивались. */
-	public static final String CACHE_VERSION = "5";
+	public static final String CACHE_VERSION = "6";
 	public enum Origin { ORIGINAL, BASE, USER, LLM, PENDING }
 
-	public record Query(TranslationKind kind, String text, String itemId) {
-		public Query(TranslationKind kind, String text) { this(kind, text, null); }
+	public record Query(TranslationKind kind, String text, String itemId, String styled) {
+		public Query(TranslationKind kind, String text) { this(kind, text, null, null); }
+		public Query(TranslationKind kind, String text, String itemId) { this(kind, text, itemId, null); }
 	}
 
 	public record Result(String text, Origin origin, boolean pending, String kind, String sourceText) {
@@ -174,6 +176,7 @@ public final class TranslationService {
 		List<Query> unresolvedQueries = new ArrayList<>();
 		for (Query q : queries) {
 			String source = q.text() == null ? "" : q.text();
+			String styledSource = q.styled() == null ? source : q.styled();
 			if (source.isBlank()) {
 				out.add(new Result(source, Origin.ORIGINAL, false, q.kind().id, source));
 				continue;
@@ -195,7 +198,7 @@ public final class TranslationService {
 				out.add(new Result(source, Origin.ORIGINAL, false, q.kind().id, source));
 				continue;
 			}
-			MaskedText mask = maskFor(q.kind(), source);
+			MaskedText mask = maskFor(q.kind(), styledSource);
 			String llmKey = q.kind().id + "|v" + CACHE_VERSION + "|" + TextNormalizer.normalizeKey(mask.masked);
 			// Уже сохранённые переводы из кэша показываются и при выключенном нейросетевом переводе:
 			// выключатель запрещает новые обращения к нейросети, но не прячет готовые переводы.
@@ -214,7 +217,8 @@ public final class TranslationService {
 					// Старый кэш мог сохранить полупереведённую строку (смесь английского и русского):
 					// не показываем её как готовую, а при включённой нейросети запрашиваем заново.
 					boolean leftover = !sameName && LeftoverEnglish.isBlocking(source, restored, q.kind(), b);
-					if (!sameName && !leftover) {
+					boolean markupOk = StyleMarkup.validate(mask.masked, restored);
+					if (!sameName && !leftover && markupOk) {
 						out.add(new Result(restored, Origin.LLM, false, q.kind().id, source));
 						continue;
 					}
@@ -243,8 +247,8 @@ public final class TranslationService {
 			// иначе предперевод для этой строки отключается (кэш и восстановление остаются корректными).
 			MaskedText reqMask = mask;
 			try {
-				String pre = TermPretranslator.apply(b, source);
-				if (pre != null && !pre.equals(source)) {
+				String pre = TermPretranslator.apply(b, styledSource);
+				if (pre != null && !pre.equals(styledSource)) {
 					MaskedText pm = maskFor(q.kind(), pre);
 					if (pm.values().equals(mask.values())) reqMask = pm;
 				}
@@ -506,6 +510,7 @@ public final class TranslationService {
 				Map<String, String> restoredByKey = new LinkedHashMap<>();
 				Map<String, String> maskedByKey = new LinkedHashMap<>();
 				Map<String, String> invalidByKey = new LinkedHashMap<>();
+				Set<String> markupInvalid = new LinkedHashSet<>();
 				Map<String, List<String>> leftoverByKey = new LinkedHashMap<>();
 				Set<String> blockingLeftover = new LinkedHashSet<>();
 				List<String> abilityConflicts = new ArrayList<>();
@@ -520,6 +525,11 @@ public final class TranslationService {
 					if (translated != null) translated = TextNormalizer.stripStress(translated);
 					MaskedText mask = maskByKey.get(key);
 					String restored = (translated == null || translated.isBlank() || mask == null) ? null : mask.restore(translated);
+					if (restored != null && mask != null && !StyleMarkup.validate(mask.masked, restored)) {
+						markupInvalid.add(key);
+						invalidByKey.put(key, "потеряна/сломана стилевая разметка или иконки");
+						restored = null;
+					}
 					if (restored != null && isNameKind(item.kind())) {
 						Query srcQ = queryByKey.get(key);
 						String srcText = srcQ == null ? item.maskedText() : srcQ.text();
@@ -529,7 +539,9 @@ public final class TranslationService {
 						}
 					}
 					if (restored == null || restored.isBlank()) {
-						invalidByKey.put(key, translated == null ? "модель не вернула строку" : (sameNameKeys.contains(key) ? "название осталось на английском" : "потеряны/дублированы плейсхолдеры"));
+						if (!invalidByKey.containsKey(key)) {
+							invalidByKey.put(key, translated == null ? "модель не вернула строку" : (sameNameKeys.contains(key) ? "название осталось на английском" : "потеряны/дублированы плейсхолдеры"));
+						}
 						continue;
 					}
 					String maskedTranslation = translated.trim();
@@ -543,7 +555,8 @@ public final class TranslationService {
 							String fixed = RussianDeclension.fixStatCases(b, caseSource, maskedTranslation);
 							if (fixed != null && !fixed.equals(maskedTranslation)) {
 								String fixedRestored = mask.restore(fixed);
-								if (fixedRestored != null && !fixedRestored.isBlank()) {
+								if (fixedRestored != null && !fixedRestored.isBlank()
+										&& StyleMarkup.validate(mask.masked, fixedRestored)) {
 									maskedTranslation = fixed;
 									restored = fixedRestored;
 								}
@@ -572,8 +585,13 @@ public final class TranslationService {
 				boolean retryTerms = !violated.isEmpty() && retryWorthy(violatedHints);
 				boolean retryLeft = !leftoverByKey.isEmpty();
 				boolean retryAbility = !abilityConflicts.isEmpty();
-				if (attempt == 0 && (retrySame || retryLeft || retryAbility || (retryTerms && invalidByKey.size() < chunk.size()))) {
+				boolean retryMarkup = !markupInvalid.isEmpty();
+				if (attempt == 0 && (retrySame || retryLeft || retryAbility || retryMarkup || (retryTerms && invalidByKey.size() < chunk.size()))) {
 					List<String> reasons = new ArrayList<>();
+					if (retryMarkup) {
+						LOG.log(Level.INFO, "LLM broke style markup/icons for {0} item(s); retrying once", markupInvalid.size());
+						reasons.add("сломана стилевая разметка ⟦sN⟧…⟦/sN⟧: сохрани каждую пару маркеров ровно один раз без вложенности и переноса через границы, перенеси маркеры вместе с их русскими фрагментами, а иконки оставь внутри тех же маркеров без потерь и дублей");
+					}
 					if (retrySame) {
 						LOG.log(Level.INFO, "LLM left {0} name(s) in English; retrying once", sameNameKeys.size());
 						reasons.add("названия предметов/мобов/NPC остались на английском — переведи или транслитерируй их по-русски (имена собственные — кириллицей), не оставляй английский текст, кроме KEEP-терминов и аббревиатур вроде SkyBlock");

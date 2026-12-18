@@ -121,7 +121,8 @@ class CostOptimizationTest {
 		assertFalse(withoutHints.contains("Магическое везение"));
 		// Осознанно не ужимаем промпт в ущерб качеству: правила падежей и названий способностей
 		// занимают место, но именно они дают грамотные «Обучаемости бою» / «Скорости добычи».
-		assertTrue(withoutHints.length() < 5000, "системный промпт не должен разрастаться бесконечно: " + withoutHints.length());
+		assertTrue(withoutHints.length() < 8000, "системный промпт не должен разрастаться бесконечно: " + withoutHints.length());
+		assertTrue(withoutHints.contains("⟦sN⟧") && withoutHints.contains("⟦/sN⟧"), "правила стилевой разметки на месте");
 		assertTrue(withoutHints.length() > 2800, "правила падежей и способностей не вырезаны ради экономии: " + withoutHints.length());
 		var hints = b.findTermHints("Use Magic Find near Kuudra's Dragons");
 		assertTrue(hints.stream().anyMatch(h -> h.en().equals("magic find")), "термин должен попасть в подсказки: " + hints);

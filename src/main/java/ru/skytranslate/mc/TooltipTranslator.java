@@ -4,6 +4,7 @@ import net.minecraft.client.Minecraft;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.chat.Component;
+import net.minecraft.network.chat.Style;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.component.CustomData;
 import net.minecraft.world.item.component.ItemLore;
@@ -13,6 +14,7 @@ import ru.skytranslate.core.lore.LorePipeline;
 import ru.skytranslate.core.lore.ManualLore;
 import ru.skytranslate.core.service.TranslationKind;
 import ru.skytranslate.core.service.TranslationService;
+import ru.skytranslate.core.text.StyleMarkup;
 import ru.skytranslate.core.text.TextNormalizer;
 
 import java.util.ArrayList;
@@ -248,8 +250,16 @@ public final class TooltipTranslator {
 			flush.run();
 			if (units.isEmpty()) { insertSoulboundSpacing(lines, soulboundAfter); return; }
 
+			for (Unit u : units) {
+				if (u.kind != TranslationKind.LORE_LINE && u.kind != TranslationKind.ABILITY
+						&& u.kind != TranslationKind.ENCHANTMENT) continue;
+				List<Component> originals = new ArrayList<>(u.indices.size());
+				for (int li : u.indices) originals.add(lines.get(li));
+				ComponentTranslator.StyleMarkupData md = ComponentTranslator.encodeMarkup(originals);
+				if (md != null) { u.styled = md.markup(); u.styles = md.styles(); }
+			}
 			List<TranslationService.Query> queries = new ArrayList<>();
-			for (Unit u : units) queries.add(new TranslationService.Query(u.kind, u.text, itemId));
+			for (Unit u : units) queries.add(new TranslationService.Query(u.kind, u.text, itemId, u.styled));
 			// Контекст — только имя предмета и строки, которые НЕ уходят на перевод (например, ручные статы).
 			Set<Integer> sentIdx = new HashSet<>();
 			for (Unit u : units) sentIdx.addAll(u.indices);
@@ -282,7 +292,20 @@ public final class TooltipTranslator {
 				if (r == null || r.pending() || !r.translated() || r.text() == null || r.text().isBlank()) continue;
 				Unit u = units.get(j);
 				try {
-					if (u.indices.size() == 1) {
+					if (u.styled != null && u.styles != null && StyleMarkup.hasMarkup(r.text())) {
+						if (u.indices.size() == 1) {
+							int li = u.indices.get(0);
+							Component orig = lines.get(li);
+							if (orig != null && !r.text().equals(orig.getString())) {
+								if (client.config().debug) {
+									SkyTranslateMod.LOGGER.info("Tooltip debug: '{}' -> '{}'", TextNormalizer.clean(orig.getString()), r.text());
+								}
+								lines.set(li, ComponentTranslator.decodeMarkupLine(r.text(), u.styles, false, null));
+							}
+						} else {
+							applyMarkupParagraph(lines, u, r.text());
+						}
+					} else if (u.indices.size() == 1) {
 						int li = u.indices.get(0);
 						Component orig = lines.get(li);
 						if (orig == null || r.text().equals(orig.getString())) continue;
@@ -324,6 +347,21 @@ public final class TooltipTranslator {
 			} catch (Throwable ignored) {
 				// Неизменяемый список (нестандартный рендерер) — просто пропускаем отступ.
 			}
+		}
+	}
+
+	private static void applyMarkupParagraph(List<Component> lines, Unit u, String marked) {
+		try {
+			List<Component> originals = new ArrayList<>(u.indices.size());
+			for (int li : u.indices) originals.add(lines.get(li));
+			List<Component> rebuilt = ComponentTranslator.decodeMarkupParagraph(marked, u.styles, originals, false, null);
+			for (int q = 0; q < u.indices.size() && q < rebuilt.size(); q++) {
+				Component c = rebuilt.get(q);
+				if (c != null) lines.set(u.indices.get(q), c);
+			}
+		} catch (Throwable t) {
+			if (rethrowForTests) throw new RuntimeException(t);
+			SkyTranslateMod.LOGGER.warn("Tooltip markup rebuild failed: {}", t.toString(), t);
 		}
 	}
 
@@ -376,6 +414,8 @@ public final class TooltipTranslator {
 		final List<Integer> indices;
 		final List<String> originals;
 		final String text;
+		String styled;
+		Map<String, Style> styles;
 
 		private Unit(TranslationKind kind, List<Integer> indices, List<String> originals, String text) {
 			this.kind = kind;
