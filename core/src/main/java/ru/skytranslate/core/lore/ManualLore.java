@@ -27,6 +27,11 @@ public final class ManualLore {
 	private static final Pattern ABILITY_HEADER = Pattern.compile(
 			"^(Ability|Passive Ability|Item Ability)\\s*:\\s*(.+?)(?:\\s+(RIGHT[- ]?CLICK|LEFT[- ]?CLICK|SHIFT|SNEAK|CLICK))?\\s*$",
 			Pattern.CASE_INSENSITIVE);
+	/** Заголовки бонусов с количеством частей: «Tiered Bonus: X (0/4)», «Full Set Bonus: Y (2/4)», без счётчика. */
+	private static final Pattern BONUS_HEADER = Pattern.compile(
+			"^((?:Full Set Bonus|Tiered Bonus|2-Piece Set Bonus|Set Bonus|Piece Bonus|Extra Bonus|Everburning Bonus|Spirit Ability))\\s*:\\s*(.+?)(?:\\s*\\((\\d+)\\s*/\\s*(\\d+)\\))?\\s*$",
+			Pattern.CASE_INSENSITIVE);
+	private static final Pattern COUNT_SUFFIX = Pattern.compile("\\s*\\(\\d+\\s*/\\s*\\d+\\)\\s*$");
 	private static final Pattern COST_LINE = Pattern.compile(
 			"^([^A-Za-z]*)(Mana Cost|Soulflow Cost|Health Cost|Cooldown|Overload)\\s*:\\s*(.*)$",
 			Pattern.CASE_INSENSITIVE);
@@ -74,6 +79,27 @@ public final class ManualLore {
 			String whole = base.lookupAbilityExact(s);
 			if (whole != null && !whole.isBlank() && !whole.equalsIgnoreCase(s)) {
 				return new Result(whole, Category.ABILITY);
+			}
+			// 2b. Бонусы комплектов: база хранит «(0/N)», а в тултипе число надетых частей меняется.
+			//     «Tiered Bonus: X (2/4)» → «Ступенчатый бонус: … (2/4)» без нейросети.
+			Matcher bm = BONUS_HEADER.matcher(s);
+			if (bm.matches()) {
+				String prefix = bm.group(1);
+				String core = bm.group(2) == null ? "" : bm.group(2).trim();
+				String cur = bm.group(3);
+				String total = bm.group(4);
+				String baseKey = cur == null ? prefix + ": " + core : prefix + ": " + core + " (0/" + total + ")";
+				String ru = base.lookupAbilityExact(baseKey);
+				if (ru == null && cur != null) ru = base.lookupAbilityExact(prefix + ": " + core);
+				if (ru != null && !ru.isBlank()) {
+					String out = ru;
+					if (cur != null) {
+						String cnt = "(" + cur + "/" + total + ")";
+						if (COUNT_SUFFIX.matcher(ru).find()) out = COUNT_SUFFIX.matcher(ru).replaceFirst(Matcher.quoteReplacement(" " + cnt));
+						else out = ru + " " + cnt;
+					}
+					return out.equals(s) ? null : new Result(out, Category.ABILITY);
+				}
 			}
 			// 3. Заголовок «Ability: <название> [RIGHT CLICK]»: имя из базы + русская грамматика/клавиша.
 			Matcher am = ABILITY_HEADER.matcher(s);

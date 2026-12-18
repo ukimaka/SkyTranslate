@@ -18,7 +18,7 @@ public final class LorePipeline {
 
 	private static final Pattern STAT_LIKE = Pattern.compile("^[^:]{1,42}:\\s*.*$");
 	private static final Pattern ENCHANT_LIST = Pattern.compile("^[A-Za-z][A-Za-z '&-]{1,40}\\s+(?:I|II|III|IV|V|VI|VII|VIII|IX|X)$");
-	private static final Pattern ABILITY_HEADER = Pattern.compile("^(?:Ability|Full Set Bonus|Set Bonus|Piece Bonus|Item Ability|Passive Ability|Right[- ]?Click|Left[- ]?Click|Shift|Sneak|Click)\\b.*$", Pattern.CASE_INSENSITIVE);
+	private static final Pattern ABILITY_HEADER = Pattern.compile("^(?:Ability|Full Set Bonus|Tiered Bonus|2-Piece Set Bonus|Set Bonus|Piece Bonus|Extra Bonus|Everburning Bonus|Spirit Ability|Item Ability|Passive Ability|Right[- ]?Click|Left[- ]?Click|Shift|Sneak|Click)\\b.*$", Pattern.CASE_INSENSITIVE);
 
 	public static boolean isBlank(String s) {
 		return s == null || s.isBlank();

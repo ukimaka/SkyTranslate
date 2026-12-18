@@ -1,5 +1,6 @@
 package ru.skytranslate.mc;
 
+import net.minecraft.client.Minecraft;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.chat.Component;
@@ -65,7 +66,17 @@ public final class TooltipTranslator {
 		} catch (Throwable t) {
 			SkyTranslateMod.LOGGER.warn("Tooltip item id extraction failed: {}", t.toString());
 		}
-		translateLines(client, namePlain, lines, loreKeys, itemId);
+		translateLines(client, namePlain, lines, loreKeys, itemId, onLoadoutScreen());
+	}
+
+	private static boolean onLoadoutScreen() {
+		try {
+			Minecraft mc = Minecraft.getInstance();
+			if (mc != null && mc.gui != null && mc.gui.screen() != null) {
+				return LoadoutTooltip.isLoadoutScreen(mc.gui.screen().getTitle().getString());
+			}
+		} catch (Throwable ignored) { }
+		return false;
 	}
 
 	/**
@@ -76,12 +87,20 @@ public final class TooltipTranslator {
 	 * @param loreKeys  нормализованные ключи строк оригинального lore; строки вне этого набора не трогаются
 	 */
 	static void translateLines(SkyTranslateClient client, String namePlain, List<Component> lines, Set<String> loreKeys, String itemId) {
+		translateLines(client, namePlain, lines, loreKeys, itemId, false);
+	}
+
+	static void translateLines(SkyTranslateClient client, String namePlain, List<Component> lines, Set<String> loreKeys, String itemId, boolean onLoadoutScreen) {
 		BaseData base = client.service().base();
 		var grp = client.config().groups;
 		if (grp == null) return;
 		Set<String> keys = loreKeys == null ? new HashSet<>() : loreKeys;
 		String nameKey = TextNormalizer.normalizeKey(namePlain == null ? "" : namePlain);
 		try {
+			// Чистые строки для определения контекста лоудаутов (имена игроков не переводим).
+			List<String> plainLines = new ArrayList<>(lines.size());
+			for (Component c : lines) plainLines.add(c == null ? "" : TextNormalizer.clean(c.getString()));
+			boolean protectLoadoutName = LoadoutTooltip.isLoadoutIcon(namePlain, plainLines, onLoadoutScreen);
 			List<Unit> units = new ArrayList<>();
 			List<Integer> paraIdx = new ArrayList<>();
 			List<String> paraText = new ArrayList<>();
@@ -107,13 +126,24 @@ public final class TooltipTranslator {
 					flush.run();
 					abilityContext = false;
 					nameIdx = i;
-					if (grp.itemNames) units.add(Unit.name(i, plain));
+					// Имя лоудаута задаёт игрок — не переводим ни базой, ни кэшем, ни нейросетью.
+					if (grp.itemNames && !protectLoadoutName) units.add(Unit.name(i, plain));
 					else skippedIdx.add(i);
 					continue;
 				}
 				// Строки, добавленные другими модами (BIN, Champion XP, Museum и т.п.), не входят в оригинальный
 				// lore предмета и не переводятся — чтобы не ломать чужие подсказки.
 				if (!keys.contains(k)) { flush.run(); abilityContext = false; continue; }
+				// «Current Name: Hunting» / «Loadout: Hunting»: переводим только подпись, имя игрока оставляем.
+				String protectedLine = LoadoutTooltip.protectedLoreLine(plain);
+				if (protectedLine != null) {
+					flush.run();
+					abilityContext = false;
+					if (grp.itemLore) {
+						if (!applyLine(lines, i, protectedLine, "loadout")) skippedIdx.add(i);
+					} else skippedIdx.add(i);
+					continue;
+				}
 				boolean standalone = LorePipeline.isStandalone(plain);
 
 				// 1. Ручной слой: база + грамматика. Не требует нейросети, в LLM не отправляется.

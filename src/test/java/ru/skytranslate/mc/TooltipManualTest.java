@@ -19,6 +19,7 @@ import ru.skytranslate.core.data.BaseData;
 import ru.skytranslate.core.data.BaseLoader;
 import ru.skytranslate.core.lore.ManualLore;
 import ru.skytranslate.core.llm.LlmClient;
+import ru.skytranslate.core.service.TranslationKind;
 import ru.skytranslate.core.service.TranslationService;
 import ru.skytranslate.core.text.TextNormalizer;
 
@@ -229,5 +230,52 @@ class TooltipManualTest {
 			}
 		}
 		assertTrue(sawName, "в пересобранном компоненте должно быть русское имя");
+	}
+
+	@Test
+	void tieredBonusIsTranslatedWithoutNeuralAtAnyPieceCount(@TempDir Path dir) throws Exception {
+		try (Harness h = new Harness(dir, false)) {
+			List<Component> lines = new ArrayList<>(List.of(
+					Component.literal("Glossy Mineral Chestplate"),
+					Component.literal("Tiered Bonus: Glossy Mineralworks (0/4)"),
+					Component.literal("Grants +150 Mining Spread on Ores and Blocks."),
+					Component.literal("Tiered Bonus: Glossy Mineralworks (2/4)")));
+			Set<String> keys = new HashSet<>();
+			for (int i = 1; i < lines.size(); i++) keys.add(TextNormalizer.normalizeKey(TextNormalizer.clean(lines.get(i).getString())));
+			TooltipTranslator.translateLines(h.client, "Glossy Mineral Chestplate", lines, keys, null);
+			assertEquals("Ступенчатый бонус: Глянцевые рудоделы (0/4)", lines.get(1).getString());
+			assertEquals("Ступенчатый бонус: Глянцевые рудоделы (2/4)", lines.get(3).getString(), "число надетых частей сохраняется");
+			// Незнакомая проза без нейросети остаётся оригиналом.
+			assertEquals("Grants +150 Mining Spread on Ores and Blocks.", lines.get(2).getString());
+		}
+	}
+
+	@Test
+	void loadoutNamesAreNotTranslatedButStaticLabelsAre(@TempDir Path dir) throws Exception {
+		try (Harness h = new Harness(dir, false)) {
+			// Имитируем сохранённые переводы, которые не должны применяться к имени лоудаута.
+			assertTrue(h.svc.saveUser(TranslationKind.ITEM_NAME, "Hunting", "Охота"));
+			assertTrue(h.svc.saveUser(TranslationKind.ITEM_NAME, "Rename Loadout", "Переименовать комплект"));
+			List<Component> icon = new ArrayList<>(List.of(
+					Component.literal("Hunting"),
+					Component.literal("Left-click to equip!"),
+					Component.literal("HOTF: Heart of the Forest 2"),
+					Component.literal("Selecting this loadout applies a 10m cooldown to swapping HOTF slots!")));
+			Set<String> iconKeys = new HashSet<>();
+			for (int i = 1; i < icon.size(); i++) iconKeys.add(TextNormalizer.normalizeKey(TextNormalizer.clean(icon.get(i).getString())));
+			TooltipTranslator.translateLines(h.client, "Hunting", icon, iconKeys, null);
+			assertEquals("Hunting", icon.get(0).getString(), "имя лоудаута, заданное игроком, не переводится даже при наличии перевода в кэше");
+
+			// Пункт «Rename Loadout» — статическая подпись, её переводим; имя после «Current Name:» — нет.
+			List<Component> rename = new ArrayList<>(List.of(
+					Component.literal("Rename Loadout"),
+					Component.literal("Current Name: Hunting"),
+					Component.literal("Click to rename!")));
+			Set<String> renameKeys = new HashSet<>();
+			for (int i = 1; i < rename.size(); i++) renameKeys.add(TextNormalizer.normalizeKey(TextNormalizer.clean(rename.get(i).getString())));
+			TooltipTranslator.translateLines(h.client, "Rename Loadout", rename, renameKeys, null);
+			assertEquals("Переименовать комплект", rename.get(0).getString(), "статическое имя кнопки переводится");
+			assertEquals("Текущее имя: Hunting", rename.get(1).getString(), "пользовательское имя в строке Current Name сохраняется");
+		}
 	}
 }

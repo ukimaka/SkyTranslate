@@ -76,7 +76,12 @@ public final class ConfigScreen extends Screen {
 	private final SkyTranslateClient client;
 	private final Config cfg;
 	private int category;
-	private int scroll;
+	private int scroll;          // отображаемая прокрутка (анимированная), её же используют раскладка и клики
+	private int scrollTarget;    // цель прокрутки (колесо, драг, трек)
+	private long scrollLastNano = 0L;
+	private final Map<String, ToggleAnim> toggleAnims = new HashMap<>();
+	private static final long SCROLL_TAU_NANOS = 45_000_000L;   // ~150–200 мс до остановки
+	private static final long TOGGLE_DURATION_NANOS = 160_000_000L;
 	private int totalH;
 	private String flash = "";
 	private long flashUntil = 0L;
@@ -184,6 +189,18 @@ public final class ConfigScreen extends Screen {
 		List<String> descLines = List.of();
 	}
 
+	/** Состояние анимации одного тумблера: переживает перестройку карточек/поиск. */
+	private static final class ToggleAnim {
+		float current, target;
+		long startNano, durationNano;
+
+		ToggleAnim(boolean on) {
+			current = target = on ? 1f : 0f;
+			startNano = System.nanoTime();
+			durationNano = 0L;
+		}
+	}
+
 	private static final class Card {
 		int kind;
 		String title = "";
@@ -275,6 +292,7 @@ public final class ConfigScreen extends Screen {
 			searchQuery = v == null ? "" : v;
 			if (!suppressSearchRebuild && category >= 0) {
 				positionSearchBox();
+				resetScrollForSearch();
 				rebuildContent();
 			}
 		});
@@ -706,7 +724,6 @@ public final class ConfigScreen extends Screen {
 	// ---- Вкладка «Группы перевода» ----
 
 	private void buildGroups() {
-		info("Что переводить", "Выключенная группа отключает перевод: нейросеть, базу и ручные правки.");
 		group("items", "Предметы",
 				tc("Название", "", () -> cfg.groups.itemNames, v -> cfg.groups.itemNames = v),
 				tc("Характеристики", "", () -> cfg.groups.itemStats, v -> cfg.groups.itemStats = v),
@@ -771,7 +788,7 @@ public final class ConfigScreen extends Screen {
 			slider("Символов в запросе", "", 500, 12000, 250,
 					() -> cfg.limits.maxBatchChars, v -> cfg.limits.maxBatchChars = (int) Math.round(v),
 					v -> String.valueOf((int) Math.round(v)));
-			info("Стиль и agents.md", "Файл: " + client.configDir().resolve("agents.md") + ". Текст дополняет указания нейросети.");
+			info("Стиль и agents.md", "Файл: agents.md в папке настроек. Текст дополняет указания нейросети.");
 		}
 
 		accordion("wiki", "Вики-контекст");
@@ -933,7 +950,7 @@ public final class ConfigScreen extends Screen {
 	// ---- Вкладка «Кэш» ----
 
 	private void buildCache() {
-		button("Очистить автоматические переводы", "", "Очистить", 3, 0,
+		button("Очистить автоматические переводы", "Только автоматические переводы; ручные правки и глоссарий остаются.", "Очистить", 3, 0,
 				() -> confirm("Очистить автоматические переводы", "Удалить все автоматические переводы нейросети из кэша? Ручные правки, база и глоссарий сохранятся.", () -> {
 					try {
 						client.store().clearAuto();
@@ -942,7 +959,7 @@ public final class ConfigScreen extends Screen {
 						setFlash("Не удалось очистить кэш: " + e.getMessage());
 					}
 				}, null)).searchExtra = "кэш удалить очистка";
-		button("Экспорт кэша", "", "Экспорт", 0, 0, () -> {
+		button("Экспорт кэша", "Сохраняет кэш в JSON в папку exports.", "Экспорт", 0, 0, () -> {
 			try {
 				Path dir = client.cacheDir().resolve("exports");
 				Files.createDirectories(dir);
@@ -954,7 +971,7 @@ public final class ConfigScreen extends Screen {
 				setFlash("Не удалось экспортировать кэш: " + e.getMessage());
 			}
 		});
-		button("Импорт кэша", "", "Импорт", 0, 0, () -> {
+		button("Импорт кэша", "Загружает последний экспорт из папки exports.", "Импорт", 0, 0, () -> {
 			String msg;
 			try {
 				Path dir = client.cacheDir().resolve("exports");
@@ -979,15 +996,15 @@ public final class ConfigScreen extends Screen {
 			}
 			setFlash(msg);
 		});
-		button("Редактор кэша", "", "Открыть", 0, 0, () -> {
+		button("Редактор кэша", "Просмотр и правка сохранённых переводов.", "Открыть", 0, 0, () -> {
 			Minecraft mc = Minecraft.getInstance();
 			if (mc != null) mc.setScreenAndShow(new CacheEditorScreen(client));
 		});
-		button("Редактор Глоссария", "", "Открыть", 0, 0, () -> {
+		button("Редактор Глоссария", "Термины и правила перевода.", "Открыть", 0, 0, () -> {
 			Minecraft mc = Minecraft.getInstance();
 			if (mc != null) mc.setScreenAndShow(new GlossaryEditorScreen(client));
 		});
-		button("Обновить базу переводов", "Скачать свежую базу с GitHub; правки, кэш и глоссарий сохраняются.", "Обновить", 0, 0, this::updateBaseNow);
+		button("Обновить базу переводов", "Скачать свежую базу с GitHub; правки и кэш сохраняются.", "Обновить", 0, 0, this::updateBaseNow);
 	}
 
 	private void updateBaseNow() {
@@ -1136,6 +1153,8 @@ public final class ConfigScreen extends Screen {
 		if (mc == null) return;
 		ConfigScreen ns = new ConfigScreen(client, category);
 		ns.scroll = scroll;
+		ns.scrollTarget = scrollTarget;
+		ns.toggleAnims.putAll(toggleAnims);
 		ns.searchOpen = searchOpen;
 		ns.searchQuery = searchQuery;
 		ns.expandedProvider = expandedProvider;
@@ -1158,6 +1177,8 @@ public final class ConfigScreen extends Screen {
 		if (idx == category && !wasSearch) return;
 		category = idx;
 		scroll = 0;
+		scrollTarget = 0;
+		scrollLastNano = 0L;
 		popup = null;
 		keyCapture = -1;
 		draggingSlider = null;
@@ -1203,13 +1224,22 @@ public final class ConfigScreen extends Screen {
 	/** ПКМ по лупе: очистить и закрыть поиск, вернуться к текущей вкладке. */
 	private void clearSearchAndClose() {
 		clearSearchState(false);
+		resetScrollForSearch();
 		rebuildContent();
 		positionSearchBox();
+	}
+
+	/** Сброс прокрутки в начало при изменении поискового запроса/результатов. */
+	private void resetScrollForSearch() {
+		scroll = 0;
+		scrollTarget = 0;
+		scrollLastNano = 0L;
 	}
 
 	/** ПКМ по полю: очистить, оставить фокус для нового запроса. */
 	private void clearSearchKeepFocus() {
 		clearSearchState(true);
+		resetScrollForSearch();
 		rebuildContent();
 		positionSearchBox();
 		if (searchBox != null) {
@@ -1370,36 +1400,58 @@ public final class ConfigScreen extends Screen {
 			for (int pass = 0; pass < 3; pass++) {
 				int y = base - scroll;
 				int sum = 0;
+				// Карточки внутри раскрытого аккордеона идут с отступом слева 20 px и справа 14 px (как у эталона).
+				boolean nested = false;
 				for (Card c : cards) {
-					c.x = cardX;
-					c.w = cardW;
 					int step;
-					if (c.kind == K_ACCORDION || c.kind == K_SECTION) {
+					if (c.kind == K_ACCORDION) {
+						c.x = cardX;
+						c.w = cardW;
+						nested = c.expanded;
 						c.y = y;
 						c.h = ACCORDION_H;
 						step = c.h + CARD_SHADOW + 3;
-					} else if (c.kind == K_GROUP) {
-						layoutGroup(c, y);
-						step = c.h + (c.expanded ? CARD_SHADOW + CARD_GAP : CARD_SHADOW + 3);
-					} else if (c.kind == K_PROVIDER) {
-						layoutProvider(c, y);
-						step = c.h + (c.providerExpanded ? CARD_SHADOW + CARD_GAP : CARD_SHADOW + 3);
+					} else if (c.kind == K_SECTION) {
+						nested = false;
+						c.x = cardX;
+						c.w = cardW;
+						c.y = y;
+						c.h = ACCORDION_H;
+						step = c.h + CARD_SHADOW + 3;
 					} else {
-						layoutSimple(c, y);
-						step = c.h + CARD_SHADOW + CARD_GAP;
+						if (nested) {
+							c.x = cardX + 20;
+							c.w = Math.max(120, cardW - 34);
+						} else {
+							c.x = cardX;
+							c.w = cardW;
+						}
+						if (c.kind == K_GROUP) {
+							layoutGroup(c, y);
+							step = c.h + (c.expanded ? CARD_SHADOW + CARD_GAP : CARD_SHADOW + 3);
+						} else if (c.kind == K_PROVIDER) {
+							layoutProvider(c, y);
+							step = c.h + (c.providerExpanded ? CARD_SHADOW + CARD_GAP : CARD_SHADOW + 3);
+						} else {
+							layoutSimple(c, y);
+							step = c.h + CARD_SHADOW + CARD_GAP;
+						}
 					}
 					y += step;
 					sum += step;
 				}
 				totalH = sum + 10;
 				int max = Math.max(0, totalH - wellH);
-				if (scroll > max) {
-					scroll = max;
-					continue;
-				}
-				if (scroll < 0) scroll = 0;
-				break;
+				boolean changed = false;
+				if (scroll > max) { scroll = max; changed = true; }
+				if (scroll < 0) { scroll = 0; changed = true; }
+				if (scrollTarget > max) scrollTarget = max;
+				if (scrollTarget < 0) scrollTarget = 0;
+				if (!changed) break;
 			}
+		} else {
+			scroll = 0;
+			scrollTarget = 0;
 		}
 		int clipX0 = wellX + 1, clipY0 = wellY + 1, clipX1 = wellX + wellW - 1, clipY1 = wellY + wellH - 1;
 		for (StyledEditBox b : contentFields) {
@@ -1411,21 +1463,21 @@ public final class ConfigScreen extends Screen {
 	}
 
 	private void layoutSimple(Card c, int y) {
-		c.x = cardX;
-		c.w = cardW;
 		c.y = y;
 		int w = c.w;
-		// Описание: x = x+5+w/3, ширина 2w/3-10 (≈199 при карточке 314), первая строка y+22.
-		c.descX = c.x + 5 + w / 3;
-		int descW = Math.max(30, w * 2 / 3 - 10);
+		// Карточки без контрола (K_INFO): текст на всю ширину карточки (x+10..w-20), без пустой левой трети.
 		if (c.kind == K_INFO) {
-			c.descLines = wrapText(c.desc, descW);
+			c.descX = c.x + 10;
+			c.descLines = wrapText(c.desc, Math.max(40, w - 20));
 			c.descY = y + 22;
 			c.ctrlW = 0;
 			c.ctrlH = 0;
 			c.h = CARD_BODY_MIN + Math.max(0, c.descLines.size() - 3) * 10;
 			return;
 		}
+		// Описание: x = x+5+w/3, ширина 2w/3-10 (≈199 при карточке 314), первая строка y+22.
+		c.descX = c.x + 5 + w / 3;
+		int descW = Math.max(30, w * 2 / 3 - 10);
 		c.descLines = (c.desc != null && !c.desc.isEmpty()) ? wrapText(c.desc, descW) : List.of();
 		c.descY = y + 22;
 		// Управление: x+10, ширина w/3-10 (≈94), по вертикали центр в области y+30..y+h-15 (≈y+35).
@@ -1454,13 +1506,17 @@ public final class ConfigScreen extends Screen {
 		} else {
 			c.ctrlX = areaX + Math.max(0, (areaW - ctrlW) / 2);
 			c.ctrlY = y + 35 - ctrlH / 2;
+			// В узких вложенных карточках контрол может заходить правее x+5+w/3: описание начинаем после него.
+			int minDescX = c.ctrlX + ctrlW + 8;
+			if (!c.descLines.isEmpty() && c.descX < minDescX) {
+				c.descX = minDescX;
+				c.descLines = wrapText(c.desc, Math.max(30, c.x + w - 6 - c.descX));
+			}
 		}
 		c.h = CARD_BODY_MIN + Math.max(0, c.descLines.size() - 3) * 10;
 	}
 
 	private void layoutGroup(Card c, int y) {
-		c.x = cardX;
-		c.w = cardW;
 		c.y = y;
 		c.childLayouts.clear();
 		if (!c.expanded) {
@@ -1489,8 +1545,6 @@ public final class ConfigScreen extends Screen {
 	}
 
 	private void layoutProvider(Card c, int y) {
-		c.x = cardX;
-		c.w = cardW;
 		c.y = y;
 		c.buttons.clear();
 		if (!c.providerExpanded) {
@@ -1558,12 +1612,66 @@ public final class ConfigScreen extends Screen {
 		return Math.max(0, totalH - wellH);
 	}
 
+	/** Плавная прокрутка: задать цель (колесо/драг/трек); отображаемая позиция догоняет в extractRenderState. */
 	private void setScroll(int value) {
 		int nv = Math.max(0, Math.min(maxScroll(), value));
-		if (nv != scroll) {
-			scroll = nv;
+		// Не сбрасываем scrollLastNano: при непрерывном колесе/драге анимация продолжает идти к новой цели.
+		if (nv != scrollTarget) scrollTarget = nv;
+	}
+
+	/** Предсказуемое сглаживание прокрутки: экспонента с постоянной ~45 мс (95% за ~135 мс). */
+	private void animateScroll(long now) {
+		if (scroll == scrollTarget) {
+			scrollLastNano = 0L;
+			return;
+		}
+		if (scrollLastNano == 0L) {
+			scrollLastNano = now;
+			return;
+		}
+		double dt = Math.max(0.0, Math.min(0.05, (now - scrollLastNano) / 1e9));
+		scrollLastNano = now;
+		double diff = scrollTarget - scroll;
+		double factor = 1.0 - Math.exp(-dt * 1e9 / (double) SCROLL_TAU_NANOS);
+		int next;
+		if (Math.abs(diff) < 1.0) {
+			next = scrollTarget;
+		} else {
+			int step = (int) Math.round(diff * factor);
+			if (step == 0) step = diff > 0 ? 1 : -1;
+			next = scroll + step;
+			if ((diff > 0 && next > scrollTarget) || (diff < 0 && next < scrollTarget)) next = scrollTarget;
+		}
+		if (next != scroll) {
+			scroll = next;
 			layoutContent();
 		}
+	}
+
+	/** Плавный ход тумблера 0..1 по стабильному ключу (не сбрасывается при перестройке/поиске). */
+	private float toggleProgress(String key, boolean on, long now) {
+		float target = on ? 1f : 0f;
+		ToggleAnim a = toggleAnims.get(key);
+		if (a == null) {
+			a = new ToggleAnim(on);
+			toggleAnims.put(key, a);
+			return target;
+		}
+		if (a.target != target) {
+			a.current = toggleValue(a, now);
+			a.target = target;
+			a.startNano = now;
+			a.durationNano = TOGGLE_DURATION_NANOS;
+		}
+		return toggleValue(a, now);
+	}
+
+	private static float toggleValue(ToggleAnim a, long now) {
+		if (a.durationNano <= 0L || now >= a.startNano + a.durationNano) return a.target;
+		float t = Math.max(0f, Math.min(1f, (now - a.startNano) / (float) a.durationNano));
+		// easeInOutQuad
+		float e = t < 0.5f ? 2f * t * t : 1f - (float) ((-2f * t + 2f) * (-2f * t + 2f)) / 2f;
+		return a.current + (a.target - a.current) * e;
 	}
 
 	private int scrollTrackY() {
@@ -1629,6 +1737,9 @@ public final class ConfigScreen extends Screen {
 
 	@Override
 	public void extractRenderState(GuiGraphicsExtractor g, int mouseX, int mouseY, float delta) {
+		long now = System.nanoTime();
+		// Плавная прокрутка: отображаемая позиция догоняет цель; раскладка/клики видят актуальные координаты.
+		animateScroll(now);
 		boolean interactive = popup == null && keyCapture < 0;
 
 		// Окно 500×400: графит с бевелом и тенью 2 px; без отдельной внутренней рамки.
@@ -1657,7 +1768,7 @@ public final class ConfigScreen extends Screen {
 
 		// Карточки обрезаются по внутреннему блоку опций.
 		g.enableScissor(wellX + 1, wellY + 1, wellX + wellW - 1, wellY + wellH - 1);
-		for (Card c : cards) drawCard(g, c, mouseX, mouseY, interactive);
+		for (Card c : cards) drawCard(g, c, mouseX, mouseY, interactive, now);
 		g.disableScissor();
 
 		drawScrollbar(g, mouseX, mouseY, interactive);
@@ -1690,7 +1801,7 @@ public final class ConfigScreen extends Screen {
 			boolean hover = interactive && inRect(mouseX, mouseY, sidebarX, rowTop, sidebarW, TAB_STEP);
 			if (active) {
 				g.text(font, label, tx, textY, Theme.CYAN, false);
-				g.fill(tx, textY + 10, tx + lw, textY + 12, Theme.CYAN);
+				g.fill(tx, textY + 10, tx + lw, textY + 11, Theme.CYAN);
 			} else {
 				if (hover) g.fill(sidebarX + 10, rowTop + 1, sidebarX + sidebarW - 8, rowTop + TAB_STEP - 1, 0xFF22222C);
 				g.text(font, label, tx, textY, hover ? 0xFFFFFFFF : Theme.TAB_INACTIVE, false);
@@ -1733,7 +1844,7 @@ public final class ConfigScreen extends Screen {
 		g.text(font, t, x, y, color, false);
 	}
 
-	private void drawCard(GuiGraphicsExtractor g, Card c, int mouseX, int mouseY, boolean interactive) {
+	private void drawCard(GuiGraphicsExtractor g, Card c, int mouseX, int mouseY, boolean interactive, long now) {
 		if (c.y + 2 >= wellY + wellH || c.y + c.h <= wellY) return;
 		if (c.kind == K_SECTION) {
 			// Заголовок категории в результатах поиска: пурпурный слева + тонкая линия.
@@ -1762,7 +1873,7 @@ public final class ConfigScreen extends Screen {
 			return;
 		}
 		if (c.kind == K_GROUP) {
-			drawGroup(g, c, mouseX, mouseY, inWell);
+			drawGroup(g, c, mouseX, mouseY, inWell, now);
 			return;
 		}
 		if (c.kind == K_PROVIDER) {
@@ -1782,7 +1893,8 @@ public final class ConfigScreen extends Screen {
 
 		boolean hover = inWell && inRect(mouseX, mouseY, c.ctrlX - 3, c.ctrlY - 3, c.ctrlW + 6, c.ctrlH + 6);
 		switch (c.kind) {
-			case K_TOGGLE -> UiDraw.toggle(g, c.ctrlX, c.ctrlY, c.getBool != null && c.getBool.getAsBoolean(), hover);
+			case K_TOGGLE -> UiDraw.toggleAnimated(g, c.ctrlX, c.ctrlY, hover,
+					toggleProgress("t:" + c.title, c.getBool != null && c.getBool.getAsBoolean(), now));
 			case K_SLIDER -> {
 				boolean dragging = draggingSlider == c;
 				int trackX = c.ctrlX + 44;
@@ -1833,7 +1945,7 @@ public final class ConfigScreen extends Screen {
 		}
 	}
 
-	private void drawGroup(GuiGraphicsExtractor g, Card c, int mouseX, int mouseY, boolean inWell) {
+	private void drawGroup(GuiGraphicsExtractor g, Card c, int mouseX, int mouseY, boolean inWell, long now) {
 		boolean headerHover = inWell && inRect(mouseX, mouseY, c.x, c.y, c.w, 20);
 		if (headerHover) g.fill(c.x + 1, c.y + 1, c.x + c.w - 1, c.y + 19, 0xFF25252F);
 		UiDraw.triangle(g, c.x + 6, c.y + 6, 8, c.expanded, 0xFFFFFFFF);
@@ -1851,7 +1963,8 @@ public final class ConfigScreen extends Screen {
 			boolean rowHover = inWell && inRect(mouseX, mouseY, c.x + 6, l.y, c.w - 12, l.h);
 			if (rowHover) g.fill(c.x + 6, l.y, c.x + c.w - 6, l.y + l.h, 0xFF262630);
 			boolean tHover = inWell && inRect(mouseX, mouseY, l.toggleX - 4, l.toggleY - 4, 56, 24);
-			UiDraw.toggle(g, l.toggleX, l.toggleY, ch.get != null && ch.get.getAsBoolean(), tHover);
+			UiDraw.toggleAnimated(g, l.toggleX, l.toggleY, tHover,
+					toggleProgress("g:" + c.groupId + ":" + ch.label, ch.get != null && ch.get.getAsBoolean(), now));
 			g.text(font, ch.label, l.labelX, l.labelY, rowHover ? 0xFFFFFFFF : 0xFFE0E0E0, false);
 			drawLines(g, l.descLines, l.descX, l.descY, 0xFFC0C0C0);
 			if (i < c.childLayouts.size() - 1) g.fill(c.x + 14, l.y + l.h - 1, c.x + c.w - 14, l.y + l.h, 0xFF2B2B35);
@@ -2165,7 +2278,7 @@ public final class ConfigScreen extends Screen {
 		if (popup != null || keyCapture >= 0) return true;
 		if (inRect(mouseX, mouseY, wellX, wellY, wellW, wellH)) {
 			int step = (int) Math.round(scrollY * 24);
-			if (step != 0) setScroll(scroll - step);
+			if (step != 0) setScroll(scrollTarget - step);
 			return true;
 		}
 		return super.mouseScrolled(mouseX, mouseY, scrollX, scrollY);

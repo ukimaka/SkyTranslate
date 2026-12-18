@@ -1690,6 +1690,120 @@ dialog::backdrop { background: rgba(4, 3, 2, .72); }
   font-weight: 700;
 }
 
+/* GitHub push / pull request dialogs */
+dialog.github-dialog { width: min(760px, calc(100vw - 32px)); }
+.github-loading {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--text-soft);
+  font-size: 12.5px;
+  line-height: 1.5;
+}
+.github-loading::before {
+  content: "";
+  width: 12px;
+  height: 12px;
+  flex: 0 0 12px;
+  border: 2px solid var(--line-strong);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: gh-spin .8s linear infinite;
+}
+@keyframes gh-spin { to { transform: rotate(360deg); } }
+.github-warning {
+  margin: 0 0 12px;
+  padding: 10px 12px;
+  border: 1px solid var(--amber-bd);
+  border-left: 2px solid var(--accent);
+  border-radius: 6px;
+  background: var(--amber-bg);
+  color: #f4dfad;
+  font-size: 12px;
+  line-height: 1.55;
+}
+.github-warning b { color: var(--amber); }
+.github-ok {
+  margin: 0 0 12px;
+  padding: 10px 12px;
+  border: 1px solid var(--green-bd);
+  border-left: 2px solid var(--green);
+  border-radius: 6px;
+  background: var(--green-bg);
+  color: #c9e8cf;
+  font-size: 12px;
+  line-height: 1.55;
+}
+.github-error {
+  margin: 0 0 10px;
+  padding: 10px 12px;
+  border: 1px solid var(--red-bd);
+  border-left: 2px solid #d96a5e;
+  border-radius: 6px;
+  background: var(--red-bg);
+  color: #ffd8d2;
+  font-size: 12px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.github-kv {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  margin: 0 0 8px;
+  color: var(--muted);
+  font-size: 11.5px;
+  line-height: 1.5;
+}
+.github-kv b { color: var(--text-soft); font-weight: 600; }
+.github-kv code, .github-list code, .github-warning code, .github-ok code {
+  padding: 1px 4px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--field);
+  color: var(--text-soft);
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+}
+.github-section-title {
+  margin: 12px 0 4px;
+  color: var(--muted);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+}
+.github-list {
+  margin: 0;
+  padding-left: 18px;
+  color: var(--text-soft);
+  font-size: 11.5px;
+  line-height: 1.55;
+}
+.github-list li + li { margin-top: 3px; }
+.github-list li::marker { color: var(--empty); }
+.github-file { color: var(--muted); font-family: var(--font-mono); font-size: 10.5px; }
+.github-mode { display: flex; flex-direction: column; gap: 6px; margin-bottom: 12px; }
+.github-radio {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--field);
+  color: var(--text-soft);
+  font-size: 12.5px;
+  line-height: 1.45;
+  cursor: pointer;
+}
+.github-radio:hover { border-color: var(--line-strong); }
+.github-radio:has(input:checked) { border-color: var(--line-accent); background: var(--accent-dim); }
+.github-radio input { margin-top: 3px; accent-color: var(--accent); }
+.github-radio small { display: block; margin-top: 2px; color: var(--muted); font-size: 11px; }
+.github-radio b { color: var(--text); }
+.github-result-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+
 /* Quick jump palette */
 dialog.quick-dialog {
   width: min(640px, calc(100vw - 32px));
@@ -1941,6 +2055,8 @@ dialog.quick-dialog {
       <span class="save-state loading" id="saveState">Загрузка…</span>
       <button class="btn primary" id="saveBtn" type="button" title="Сохранить изменения в CSV (Ctrl+S)">Сохранить <span class="kbd-hint">Ctrl+S</span></button>
       <button class="btn" id="reloadBtn" type="button" title="Перечитать CSV-файлы с диска (с синхронизацией в catalog.csv)">Обновить из файлов</button>
+      <button class="btn" id="githubPushBtn" type="button" title="Проверить GitHub, объединить изменения (3-way merge) и запушить базу в SkyTranslate-data">Запушить на GitHub</button>
+      <button class="btn" id="githubPrBtn" type="button" title="Создать ветку и pull request: данные в SkyTranslate-data или сама студия в SkyTranslate">Пул-реквест</button>
       <button class="btn icon ghost" id="helpBtn" type="button" title="Справка и горячие клавиши" aria-label="Справка">?</button>
     </div>
   </header>
@@ -2253,6 +2369,15 @@ dialog.quick-dialog {
       </ul>
     </div>
     <div class="help-section">
+      <h3>GitHub: push и pull request</h3>
+      <ul class="help-list">
+        <li><b>«Запушить на GitHub»</b> — сохраняет правки, получает актуальную ветку <code>main</code> из <code>ukimaka/SkyTranslate-data</code>, объединяет её с локальной базой (3-way merge) и пушит коммит. Если на GitHub база менялась, появится предупреждение о merge и список конфликтов.</li>
+        <li>Правило merge: ваши правки сохраняются, но если поле уже переведено на GitHub (<code>ru_name</code>, <code>ru_lore</code>, <code>russian</code>, <code>alt_russian</code>, <code>term_ru</code>), приоритет у версии GitHub. Перед merge создаётся резервная копия в <code>data/backups/github-push-*</code>.</li>
+        <li><b>«Пул-реквест»</b> — создаёт ветку <code>studio/&lt;timestamp&gt;</code>, коммит и PR через GitHub API. В режиме «Данные» — PR в <code>SkyTranslate-data</code>, в режиме «Предложить студию» — PR в <code>ukimaka/SkyTranslate</code> с обновлёнными <code>tools/translate_studio.py</code>, <code>translate_studio.html</code> и тестами.</li>
+        <li>Токен читается из <code>~/.config/skytranslate/github_token</code> или <code>GITHUB_TOKEN</code>; в интерфейсе и логах он не показывается. Публикация data-релиза (ZIP + manifest + GitHub Release) по-прежнему выполняется отдельно: <code>python3 tools/publish_data.py</code>.</li>
+      </ul>
+    </div>
+    <div class="help-section">
       <h3>Семейства и шаблоны</h3>
       <ul class="help-list">
         <li>Миньоны, сеты брони, <code>Enchanted …</code>, <code>… Skin</code>, <code>… Shard</code>, <code>… Dye</code>, <code>… Rune</code> ищутся по всей базе сразу, независимо от файла.</li>
@@ -2379,6 +2504,62 @@ dialog.quick-dialog {
     </div>
     <div class="dialog-actions">
       <button class="btn primary" id="syncConfirmBtn" type="button">Синхронизировать и обновить</button>
+    </div>
+  </div>
+</dialog>
+
+<dialog id="githubPushDialog" class="github-dialog" aria-label="Запушить на GitHub">
+  <div class="dialog-head">
+    <div>
+      <h2 id="githubPushTitle">Запушить на GitHub</h2>
+      <p id="githubPushSubtitle">Проверяю состояние репозитория…</p>
+    </div>
+    <button class="btn small ghost" type="button" data-close-dialog="githubPushDialog" aria-label="Закрыть">×</button>
+  </div>
+  <div class="dialog-body" id="githubPushBody">
+    <div class="github-loading">Проверяю GitHub и объединяю изменения…</div>
+  </div>
+  <div class="dialog-foot">
+    <span class="hint">Перед merge сохраняется копия в <code>data/backups</code></span>
+    <div class="dialog-actions">
+      <button class="btn ghost" type="button" data-close-dialog="githubPushDialog" id="githubPushCloseBtn">Закрыть</button>
+      <button class="btn primary" id="githubPushConfirmBtn" type="button" disabled>Запушить</button>
+    </div>
+  </div>
+</dialog>
+
+<dialog id="githubPrDialog" class="github-dialog" aria-label="Пул-реквест">
+  <div class="dialog-head">
+    <div>
+      <h2>Пул-реквест в GitHub</h2>
+      <p id="githubPrSubtitle">Создаю ветку и pull request через GitHub API (direct push в основную ветку не выполняется)</p>
+    </div>
+    <button class="btn small ghost" type="button" data-close-dialog="githubPrDialog" aria-label="Закрыть">×</button>
+  </div>
+  <div class="dialog-body">
+    <div class="github-mode" role="radiogroup" aria-label="Что отправить в pull request">
+      <label class="github-radio">
+        <input type="radio" name="githubPrMode" value="data" checked>
+        <span><b>Данные</b><small>Ветка <code>studio/&lt;timestamp&gt;</code> → PR в <code>ukimaka/SkyTranslate-data</code> (main). Коммит с объединённой базой; direct push в main не выполняется.</small></span>
+      </label>
+      <label class="github-radio">
+        <input type="radio" name="githubPrMode" value="studio">
+        <span><b>Предложить студию</b><small>Ветка <code>studio/&lt;timestamp&gt;</code> → PR в <code>ukimaka/SkyTranslate</code> (main): <code>tools/translate_studio.py</code>, <code>translate_studio.html</code> и тесты. Данные не затрагиваются.</small></span>
+      </label>
+    </div>
+    <div class="field-block">
+      <label for="githubPrTitle">Заголовок PR (необязательно)</label>
+      <input class="text-input" id="githubPrTitle" type="text" spellcheck="false" placeholder="Оставьте пустым — подставится стандартный заголовок">
+    </div>
+    <div id="githubPrBody">
+      <div class="github-loading">Проверяю изменения для pull request…</div>
+    </div>
+  </div>
+  <div class="dialog-foot">
+    <span class="hint" id="githubPrHint">Ветка создаётся от актуальной main; основная ветка не изменяется</span>
+    <div class="dialog-actions">
+      <button class="btn ghost" type="button" data-close-dialog="githubPrDialog">Закрыть</button>
+      <button class="btn primary" id="githubPrConfirmBtn" type="button" disabled>Создать pull request</button>
     </div>
   </div>
 </dialog>
@@ -2877,7 +3058,10 @@ async function api(path, body) {
     catch { data = { ok: false, error: text }; }
   }
   if (!response.ok) {
-    throw new Error(data && data.error ? data.error : `HTTP ${response.status}`);
+    const error = new Error(data && data.error ? data.error : `HTTP ${response.status}`);
+    error.status = response.status;
+    error.data = data || {};
+    throw error;
   }
   return data;
 }
@@ -7576,6 +7760,20 @@ function bindStaticEvents() {
   if (syncSkipBtn) syncSkipBtn.addEventListener("click", doReloadOnly);
   const helpBtn = $("#helpBtn");
   if (helpBtn) helpBtn.addEventListener("click", () => $("#helpDialog").showModal());
+  const githubPushBtn = $("#githubPushBtn");
+  if (githubPushBtn) githubPushBtn.addEventListener("click", openGithubPushDialog);
+  const githubPrBtn = $("#githubPrBtn");
+  if (githubPrBtn) githubPrBtn.addEventListener("click", openGithubPrDialog);
+  const githubPushConfirm = $("#githubPushConfirmBtn");
+  if (githubPushConfirm) githubPushConfirm.addEventListener("click", confirmGithubPush);
+  const githubPrConfirm = $("#githubPrConfirmBtn");
+  if (githubPrConfirm) githubPrConfirm.addEventListener("click", confirmGithubPr);
+  $$('input[name="githubPrMode"]').forEach(input => input.addEventListener("change", () => {
+    if (document.getElementById("githubPrDialog")?.open) {
+      githubPrPreview = null;
+      loadGithubPrPreview();
+    }
+  }));
   const exportBtn = $("#exportBtn");
   if (exportBtn) exportBtn.addEventListener("click", openExportDialog);
   const approveNames = $("#approveNamesBtn");
@@ -7963,6 +8161,465 @@ async function doReloadOnly() {
   if (!await flushBeforeReload()) return;
   await reloadFromFilesOnly();
 }
+/* ----------------------------------------------------------------
+   GitHub: push / pull request
+---------------------------------------------------------------- */
+let githubBusy = false;
+let githubPushPreview = null;
+let githubPrPreview = null;
+let githubPrMode = "data";
+let githubPreviewSeq = 0;
+
+const GITHUB_FILE_STATUS = {
+  unchanged: "без изменений",
+  local: "локальные правки",
+  remote: "изменения с GitHub",
+  merged: "объединено",
+  added_local: "добавлен локально",
+  added_remote: "добавлен на GitHub",
+  deleted_local: "удалён локально",
+  deleted_remote: "удалён на GitHub",
+  local_kept_remote_delete: "сохранён локально (удалён на GitHub)",
+  remote_kept_local_delete: "оставлен с GitHub (локально удалён)"
+};
+
+function githubShort(text, max = 64) {
+  const value = String(text == null ? "" : text).replace(/\s+/g, " ").trim();
+  if (!value) return "—";
+  return value.length > max ? value.slice(0, max - 1) + "…" : value;
+}
+function githubShortFile(path) {
+  return String(path || "").replace(/^items_by_category\//, "");
+}
+
+function setGithubBusy(busy, label = "") {
+  githubBusy = Boolean(busy);
+  for (const id of ["githubPushBtn", "githubPrBtn"]) {
+    const button = document.getElementById(id);
+    if (button) button.disabled = githubBusy;
+  }
+  if (githubBusy && label) setSaveStatus("loading", label);
+  const saveBtn = $("#saveBtn");
+  if (saveBtn) saveBtn.disabled = githubBusy || !state.loaded || state.saving;
+}
+
+async function ensureSavedBeforeGithub() {
+  if (state.saving) {
+    const pending = state.savePromise;
+    if (pending) {
+      try { await pending; } catch (_) { /* ошибка уже показана saveNow */ }
+    }
+  }
+  if (hasDirty()) {
+    const ok = await saveNow({ manual: false });
+    if (!ok || hasDirty()) {
+      toast("Не удалось сохранить", "Действие отменено: сначала сохраните правки (Ctrl+S)", "red", 9000);
+      return false;
+    }
+  }
+  return true;
+}
+
+function githubTokenWarning(data) {
+  if (data && data.token_required && data.token_available === false) {
+    return `<div class="github-error" style="margin-top:10px"><b>Токен GitHub не найден.</b> Добавьте его в <code>~/.config/skytranslate/github_token</code> или переменную окружения <code>GITHUB_TOKEN</code> (права Contents: Read and write; для PR — Pull requests: Read and write), затем повторите.</div>`;
+  }
+  return "";
+}
+
+function githubConflictList(items, resolution) {
+  if (!items.length) return "";
+  const limit = 12;
+  const shown = items.slice(0, limit);
+  const title = resolution === "remote"
+    ? `Взято с GitHub — поле уже переведено (${items.length})`
+    : `Сохранено локально — ваша правка (${items.length})`;
+  const rows = shown.map(item => {
+    const left = resolution === "remote"
+      ? `локально «${esc(githubShort(item.local, 46))}» → GitHub «${esc(githubShort(item.remote, 46))}»`
+      : `GitHub «${esc(githubShort(item.remote, 46))}» → сохранено «${esc(githubShort(item.local, 46))}»`;
+    return `<li><b>${esc(item.row)}</b> · <code>${esc(item.field)}</code> · ${left} <span class="github-file">${esc(githubShortFile(item.file))}</span></li>`;
+  }).join("");
+  const more = items.length > limit
+    ? `<div class="hint" style="margin-top:4px">…и ещё ${ruCount(items.length - limit, "конфликт", "конфликта", "конфликтов")} (полный список — в report.json резервной копии).</div>`
+    : "";
+  return `<div class="github-section-title">${esc(title)}</div><ul class="github-list">${rows}</ul>${more}`;
+}
+
+function githubRowList(label, bucket) {
+  const items = (bucket && bucket.items) || [];
+  const total = (bucket && bucket.total) || 0;
+  if (!total) return "";
+  const shown = items.slice(0, 8);
+  const lines = shown.map(item => `<li><b>${esc(item.row)}</b> <span class="github-file">${esc(githubShortFile(item.file))}</span></li>`).join("");
+  const more = total > shown.length ? `<div class="hint" style="margin-top:4px">…и ещё ${total - shown.length}</div>` : "";
+  return `<div class="github-section-title">${esc(label)} (${total})</div><ul class="github-list">${lines}</ul>${more}`;
+}
+
+function renderGithubReport(data, options = {}) {
+  const done = Boolean(options.done);
+  const report = data.report || {};
+  const summary = data.summary || report.summary || {};
+  const filesToPush = data.files_to_push || report.files_to_push || [];
+  const remoteChangedFiles = data.remote_changed_files || report.remote_changed_files || [];
+  const fileStatuses = {};
+  for (const file of (report.files || [])) fileStatuses[file.path] = file.status;
+  const needsMerge = Boolean(data.needs_merge);
+  const warnings = (data.warnings || report.warnings || []).filter(Boolean);
+  const conflicts = report.conflicts || [];
+  const takenRemote = conflicts.filter(item => item.resolution === "remote");
+  const savedLocal = conflicts.filter(item => item.resolution === "local");
+  const rows = report.rows || {};
+
+  let html = "";
+  if (needsMerge) {
+    html += `<div class="github-warning"><b>${done ? "Изменения с GitHub объединены (merge)" : "Требуется объединение (merge)"}</b><br>`;
+    html += `База на GitHub изменилась с момента последней синхронизации. ${done ? "Изменения объединены по правилам 3-way merge." : "При подтверждении будет выполнено безопасное объединение."} `;
+    html += `Ваши правки сохраняются; если поле уже переведено на GitHub (<code>ru_name</code>, <code>ru_lore</code> и др.), приоритет у версии GitHub. `;
+    html += `Перед merge создаётся резервная копия в <code>data/backups</code>.</div>`;
+  } else {
+    const text = done
+      ? (filesToPush.length ? "База на GitHub не менялась — отправлены только ваши изменения." : "База на GitHub не менялась.")
+      : "База на GitHub не менялась с момента последней синхронизации — объединение не требуется.";
+    html += `<div class="github-ok">${esc(text)}</div>`;
+  }
+
+  const localCells = (Number(summary.cells_local_applied) || 0) + (Number(summary.conflicts_saved_local) || 0);
+  const remoteCells = (Number(summary.cells_remote_applied) || 0) + (Number(summary.conflicts_taken_remote) || 0);
+  html += `<div class="github-kv">`;
+  html += `<span>К отправке: <b>${fmtNumber(filesToPush.length)}</b> ${plural(filesToPush.length, "файл", "файла", "файлов")}</span>`;
+  html += `<span>Изменено на GitHub: <b>${fmtNumber(remoteChangedFiles.length)}</b></span>`;
+  html += `<span>Сохранено локально: <b>${fmtNumber(localCells)}</b> ячеек</span>`;
+  html += `<span>Взято с GitHub: <b>${fmtNumber(remoteCells)}</b> ячеек</span>`;
+  html += `</div>`;
+
+  if (filesToPush.length) {
+    const rowsHtml = filesToPush.slice(0, 15).map(path => {
+      const status = fileStatuses[path] ? ` — ${esc(GITHUB_FILE_STATUS[fileStatuses[path]] || fileStatuses[path])}` : "";
+      return `<li><span class="github-file">${esc(path)}</span>${status}</li>`;
+    }).join("");
+    const more = filesToPush.length > 15 ? `<div class="hint" style="margin-top:4px">…и ещё ${filesToPush.length - 15}</div>` : "";
+    html += `<div class="github-section-title">${done ? "Файлы в коммите" : "Файлы к отправке"} (${filesToPush.length})</div><ul class="github-list">${rowsHtml}</ul>${more}`;
+  }
+  if (remoteChangedFiles.length) {
+    const shown = remoteChangedFiles.slice(0, 12);
+    const more = remoteChangedFiles.length > shown.length ? `<div class="hint" style="margin-top:4px">…и ещё ${remoteChangedFiles.length - shown.length}</div>` : "";
+    html += `<div class="github-section-title">Изменения на GitHub (${remoteChangedFiles.length})</div><ul class="github-list">${shown.map(path => `<li><span class="github-file">${esc(path)}</span></li>`).join("")}</ul>${more}`;
+  }
+  if (warnings.length) {
+    html += `<div class="github-section-title">Примечания</div><ul class="github-list">${warnings.slice(0, 8).map(w => `<li>${esc(w)}</li>`).join("")}</ul>`;
+  }
+  html += githubConflictList(takenRemote, "remote");
+  html += githubConflictList(savedLocal, "local");
+  html += githubRowList("Строки: сохранены локально при удалении на GitHub", rows.kept_local_on_remote_delete);
+  html += githubRowList("Строки: оставлены с GitHub при локальном удалении", rows.kept_remote_on_local_delete);
+  html += githubRowList("Строки: добавлены локально", rows.added_local);
+  html += githubRowList("Строки: добавлены на GitHub", rows.added_remote);
+  html += githubRowList("Строки: удалены локально", rows.deleted_local);
+  html += githubRowList("Строки: удалены на GitHub", rows.deleted_remote);
+  html += githubRowList("Строки: добавлены с двух сторон", rows.merged_both_added);
+  if (report.conflicts_truncated) html += `<div class="hint" style="margin-top:6px">Список конфликтов усечён; полная версия — в <code>report.json</code> резервной копии.</div>`;
+  return html;
+}
+
+/* --- Push ------------------------------------------------------- */
+function openGithubPushDialog() {
+  if (githubBusy) return;
+  const dialog = $("#githubPushDialog");
+  if (!dialog) return;
+  githubPushPreview = null;
+  $("#githubPushTitle").textContent = "Запушить на GitHub";
+  $("#githubPushSubtitle").textContent = "Проверяю GitHub, базу и локальные изменения…";
+  $("#githubPushBody").innerHTML = `<div class="github-loading">Получаю состояние GitHub (git fetch) и сравниваю с base-снимком…</div>`;
+  const confirm = $("#githubPushConfirmBtn");
+  confirm.hidden = false;
+  confirm.disabled = true;
+  confirm.textContent = "Запушить";
+  if (!dialog.open) dialog.showModal();
+  loadGithubPushPreview();
+}
+
+async function loadGithubPushPreview() {
+  const seq = ++githubPreviewSeq;
+  setGithubBusy(true, "Проверка GitHub…");
+  try {
+    if (!(await ensureSavedBeforeGithub())) {
+      if (seq === githubPreviewSeq) closeDialog("githubPushDialog");
+      return;
+    }
+    const data = await api("/api/push-github", { dry_run: true });
+    if (seq !== githubPreviewSeq) return;
+    githubPushPreview = data;
+    renderGithubPushPreview(data);
+  } catch (error) {
+    if (seq !== githubPreviewSeq) return;
+    githubPushPreview = null;
+    $("#githubPushSubtitle").textContent = "Не удалось проверить состояние GitHub";
+    $("#githubPushBody").innerHTML = `<div class="github-error"><b>Ошибка:</b> ${esc(error.message || String(error))}</div><div class="hint" style="margin-top:8px">Данные не изменены. Проверьте токен, сеть и путь к data-репозиторию (<code>--data-repo</code>).</div>`;
+    const confirm = $("#githubPushConfirmBtn");
+    if (confirm) { confirm.hidden = false; confirm.disabled = true; confirm.textContent = "Запушить"; }
+    toast("GitHub недоступен", error.message || String(error), "red", 9000);
+  } finally {
+    if (seq === githubPreviewSeq) {
+      setGithubBusy(false);
+      updateDirtyUI();
+    }
+  }
+}
+
+function renderGithubPushPreview(data) {
+  const confirm = $("#githubPushConfirmBtn");
+  const subtitle = $("#githubPushSubtitle");
+  subtitle.textContent = `Репозиторий ${data.repo} · ветка ${data.branch}` + (data.data_repo ? ` · data-repo: ${data.data_repo}` : "");
+  const canAct = Boolean(data.has_changes || data.needs_merge);
+  const tokenMissing = Boolean(data.token_required && data.token_available === false);
+  let html = renderGithubReport(data, { done: false });
+  html += `<div class="hint" style="margin-top:10px">${esc(data.message || "")}</div>`;
+  html += githubTokenWarning(data);
+  $("#githubPushBody").innerHTML = html;
+  confirm.hidden = false;
+  confirm.disabled = tokenMissing || !canAct;
+  if (!canAct) confirm.textContent = "Нет изменений";
+  else if (data.needs_merge) confirm.textContent = data.has_changes ? "Объединить и запушить" : "Синхронизировать с GitHub";
+  else confirm.textContent = "Запушить";
+}
+
+async function confirmGithubPush() {
+  if (githubBusy || !githubPushPreview) return;
+  const confirm = $("#githubPushConfirmBtn");
+  const preview = githubPushPreview;
+  setGithubBusy(true, preview.needs_merge ? "Объединение и push…" : "Push в GitHub…");
+  confirm.disabled = true;
+  confirm.textContent = "Выполняю…";
+  $("#githubPushSubtitle").textContent = "Объединяю изменения и отправляю в GitHub…";
+  $("#githubPushBody").innerHTML = `<div class="github-loading">${preview.needs_merge ? "Объединяю изменения с GitHub и пушу коммит…" : "Отправляю коммит в GitHub…"}</div>`;
+  try {
+    const result = await api("/api/push-github", { dry_run: false, confirmed: true });
+    githubPushPreview = result;
+    renderGithubPushResult(result);
+    if (result.commit) {
+      toast("Запушено на GitHub", `${result.repo}@${result.branch} · ${String(result.commit).slice(0, 10)}`, "green", 7000);
+    } else {
+      toast(result.needs_merge ? "Синхронизировано с GitHub" : "Нечего отправлять", result.message || "", result.needs_merge ? "amber" : "green", 6000);
+    }
+    await refreshAfterGithub(result);
+  } catch (error) {
+    const details = (error && error.data) || {};
+    $("#githubPushSubtitle").textContent = "Push не выполнен";
+    let html = `<div class="github-error"><b>Ошибка:</b> ${esc(error.message || String(error))}</div>`;
+    if (details.pushed_branch || details.commit) {
+      html += `<div class="github-warning"><b>Коммит уже создан в GitHub.</b> ${details.commit_url ? `<a href="${escAttr(details.commit_url)}" target="_blank" rel="noopener">${esc(String(details.commit || "").slice(0, 12))}</a>` : esc(String(details.commit || ""))}${details.branch ? ` · ветка <code>${esc(details.branch)}</code>` : ""}. Локальные файлы могли не обновиться — проверьте резервную копию и повторите.</div>`;
+    } else {
+      html += `<div class="hint" style="margin-top:8px">Данные не потеряны: локальные файлы не изменялись. Проверьте токен, права и сеть, затем повторите.</div>`;
+    }
+    $("#githubPushBody").innerHTML = html;
+    const retry = $("#githubPushConfirmBtn");
+    if (retry) { retry.hidden = false; retry.disabled = false; retry.textContent = "Повторить"; }
+    toast("Не удалось запушить", error.message || String(error), "red", 10000);
+  } finally {
+    setGithubBusy(false);
+    updateDirtyUI();
+  }
+}
+
+function renderGithubPushResult(result) {
+  const confirm = $("#githubPushConfirmBtn");
+  const subtitle = $("#githubPushSubtitle");
+  let html = "";
+  if (result.commit) {
+    subtitle.textContent = "Готово: изменения отправлены в GitHub";
+    html += `<div class="github-ok"><b>Запушено в GitHub.</b> Коммит <a href="${escAttr(result.commit_url || "#")}" target="_blank" rel="noopener"><code>${esc(String(result.commit).slice(0, 12))}</code></a>`;
+    if (result.branch_url) html += ` · ветка <a href="${escAttr(result.branch_url)}" target="_blank" rel="noopener">${esc(result.repo)}@${esc(result.branch)}</a>`;
+    html += `<br>${esc(result.message || "")}</div>`;
+  } else {
+    subtitle.textContent = result.needs_merge ? "Готово: локальная база синхронизирована с GitHub" : "Изменений для отправки нет";
+    html += `<div class="github-ok"><b>${esc(result.message || "Готово")}</b></div>`;
+  }
+  if (result.backup_dir) html += `<div class="hint" style="margin-top:8px">Резервная копия перед merge: <code>${esc(result.backup_dir)}</code></div>`;
+  if ((result.local_written || []).length || (result.local_deleted || []).length) {
+    html += `<div class="hint" style="margin-top:4px">Локальная база обновлена: записано ${(result.local_written || []).length}, удалено ${(result.local_deleted || []).length}.</div>`;
+  }
+  html += `<div style="margin-top:12px">${renderGithubReport(result, { done: true })}</div>`;
+  $("#githubPushBody").innerHTML = html;
+  confirm.hidden = true;
+}
+
+async function refreshAfterGithub(result) {
+  if (!result || !result.local_synced) return;
+  if (hasDirty() || state.saving) {
+    toast("Есть несохранённые правки", "Экран не обновляю, чтобы не потерять введённое. Сохраните правки и нажмите «Обновить из файлов».", "amber", 9000);
+    return;
+  }
+  try {
+    const data = await api("/api/reload", {});
+    applyBootstrap(data);
+  } catch (error) {
+    toast("Не удалось обновить экран", error.message || String(error), "amber", 7000);
+  }
+}
+
+/* --- Pull request ----------------------------------------------- */
+function githubPrModeValue() {
+  const checked = document.querySelector('input[name="githubPrMode"]:checked');
+  return checked ? checked.value : "data";
+}
+
+function openGithubPrDialog() {
+  if (githubBusy) return;
+  const dialog = $("#githubPrDialog");
+  if (!dialog) return;
+  githubPrPreview = null;
+  githubPrMode = githubPrModeValue();
+  const titleInput = $("#githubPrTitle");
+  if (titleInput) titleInput.value = "";
+  $("#githubPrSubtitle").textContent = "Проверяю изменения и ветку pull request…";
+  $("#githubPrBody").innerHTML = `<div class="github-loading">Получаю состояние GitHub…</div>`;
+  const confirm = $("#githubPrConfirmBtn");
+  confirm.hidden = false;
+  confirm.disabled = true;
+  confirm.textContent = "Создать pull request";
+  $("#githubPrHint").textContent = "Ветка создаётся от актуальной main; основная ветка не изменяется";
+  if (!dialog.open) dialog.showModal();
+  loadGithubPrPreview();
+}
+
+async function loadGithubPrPreview() {
+  const mode = githubPrModeValue();
+  githubPrMode = mode;
+  const seq = ++githubPreviewSeq;
+  const endpoint = mode === "studio" ? "/api/share-studio" : "/api/pull-request";
+  setGithubBusy(true, "Проверка GitHub…");
+  const confirm = $("#githubPrConfirmBtn");
+  if (confirm) { confirm.disabled = true; confirm.textContent = "Проверяю…"; }
+  try {
+    if (mode === "data" && !(await ensureSavedBeforeGithub())) {
+      if (seq === githubPreviewSeq) closeDialog("githubPrDialog");
+      return;
+    }
+    const data = await api(endpoint, { dry_run: true });
+    if (seq !== githubPreviewSeq || mode !== githubPrMode) return;
+    githubPrPreview = data;
+    renderGithubPrPreview(data, mode);
+  } catch (error) {
+    if (seq !== githubPreviewSeq || mode !== githubPrMode) return;
+    githubPrPreview = null;
+    renderGithubPrError(error, "Не удалось подготовить pull request");
+    toast("GitHub недоступен", error.message || String(error), "red", 9000);
+  } finally {
+    if (seq === githubPreviewSeq) {
+      setGithubBusy(false);
+      updateDirtyUI();
+    }
+  }
+}
+
+function renderGithubPrPreview(data, mode) {
+  const confirm = $("#githubPrConfirmBtn");
+  const subtitle = $("#githubPrSubtitle");
+  const hint = $("#githubPrHint");
+  let html = "";
+  if (mode === "studio") {
+    subtitle.textContent = `Репозиторий ${data.repo} · PR ${data.proposed_branch} → ${data.base}`;
+    const changed = data.changed_files || [];
+    if (changed.length) {
+      html += `<div class="github-ok"><b>Будут отправлены файлы Studio.</b> ${esc(data.message || "")}</div>`;
+      html += `<div class="github-section-title">Файлы в PR (${changed.length})</div><ul class="github-list">${changed.map(f => `<li><span class="github-file">${esc(f)}</span></li>`).join("")}</ul>`;
+    } else {
+      html += `<div class="github-warning"><b>Студия уже совпадает с версией в GitHub.</b> Изменений для PR нет — кнопка создания недоступна.</div>`;
+    }
+    if ((data.missing_files || []).length) html += `<div class="github-section-title">Не найдены локально</div><ul class="github-list">${data.missing_files.map(f => `<li><span class="github-file">${esc(f)}</span></li>`).join("")}</ul>`;
+    if ((data.unchanged_files || []).length) html += `<div class="hint" style="margin-top:8px">Без изменений: ${data.unchanged_files.map(f => `<code>${esc(f)}</code>`).join(", ")}</div>`;
+    if ((data.warnings || []).length) html += `<div class="github-section-title">Примечания</div><ul class="github-list">${data.warnings.map(w => `<li>${esc(w)}</li>`).join("")}</ul>`;
+    html += `<div class="hint" style="margin-top:10px">PR создаётся в <code>${esc(data.repo)}</code> из ветки <code>${esc(data.proposed_branch)}</code> в <code>${esc(data.base)}</code>. Данные и локальная база не изменяются. Нужен токен с правом создания PR в репозитории кода.</div>`;
+    hint.textContent = "Данные не затрагиваются · основная ветка кода не изменяется";
+  } else {
+    subtitle.textContent = `Репозиторий ${data.repo} · PR ${data.proposed_branch} → ${data.base}`;
+    html += renderGithubReport(data, { done: false });
+    html += `<div class="hint" style="margin-top:10px">${esc(data.message || "")} Ветка создаётся от актуальной <code>${esc(data.base)}</code>; direct push в основную ветку не выполняется, данные в <code>data/</code> не изменяются.</div>`;
+    hint.textContent = "Direct push в main не выполняется · данные в data/ не изменяются";
+  }
+  const tokenMissing = Boolean(data.token_required && data.token_available === false);
+  html += githubTokenWarning(data);
+  $("#githubPrBody").innerHTML = html;
+  confirm.hidden = false;
+  confirm.disabled = !data.has_changes || tokenMissing;
+  confirm.textContent = "Создать pull request";
+}
+
+function renderGithubPrError(error, title) {
+  const details = (error && error.data) || {};
+  const confirm = $("#githubPrConfirmBtn");
+  if (confirm) { confirm.hidden = false; confirm.disabled = true; confirm.textContent = "Создать pull request"; }
+  $("#githubPrSubtitle").textContent = title || "Ошибка pull request";
+  let html = `<div class="github-error"><b>Ошибка:</b> ${esc(error.message || String(error))}</div>`;
+  if (details.pushed_branch) {
+    html += `<div class="github-warning"><b>Ветка уже запушена, но PR не создан.</b> Ветка: <code>${esc(details.branch || "")}</code>. ${details.branch_url ? `Откройте <a href="${escAttr(details.branch_url)}" target="_blank" rel="noopener">ветку на GitHub</a> и создайте PR вручную.` : ""} Данные не потеряны.</div>`;
+  } else {
+    html += `<div class="hint" style="margin-top:8px">Данные не изменены. Проверьте токен, права, сеть и настройки репозитория.</div>`;
+  }
+  $("#githubPrBody").innerHTML = html;
+}
+
+async function confirmGithubPr() {
+  if (githubBusy || !githubPrPreview) return;
+  const mode = githubPrMode;
+  const preview = githubPrPreview;
+  const confirm = $("#githubPrConfirmBtn");
+  const titleInput = $("#githubPrTitle");
+  const payload = { dry_run: false, confirmed: true };
+  if (titleInput && titleInput.value.trim()) payload.title = titleInput.value.trim();
+  if (preview.proposed_branch) payload.branch = preview.proposed_branch;
+  setGithubBusy(true, mode === "studio" ? "Создаю PR студии…" : "Создаю PR данных…");
+  confirm.disabled = true;
+  confirm.textContent = "Создаю…";
+  $("#githubPrSubtitle").textContent = "Создаю ветку, коммит и pull request…";
+  $("#githubPrBody").innerHTML = `<div class="github-loading">Пушу ветку и вызываю GitHub API для создания pull request…</div>`;
+  try {
+    const result = await api(mode === "studio" ? "/api/share-studio" : "/api/pull-request", payload);
+    renderGithubPrResult(result, mode);
+    if (result.created) toast("Pull request создан", result.pr_url || "", "green", 8000);
+    else toast("Pull request не нужен", result.message || "", "amber", 7000);
+  } catch (error) {
+    renderGithubPrError(error, "Pull request не создан");
+    toast("Не удалось создать pull request", error.message || String(error), "red", 10000);
+  } finally {
+    setGithubBusy(false);
+    updateDirtyUI();
+  }
+}
+
+function renderGithubPrResult(result, mode) {
+  const confirm = $("#githubPrConfirmBtn");
+  if (confirm) confirm.hidden = true;
+  const subtitle = $("#githubPrSubtitle");
+  if (!result.created) {
+    subtitle.textContent = "Pull request не создан";
+    let html = `<div class="github-ok"><b>${esc(result.message || "Изменений для pull request нет")}</b></div>`;
+    if (mode === "data") html += `<div style="margin-top:10px">${renderGithubReport(result, { done: true })}</div>`;
+    $("#githubPrBody").innerHTML = html;
+    return;
+  }
+  subtitle.textContent = "Готово: pull request создан";
+  let html = `<div class="github-ok"><b>Pull request создан.</b> ${result.pr_url ? `<a href="${escAttr(result.pr_url)}" target="_blank" rel="noopener">${esc(result.pr_url)}</a>` : ""}`;
+  if (result.pr_number) html += ` · #${esc(String(result.pr_number))}`;
+  html += `<br>Ветка <code>${esc(result.branch || "")}</code> → <code>${esc(result.base || "main")}</code>`;
+  if (result.commit) {
+    const commitUrl = `https://github.com/${result.repo}/commit/${result.commit}`;
+    html += ` · коммит <a href="${escAttr(commitUrl)}" target="_blank" rel="noopener"><code>${esc(String(result.commit).slice(0, 12))}</code></a>`;
+  }
+  html += `</div>`;
+  if (mode === "data") {
+    html += `<div class="hint" style="margin-top:8px">Основная ветка <code>${esc(result.base || "main")}</code> не изменялась; локальные файлы в <code>data/</code> не тронуты. После merge PR базу можно публиковать через <code>tools/publish_data.py</code>.</div>`;
+    html += `<div style="margin-top:10px">${renderGithubReport(result, { done: true })}</div>`;
+  } else {
+    const changed = result.changed_files || [];
+    html += `<div class="github-section-title">Файлы в PR (${changed.length})</div><ul class="github-list">${changed.map(f => `<li><span class="github-file">${esc(f)}</span></li>`).join("")}</ul>`;
+    html += `<div class="hint" style="margin-top:8px">PR в репозиторий кода <code>${esc(result.repo)}</code>; данные не затрагивались.</div>`;
+  }
+  if ((result.warnings || []).length) html += `<div class="github-section-title">Примечания</div><ul class="github-list">${result.warnings.map(w => `<li>${esc(w)}</li>`).join("")}</ul>`;
+  $("#githubPrBody").innerHTML = html;
+}
+
 function scrollListTop() {
   $("#itemList")?.scrollIntoView({ block: "nearest" });
 }

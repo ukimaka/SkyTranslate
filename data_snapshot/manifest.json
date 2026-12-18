@@ -1,12 +1,12 @@
 {
   "format_version": 1,
-  "data_version": 2026121603,
-  "generated_at": "2026-12-16T09:23:38Z",
+  "data_version": 2026121816,
+  "generated_at": "2026-12-18T15:28:47Z",
   "license": "MIT",
   "note": "Canonical SkyTranslate base. English keys/lore derived from NEU-REPO (MIT).",
   "files": {
-    "items_by_category/SkyBlock_stats.csv": "c2065cb41a6d3432a2bdf34fcf5a5475090d1d0a97e2953d3640d036865a54be",
-    "items_by_category/ability_names.csv": "d66b0ab0289e2dd7271add906fb17868a8821ec9b7133c7178a19baf5599edf3",
+    "items_by_category/SkyBlock_stats.csv": "92f36191dc469c52e5a8cd35ac8a8e2c2fe674935455882dadf53f50a880b883",
+    "items_by_category/ability_names.csv": "5e61651d3728f42130601246b6e2ba474d031e62cd3fe69cf04ad3abb3a9e1d0",
     "items_by_category/abiphone.csv": "d98fd137798a86a43ffc5cceaa33186512ef12a425f57bd2ae5d84057e3bd162",
     "items_by_category/accessories.csv": "fdf383c7f9711cea65c699d7d89df7a4df69df0e8a59a651a9988cda41c9b501",
     "items_by_category/animals.csv": "df3202be79584c7458b490b28f3b6e217cf81d371b1213895dd7a76c3f7d8c3a",
@@ -41,7 +41,7 @@
     "items_by_category/swords.csv": "a6c31020580ba8e648cb9533a02e930648b9db69fefd42a9867693a470c363b3",
     "items_by_category/tools.csv": "a227c8c685d9ac1c4772262b0cdf44992047ee7a2d51679f31661499966bfec6",
     "items_by_category/travel-scrolls.csv": "4bff65f4fbe3cb857703d5e4c806fd3deef44e5c0eed0f80f2dfc4a76fce7eb2",
-    "glossary_draft.csv": "333cd02346d6a80bcd016c178c5ef7da93cda4bb1d1624d3f9ec7e3b53c5dfec",
+    "glossary_draft.csv": "56e3428b42b505d449a16458a5e6a90e178289b498377db7ed2fbb5075918466",
     "index.txt": "f77e6563d496f930e85331cdf7e340dbe37ee1081a881290b9819bb40aeae175"
   }
 }

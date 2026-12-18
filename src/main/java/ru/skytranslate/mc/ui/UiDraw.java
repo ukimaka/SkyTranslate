@@ -50,6 +50,16 @@ public final class UiDraw {
 	 * красный #c42430/#891e2b — выкл.
 	 */
 	public static void toggle(GuiGraphicsExtractor g, int x, int y, boolean on, boolean hover) {
+		toggleAnimated(g, x, y, hover, on ? 1f : 0f);
+	}
+
+	/**
+	 * Тумблер с плавным ходом бегунка: progress 0 — выключен (бегунок слева, красный),
+	 * 1 — включён (справа, зелёный). Промежуточные значения едут 0..36 px и плавно
+	 * перекрашивают бегунок красный↔зелёный; дорожка и насечки те же, что у {@link #toggle}.
+	 */
+	public static void toggleAnimated(GuiGraphicsExtractor g, int x, int y, boolean hover, float progress) {
+		float p = Math.max(0f, Math.min(1f, progress));
 		// Дорожка: видимая часть y+2..y+12.
 		g.fill(x, y + 2, x + 48, y + 3, 0xFF151517);
 		g.fill(x, y + 3, x + 1, y + 10, 0xFF151517);
@@ -58,10 +68,14 @@ public final class UiDraw {
 		for (int tx : new int[]{11, 23, 35}) g.fill(x + tx, y + 4, x + tx + 1, y + 9, 0xFF151517);
 		g.fill(x, y + 10, x + 48, y + 11, 0xFF151517);
 		g.fill(x, y + 11, x + 48, y + 12, 0xFF09090b);
-		// Бегунок 12×14: 2 px прозрачных полей с боков, видимая часть 8×14.
-		int kx = x + 2 + (on ? 36 : 0);
-		int base = on ? 0xFF33984b : 0xFF891e2b;
-		int light = on ? (hover ? 0xFF7BE06E : 0xFF5ac54f) : (hover ? 0xFFD93644 : 0xFFc42430);
+		// Бегунок 12×14: 2 px прозрачных полей с боков, видимая часть 8×14; ход 0..36 px.
+		int kx = x + 2 + Math.round(36f * p);
+		int base = mix(0xFF891e2b, 0xFF33984b, p);
+		int light = mix(0xFFc42430, 0xFF5ac54f, p);
+		if (hover) {
+			base = mix(base, 0xFFFFFFFF, 0.10f);
+			light = mix(light, 0xFFFFFFFF, 0.18f);
+		}
 		g.fill(kx, y, kx + 8, y + 1, 0xFF151517);
 		g.fill(kx, y + 1, kx + 1, y + 2, 0xFF151517);
 		g.fill(kx + 1, y + 1, kx + 7, y + 2, base);
