@@ -78,7 +78,27 @@ public final class TermPretranslator {
 			String ru = terms.get(m[2]).getValue();
 			String en = terms.get(m[2]).getKey();
 			char firstEn = source.charAt(m[0]);
-			if (Character.isLowerCase(firstEn) && ru.length() > 1 && Character.isUpperCase(ru.charAt(0))) {
+			if (base.isStatTerm(en)) {
+				// Составное название способности вроде «Mining Speed Boost» не разрезаем на
+				// «скорости добычи Boost»: оставляем английским целиком, чтобы модель перевела
+				// его как «Ускорение скорости добычи» (пример есть в промпте), а падеж затем
+				// проверит пост-коррекция.
+				if (RussianDeclension.followedByCompoundHead(source, m[1])) {
+					out.append(source, m[0], m[1]);
+					pos = m[1];
+					continue;
+				}
+				// Характеристики склоняем по английскому контексту: «+45☯ Combat Wisdom» →
+				// «+45☯ обучаемости бою», «Increases Mining Speed» → «скорость добычи»,
+				// «Mining Speed: +250» → именительный.
+				RussianDeclension.Case c = RussianDeclension.caseFor(source, m[0], m[1]);
+				ru = RussianDeclension.form(ru, c);
+				if (isSentenceStart(source, m[0])) {
+					if (Character.isUpperCase(firstEn)) ru = RussianDeclension.upperFirst(ru);
+				} else {
+					ru = RussianDeclension.lowerFirst(ru);
+				}
+			} else if (Character.isLowerCase(firstEn) && ru.length() > 1 && Character.isUpperCase(ru.charAt(0))) {
 				// «damage» в середине предложения → «урон», а не «Урон».
 				ru = Character.toLowerCase(ru.charAt(0)) + ru.substring(1);
 			}
@@ -87,5 +107,13 @@ public final class TermPretranslator {
 		}
 		out.append(source, pos, source.length());
 		return out.toString();
+	}
+
+	private static boolean isSentenceStart(String s, int idx) {
+		int i = idx - 1;
+		while (i >= 0 && Character.isWhitespace(s.charAt(i))) i--;
+		if (i < 0) return true;
+		char c = s.charAt(i);
+		return c == '.' || c == '!' || c == '?';
 	}
 }

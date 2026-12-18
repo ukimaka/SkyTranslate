@@ -764,7 +764,6 @@ public final class ConfigScreen extends Screen {
 		accordion("providers", "Провайдеры");
 		if (accOpen("providers")) {
 			for (String id : PROVIDER_IDS) buildProviderCard(id);
-			info("Локальная нейросеть", "Ollama, LM Studio или llama.cpp: http://127.0.0.1:11434/v1, модель qwen3.5:9b; ключ не нужен. Для Ollama: ollama pull qwen3.5:9b, затем ollama serve.");
 		}
 
 		accordion("deep", "Глубокая настройка");
@@ -829,7 +828,7 @@ public final class ConfigScreen extends Screen {
 			case "chatgpt" -> "ChatGPT";
 			case "deepseek" -> "DeepSeek";
 			case "openrouter" -> "OpenRouter";
-			case "local" -> "Локальная нейросеть (Ollama)";
+			case "local" -> "Локальная нейросеть";
 			case "custom" -> "Совместимый с OpenAI";
 			default -> id == null ? "Провайдер" : id;
 		};

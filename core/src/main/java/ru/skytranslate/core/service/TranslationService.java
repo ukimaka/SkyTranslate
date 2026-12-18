@@ -13,7 +13,9 @@ import ru.skytranslate.core.prompt.LlmPrompt;
 import ru.skytranslate.core.text.MaskedText;
 import ru.skytranslate.core.text.TextMasker;
 import ru.skytranslate.core.text.TermHint;
+import ru.skytranslate.core.text.AbilityNameConsistency;
 import ru.skytranslate.core.text.LeftoverEnglish;
+import ru.skytranslate.core.text.RussianDeclension;
 import ru.skytranslate.core.text.TermValidator;
 import ru.skytranslate.core.text.TermPretranslator;
 import ru.skytranslate.core.text.TextNormalizer;
@@ -41,7 +43,7 @@ import java.util.logging.Logger;
 public final class TranslationService {
 	private static final Logger LOG = Logger.getLogger("SkyTranslate");
 	/** Версия ключа auto-кэша: меняется при смене контракта маскирования/склонений, чтобы старые auto не подмешивались. */
-	public static final String CACHE_VERSION = "4";
+	public static final String CACHE_VERSION = "5";
 	public enum Origin { ORIGINAL, BASE, USER, LLM, PENDING }
 
 	public record Query(TranslationKind kind, String text, String itemId) {
@@ -506,6 +508,8 @@ public final class TranslationService {
 				Map<String, String> invalidByKey = new LinkedHashMap<>();
 				Map<String, List<String>> leftoverByKey = new LinkedHashMap<>();
 				Set<String> blockingLeftover = new LinkedHashSet<>();
+				List<String> abilityConflicts = new ArrayList<>();
+				List<AbilityNameConsistency.NamedAbility> abilityNames = AbilityNameConsistency.parse(context);
 				List<String> violated = new ArrayList<>();
 				List<TermHint> violatedHints = new ArrayList<>();
 				Set<String> violatedSeen = new LinkedHashSet<>();
@@ -528,14 +532,36 @@ public final class TranslationService {
 						invalidByKey.put(key, translated == null ? "модель не вернула строку" : (sameNameKeys.contains(key) ? "название осталось на английском" : "потеряны/дублированы плейсхолдеры"));
 						continue;
 					}
+					String maskedTranslation = translated.trim();
+					if (RussianDeclension.applies(item.kind())) {
+						// Детерминированное склонение характеристик: даже если модель скопировала именительный
+						// падеж из предперевода/термина («Даёт +45 Обучаемость бою», «Ускорение Скорость добычи»),
+						// исправляем по английскому контексту до валидации, кэша и показа.
+						Query caseQ = queryByKey.get(key);
+						String caseSource = caseQ == null ? item.maskedText() : caseQ.text();
+						try {
+							String fixed = RussianDeclension.fixStatCases(b, caseSource, maskedTranslation);
+							if (fixed != null && !fixed.equals(maskedTranslation)) {
+								String fixedRestored = mask.restore(fixed);
+								if (fixedRestored != null && !fixedRestored.isBlank()) {
+									maskedTranslation = fixed;
+									restored = fixedRestored;
+								}
+							}
+						} catch (Throwable ignored) { }
+					}
 					restoredByKey.put(key, restored);
-					maskedByKey.put(key, translated.trim());
+					maskedByKey.put(key, maskedTranslation);
 					Query srcQ2 = queryByKey.get(key);
 					String srcForLeft = srcQ2 == null ? item.maskedText() : srcQ2.text();
 					List<String> left = LeftoverEnglish.find(srcForLeft, restored, item.kind(), b);
 					if (!left.isEmpty()) {
 						leftoverByKey.put(key, left);
 						if (LeftoverEnglish.isBlocking(srcForLeft, restored, item.kind(), b)) blockingLeftover.add(key);
+					}
+					if (!abilityNames.isEmpty() && RussianDeclension.applies(item.kind())) {
+						String ac = AbilityNameConsistency.conflict(abilityNames, srcForLeft, restored);
+						if (ac != null && !abilityConflicts.contains(ac)) abilityConflicts.add(ac);
 					}
 					for (TermHint miss : TermValidator.missing(restored, requiredByKey.getOrDefault(key, List.of()))) {
 						String v = miss.en() + " => " + miss.ru();
@@ -545,7 +571,8 @@ public final class TranslationService {
 				boolean retrySame = !sameNameKeys.isEmpty();
 				boolean retryTerms = !violated.isEmpty() && retryWorthy(violatedHints);
 				boolean retryLeft = !leftoverByKey.isEmpty();
-				if (attempt == 0 && (retrySame || retryLeft || (retryTerms && invalidByKey.size() < chunk.size()))) {
+				boolean retryAbility = !abilityConflicts.isEmpty();
+				if (attempt == 0 && (retrySame || retryLeft || retryAbility || (retryTerms && invalidByKey.size() < chunk.size()))) {
 					List<String> reasons = new ArrayList<>();
 					if (retrySame) {
 						LOG.log(Level.INFO, "LLM left {0} name(s) in English; retrying once", sameNameKeys.size());
@@ -554,6 +581,10 @@ public final class TranslationService {
 					if (retryTerms) {
 						LOG.log(Level.INFO, "LLM didn''t use required terms {0}; retrying once with stricter prompt", violated);
 						reasons.add("не использованы обязательные термины: " + String.join("; ", violated) + " — используй их в правильной форме (склонение/число допустимо), не заменяй синонимами");
+					}
+					if (retryAbility) {
+						LOG.log(Level.INFO, "LLM ignored ability name {0}; retrying once", abilityConflicts);
+						reasons.add("описание способности должно использовать термин из её названия — " + String.join("; ", abilityConflicts));
 					}
 					if (retryLeft) {
 						List<String> words = new ArrayList<>();
@@ -578,6 +609,7 @@ public final class TranslationService {
 					}
 					if (!blockingLeftover.isEmpty()) LOG.log(Level.WARNING, "LLM leftover English after retry: {0}", blockingLeftover);
 				}
+				if (!abilityConflicts.isEmpty()) LOG.log(Level.WARNING, "LLM ability-name conflict after retry: {0}", abilityConflicts);
 				if (!violated.isEmpty()) LOG.log(Level.WARNING, "LLM term validation failed after retry: {0}", violated);
 				if (!invalidByKey.isEmpty()) LOG.log(Level.WARNING, "LLM returned no/invalid translation: {0}", invalidByKey);
 				List<Event> events = new ArrayList<>();

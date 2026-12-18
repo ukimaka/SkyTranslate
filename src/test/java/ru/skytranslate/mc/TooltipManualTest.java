@@ -336,11 +336,11 @@ class TooltipManualTest {
 			assertEquals(1, bullets.size(), "все пункты бонуса должны уйти одним элементом, а не по одному: " + items);
 			String block = bullets.get(0).get("text").getAsString();
 			assertEquals("ability", bullets.get(0).get("kind").getAsString());
-			// Известные термины предпереводятся (Strength → Сила, Ferocity → Свирепость), но все пункты
-			// должны быть в одном элементе: иначе модель видит «Multiply …» без контекста и пишет «Умножь».
-			assertTrue(block.contains("Multiply") && block.contains("Интеллект") && block.contains("Сила")
-							&& block.contains("Свирепость") && block.contains("\n"),
-					"в одном запросе должен быть весь контекст списка: " + block);
+			// Известные термины предпереводятся сразу в нужном падеже: +30% силы, +200 свирепости,
+			// Multiply → винительный «интеллект»; все пункты — в одном элементе, чтобы модель видела контекст.
+			assertTrue(block.contains("Multiply") && block.contains("интеллект") && block.contains("силы")
+							&& block.contains("свирепости") && block.contains("\n"),
+					"в одном запросе весь контекст списка и правильные падежи: " + block);
 			assertTrue(items.stream().anyMatch(it -> it.get("text").getAsString().contains("Testability Aura")),
 					"заголовок бонуса переводится отдельно: " + items);
 			assertEquals(3, items.size(), "имя + заголовок + абзац пунктов: " + items);
@@ -374,6 +374,33 @@ class TooltipManualTest {
 			JsonObject flow = items.stream().filter(it -> it.get("text").getAsString().contains("Flowstate")).findFirst().orElse(null);
 			assertNotNull(flow, "строка зачарований от другого мода должна попасть в перевод: " + items);
 			assertEquals("enchantment", flow.get("kind").getAsString(), "зачарования переводятся коротким видом enchantment");
+		} finally {
+			server.stop(0);
+		}
+	}
+
+	@Test
+	void abilityDescriptionContextIncludesOriginalEnglishAbilityName(@TempDir Path dir) throws Exception {
+		AtomicReference<String> firstUser = new AtomicReference<>();
+		CountDownLatch first = new CountDownLatch(1);
+		AtomicInteger requests = new AtomicInteger();
+		HttpServer server = mockLlm(firstUser, first, requests);
+		try (Harness h = new Harness(dir, true, "http://127.0.0.1:" + server.getAddress().getPort())) {
+			h.lines.clear();
+			h.lines.add(Component.literal("Moody Grappleshot"));
+			h.lines.add(Component.literal("Ability: Big Pull  RIGHT CLICK"));
+			h.lines.add(Component.literal("Pulling a mob multiplies its damage taken by 2x and stops it from flying."));
+			h.lines.add(Component.literal("EPIC"));
+			Set<String> keys = new HashSet<>();
+			for (int i = 1; i < h.lines.size(); i++) keys.add(TextNormalizer.normalizeKey(TextNormalizer.clean(h.lines.get(i).getString())));
+			TooltipTranslator.translateLines(h.client, "Moody Grappleshot", h.lines, keys, null);
+			assertTrue(first.await(10, TimeUnit.SECONDS), "mock LLM должен получить запрос");
+			JsonObject user = JsonParser.parseString(firstUser.get()).getAsJsonObject();
+			String ctx = user.get("context").getAsString();
+			assertTrue(ctx.contains("Сильное притяжение"), "контекст содержит перевод названия способности: " + ctx);
+			assertTrue(ctx.contains("[оригинал: Ability: Big Pull"), "контекст содержит оригинальное английское название способности для согласования термина: " + ctx);
+			// Описание способности уходит в нейросеть: его контекст должен помочь выбрать «Притяжение моба», а не «Тяга моба».
+			assertTrue(user.getAsJsonArray("items").toString().contains("Pulling a mob"), "описание способности отправлено: " + user);
 		} finally {
 			server.stop(0);
 		}

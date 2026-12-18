@@ -143,6 +143,22 @@ public final class BaseData {
 			"damage", "Урон"
 	);
 
+	/** Все характеристики (база + резервные + пользовательские перекрытия статов) для склонения по контексту. */
+	public List<Map.Entry<String, String>> statTerms() {
+		Map<String, String> m = new LinkedHashMap<>();
+		for (Map.Entry<String, String> e : stats.entrySet()) m.put(e.getKey(), e.getValue());
+		for (Map.Entry<String, String> e : EXTRA_STATS.entrySet()) m.putIfAbsent(e.getKey(), e.getValue());
+		for (Map.Entry<String, String> e : userTermOverrides.entrySet()) if (m.containsKey(e.getKey())) m.put(e.getKey(), e.getValue());
+		return new ArrayList<>(m.entrySet());
+	}
+
+	/** Является ли нормализованный английский термин характеристикой (статом). */
+	public boolean isStatTerm(String en) {
+		if (en == null || en.isBlank()) return false;
+		String k = TextNormalizer.normalizeKey(en);
+		return stats.containsKey(k) || EXTRA_STATS.containsKey(k);
+	}
+
 	public String lookupStat(String en) {
 		String k = TextNormalizer.normalizeKey(en);
 		String u = userTermOverrides.get(k);

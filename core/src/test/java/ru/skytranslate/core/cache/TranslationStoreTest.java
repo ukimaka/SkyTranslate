@@ -43,12 +43,12 @@ class TranslationStoreTest {
 	void purgeLegacyDeepRemovesOnlyOldDeepKeys(@TempDir Path dir) throws Exception {
 		try (TranslationStore s = new TranslationStore(dir.resolve("d.db"), dir.resolve("native"))) {
 			assertTrue(s.putLlm("deep|legacyhash", "deep", "src", "src", "Старый разбор", "item", "m", "deep"));
-			assertTrue(s.putLlm("deep:v2:newhash", "deep", "src", "src", "Новый разбор", "item", "m", "deep"));
-			assertTrue(s.putLlm("ability|v4|foo", "ability", "Foo", "foo", "Бар", "ctx", "m", "h"));
+			assertTrue(s.putLlm("deep:v3:newhash", "deep", "src", "src", "Новый разбор", "item", "m", "deep"));
+			assertTrue(s.putLlm("ability|v5|foo", "ability", "Foo", "foo", "Бар", "ctx", "m", "h"));
 			assertEquals(1, s.purgeLegacyDeep());
 			assertNull(s.get("deep|legacyhash"));
-			assertNotNull(s.get("deep:v2:newhash"));
-			assertNotNull(s.get("ability|v4|foo"));
+			assertNotNull(s.get("deep:v3:newhash"));
+			assertNotNull(s.get("ability|v5|foo"));
 		}
 	}
 

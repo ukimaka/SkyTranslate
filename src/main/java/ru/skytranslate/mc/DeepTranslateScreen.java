@@ -89,9 +89,9 @@ public final class DeepTranslateScreen extends Screen {
 		try {
 			MessageDigest md = MessageDigest.getInstance("SHA-256");
 			byte[] d = md.digest(src.getBytes(StandardCharsets.UTF_8));
-			return "deep:v2:" + HexFormat.of().formatHex(d, 0, 16);
+			return "deep:v3:" + HexFormat.of().formatHex(d, 0, 16);
 		} catch (Exception e) {
-			return "deep:v2:" + Integer.toHexString(src.hashCode());
+			return "deep:v3:" + Integer.toHexString(src.hashCode());
 		}
 	}
 

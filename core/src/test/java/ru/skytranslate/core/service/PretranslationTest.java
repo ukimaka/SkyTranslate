@@ -49,7 +49,7 @@ class PretranslationTest {
 		BaseData b = base();
 		String src = "Gain +45☯ Combat Wisdom against Endermen.";
 		String pre = TermPretranslator.apply(b, src);
-		assertTrue(pre.contains("Обучаемость бою"), "термин из базы должен быть подставлен: " + pre);
+		assertTrue(pre.contains("обучаемости бою"), "термин из базы подставляется сразу в родительном падеже после +45: " + pre);
 		assertFalse(pre.contains("Combat Wisdom"), "английский термин не должен остаться: " + pre);
 		assertTrue(pre.contains("against Endermen"), "остальной текст не трогаем: " + pre);
 		MaskedText before = TextMasker.mask(src, b, false);
@@ -57,7 +57,12 @@ class PretranslationTest {
 		assertEquals(before.values(), after.values(), "числа и KEEP-плейсхолдеры должны совпасть");
 
 		String dmg = TermPretranslator.apply(b, "Deal +300% damage to Endermen.");
-		assertTrue(dmg.contains("урон"), "damage → урон (базовая подпись) в середине строки: " + dmg);
+		assertTrue(dmg.contains("урона"), "после +300% damage → урона (родительный): " + dmg);
+		assertTrue(TermPretranslator.apply(b, "Mining Speed: +250").startsWith("Скорость добычи"), "заголовок стата — именительный");
+		assertTrue(TermPretranslator.apply(b, "Grants +250%  Mining Speed for 15s.").contains("скорости добычи"), "после +250% — родительный");
+		assertEquals("Ability: Mining Speed Boost RIGHT CLICK", TermPretranslator.apply(b, "Ability: Mining Speed Boost RIGHT CLICK"),
+				"составное название способности не разрезаем: его переводит модель, а падеж проверит пост-коррекция");
+		assertTrue(TermPretranslator.apply(b, "Increases  Mining Speed with part installed.").contains("скорость добычи"), "после Increases — винительный");
 		assertEquals(TextMasker.mask("Deal +300% damage to Endermen.", b, false).values(), TextMasker.mask(dmg, b, false).values());
 	}
 
@@ -84,9 +89,10 @@ class PretranslationTest {
 					Matcher m = Pattern.compile("⟦[nkt]\\d+⟧").matcher(text);
 					while (m.find()) ph.add(m.group());
 					String out;
-					if (text.contains("Обучаемость бою")) {
+					if (text.contains("обучаемости бою") || text.contains("Обучаемость бою")) {
+						// Намеренно оставляем именительный, чтобы проверить детерминированную пост-коррекцию.
 						out = "Получи " + String.join(" ", ph) + "☯ Обучаемость бою против Странников Края.";
-					} else if (text.contains("урон")) {
+					} else if (text.contains("урона") || text.contains("урон")) {
 						out = "Наносит " + String.join(" ", ph) + " урона Странникам Края.";
 					} else {
 						out = "Перевод: " + text;
@@ -133,13 +139,13 @@ class PretranslationTest {
 			assertTrue(r1.pending(), "первый вызов ставит строку в очередь");
 			assertTrue(latch[0].await(10, TimeUnit.SECONDS), "ответ нейросети; lastError=" + svc.lastError());
 			String sent = lastUser.get();
-			assertTrue(sent.contains("Обучаемость бою"), "в нейросеть уходит уже русский термин: " + sent);
+			assertTrue(sent.contains("обучаемости бою"), "в нейросеть уходит русский термин сразу в родительном падеже: " + sent);
 			assertFalse(sent.contains("Combat Wisdom"), "английский термин не должен отправляться повторно: " + sent);
 			// Второй вызов берёт готовый перевод из кэша (без нового запроса) и корректно восстанавливает число 45.
 			int reqAfterFirst = requests.get();
 			var r2 = svc.translate(TranslationKind.LORE_LINE, src1);
 			assertEquals(TranslationService.Origin.LLM, r2.origin());
-			assertEquals("Получи +45☯ Обучаемость бою против Странников Края.", r2.text());
+			assertEquals("Получи +45☯ обучаемости бою против Странников Края.", r2.text(), "пост-коррекция исправляет именительный падеж, даже если модель его оставила");
 			assertEquals(reqAfterFirst, requests.get(), "повторный показ не должен слать новый запрос");
 
 			// Строка с числом/процентом: предперевод damage → урон, плейсхолдер +300% восстанавливается.
@@ -149,7 +155,7 @@ class PretranslationTest {
 			assertTrue(p2.pending());
 			assertTrue(latch[0].await(10, TimeUnit.SECONDS), "ответ нейросети для второй строки");
 			String sent2 = lastUser.get();
-			assertTrue(sent2.contains("урон"), "damage предпереведён: " + sent2);
+			assertTrue(sent2.contains("урона"), "damage предпереведён в родительном: " + sent2);
 			assertTrue(sent2.contains("⟦n0⟧"), "большое число/процент остаётся плейсхолдером: " + sent2);
 			var r3 = svc.translate(TranslationKind.LORE_LINE, src2);
 			assertEquals(TranslationService.Origin.LLM, r3.origin());

@@ -18,6 +18,8 @@ import ru.skytranslate.core.text.TextNormalizer;
 import java.util.ArrayList;
 import java.util.HashSet;
 import java.util.List;
+import java.util.Map;
+import java.util.HashMap;
 import java.util.Set;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
@@ -118,11 +120,13 @@ public final class TooltipTranslator {
 			int nameIdx = -1;
 			boolean abilityContext = false;
 			Set<Integer> skippedIdx = new HashSet<>();
+			Map<Integer, String> originalPlain = new HashMap<>();
 			for (int i = 0; i < lines.size(); i++) {
 				Component line = lines.get(i);
 				if (line == null) { flush.run(); abilityContext = false; continue; }
 				String plain = TextNormalizer.clean(line.getString());
 				if (plain.isBlank()) { flush.run(); abilityContext = false; continue; }
+				originalPlain.put(i, plain);
 				String k = TextNormalizer.normalizeKey(plain);
 				if (k.isEmpty()) { flush.run(); abilityContext = false; continue; }
 				if (k.equals(nameKey) && nameIdx < 0) {
@@ -254,6 +258,13 @@ public final class TooltipTranslator {
 				if (sentIdx.contains(i) || skippedIdx.contains(i) || lines.get(i) == null) continue;
 				String s = TextNormalizer.clean(lines.get(i).getString());
 				if (s.isBlank()) continue;
+				String orig = originalPlain.get(i);
+				// Для описания способности модели нужно видеть и оригинальное английское название:
+				// «Способность: Сильное притяжение ПКМ [оригинал: Ability: Big Pull RIGHT CLICK]» —
+				// тогда «Pulling a mob…» переводится через «притяжение», а не через стат «Тяга».
+				if (orig != null && LorePipeline.isAbilityHeader(orig) && !s.equals(orig)) {
+					s = s + " [оригинал: " + orig + "]";
+				}
 				if (residual.length() > 0) residual.append('\n');
 				residual.append(s);
 			}
