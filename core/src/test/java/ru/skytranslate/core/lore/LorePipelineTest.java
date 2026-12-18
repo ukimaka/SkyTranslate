@@ -41,6 +41,27 @@ class LorePipelineTest {
 	}
 
 	@Test
+	void detectsEnchantmentListsIncludingModAddedLines() {
+		assertTrue(LorePipeline.isEnchantmentLine("Sharpness V"));
+		assertTrue(LorePipeline.isEnchantmentLine("Flowstate III, Compact IX, Cleave V"));
+		assertTrue(LorePipeline.isEnchantmentLine("Bane of Arthropods VI, Critical VI, Drain III"));
+		assertFalse(LorePipeline.isEnchantmentLine("Talk to I"));
+		assertFalse(LorePipeline.isEnchantmentLine("Grants +25% damage"));
+		assertFalse(LorePipeline.isEnchantmentLine(""));
+	}
+
+	@Test
+	void splitKeepsBulletItemsWhenModelMergesThem() {
+		var original = List.of("⁍ +30% Strength", "⁍ Multiply Intelligence by 1.25x", "⁍ +200 Ferocity");
+		var merged = "⁍ +30% Сила ⁍ Умножает интеллект на 1.25x ⁍ +200 Свирепость";
+		var out = LorePipeline.splitProportional(merged, original);
+		assertEquals(3, out.size(), out.toString());
+		assertEquals("⁍ +30% Сила", out.get(0));
+		assertEquals("⁍ Умножает интеллект на 1.25x", out.get(1));
+		assertEquals("⁍ +200 Свирепость", out.get(2));
+	}
+
+	@Test
 	void splitSingleLine() {
 		assertEquals(List.of("Привет мир"), LorePipeline.splitProportional("Привет\nмир", List.of("Hello world")));
 	}

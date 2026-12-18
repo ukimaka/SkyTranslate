@@ -7,6 +7,7 @@ import net.fabricmc.loader.api.FabricLoader;
 import net.minecraft.network.chat.Component;
 import ru.skytranslate.core.service.TranslationKind;
 import ru.skytranslate.core.service.TranslationService;
+import ru.skytranslate.core.text.TextNormalizer;
 
 import java.lang.reflect.Constructor;
 import java.lang.reflect.Field;
@@ -169,8 +170,10 @@ public final class SkyblockAddonsCompat {
 				LineRef ref = new LineRef(line, type, text, key);
 				refs.add(ref);
 				LineLookup cached = lineCache.get(key);
+				// Не кэшируем «не переводить» навсегда: если строка впервые отрисована при выключенной
+				// нейросети (или пока перевод ещё не пришёл), позже она должна быть запрошена снова.
 				boolean need = cached == null
-						|| (cached.translated() == null && cached.retry() && now >= cachedAt(key));
+						|| (cached.translated() == null && now >= cachedAt(key));
 				if (need && !pendingTexts.containsKey(key)) pendingTexts.put(key, text);
 			}
 
@@ -185,7 +188,7 @@ public final class SkyblockAddonsCompat {
 						String text = e.getValue();
 						TranslationKind kind = TranslationKind.TAB;
 						try {
-							if (svc.base() != null && svc.base().isLocationLine(text)) kind = TranslationKind.LOCATION;
+							if (svc.base() != null && svc.base().isLocationLine(TextNormalizer.clean(text))) kind = TranslationKind.LOCATION;
 						} catch (Throwable ignored) { }
 						queries.add(new TranslationService.Query(kind, text));
 						keys.add(e.getKey());
@@ -201,13 +204,25 @@ public final class SkyblockAddonsCompat {
 						String key = keys.get(i);
 						String src = pendingTexts.get(key);
 						TranslationService.Result r = i < results.size() ? results.get(i) : null;
+						String plainSrc = TextNormalizer.clean(src);
 						if (r != null && !r.pending() && r.translated() && r.text() != null && !r.text().isBlank()
-								&& !r.text().equals(src)) {
-							lineCache.put(key, new LineLookup(r.text(), false));
+								&& !r.text().strip().equals(plainSrc)) {
+							// Цвета/жирный/отступы берём из оригинала: LLM возвращает только текст,
+							// а SBA рисует §-строку напрямую. Без пересборки перевод становился белым.
+							String colored = rebuildTranslatedLegacy(src, r.text());
+							if (colored != null && !colored.equals(src)) {
+								lineCache.put(key, new LineLookup(colored, false));
+								pendingUntil.remove(key);
+							} else {
+								lineCache.put(key, new LineLookup(null, canRetry && hasLatin(src)));
+								pendingUntil.put(key, now + (canRetry ? 500L : 1500L));
+							}
 						} else {
+							boolean pending = r != null && r.pending();
 							boolean retry = canRetry && hasLatin(src);
 							lineCache.put(key, new LineLookup(null, retry));
-							if (retry) pendingUntil.put(key, now + 250L);
+							// Даже при выключенной нейросети периодически проверяем снова: тумблер могли включить.
+							pendingUntil.put(key, now + (pending ? 250L : (retry ? 500L : 1500L)));
 						}
 					}
 				}
@@ -282,6 +297,22 @@ public final class SkyblockAddonsCompat {
 			if ((c >= 'A' && c <= 'Z') || (c >= 'a' && c <= 'z')) return true;
 		}
 		return false;
+	}
+
+	/**
+	 * Пересобрать перевод в legacy §-строку с цветами/стилями/отступами оригинала.
+	 * LLM получает очищенный текст и возвращает только текст; SBA же рисует §-строку как есть.
+	 */
+	public static String rebuildTranslatedLegacy(String legacy, String translated) {
+		if (legacy == null || legacy.isBlank() || translated == null || translated.isBlank()) return legacy;
+		try {
+			Component original = LegacyText.fromLegacy(legacy);
+			Component rebuilt = ComponentTranslator.rebuild(original, translated, false, null);
+			String out = LegacyText.toLegacy(rebuilt);
+			return out == null || out.isBlank() ? legacy : out;
+		} catch (Throwable t) {
+			return legacy;
+		}
 	}
 
 	/** Перевод одной строки Tab-листа SBA (legacy §-строка) с сохранением цветов (для тестов/совместимости). */

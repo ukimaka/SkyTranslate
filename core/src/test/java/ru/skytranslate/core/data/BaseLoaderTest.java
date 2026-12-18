@@ -31,11 +31,16 @@ class BaseLoaderTest {
 		assertEquals(93, d.stats.size());
 		// 657 исходных строк + 35 ступенчатых бонусов (alpha.10).
 		assertEquals(692, d.abilities.size());
-		assertEquals(140, d.glossary.size());
+		assertEquals(139, d.glossary.size());
 		assertEquals("Ступенчатый бонус: Глянцевые рудоделы (0/4)", d.lookupAbilityExact("Tiered Bonus: Glossy Mineralworks (0/4)"));
 		assertNotNull(d.lookupAbilityExact("Tiered Bonus: Unearthed (0/8)"));
 		assertNotNull(d.lookupAbilityExact("Tiered Bonus: Season of Giving"));
 		assertTrue(d.glossary.stream().anyMatch(g -> "Tiered Bonus".equals(g.termEn()) && "Ступенчатый бонус".equals(g.termRu())));
+		// Контекстные слова не должны быть глобальными терминами: «Бу!» остаётся только у бонуса Great Spook.
+		assertTrue(d.glossary.stream().noneMatch(g -> "Spooky".equalsIgnoreCase(g.termEn())), "Spooky не должен быть глобальным термином глоссария");
+		assertTrue(d.glossary.stream().noneMatch(g -> "Бу!".equals(g.termRu())), "«Бу!» не должно быть глобальным переводом");
+		assertEquals("Бонус полного комплекта: Бу! (0/4)", d.lookupAbilityExact("Full Set Bonus: Spooky (0/4)"),
+				"привязанный к Great Spook перевод должен сохраниться");
 		assertEquals("Зачарованный алмаз", d.findItemByName("Enchanted Diamond").ruName);
 		assertEquals("Здоровье", d.lookupStat("Health"));
 		assertTrue(d.isKeepTerm("SkyBlock"));

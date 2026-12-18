@@ -392,6 +392,25 @@ public final class TranslationStore implements AutoCloseable {
 		return out;
 	}
 
+	/** Удалить auto-переводы старых версий ключа (после смены контракта промпта); ручные правки не трогаются. */
+	public synchronized int purgeAutoExceptVersion(String version) {
+		String keep = "|v" + version + "|";
+		int n = 0;
+		try (PreparedStatement ps = conn.prepareStatement("DELETE FROM translations WHERE source='LLM' AND cache_key LIKE '%|v%|%' AND cache_key NOT LIKE ?")) {
+			ps.setString(1, "%" + keep + "%");
+			n = ps.executeUpdate();
+		} catch (SQLException e) {
+			return 0;
+		}
+		if (n > 0) {
+			memory.entrySet().removeIf(e -> {
+				StoredTranslation t = e.getValue();
+				return t != null && !t.isUser() && t.cacheKey() != null && t.cacheKey().contains("|v") && !t.cacheKey().contains(keep);
+			});
+		}
+		return n;
+	}
+
 	public synchronized int clearAuto() {
 		int n = 0;
 		try (Statement st = conn.createStatement()) {

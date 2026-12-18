@@ -38,4 +38,17 @@ class TranslationStoreTest {
 		assertEquals(1, s2.missingCount());
 		s2.close();
 	}
+
+	@Test
+	void purgeRemovesOnlyOldAutoVersions(@TempDir Path dir) throws Exception {
+		try (TranslationStore s = new TranslationStore(dir.resolve("c.db"), dir.resolve("native"))) {
+			assertTrue(s.putLlm("item_name|v2|hyperion", "item_name", "Hyperion", "hyperion", "Старый", "ctx", "m", "h"));
+			assertTrue(s.putLlm("item_name|v3|hyperion", "item_name", "Hyperion", "hyperion", "Новый", "ctx", "m", "h"));
+			assertTrue(s.putUser("item_name|hyperion", "item_name", "Hyperion", "Ручной"));
+			assertEquals(1, s.purgeAutoExceptVersion("3"));
+			assertNull(s.get("item_name|v2|hyperion"), "старый auto должен быть удалён");
+			assertNotNull(s.get("item_name|v3|hyperion"), "текущий auto остаётся");
+			assertEquals("Ручной", s.get("item_name|hyperion").translation(), "ручная правка не затрагивается");
+		}
+	}
 }

@@ -40,7 +40,7 @@ import java.util.logging.Logger;
 public final class TranslationService {
 	private static final Logger LOG = Logger.getLogger("SkyTranslate");
 	/** Версия ключа auto-кэша: меняется при смене контракта маскирования/склонений, чтобы старые auto не подмешивались. */
-	public static final String CACHE_VERSION = "2";
+	public static final String CACHE_VERSION = "3";
 	public enum Origin { ORIGINAL, BASE, USER, LLM, PENDING }
 
 	public record Query(TranslationKind kind, String text, String itemId) {
@@ -76,6 +76,9 @@ public final class TranslationService {
 		this.store = store;
 		this.config = config;
 		this.llm = llm;
+		// Контракт промпта изменился (грамматика/предлоги/контекст) — старые машинные переводы
+		// не используем; ручные правки, база и глоссарий остаются. Чистим только auto-записи.
+		try { store.purgeAutoExceptVersion(CACHE_VERSION); } catch (Throwable ignored) { }
 		this.executor = Executors.newFixedThreadPool(2, r -> {
 			Thread t = new Thread(r, "SkyTranslate-LLM");
 			t.setDaemon(true);

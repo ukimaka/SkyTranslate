@@ -18,6 +18,7 @@ public final class LorePipeline {
 
 	private static final Pattern STAT_LIKE = Pattern.compile("^[^:]{1,42}:\\s*.*$");
 	private static final Pattern ENCHANT_LIST = Pattern.compile("^[A-Za-z][A-Za-z '&-]{1,40}\\s+(?:I|II|III|IV|V|VI|VII|VIII|IX|X)$");
+	private static final String BULLETS = "⁍•●▪◦◆◇▶►➤➢➣→✦✧★☆✪✫✬✭✮✯";
 	private static final Pattern ABILITY_HEADER = Pattern.compile("^(?:Ability|Full Set Bonus|Tiered Bonus|2-Piece Set Bonus|Set Bonus|Piece Bonus|Extra Bonus|Everburning Bonus|Spirit Ability|Item Ability|Passive Ability|Right[- ]?Click|Left[- ]?Click|Shift|Sneak|Click)\\b.*$", Pattern.CASE_INSENSITIVE);
 
 	public static boolean isBlank(String s) {
@@ -34,6 +35,73 @@ public final class LorePipeline {
 		if (s.isEmpty()) return false;
 		if (s.matches("(?i)^Click\\s+(to|on|for|here)\\b.*$")) return false;
 		return ABILITY_HEADER.matcher(s).matches();
+	}
+
+	/**
+	 * Строка-список зачарований: «Sharpness V» или «Flowstate III, Compact IX, Cleave V».
+	 * Нужна для строк, которые добавляют другие моды (SkyHanni enchant parsing): они не входят
+	 * в оригинальный ItemLore, но это игровые зачарования, и их тоже нужно переводить.
+	 */
+	public static boolean isEnchantmentLine(String plain) {
+		if (plain == null) return false;
+		String s = plain.trim();
+		if (s.isEmpty() || s.length() > 220) return false;
+		if (s.indexOf(',') >= 0) {
+			String[] parts = s.split(",");
+			if (parts.length < 2 || parts.length > 10) return false;
+			for (String part : parts) {
+				if (!isSingleEnchant(part.trim(), true)) return false;
+			}
+			return true;
+		}
+		return isSingleEnchant(s, false);
+	}
+
+	private static boolean isSingleEnchant(String s, boolean inList) {
+		if (!ENCHANT_LIST.matcher(s).matches()) return false;
+		int cut = s.lastIndexOf(' ');
+		if (cut <= 0) return false;
+		String name = s.substring(0, cut).trim();
+		if (name.length() < 3) return false;
+		// Отсекаем обычные фразы вида «Talk to I» / «Use V»; в списке через запятую такие имена почти
+		// не встречаются, а одиночное зачарование должно выглядеть как название, а не как фраза.
+		String lower = name.toLowerCase(Locale.ROOT);
+		for (String stop : new String[]{" to", " of", " the", " in", " on", " at", " for", " with", " and", " or", " by", " from", " is", " are", " use", " talk"}) {
+			if (lower.endsWith(stop)) return false;
+		}
+		if (name.split("\\s+").length > 4) return false;
+		return true;
+	}
+
+	/** Есть ли в строке маркер пункта списка (⁍, •, ● и т.п.). */
+	private static boolean hasBullet(String line) {
+		if (line == null) return false;
+		String t = line.stripLeading();
+		return !t.isEmpty() && BULLETS.indexOf(t.charAt(0)) >= 0;
+	}
+
+	/** Разбить перевод на n пунктов по маркерам списка (модель иногда склеивает пункты в одну строку). */
+	private static List<String> splitByBullets(String translated, int n) {
+		if (translated == null || translated.isBlank() || n <= 1) return null;
+		List<Integer> starts = new ArrayList<>();
+		for (int i = 0; i < translated.length(); i++) {
+			char c = translated.charAt(i);
+			if (BULLETS.indexOf(c) < 0) continue;
+			// Маркер считаем началом пункта, только если перед ним начало строки/пробелы и он не внутри слова.
+			int p = i - 1;
+			while (p >= 0 && (translated.charAt(p) == ' ' || translated.charAt(p) == '\t')) p--;
+			if (p < 0 || translated.charAt(p) == '\n' || translated.charAt(p) == '\r') starts.add(i);
+		}
+		if (starts.size() != n) return null;
+		List<String> out = new ArrayList<>(n);
+		for (int k = 0; k < n; k++) {
+			int from = starts.get(k);
+			int to = k + 1 < n ? starts.get(k + 1) : translated.length();
+			String part = translated.substring(from, to).trim();
+			if (part.isEmpty()) return null;
+			out.add(part);
+		}
+		return out;
 	}
 
 	/** Строка, которую нельзя сливать с соседями в абзац. */
@@ -102,6 +170,13 @@ public final class LorePipeline {
 				for (String r : raw) out.add(r.trim());
 				return out;
 			}
+		}
+		// Списки способностей: если модель склеила пункты в одну строку, режем по маркерам (⁍/•/…).
+		boolean bullets = true;
+		for (String line : originalLines) if (!hasBullet(line)) { bullets = false; break; }
+		if (bullets) {
+			List<String> byBullets = splitByBullets(tr, n);
+			if (byBullets != null) return byBullets;
 		}
 		String[] words = tr.isEmpty() ? new String[0] : tr.split("\\s+");
 		if (words.length == 0) {

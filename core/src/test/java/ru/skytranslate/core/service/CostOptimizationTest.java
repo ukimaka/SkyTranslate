@@ -139,6 +139,18 @@ class CostOptimizationTest {
 	}
 
 	@Test
+	void promptExplainsMoodPrepositionsAndPercentages() {
+		String full = LlmPrompt.systemPrompt(new BaseData());
+		assertTrue(full.contains("3-м лице"), "описания бонусов — в 3-м лице, а не императивом");
+		assertTrue(full.contains("умножает") && full.contains("умножь"), "пример грамматического наклонения");
+		assertFalse(full.contains("безлично или императивом"), "старая формулировка, разрешавшая «Умножь», убрана");
+		assertTrue(full.contains("наковальн") && full.contains("на 30%") && full.contains("не «в 30%»"),
+				"правила «в/на» и процентов должны быть в промпте");
+		String deep = ru.skytranslate.core.prompt.DeepPrompt.system();
+		assertTrue(deep.contains("3-м лице") && deep.contains("наковальн") && deep.contains("на 30%"));
+	}
+
+	@Test
 	void compactPromptIsMuchShorterForShortLabels() {
 		BaseData b = new BaseData();
 		b.glossary.add(new GlossaryTerm("Magic Find", "Магическое везение", "APPROVED", false, ""));

@@ -99,6 +99,20 @@ class ComponentTranslatorTest {
 	}
 
 	@Test
+	void sidebarLeadingSpacesAndParagraphIndentSurvive() {
+		Component ends = Component.literal(" Ends In: 28h");
+		Component out = ComponentTranslator.rebuild(ends, "Окончание через: 28 ч", false, null);
+		assertNotNull(out);
+		assertEquals(" Окончание через: 28 ч", out.getString(), "абзацный отступ «Окончания» не должен пропадать");
+		Component lvl = Component.literal("  Lvl. 98 (29.9%)");
+		assertEquals("  Ур. 98 (29.9%)", ComponentTranslator.rebuild(lvl, "Ур. 98 (29.9%)", false, null).getString());
+		Component candy = Component.literal(" 0 Green, 0 Purple (0 pts.)");
+		assertEquals(" 0 зелёных, 0 фиолетовых (0 очк.)", ComponentTranslator.rebuild(candy, "0 зелёных, 0 фиолетовых (0 очк.)", false, null).getString());
+		Component date = Component.literal("12/18/2026 m8AW");
+		assertEquals("12/18/2026 m8AW", date.getString());
+	}
+
+	@Test
 	void heldItemLabelColonKeepsGold() {
 		MutableComponent orig = Component.empty();
 		orig.append(Component.literal("Held Item: ").withStyle(color(ChatFormatting.GOLD)));

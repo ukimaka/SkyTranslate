@@ -41,6 +41,24 @@ class LegacyTextTest {
 	}
 
 	@Test
+	void translatedSbaLineKeepsColorsAndLeadingIndent() {
+		String legacy = " §r§7 1x Spider IX §r§7[§r§cFULL§r§7]§r";
+		String out = SkyblockAddonsCompat.rebuildTranslatedLegacy(legacy, " 1x Паук IX [ПОЛНО]");
+		assertNotNull(out);
+		assertTrue(LegacyText.fromLegacy(out).getString().startsWith(" "), "ведущий отступ должен сохраниться: " + out);
+		assertTrue(ComponentTranslator.plain(LegacyText.fromLegacy(out)).contains("Паук IX [ПОЛНО]"), out);
+		boolean red = false, gray = false;
+		for (ComponentTranslator.Run r : ComponentTranslator.flatten(LegacyText.fromLegacy(out))) {
+			if (r.style() == null || r.style().getColor() == null) continue;
+			int c = r.style().getColor().getValue();
+			if (c == 0xFF5555 && r.text().contains("ПОЛНО")) red = true;
+			if (c == 0xAAAAAA && r.text().contains("1x")) gray = true;
+		}
+		assertTrue(red, "красный цвет [FULL] должен сохраниться: " + out);
+		assertTrue(gray, "серый цвет счётчика должен сохраниться: " + out);
+	}
+
+	@Test
 	void sbaPlayerLinesAndNoClientAreLeftUntouched() {
 		String line = "§b[329] §fAkamiku";
 		assertEquals(line, SkyblockAddonsCompat.translateTabLine(line, true));

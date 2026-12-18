@@ -1,7 +1,7 @@
 {
   "format_version": 1,
-  "data_version": 2026121816,
-  "generated_at": "2026-12-18T15:28:47Z",
+  "data_version": 2026121817,
+  "generated_at": "2026-12-18T17:12:44Z",
   "license": "MIT",
   "note": "Canonical SkyTranslate base. English keys/lore derived from NEU-REPO (MIT).",
   "files": {
@@ -41,7 +41,7 @@
     "items_by_category/swords.csv": "a6c31020580ba8e648cb9533a02e930648b9db69fefd42a9867693a470c363b3",
     "items_by_category/tools.csv": "a227c8c685d9ac1c4772262b0cdf44992047ee7a2d51679f31661499966bfec6",
     "items_by_category/travel-scrolls.csv": "4bff65f4fbe3cb857703d5e4c806fd3deef44e5c0eed0f80f2dfc4a76fce7eb2",
-    "glossary_draft.csv": "56e3428b42b505d449a16458a5e6a90e178289b498377db7ed2fbb5075918466",
+    "glossary_draft.csv": "c21ddba7ded31cc9138465e3463d9defae56a8e43c75d1131e7aa7fb92d5248e",
     "index.txt": "f77e6563d496f930e85331cdf7e340dbe37ee1081a881290b9819bb40aeae175"
   }
 }

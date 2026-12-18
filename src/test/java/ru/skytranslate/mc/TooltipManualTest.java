@@ -1,8 +1,10 @@
 package ru.skytranslate.mc;
 
+import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
+import com.sun.net.httpserver.HttpServer;
 import com.mojang.serialization.JsonOps;
 import net.minecraft.ChatFormatting;
 import net.minecraft.SharedConstants;
@@ -24,15 +26,23 @@ import ru.skytranslate.core.service.TranslationService;
 import ru.skytranslate.core.text.TextNormalizer;
 
 import java.io.InputStream;
+import java.io.OutputStream;
 import java.lang.reflect.Constructor;
 import java.lang.reflect.Field;
 import java.nio.charset.StandardCharsets;
+import java.net.InetSocketAddress;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.ArrayList;
 import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
+import java.util.concurrent.CountDownLatch;
+import java.util.concurrent.TimeUnit;
+import java.util.concurrent.atomic.AtomicInteger;
+import java.util.concurrent.atomic.AtomicReference;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
 
 import static org.junit.jupiter.api.Assertions.*;
 
@@ -69,11 +79,15 @@ class TooltipManualTest {
 		final String hoverName;
 
 		Harness(Path dir, boolean llmEnabled) throws Exception {
+			this(dir, llmEnabled, "http://127.0.0.1:9");
+		}
+
+		Harness(Path dir, boolean llmEnabled, String baseUrl) throws Exception {
 			Config cfg = new Config();
 			cfg.llmEnabled = llmEnabled;
 			cfg.safeMode = true;
 			cfg.providers.active = "custom";
-			cfg.providers.custom.baseUrl = "http://127.0.0.1:9";
+			cfg.providers.custom.baseUrl = baseUrl;
 			cfg.providers.custom.model = "x";
 			cfg.providers.custom.apiKey = "k";
 			this.cfg = cfg;
@@ -247,6 +261,121 @@ class TooltipManualTest {
 			assertEquals("Ступенчатый бонус: Глянцевые рудоделы (2/4)", lines.get(3).getString(), "число надетых частей сохраняется");
 			// Незнакомая проза без нейросети остаётся оригиналом.
 			assertEquals("Grants +150 Mining Spread on Ores and Blocks.", lines.get(2).getString());
+		}
+	}
+
+	private static final Pattern PH = Pattern.compile("⟦[nkt]\\d+⟧");
+
+	/** Локальный mock LLM: запоминает первый user-запрос и возвращает валидный JSON с плейсхолдерами. */
+	private static HttpServer mockLlm(AtomicReference<String> firstUser, CountDownLatch first, AtomicInteger requests) throws Exception {
+		HttpServer server = HttpServer.create(new InetSocketAddress("127.0.0.1", 0), 0);
+		server.createContext("/chat/completions", ex -> {
+			try {
+				requests.incrementAndGet();
+				String body = new String(ex.getRequestBody().readAllBytes(), StandardCharsets.UTF_8);
+				JsonObject req = JsonParser.parseString(body).getAsJsonObject();
+				String user = req.getAsJsonArray("messages").get(1).getAsJsonObject().get("content").getAsString();
+				if (firstUser.get() == null) firstUser.set(user);
+				first.countDown();
+				JsonObject u = JsonParser.parseString(user).getAsJsonObject();
+				JsonObject tr = new JsonObject();
+				for (JsonElement el : u.getAsJsonArray("items")) {
+					JsonObject item = el.getAsJsonObject();
+					String id = item.get("id").getAsString();
+					String text = item.get("text").getAsString();
+					StringBuilder ph = new StringBuilder();
+					Matcher m = PH.matcher(text);
+					while (m.find()) { if (ph.length() > 0) ph.append(' '); ph.append(m.group()); }
+					String out = "Перевод" + (ph.length() > 0 ? " " + ph : "");
+					tr.addProperty(id, out);
+				}
+				JsonObject root = new JsonObject();
+				JsonObject msg = new JsonObject();
+				msg.addProperty("role", "assistant");
+				msg.addProperty("content", "{\"translations\":" + tr + "}");
+				JsonObject ch = new JsonObject();
+				ch.add("message", msg);
+				JsonArray choices = new JsonArray();
+				choices.add(ch);
+				root.add("choices", choices);
+				JsonObject usage = new JsonObject();
+				usage.addProperty("prompt_tokens", 10);
+				usage.addProperty("completion_tokens", 5);
+				root.add("usage", usage);
+				byte[] out = root.toString().getBytes(StandardCharsets.UTF_8);
+				ex.getResponseHeaders().add("Content-Type", "application/json");
+				ex.sendResponseHeaders(200, out.length);
+				try (OutputStream os = ex.getResponseBody()) { os.write(out); }
+			} catch (Throwable t) { t.printStackTrace(); }
+		});
+		server.start();
+		return server;
+	}
+
+	@Test
+	void abilityBulletBlockIsSentAsOneContextualUnit(@TempDir Path dir) throws Exception {
+		AtomicReference<String> firstUser = new AtomicReference<>();
+		CountDownLatch first = new CountDownLatch(1);
+		AtomicInteger requests = new AtomicInteger();
+		HttpServer server = mockLlm(firstUser, first, requests);
+		try (Harness h = new Harness(dir, true, "http://127.0.0.1:" + server.getAddress().getPort())) {
+			h.lines.clear();
+			h.lines.add(Component.literal("Testability Chestplate ZZZ"));
+			h.lines.add(Component.literal("Full Set Bonus: Testability Aura (4/4)"));
+			h.lines.add(Component.literal("⁍ +30% Strength"));
+			h.lines.add(Component.literal("⁍ Multiply Intelligence by 1.25x"));
+			h.lines.add(Component.literal("⁍ +200 Ferocity against Endermen"));
+			Set<String> keys = new HashSet<>();
+			for (int i = 1; i < h.lines.size(); i++) keys.add(TextNormalizer.normalizeKey(TextNormalizer.clean(h.lines.get(i).getString())));
+			TooltipTranslator.translateLines(h.client, "Testability Chestplate ZZZ", h.lines, keys, null);
+			assertTrue(first.await(10, TimeUnit.SECONDS), "mock LLM должен получить запрос");
+			JsonObject user = JsonParser.parseString(firstUser.get()).getAsJsonObject();
+			List<JsonObject> items = new ArrayList<>();
+			for (JsonElement el : user.getAsJsonArray("items")) items.add(el.getAsJsonObject());
+			List<JsonObject> bullets = items.stream().filter(it -> it.get("text").getAsString().contains("Multiply")).toList();
+			assertEquals(1, bullets.size(), "все пункты бонуса должны уйти одним элементом, а не по одному: " + items);
+			String block = bullets.get(0).get("text").getAsString();
+			assertEquals("ability", bullets.get(0).get("kind").getAsString());
+			// Известные термины предпереводятся (Strength → Сила, Ferocity → Свирепость), но все пункты
+			// должны быть в одном элементе: иначе модель видит «Multiply …» без контекста и пишет «Умножь».
+			assertTrue(block.contains("Multiply") && block.contains("Интеллект") && block.contains("Сила")
+							&& block.contains("Свирепость") && block.contains("\n"),
+					"в одном запросе должен быть весь контекст списка: " + block);
+			assertTrue(items.stream().anyMatch(it -> it.get("text").getAsString().contains("Testability Aura")),
+					"заголовок бонуса переводится отдельно: " + items);
+			assertEquals(3, items.size(), "имя + заголовок + абзац пунктов: " + items);
+		} finally {
+			server.stop(0);
+		}
+	}
+
+	@Test
+	void modAddedEnchantmentLineIsTranslatedOutsideItemLore(@TempDir Path dir) throws Exception {
+		AtomicReference<String> firstUser = new AtomicReference<>();
+		CountDownLatch first = new CountDownLatch(1);
+		AtomicInteger requests = new AtomicInteger();
+		HttpServer server = mockLlm(firstUser, first, requests);
+		try (Harness h = new Harness(dir, true, "http://127.0.0.1:" + server.getAddress().getPort())) {
+			h.lines.clear();
+			h.lines.add(Component.literal("Fleet Gemstone Gauntlet"));
+			// Строка из ItemLore (переводится как обычный lore-абзац).
+			h.lines.add(Component.literal("Critical VI, Drain III, Efficiency V"));
+			// Строка, добавленная SkyHanni enchant parsing: её нет в ItemLore, но это зачарования.
+			h.lines.add(Component.literal("Flowstate III, Compact IX, Cleave V"));
+			h.lines.add(Component.literal("LEGENDARY GAUNTLET"));
+			Set<String> keys = new HashSet<>();
+			// Ключи только для настоящего ItemLore; строка Flowstate… намеренно отсутствует.
+			for (int i : new int[]{1, 3}) keys.add(TextNormalizer.normalizeKey(TextNormalizer.clean(h.lines.get(i).getString())));
+			TooltipTranslator.translateLines(h.client, "Fleet Gemstone Gauntlet", h.lines, keys, "GEMSTONE_GAUNTLET");
+			assertTrue(first.await(10, TimeUnit.SECONDS), "mock LLM должен получить запрос");
+			JsonObject user = JsonParser.parseString(firstUser.get()).getAsJsonObject();
+			List<JsonObject> items = new ArrayList<>();
+			for (JsonElement el : user.getAsJsonArray("items")) items.add(el.getAsJsonObject());
+			JsonObject flow = items.stream().filter(it -> it.get("text").getAsString().contains("Flowstate")).findFirst().orElse(null);
+			assertNotNull(flow, "строка зачарований от другого мода должна попасть в перевод: " + items);
+			assertEquals("enchantment", flow.get("kind").getAsString(), "зачарования переводятся коротким видом enchantment");
+		} finally {
+			server.stop(0);
 		}
 	}
 

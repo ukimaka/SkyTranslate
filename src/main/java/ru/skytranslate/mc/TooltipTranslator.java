@@ -132,8 +132,10 @@ public final class TooltipTranslator {
 					continue;
 				}
 				// Строки, добавленные другими модами (BIN, Champion XP, Museum и т.п.), не входят в оригинальный
-				// lore предмета и не переводятся — чтобы не ломать чужие подсказки.
-				if (!keys.contains(k)) { flush.run(); abilityContext = false; continue; }
+				// lore предмета и не переводятся — чтобы не ломать чужие подсказки. Исключение — строки
+				// зачарований, которые добавляет SkyHanni (enchant parsing): это игровой текст, его переводим.
+				boolean modEnchant = !keys.contains(k) && LorePipeline.isEnchantmentLine(plain);
+				if (!keys.contains(k) && !modEnchant) { flush.run(); abilityContext = false; continue; }
 				// «Current Name: Hunting» / «Loadout: Hunting»: переводим только подпись, имя игрока оставляем.
 				String protectedLine = LoadoutTooltip.protectedLoreLine(plain);
 				if (protectedLine != null) {
@@ -144,7 +146,7 @@ public final class TooltipTranslator {
 					} else skippedIdx.add(i);
 					continue;
 				}
-				boolean standalone = LorePipeline.isStandalone(plain);
+				boolean standalone = LorePipeline.isStandalone(plain) || modEnchant;
 
 				// 1. Ручной слой: база + грамматика. Не требует нейросети, в LLM не отправляется.
 				ManualLore.Result man = ManualLore.translate(base, plain, abilityContext);
@@ -175,11 +177,36 @@ public final class TooltipTranslator {
 				}
 
 				// 2. Не ручное: классифицируем для LLM/кэша.
+				if (modEnchant) {
+					// Строка зачарований от другого мода (SkyHanni): отдельный короткий перевод.
+					flush.run();
+					abilityContext = false;
+					if (!grp.itemLore) { skippedIdx.add(i); continue; }
+					units.add(Unit.single(i, plain, TranslationKind.ENCHANTMENT));
+					continue;
+				}
 				TranslationKind cat = classifyLore(base, plain);
 				if (abilityContext && cat == TranslationKind.LORE_LINE) {
 					// Продолжение описания способности или её неизвестная строка стоимости/перезарядки —
-					// остаётся в блоке «Способности» (группа abilities).
-					if (!standalone || (STAT_LINE.matcher(plain).matches() && plain.indexOf(':') <= 42)) cat = TranslationKind.ABILITY;
+					// остаётся в блоке «Способности» (группа abilities). Несколько строк-продолжений
+					// (например, список бонусов «⁍ …») отправляются одним абзацем, чтобы модель видела
+					// контекст всего блока и переводила глаголы в 3-м лице («умножает», а не «умножь»).
+					boolean continuation = !standalone || (STAT_LINE.matcher(plain).matches() && plain.indexOf(':') <= 42);
+					if (continuation) {
+						// Контекст блока способности сохраняем даже при выключенной группе: следующие
+						// строки стоимости/перезарядки тоже должны остаться непереведёнными.
+						if (!grp.abilities) { flush.run(); skippedIdx.add(i); continue; }
+						if (standalone) {
+							flush.run();
+							units.add(Unit.single(i, plain, TranslationKind.ABILITY));
+						} else {
+							if (!paraIdx.isEmpty() && paraKind[0] != TranslationKind.ABILITY) flush.run();
+							paraKind[0] = TranslationKind.ABILITY;
+							paraIdx.add(i);
+							paraText.add(plain);
+						}
+						continue;
+					}
 				}
 				if (cat == TranslationKind.STAT) {
 					if (!grp.itemStats) { flush.run(); abilityContext = false; skippedIdx.add(i); continue; }
