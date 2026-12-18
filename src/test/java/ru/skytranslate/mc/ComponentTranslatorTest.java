@@ -41,7 +41,16 @@ class ComponentTranslatorTest {
 	/** Все буквы/цифры слова (без пунктуации по краям) должны иметь один цвет. */
 	private static void assertWordColor(Component c, String word, int expectedColor) {
 		String plain = ComponentTranslator.plain(c);
-		int idx = plain.indexOf(word);
+		int idx = -1;
+		for (int from = 0; ; ) {
+			int at = plain.indexOf(word, from);
+			if (at < 0) break;
+			boolean startOk = at == 0 || !Character.isLetterOrDigit(plain.charAt(at - 1));
+			int end = at + word.length();
+			boolean endOk = end >= plain.length() || !Character.isLetterOrDigit(plain.charAt(end));
+			if (startOk && endOk) { idx = at; break; }
+			from = at + 1;
+		}
 		assertTrue(idx >= 0, "нет слова '" + word + "' в: " + plain);
 		for (CharStyle cs : chars(c).subList(idx, idx + word.length())) {
 			if (Character.isLetterOrDigit(cs.ch()) || (cs.ch() == '!' && word.endsWith("!"))) {
@@ -167,5 +176,30 @@ class ComponentTranslatorTest {
 		Component out = ComponentTranslator.rebuild(orig, "Живучесть V\nДаёт +75 \ue010 Здоровья.", true, null);
 		List<CharStyle> cs = chars(out);
 		for (int i = 0; i < "Живучесть V".length(); i++) assertEquals(0xFFAA00, cs.get(i).color(), "золотое имя зачарования");
+	}
+
+	/** Точная строка NBT MEDIUM_DOLPHIN_CHARM: границы цветовых блоков должны идти по словам, а не по длине. */
+	@Test
+	void colorRunBoundariesFollowWordsNotCharacterLength() {
+		Component orig = Component.literal("§7Use at §bKat §7to upgrade §eDolphin Pets");
+		Component out = ComponentTranslator.rebuild(orig, "Использовать у Кат для прокачки Дельфиньих питомцев", true, null);
+		assertWordColor(out, "Использовать", 0xAAAAAA);
+		assertWordColor(out, "у", 0xAAAAAA);
+		assertWordColor(out, "Кат", 0x55FFFF);
+		assertWordColor(out, "для", 0xAAAAAA);
+		assertWordColor(out, "прокачки", 0xAAAAAA);
+		assertWordColor(out, "Дельфиньих", 0xFFFF55);
+		assertWordColor(out, "питомцев", 0xFFFF55);
+	}
+
+	/** Точная строка NBT BLUERTOOTH_RING: «урона» красное вместе с числом, «к бонусу» серое. */
+	@Test
+	void statWordsKeepNumberColorAndFollowingWordsStayGray() {
+		Component orig = Component.literal("§7Adds §c+4\ue050 Damage §7to the bonus of");
+		Component out = ComponentTranslator.rebuild(orig, "Даёт +4\ue050 урона к бонусу", true, null);
+		assertWordColor(out, "+4", 0xFF5555);
+		assertWordColor(out, "урона", 0xFF5555);
+		assertWordColor(out, "к", 0xAAAAAA);
+		assertWordColor(out, "бонусу", 0xAAAAAA);
 	}
 }

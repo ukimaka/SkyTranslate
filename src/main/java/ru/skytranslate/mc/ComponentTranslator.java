@@ -721,10 +721,13 @@ public final class ComponentTranslator {
 			return;
 		}
 		double oLen = Math.max(1, oEnd - oStart), tLen = Math.max(1, tEnd - tStart);
+		double oWords = Math.max(1, ow.size()), tWords = Math.max(1, tw.size());
 		double[] of = new double[R];
+		double[] ofRank = new double[R];
 		for (int r = 0; r < R - 1; r++) {
 			int last = runs.get(r).lastWordExcl() - 1;
 			of[r] = (ow.get(last)[1] - oStart) / oLen;
+			ofRank[r] = runs.get(r).lastWordExcl() / oWords;
 		}
 		boolean strict = W >= R;
 		final int INF = 1_000_000;
@@ -745,8 +748,12 @@ public final class ComponentTranslator {
 					int cost = dp[r][j];
 					if (r < R - 1) {
 						double tf = transFrac(tw, tStart, tLen, k);
+						double tfRank = (double) k / tWords;
 						double diff = Math.abs(of[r] - tf);
-						cost += (int) Math.round(diff * diff * 1000);
+						double diffRank = Math.abs(ofRank[r] - tfRank);
+						// Главный вес — доле слов: при равном числе слов граница блока совпадает точно.
+						// Длина символов лишь уточняет, когда в переводе слов меньше или больше.
+						cost += (int) Math.round((diffRank * diffRank * 0.8 + diff * diff * 0.2) * 1000);
 					}
 					if (k == j) cost += 250;
 					if (cost < dp[r + 1][k]) {

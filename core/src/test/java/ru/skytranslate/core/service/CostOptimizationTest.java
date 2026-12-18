@@ -153,9 +153,11 @@ class CostOptimizationTest {
 				"запрет заумных слов и канцеляризмов");
 		assertTrue(full.contains("согласуй их падеж") && full.contains("Удачи охотника"),
 				"предпереведённые термины можно склонять по контексту");
-		assertTrue(full.contains("Падежи характеристик") && full.contains("Обучаемости бою")
-				&& full.contains("Скорости добычи") && full.contains("Ускорение скорости добычи")
-				&& full.contains("винительный падеж"), "развёрнутые правила падежей на месте: " + full.length());
+		assertTrue(full.contains("Падежи, род и склонение") && full.contains("перековк")
+				&& full.contains("Статистика") && full.contains("Обучаемость бою")
+				&& full.contains("Свирепости") && full.contains("Усиление от редкости")
+				&& full.contains("При поимке") && full.contains("дательный падеж")
+				&& full.contains("крит. урона"), "развёрнутые правила падежей на месте: " + full.length());
 		assertTrue(full.contains("Название способности") && full.contains("Притяжение моба") && full.contains("Тяга моба")
 				&& full.contains("[оригинал: Ability"), "название способности — ориентир для описания");
 		String deep = ru.skytranslate.core.prompt.DeepPrompt.system();
@@ -163,8 +165,8 @@ class CostOptimizationTest {
 		assertTrue(deep.contains("просто и понятно") && deep.contains("рысканье") && deep.contains("развёртываемый"));
 		assertTrue(deep.contains("согласованы") && deep.contains("Уже принятый перевод названия")
 				&& deep.contains("Не оставляй в ПЕРЕВОДЕ английские"), "согласованность названия и терминов в глубоком переводе");
-		assertTrue(deep.contains("Обучаемости бою") && deep.contains("Скорости добычи") && deep.contains("Притяжение моба")
-				&& deep.contains("Тяга моба") && deep.contains("Падежи названий характеристик"), "глубокий промпт тоже требует падежи и название способности");
+		assertTrue(deep.contains("Падежи, род и склонение") && deep.contains("перековк") && deep.contains("Притяжение моба")
+				&& deep.contains("Тяга моба") && deep.contains("дательный падеж"), "глубокий промпт тоже требует падежи и название способности");
 		String hint = ru.skytranslate.core.prompt.DeepPrompt.user("Plasmaflux Power Orb", java.util.List.of("Orb Buff: Plasmaflux"), "", java.util.List.of(), "Сфера силы плазменного потока");
 		assertTrue(hint.contains("Уже принятый перевод названия: Сфера силы плазменного потока"), hint);
 		String good = "ПЕРЕВОД:\nСфера силы плазменного потока\nСпособность: Активировать ПКМ\n\nТЕРМИНЫ:\n- Power Orb — Сфера силы плазменного потока\n";
