@@ -291,15 +291,7 @@ public final class TooltipTranslator {
 						}
 						applyLine(lines, li, r.text(), u.kind.id);
 					} else {
-						List<String> parts = LorePipeline.splitProportional(r.text(), u.originals);
-						for (int q = 0; q < u.indices.size() && q < parts.size(); q++) {
-							String part = parts.get(q);
-							if (part == null || part.isBlank()) continue;
-							int li = u.indices.get(q);
-							Component orig = lines.get(li);
-							if (orig == null || part.equals(orig.getString())) continue;
-							applyLine(lines, li, part, "paragraph");
-						}
+						applyParagraph(lines, u, r.text());
 					}
 				} catch (Throwable t) {
 					if (rethrowForTests) throw new RuntimeException(t);
@@ -332,6 +324,24 @@ public final class TooltipTranslator {
 			} catch (Throwable ignored) {
 				// Неизменяемый список (нестандартный рендерер) — просто пропускаем отступ.
 			}
+		}
+	}
+
+	/** Пересобрать абзац целиком: цвета/иконки считаются по всему абзацу, затем текст режется на строки. */
+	private static void applyParagraph(List<Component> lines, Unit u, String translated) {
+		if (translated == null || translated.isBlank()) return;
+		try {
+			List<Component> originals = new ArrayList<>(u.indices.size());
+			for (int li : u.indices) originals.add(lines.get(li));
+			List<Component> rebuilt = ComponentTranslator.rebuildParagraph(originals, translated, false, null);
+			int n = Math.min(u.indices.size(), rebuilt == null ? 0 : rebuilt.size());
+			for (int q = 0; q < n; q++) {
+				Component c = rebuilt.get(q);
+				if (c != null) lines.set(u.indices.get(q), c);
+			}
+		} catch (Throwable t) {
+			if (rethrowForTests) throw new RuntimeException(t);
+			SkyTranslateMod.LOGGER.warn("Tooltip paragraph rebuild failed: {}", t.toString(), t);
 		}
 	}
 

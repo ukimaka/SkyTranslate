@@ -195,6 +195,98 @@ public final class ComponentTranslator {
 		return out;
 	}
 
+	/**
+	 * Пересобрать абзац из нескольких строк как единое целое: цвета, якоря и потерянные иконки
+	 * считаются по всему тексту абзаца, и только потом текст режется на строки.
+	 */
+	public static List<Component> rebuildParagraph(List<Component> originals, String translated,
+			boolean stripHover, Component hoverOriginal) {
+		List<Component> out = new ArrayList<>();
+		if (originals == null || originals.isEmpty()) return out;
+		if (originals.size() == 1) {
+			out.add(rebuild(originals.get(0), translated, stripHover, hoverOriginal));
+			return out;
+		}
+		String tr = TextNormalizer.stripFormatting(translated == null ? "" : translated);
+		if (tr.isBlank()) { out.addAll(originals); return out; }
+		List<Run> runs = new ArrayList<>();
+		List<String> origLines = new ArrayList<>();
+		for (int i = 0; i < originals.size(); i++) {
+			Component c = originals.get(i);
+			origLines.add(c == null ? "" : c.getString());
+			if (i > 0) {
+				Style nl = runs.isEmpty() ? Style.EMPTY : runs.get(runs.size() - 1).style();
+				runs.add(new Run("\n", nl));
+			}
+			if (c != null) runs.addAll(flatten(c));
+		}
+		String origFull = concat(runs);
+		if (origFull.isEmpty()) { out.addAll(originals); return out; }
+		tr = restoreInteriorIcons(origFull, tr);
+		Style[] styles = mapCoreStyles(origFull, stylesOf(runs, origFull.length()), 0, origFull, tr);
+		for (int[] r : splitRanges(tr, origLines)) {
+			out.add(componentOf(tr, styles, r[0], r[1], stripHover, hoverOriginal));
+		}
+		return out;
+	}
+
+	/** Диапазоны строк перевода: по переносам модели, иначе пропорционально словам оригинала. */
+	private static int[][] splitRanges(String tr, List<String> origLines) {
+		int n = origLines.size();
+		int[][] res = new int[n][2];
+		String[] raw = tr.split("\\R", -1);
+		boolean sameCount = raw.length == n;
+		if (sameCount) for (String s : raw) if (s.trim().isEmpty()) { sameCount = false; break; }
+		if (sameCount) {
+			int pos = 0;
+			for (int i = 0; i < n; i++) {
+				res[i][0] = pos;
+				res[i][1] = pos + raw[i].length();
+				pos += raw[i].length() + 1;
+			}
+			return res;
+		}
+		List<int[]> words = wordSpans(tr, 0, tr.length());
+		int W = words.size();
+		if (W == 0) return res;
+		int[] w = new int[n];
+		int total = 0;
+		for (int i = 0; i < n; i++) {
+			String line = origLines.get(i) == null ? "" : origLines.get(i).trim();
+			w[i] = Math.max(1, line.isEmpty() ? 1 : line.split("\\s+").length);
+			total += w[i];
+		}
+		int pos = 0, cum = 0;
+		for (int i = 0; i < n; i++) {
+			cum += w[i];
+			int target = i == n - 1 ? W : (int) Math.round(W * (cum / (double) total));
+			target = Math.max(pos, Math.min(W, target));
+			if (i < n - 1 && W - pos >= n - i) target = Math.max(target, pos + 1);
+			res[i][0] = pos < W ? words.get(pos)[0] : tr.length();
+			res[i][1] = target > pos ? words.get(target - 1)[1] : res[i][0];
+			pos = target;
+		}
+		return res;
+	}
+
+	private static Component componentOf(String text, Style[] styles, int from, int to,
+			boolean stripHover, Component hoverOriginal) {
+		MutableComponent out = Component.empty();
+		int a = Math.max(0, Math.min(from, text.length()));
+		int b = Math.max(a, Math.min(to, text.length()));
+		String sub = text.substring(a, b);
+		for (Run r : runsFromStyles(sub, slice(styles, a, b))) {
+			out.append(Component.literal(r.text()).withStyle(sanitize(r.style(), stripHover, hoverOriginal)));
+		}
+		return out;
+	}
+
+	private static Style[] slice(Style[] styles, int from, int to) {
+		Style[] out = new Style[Math.max(0, to - from)];
+		for (int i = 0; i < out.length; i++) out[i] = styleAt(styles, from + i);
+		return out;
+	}
+
 	private static MutableComponent styled(List<Run> runs, boolean stripHover, Component hoverOriginal) {
 		MutableComponent out = Component.empty();
 		for (Run r : runs) {
@@ -474,6 +566,15 @@ public final class ComponentTranslator {
 		addLex(m, "item", "предмет", "предмета", "предмету", "предметом", "предметы");
 		addLex(m, "level", "уровень", "уровня", "уровню", "уровнем", "уровни");
 		addLex(m, "chance", "шанс", "шанса", "шансом");
+		addLex(m, "gemstone", "самоцвет", "самоцвета", "самоцвету", "самоцветом", "самоцвете",
+				"самоцветы", "самоцветов", "самоцветам", "самоцветами", "самоцветах");
+		addLex(m, "gemstones", "самоцветы", "самоцветов", "самоцветам", "самоцветами", "самоцветах", "самоцвета");
+		addLex(m, "jungle", "джунгли", "джунглей", "джунглям", "джунглями", "джунглях", "джунгле");
+		addLex(m, "jungles", "джунгли", "джунглей", "джунглям", "джунглями", "джунглях");
+		addLex(m, "island", "остров", "острова", "острову", "островом", "острове", "островов", "островам", "островами", "островах");
+		addLex(m, "islands", "острова", "островов", "островам", "островами", "островах");
+		addLex(m, "mob", "моб", "моба", "мобу", "мобом", "мобе", "мобы", "мобов", "мобам", "мобами", "мобах");
+		addLex(m, "mobs", "мобы", "мобов", "мобам", "мобами", "мобах", "моба");
 		return m;
 	}
 
@@ -522,7 +623,43 @@ public final class ComponentTranslator {
 			fillGapSmart(origStyles, origFull, origOffset + oPos, origOffset + origCore.length(), result, transCore, tPos, transCore.length());
 		}
 		for (int i = 0; i < result.length; i++) if (result[i] == null) result[i] = styleAt(origStyles, origOffset);
+		applyPunctuationColors(origCore, origStyles, origOffset, transCore, result);
 		return result;
+	}
+
+	/** Знаки препинания (запятые/точки) красим стилем ближайшего такого же знака оригинала. */
+	private static void applyPunctuationColors(String origCore, Style[] origStyles, int origOffset,
+			String transCore, Style[] result) {
+		if (origCore == null || transCore == null || result == null) return;
+		Style base = styleAt(origStyles, origOffset);
+		for (char ch : new char[]{',', '.', ';'}) {
+			List<Integer> op = new ArrayList<>();
+			for (int i = 0; i < origCore.length(); i++) {
+				if (origCore.charAt(i) == ch && isStandalonePunct(origCore, i)) op.add(i);
+			}
+			for (int i = 0; i < transCore.length() && i < result.length; i++) {
+				if (transCore.charAt(i) != ch || !isStandalonePunct(transCore, i)) continue;
+				if (op.isEmpty()) { result[i] = base; continue; }
+				double frac = transCore.length() <= 1 ? 0 : i / (double) transCore.length();
+				int best = op.get(0);
+				double bestDiff = Double.MAX_VALUE;
+				for (int p : op) {
+					double pf = origCore.length() <= 1 ? 0 : p / (double) origCore.length();
+					double d = Math.abs(pf - frac);
+					if (d < bestDiff) { bestDiff = d; best = p; }
+				}
+				result[i] = styleAt(origStyles, origOffset + best);
+			}
+		}
+	}
+
+	private static boolean isStandalonePunct(String s, int i) {
+		char c = s.charAt(i);
+		char prev = i > 0 ? s.charAt(i - 1) : ' ';
+		char next = i + 1 < s.length() ? s.charAt(i + 1) : ' ';
+		if (Character.isDigit(prev) && Character.isDigit(next)) return false; // 1.5, 1,000
+		if (c == '.' && Character.isLetterOrDigit(prev) && Character.isLetterOrDigit(next)) return false; // e.g.
+		return true;
 	}
 
 	/** Выбрать непересекающуюся монотонную цепочку якорей с максимальным суммарным весом. */
@@ -647,7 +784,10 @@ public final class ComponentTranslator {
 	private static void fillGapSmart(Style[] origStyles, String origFull, int oStart, int oEnd, Style[] result, String transText, int tStart, int tEnd) {
 		if (tEnd <= tStart) return;
 		if (oEnd <= oStart) {
-			Style s = styleAt(origStyles, Math.max(0, oStart - 1));
+			int p = oStart;
+			while (origFull != null && p < origFull.length() && Character.isWhitespace(origFull.charAt(p))) p++;
+			Style s = (origFull != null && p < origFull.length())
+					? styleAt(origStyles, p) : styleAt(origStyles, Math.max(0, oStart - 1));
 			for (int k = tStart; k < tEnd; k++) result[k] = s;
 			return;
 		}
@@ -677,9 +817,9 @@ public final class ComponentTranslator {
 			Style cur = styleAt(styles, i);
 			if (!cur.equals(prev)) { changes++; prev = cur; }
 		}
-		if (changes >= 5) return true;
-		int len = to - from;
-		return changes >= 3 && len <= (changes + 1) * 2.4;
+		// Градиент — это смена цвета почти на каждом символе (радужные Dyes/sparkle),
+		// а не несколько обычных цветовых блоков в длинном абзаце.
+		return changes >= 3 && (to - from) <= (changes + 1) * 2.4;
 	}
 
 	private record RunSeg(Style style, int firstWord, int lastWordExcl) {}
@@ -755,7 +895,7 @@ public final class ComponentTranslator {
 						// Длина символов лишь уточняет, когда в переводе слов меньше или больше.
 						cost += (int) Math.round((diffRank * diffRank * 0.8 + diff * diff * 0.2) * 1000);
 					}
-					if (k == j) cost += 250;
+					if (k == j) cost += 250 + (R - 1 - r) * 600;
 					if (cost < dp[r + 1][k]) {
 						dp[r + 1][k] = cost;
 						prev[r + 1][k] = j;
