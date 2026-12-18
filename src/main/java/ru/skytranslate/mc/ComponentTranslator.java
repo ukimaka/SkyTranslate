@@ -375,56 +375,135 @@ public final class ComponentTranslator {
 	// ------------------------------------------------------------------ interior icons
 
 	/**
-	 * Если модель потеряла иконки внутри строки (не по краям), вернуть их рядом с ближайшим якорем:
-	 * после предыдущего числа/латинского токена, иначе перед следующим, иначе в конец.
+	 * Иконки переносим по смыслу: убираем иконки перевода и ставим каждую иконку оригинала
+	 * рядом с переведённым соседним словом (учитывая лексические соответствия), чтобы модель
+	 * не могла потерять, продублировать или переставить иконку.
 	 */
 	private static String restoreInteriorIcons(String origCore, String transCore) {
 		try {
 			List<Tok> ots = tokenize(origCore);
-			List<Tok> tts = tokenize(transCore);
-			Map<String, Integer> transIconCount = new LinkedHashMap<>();
-			for (Tok t : tts) if (t.kind == K_ICON) transIconCount.merge(t.key, 1, Integer::sum);
-			List<Tok> missing = new ArrayList<>();
-			Map<String, Integer> used = new LinkedHashMap<>();
-			for (Tok o : ots) {
-				if (o.kind != K_ICON) continue;
-				int have = transIconCount.getOrDefault(o.key, 0);
-				int already = used.getOrDefault(o.key, 0);
-				if (already < have) used.put(o.key, already + 1);
-				else missing.add(o);
-			}
-			if (missing.isEmpty()) return transCore;
-			String cur = transCore;
-			for (Tok icon : missing) {
-				List<Tok> ct = tokenize(cur);
-				int insertAt = -1;
-				// 1) после предыдущего не-иконочного токена, который есть в переводе
-				int oi = ots.indexOf(icon);
-				for (int i = oi - 1; i >= 0; i--) {
-					Tok prev = ots.get(i);
-					if (prev.kind == K_ICON) continue;
-					int at = findTokenEnd(ct, prev);
-					if (at >= 0) { insertAt = at; break; }
-				}
-				// 2) перед следующим не-иконочным токеном
-				if (insertAt < 0) {
-					for (int i = oi + 1; i < ots.size(); i++) {
-						Tok next = ots.get(i);
-						if (next.kind == K_ICON) continue;
-						int at = findTokenStart(ct, next);
-						if (at >= 0) { insertAt = at; break; }
+			List<Tok> origIcons = new ArrayList<>();
+			Set<String> glyphs = new LinkedHashSet<>();
+			for (Tok t : ots) if (t.kind == K_ICON) { origIcons.add(t); glyphs.add(t.key); }
+			if (origIcons.isEmpty()) return transCore;
+
+			StringBuilder clean = new StringBuilder();
+			int cpos = 0;
+			Map<String, List<Integer>> existing = new LinkedHashMap<>();
+			for (Tok t : tokenize(transCore)) {
+				if (t.kind == K_ICON && glyphs.contains(t.key)) {
+					clean.append(transCore, cpos, t.start);
+					existing.computeIfAbsent(t.key, k -> new ArrayList<>()).add(clean.length());
+					cpos = t.end;
+					// если иконка стояла между пробелами, убираем один пробел, чтобы не оставалось двойного
+					if (t.start > 0 && Character.isWhitespace(transCore.charAt(t.start - 1))
+							&& cpos < transCore.length() && Character.isWhitespace(transCore.charAt(cpos))) {
+						cpos++;
 					}
 				}
-				if (insertAt < 0) insertAt = cur.length();
-				boolean spaceBefore = insertAt > 0 && !Character.isWhitespace(cur.charAt(insertAt - 1));
-				boolean spaceAfter = insertAt < cur.length() && !Character.isWhitespace(cur.charAt(insertAt));
-				String ins = (spaceBefore ? " " : "") + icon.key + (spaceAfter ? " " : "");
-				cur = cur.substring(0, insertAt) + ins + cur.substring(insertAt);
 			}
-			return cur;
+			clean.append(transCore, cpos, transCore.length());
+			String base = clean.toString();
+			List<Tok> baseToks = tokenize(base);
+
+			Map<Integer, int[]> mapped = new LinkedHashMap<>();
+			Map<String, Integer> used = new LinkedHashMap<>();
+			for (int i = 0; i < ots.size(); i++) {
+				Tok o = ots.get(i);
+				if (o.kind == K_ICON) continue;
+				int[] m = matchNth(o, base, baseToks, used);
+				if (m != null) mapped.put(i, m);
+			}
+
+			record Ins(int offset, String glyph, boolean gapBefore, boolean gapAfter) {}
+			List<Ins> ins = new ArrayList<>();
+			Map<String, Integer> existingUse = new LinkedHashMap<>();
+			for (int idx = 0; idx < ots.size(); idx++) {
+				Tok icon = ots.get(idx);
+				if (icon.kind != K_ICON) continue;
+				int prevMapped = -1, prevDist = Integer.MAX_VALUE;
+				for (int i = idx - 1; i >= 0; i--) {
+					if (ots.get(i).kind != K_ICON && mapped.containsKey(i)) { prevMapped = i; prevDist = idx - i; break; }
+				}
+				int nextMapped = -1, nextDist = Integer.MAX_VALUE;
+				for (int i = idx + 1; i < ots.size(); i++) {
+					if (ots.get(i).kind != K_ICON && mapped.containsKey(i)) { nextMapped = i; nextDist = i - idx; break; }
+				}
+				int offset;
+				if (prevMapped >= 0 && prevDist <= 4 && (nextMapped < 0 || nextDist > 4 || prevDist <= nextDist)) {
+					offset = mapped.get(prevMapped)[1];
+				} else if (nextMapped >= 0 && nextDist <= 4) {
+					offset = mapped.get(nextMapped)[0];
+				} else {
+					List<Integer> ex = existing.getOrDefault(icon.key, List.of());
+					int ei = existingUse.getOrDefault(icon.key, 0);
+					if (ei < ex.size()) { offset = ex.get(ei); existingUse.put(icon.key, ei + 1); }
+					else if (prevMapped >= 0 && (nextMapped < 0 || prevDist <= nextDist)) offset = mapped.get(prevMapped)[1];
+					else if (nextMapped >= 0) offset = mapped.get(nextMapped)[0];
+					else offset = base.length();
+				}
+				int prevEnd = prevNonIconEnd(ots, idx);
+				int nextStart = nextNonIconStart(ots, idx);
+				boolean gapBefore = prevEnd < 0 || whitespaceBetween(origCore, prevEnd, icon.start);
+				boolean gapAfter = nextStart < 0 || whitespaceBetween(origCore, icon.end, nextStart);
+				ins.add(new Ins(offset, icon.key, gapBefore, gapAfter));
+			}
+			ins.sort(Comparator.comparingInt(Ins::offset));
+			StringBuilder out = new StringBuilder();
+			int pos = 0;
+			for (Ins in : ins) {
+				int off = Math.max(pos, Math.min(base.length(), in.offset()));
+				out.append(base, pos, off);
+				pos = off;
+				boolean spBefore = in.gapBefore() && off > 0 && !Character.isWhitespace(base.charAt(off - 1));
+				boolean spAfter = in.gapAfter() && off < base.length() && !Character.isWhitespace(base.charAt(off));
+				if (spBefore) out.append(' ');
+				out.append(in.glyph());
+				if (spAfter) out.append(' ');
+			}
+			out.append(base, pos, base.length());
+			return out.toString();
 		} catch (Throwable t) {
 			return transCore;
 		}
+	}
+
+	private static int prevNonIconEnd(List<Tok> ots, int iconIdx) {
+		List<Tok> o = ots;
+		for (int i = iconIdx - 1; i >= 0; i--) if (ots.get(i).kind != K_ICON) return ots.get(i).end;
+		return -1;
+	}
+
+	private static int nextNonIconStart(List<Tok> ots, int iconIdx) {
+		for (int i = iconIdx + 1; i < ots.size(); i++) if (ots.get(i).kind != K_ICON) return ots.get(i).start;
+		return -1;
+	}
+
+	private static boolean whitespaceBetween(String s, int from, int to) {
+		for (int i = Math.max(0, from); i < Math.min(s.length(), to); i++) {
+			if (Character.isWhitespace(s.charAt(i))) return true;
+		}
+		return false;
+	}
+
+	private static int[] matchNth(Tok o, String base, List<Tok> baseToks, Map<String, Integer> used) {
+		List<int[]> occ = new ArrayList<>();
+		String sig;
+		if (o.kind == K_LATIN && LEXICAL.containsKey(o.key)) {
+			Set<String> ru = LEXICAL.get(o.key);
+			Matcher m = CYR_WORD.matcher(base);
+			while (m.find()) {
+				if (ru.contains(m.group().toLowerCase(java.util.Locale.ROOT))) occ.add(new int[]{m.start(), m.end()});
+			}
+			sig = "L:" + o.key;
+		} else {
+			for (Tok t : baseToks) if (t.kind == o.kind && keyMatch(o, t)) occ.add(new int[]{t.start, t.end});
+			sig = "T:" + o.kind + ":" + o.key;
+		}
+		if (occ.isEmpty()) return null;
+		int n = used.getOrDefault(sig, 0);
+		used.put(sig, n + 1);
+		return occ.get(Math.min(n, occ.size() - 1));
 	}
 
 	private static int findTokenEnd(List<Tok> list, Tok needle) {
@@ -575,6 +654,13 @@ public final class ComponentTranslator {
 		addLex(m, "islands", "острова", "островов", "островам", "островами", "островах");
 		addLex(m, "mob", "моб", "моба", "мобу", "мобом", "мобе", "мобы", "мобов", "мобам", "мобами", "мобах");
 		addLex(m, "mobs", "мобы", "мобов", "мобам", "мобами", "мобах", "моба");
+		addLex(m, "undead", "нежить", "нежити", "нежитью", "нежитям", "нежитями", "нежитях");
+		String[] forest = {"лесной", "лесная", "лесное", "лесные", "лесного", "лесному", "лесным", "лесными", "лесных", "лесном"};
+		addLex(m, "woodland", forest);
+		addLex(m, "forest", forest);
+		addLex(m, "shard", "осколок", "осколка", "осколку", "осколком", "осколке",
+				"осколки", "осколков", "осколкам", "осколками", "осколках");
+		addLex(m, "shards", "осколки", "осколков", "осколкам", "осколками", "осколках", "осколка");
 		return m;
 	}
 
@@ -585,7 +671,27 @@ public final class ComponentTranslator {
 	private static final java.util.regex.Pattern LATIN_WORD = java.util.regex.Pattern.compile("[A-Za-z]+");
 	private static final java.util.regex.Pattern CYR_WORD = java.util.regex.Pattern.compile("[\\p{IsCyrillic}]+");
 
+	/** Цветной термин категории («Woodland mobs», «Forest shards») красит и следующее существительное. */
+	private static void extendCategoryColor(String origCore, Style[] origStyles, int origOffset) {
+		try {
+			Set<String> heads = Set.of("mob", "mobs", "creature", "creatures");
+			List<int[]> ws = wordSpans(origCore, 0, origCore.length());
+			for (int i = 1; i < ws.size(); i++) {
+				String word = origCore.substring(ws.get(i)[0], ws.get(i)[1]).toLowerCase(java.util.Locale.ROOT)
+						.replaceAll("[^a-z]", "");
+				if (!heads.contains(word)) continue;
+				Style prev = wordStyle(origStyles, origCore, ws.get(i - 1)[0], ws.get(i - 1)[1]);
+				Style cur = wordStyle(origStyles, origCore, ws.get(i)[0], ws.get(i)[1]);
+				if (prev != null && prev.getColor() != null && cur != null && cur.getColor() != null
+						&& !prev.equals(cur)) {
+					for (int k = ws.get(i)[0]; k < ws.get(i)[1]; k++) origStyles[origOffset + k] = prev;
+				}
+			}
+		} catch (Throwable ignored) { }
+	}
+
 	private static Style[] mapCoreStyles(String origCore, Style[] origStyles, int origOffset, String origFull, String transCore) {
+		extendCategoryColor(origCore, origStyles, origOffset);
 		Style[] result = new Style[transCore.length()];
 		List<Tok> ot = tokenize(origCore);
 		List<Tok> tt = tokenize(transCore);
@@ -627,7 +733,7 @@ public final class ComponentTranslator {
 		return result;
 	}
 
-	/** Знаки препинания (запятые/точки) красим стилем ближайшего такого же знака оригинала. */
+	/** Знаки препинания (запятые/точки) красим стилем такого же знака оригинала в том же порядке. */
 	private static void applyPunctuationColors(String origCore, Style[] origStyles, int origOffset,
 			String transCore, Style[] result) {
 		if (origCore == null || transCore == null || result == null) return;
@@ -637,19 +743,50 @@ public final class ComponentTranslator {
 			for (int i = 0; i < origCore.length(); i++) {
 				if (origCore.charAt(i) == ch && isStandalonePunct(origCore, i)) op.add(i);
 			}
-			for (int i = 0; i < transCore.length() && i < result.length; i++) {
-				if (transCore.charAt(i) != ch || !isStandalonePunct(transCore, i)) continue;
-				if (op.isEmpty()) { result[i] = base; continue; }
-				double frac = transCore.length() <= 1 ? 0 : i / (double) transCore.length();
-				int best = op.get(0);
-				double bestDiff = Double.MAX_VALUE;
-				for (int p : op) {
-					double pf = origCore.length() <= 1 ? 0 : p / (double) origCore.length();
-					double d = Math.abs(pf - frac);
-					if (d < bestDiff) { bestDiff = d; best = p; }
-				}
-				result[i] = styleAt(origStyles, origOffset + best);
+			List<Integer> tp = new ArrayList<>();
+			for (int i = 0; i < transCore.length(); i++) {
+				if (transCore.charAt(i) == ch && isStandalonePunct(transCore, i)) tp.add(i);
 			}
+			if (tp.isEmpty()) continue;
+			if (op.isEmpty()) {
+				for (int i : tp) if (i < result.length) result[i] = base;
+				continue;
+			}
+			int T = tp.size(), O = op.size();
+			if (T == O) {
+				for (int k = 0; k < T; k++) result[tp.get(k)] = styleAt(origStyles, origOffset + op.get(k));
+				continue;
+			}
+			// Монотонное сопоставление: порядок знаков в переводе сохраняется.
+			double[][] dp = new double[T + 1][O + 1];
+			int[][] prev = new int[T + 1][O + 1];
+			for (double[] row : dp) Arrays.fill(row, Double.MAX_VALUE);
+			for (int o = 0; o < O; o++) dp[0][o] = 0;
+			for (int t = 1; t <= T; t++) {
+				for (int o = 0; o < O; o++) {
+					double best = Double.MAX_VALUE;
+					int bi = -1;
+					for (int p = 0; p <= o; p++) {
+						if (dp[t - 1][p] >= Double.MAX_VALUE) continue;
+						double cost = dp[t - 1][p] + Math.abs(
+								tp.get(t - 1) / (double) Math.max(1, transCore.length())
+								- op.get(o) / (double) Math.max(1, origCore.length()));
+						if (cost < best) { best = cost; bi = p; }
+					}
+					dp[t][o] = best;
+					prev[t][o] = bi;
+				}
+			}
+			int bestO = 0;
+			for (int o = 1; o < O; o++) if (dp[T][o] < dp[T][bestO]) bestO = o;
+			int[] map = new int[T];
+			int o = bestO;
+			for (int t = T; t >= 1; t--) {
+				map[t - 1] = op.get(o);
+				o = prev[t][o];
+				if (o < 0) o = 0;
+			}
+			for (int k = 0; k < T; k++) result[tp.get(k)] = styleAt(origStyles, origOffset + map[k]);
 		}
 	}
 

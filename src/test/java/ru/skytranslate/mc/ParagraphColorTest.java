@@ -87,7 +87,8 @@ class ParagraphColorTest {
 		assertEquals(1, all.chars().filter(ch -> ch == 0xE086).count(), "иконка листа одна");
 		Component iconLine = out.stream().filter(c -> c.getString().indexOf('\ue086') >= 0).findFirst().orElseThrow();
 		assertEquals(0x00AA00, colorOf(iconLine, "\ue086"));
-		assertEquals(0x55FF55, colorOf(iconLine, "60%"));
+		Component pctLine = out.stream().filter(c -> c.getString().indexOf("60%") >= 0).findFirst().orElseThrow();
+		assertEquals(0x55FF55, colorOf(pctLine, "60%"));
 	}
 
 	@Test
@@ -99,5 +100,66 @@ class ParagraphColorTest {
 		assertEquals(0x00AA00, colorOf(out.get(0), "Затоне"));
 		assertEquals(0x00AA00, colorOf(out.get(1), "на"));
 		assertEquals(0x00AA00, colorOf(out.get(1), "болотах"));
+	}
+	@Test
+	void undeadAxeIconsAreGreenAndNotDuplicatedInWrongPlace() {
+		List<Component> out = ComponentTranslator.rebuildParagraph(lines(
+				"§7Heal §c25❤ §7per hit.",
+				"§7Deal §a+250% §7damage to §2\ue084 Undead §7mobs.",
+				"§7Gain §3+45☯ Combat Wisdom§7 against §2\ue084",
+				"§2Undead §7mobs."),
+				"Восстанавливает 25❤ за удар.\nНаносит +250% урона нежити.\nДаёт +45☯ обучаемости бою против\nнежити.", false, null);
+		String all = out.stream().map(Component::getString).reduce("", String::concat);
+		assertEquals(2, all.chars().filter(ch -> ch == 0xE084).count(), "две иконки нежити");
+		Component l1 = out.get(1);
+		assertTrue(l1.getString().indexOf('\ue084') >= 0
+				&& l1.getString().indexOf('\ue084') < l1.getString().indexOf("нежити"));
+		assertEquals(0x00AA00, colorOf(l1, "\ue084"));
+		assertEquals(0x00AA00, colorOf(l1, "нежити"));
+		Component icon2 = out.stream().filter(c -> c.getString().indexOf('\ue084') >= 0 && c != l1).findFirst().orElseThrow();
+		assertEquals(0x00AA00, colorOf(icon2, "\ue084"));
+	}
+
+	@Test
+	void enchantCommasKeepOrderAndColor() {
+		Component orig = Component.literal("§9Lethality V§9, §9Looting VI§6, §9Scavenger IV");
+		Component out = ComponentTranslator.rebuild(orig,
+				"Очень длинное название смертоносности V, Добыча VI, Нажива IV", false, null);
+		String t = out.getString();
+		int c1 = t.indexOf(','), c2 = t.indexOf(',', c1 + 1);
+		java.util.List<ComponentTranslator.Run> runs = ComponentTranslator.flatten(out);
+		int pos = 0, col1 = -1, col2 = -1;
+		for (ComponentTranslator.Run r : runs) {
+			if (c1 >= pos && c1 < pos + r.text().length()) col1 = r.style().getColor().getValue();
+			if (c2 >= pos && c2 < pos + r.text().length()) col2 = r.style().getColor().getValue();
+			pos += r.text().length();
+		}
+		assertEquals(0x5555FF, col1, "первая запятая синяя");
+		assertEquals(0xFFAA00, col2, "вторая запятая золотая");
+	}
+
+	@Test
+	void woodlandMobsPhraseIsGreenWithLeafBeforeIt() {
+		List<Component> out = ComponentTranslator.rebuildParagraph(lines(
+				"§7Increases damage dealt to §2\ue086",
+				"§2Woodland§7 mobs by §a30%§7."),
+				"Увеличивает урон по лесным мобам \ue086 на 30%.", false, null);
+		assertEquals(0x00AA00, colorOf(out.get(0), "\ue086"));
+		assertEquals(0x00AA00, colorOf(out.get(1), "лесным"));
+		assertEquals(0x00AA00, colorOf(out.get(1), "мобам"));
+		String all = out.stream().map(Component::getString).reduce("", String::concat);
+		assertTrue(all.indexOf('\ue086') < all.indexOf("лесным"), "иконка перед Лесным мобам");
+	}
+
+	@Test
+	void forestShardsPhraseIsGreen() {
+		List<Component> out = ComponentTranslator.rebuildParagraph(lines(
+				"§7Grants §d+5\ue05b Hunting Fortune §7on",
+				"§2Forest Shards §7caught with this Lasso."),
+				"Даёт +5\ue05b удачи охотника при поимке\nлесных осколков этим лассо.", false, null);
+		assertEquals(0x00AA00, colorOf(out.get(1), "лесных"));
+		assertEquals(0x00AA00, colorOf(out.get(1), "осколков"));
+		assertEquals(0xAAAAAA, colorOf(out.get(0), "поимке"));
+		assertEquals(0xFF55FF, colorOf(out.get(0), "\ue05b"));
 	}
 }
