@@ -479,7 +479,7 @@ class TooltipManualTest {
 					String id = it.get("id").getAsString();
 					if (kind.equals("item_name")) tr.addProperty(id, "Тестовое лассо");
 					else if (text.contains("⟦n0⟧")) tr.addProperty(id,
-							"⟦s0⟧Даёт ⟦/s0⟧⟦s1⟧⟦n0⟧\ue05b удачи охотника⟦/s1⟧⟦s2⟧ при поимке\n⟦/s2⟧⟦s3⟧лесных осколков ⟦/s3⟧⟦s4⟧этим лассо.⟦/s4⟧");
+							"⟦s0⟧Даёт ⟦/s0⟧⟦s1⟧⟦n0⟧⟦i0⟧ удачи охотника⟦/s1⟧⟦s2⟧ при поимке\n⟦/s2⟧⟦s3⟧лесных осколков ⟦/s3⟧⟦s4⟧этим лассо.⟦/s4⟧");
 				}
 				JsonObject root = new JsonObject();
 				JsonObject msg = new JsonObject();

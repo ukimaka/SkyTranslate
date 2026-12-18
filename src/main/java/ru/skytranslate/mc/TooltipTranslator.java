@@ -256,7 +256,7 @@ public final class TooltipTranslator {
 				List<Component> originals = new ArrayList<>(u.indices.size());
 				for (int li : u.indices) originals.add(lines.get(li));
 				ComponentTranslator.StyleMarkupData md = ComponentTranslator.encodeMarkup(originals);
-				if (md != null) { u.styled = md.markup(); u.styles = md.styles(); }
+				if (md != null) { u.styled = md.markup(); u.styles = md.styles(); u.icons = md.icons(); }
 			}
 			List<TranslationService.Query> queries = new ArrayList<>();
 			for (Unit u : units) queries.add(new TranslationService.Query(u.kind, u.text, itemId, u.styled));
@@ -292,7 +292,11 @@ public final class TooltipTranslator {
 				if (r == null || r.pending() || !r.translated() || r.text() == null || r.text().isBlank()) continue;
 				Unit u = units.get(j);
 				try {
-					if (u.styled != null && u.styles != null && StyleMarkup.hasMarkup(r.text())) {
+					String resultText = r.text();
+					if (!StyleMarkup.hasMarkup(resultText) && u.icons != null && !u.icons.isEmpty()) {
+						resultText = expandIconPlaceholders(resultText, u.icons);
+					}
+					if (u.styled != null && u.styles != null && StyleMarkup.hasMarkup(resultText)) {
 						if (u.indices.size() == 1) {
 							int li = u.indices.get(0);
 							Component orig = lines.get(li);
@@ -300,21 +304,21 @@ public final class TooltipTranslator {
 								if (client.config().debug) {
 									SkyTranslateMod.LOGGER.info("Tooltip debug: '{}' -> '{}'", TextNormalizer.clean(orig.getString()), r.text());
 								}
-								lines.set(li, ComponentTranslator.decodeMarkupLine(r.text(), u.styles, false, null));
+								lines.set(li, ComponentTranslator.decodeMarkupLine(resultText, u.styles, u.icons, false, null));
 							}
 						} else {
-							applyMarkupParagraph(lines, u, r.text());
+							applyMarkupParagraph(lines, u, resultText);
 						}
 					} else if (u.indices.size() == 1) {
 						int li = u.indices.get(0);
 						Component orig = lines.get(li);
-						if (orig == null || r.text().equals(orig.getString())) continue;
+						if (orig == null || resultText.equals(orig.getString())) continue;
 						if (client.config().debug) {
-							SkyTranslateMod.LOGGER.info("Tooltip debug: '{}' -> '{}'", TextNormalizer.clean(orig.getString()), r.text());
+							SkyTranslateMod.LOGGER.info("Tooltip debug: '{}' -> '{}'", TextNormalizer.clean(orig.getString()), resultText);
 						}
-						applyLine(lines, li, r.text(), u.kind.id);
+						applyLine(lines, li, resultText, u.kind.id);
 					} else {
-						applyParagraph(lines, u, r.text());
+						applyParagraph(lines, u, resultText);
 					}
 				} catch (Throwable t) {
 					if (rethrowForTests) throw new RuntimeException(t);
@@ -350,11 +354,26 @@ public final class TooltipTranslator {
 		}
 	}
 
+	private static String expandIconPlaceholders(String text, Map<String, String> icons) {
+		if (text == null || icons == null || icons.isEmpty() || text.indexOf("⟦i") < 0) return text;
+		java.util.regex.Matcher m = java.util.regex.Pattern.compile("⟦i(\\d+)⟧").matcher(text);
+		StringBuilder out = new StringBuilder();
+		int last = 0;
+		while (m.find()) {
+			String glyph = icons.get("i" + m.group(1));
+			if (glyph == null) continue;
+			out.append(text, last, m.start()).append(glyph);
+			last = m.end();
+		}
+		out.append(text, last, text.length());
+		return out.toString();
+	}
+
 	private static void applyMarkupParagraph(List<Component> lines, Unit u, String marked) {
 		try {
 			List<Component> originals = new ArrayList<>(u.indices.size());
 			for (int li : u.indices) originals.add(lines.get(li));
-			List<Component> rebuilt = ComponentTranslator.decodeMarkupParagraph(marked, u.styles, originals, false, null);
+			List<Component> rebuilt = ComponentTranslator.decodeMarkupParagraph(marked, u.styles, u.icons, originals, false, null);
 			for (int q = 0; q < u.indices.size() && q < rebuilt.size(); q++) {
 				Component c = rebuilt.get(q);
 				if (c != null) lines.set(u.indices.get(q), c);
@@ -416,6 +435,7 @@ public final class TooltipTranslator {
 		final String text;
 		String styled;
 		Map<String, Style> styles;
+		Map<String, String> icons;
 
 		private Unit(TranslationKind kind, List<Integer> indices, List<String> originals, String text) {
 			this.kind = kind;

@@ -217,7 +217,8 @@ public final class TranslationService {
 					// Старый кэш мог сохранить полупереведённую строку (смесь английского и русского):
 					// не показываем её как готовую, а при включённой нейросети запрашиваем заново.
 					boolean leftover = !sameName && LeftoverEnglish.isBlocking(source, restored, q.kind(), b);
-					boolean markupOk = StyleMarkup.validate(mask.masked, restored);
+					boolean markupOk = StyleMarkup.validate(mask.masked, restored)
+							|| (StyleMarkup.hasMarkup(mask.masked) && !StyleMarkup.hasMarkup(restored));
 					if (!sameName && !leftover && markupOk) {
 						out.add(new Result(restored, Origin.LLM, false, q.kind().id, source));
 						continue;
@@ -526,6 +527,16 @@ public final class TranslationService {
 					MaskedText mask = maskByKey.get(key);
 					String restored = (translated == null || translated.isBlank() || mask == null) ? null : mask.restore(translated);
 					if (restored != null && mask != null && !StyleMarkup.validate(mask.masked, restored)) {
+						String repaired = StyleMarkup.repairIcons(mask.masked, translated == null ? null : translated.trim());
+						if (repaired != null) {
+							String rr = mask.restore(repaired);
+							if (rr != null && StyleMarkup.validate(mask.masked, rr)) {
+								translated = repaired;
+								restored = rr;
+							}
+						}
+					}
+					if (restored != null && mask != null && !StyleMarkup.validate(mask.masked, restored)) {
 						markupInvalid.add(key);
 						invalidByKey.put(key, "потеряна/сломана стилевая разметка или иконки");
 						restored = null;
@@ -613,6 +624,27 @@ public final class TranslationService {
 					}
 					extra = "\nВАЖНО: в предыдущем ответе " + String.join("; ", reasons) + ". Верни JSON заново для всех id.";
 					continue;
+				}
+				// Если после повтора разметка всё ещё сломана — показываем перевод без разметки
+				// (старый запасной способ раскраски), чтобы строка не осталась английской.
+				if (attempt == 1 && !markupInvalid.isEmpty()) {
+					for (var e : chunk) {
+						String key = e.getKey();
+						if (!markupInvalid.contains(key) || restoredByKey.containsKey(key)) continue;
+						LlmItem item = e.getValue();
+						MaskedText mask = maskByKey.get(key);
+						String raw = res.translations.get(item.id());
+						if (raw == null || raw.isBlank() || mask == null) continue;
+						raw = TextNormalizer.stripStress(raw).trim();
+						String plainMarked = StyleMarkup.strip(raw);
+						String plainRestored = mask.restore(plainMarked);
+						if (plainRestored != null && !plainRestored.isBlank()) {
+							restoredByKey.put(key, plainRestored);
+							maskedByKey.put(key, plainMarked);
+							invalidByKey.remove(key);
+							markupInvalid.remove(key);
+						}
+					}
 				}
 				// После второго ответа полупереведённые строки не сохраняем: лучше оставить оригинал,
 				// чем показывать смесь «Take ... less damage ... эндер-мобов».

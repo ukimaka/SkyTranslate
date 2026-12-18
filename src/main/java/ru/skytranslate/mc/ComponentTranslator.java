@@ -144,10 +144,19 @@ public final class ComponentTranslator {
 		return out;
 	}
 
+	/** Жирная кириллица с «ф» в шрифте/ресурспаке схлопывает просветы буквы — снимаем жирность у такого фрагмента. */
+	private static MutableComponent styledLiteral(String text, Style style, boolean stripHover, Component hoverOriginal) {
+		Style out = sanitize(style, stripHover, hoverOriginal);
+		if (out.isBold() && text != null && (text.indexOf('ф') >= 0 || text.indexOf('Ф') >= 0)) {
+			out = out.withBold(false);
+		}
+		return Component.literal(text).withStyle(out);
+	}
+
 	// ------------------------------------------------------------------ rebuild
 
 	/** Результат кодирования исходных строк в стилевую разметку для LLM. */
-	public record StyleMarkupData(String markup, Map<String, Style> styles) {}
+	public record StyleMarkupData(String markup, Map<String, Style> styles, Map<String, String> icons) {}
 
 	private static final Pattern STYLE_MARKER = Pattern.compile("⟦(/?)s(\\d+)⟧");
 
@@ -161,6 +170,8 @@ public final class ComponentTranslator {
 		StringBuilder text = new StringBuilder();
 		List<Style> charStyles = new ArrayList<>();
 		Style lastStyle = Style.EMPTY;
+		int iconCount = 0;
+		Map<String, String> icons = new LinkedHashMap<>();
 		for (int li = 0; li < originals.size(); li++) {
 			Component c = originals.get(li);
 			if (li > 0) {
@@ -172,9 +183,24 @@ public final class ComponentTranslator {
 				if (r.text().isEmpty()) continue;
 				if (r.text().indexOf('⟦') >= 0 || r.text().indexOf('⟧') >= 0) return null;
 				Style st = r.style() == null ? Style.EMPTY : r.style();
-				for (int i = 0; i < r.text().length(); i++) {
-					text.append(r.text().charAt(i));
-					charStyles.add(st);
+				String rt = r.text();
+				for (int i = 0; i < rt.length(); ) {
+					int cp = rt.codePointAt(i);
+					if (isIcon(cp)) {
+						String glyph = new String(Character.toChars(cp));
+						String key = "i" + (iconCount++);
+						icons.put(key, glyph);
+						String ph = "⟦" + key + "⟧";
+						for (int k = 0; k < ph.length(); k++) {
+							text.append(ph.charAt(k));
+							charStyles.add(st);
+						}
+						i += Character.charCount(cp);
+					} else {
+						text.append((char) cp);
+						charStyles.add(st);
+						i += Character.charCount(cp);
+					}
 				}
 				lastStyle = st;
 			}
@@ -195,12 +221,12 @@ public final class ComponentTranslator {
 			out.append('⟦').append(key).append('⟧').append(text, start, end).append("⟦/").append(key).append('⟧');
 			start = end;
 		}
-		return new StyleMarkupData(out.toString(), styles);
+		return new StyleMarkupData(out.toString(), styles, icons);
 	}
 
 	private record Decoded(String plain, Style[] styles) {}
 
-	private static Decoded decodeMarkup(String markup, Map<String, Style> styles) {
+	private static Decoded decodeMarkup(String markup, Map<String, Style> styles, Map<String, String> icons) {
 		StringBuilder plain = new StringBuilder();
 		List<Style> styleList = new ArrayList<>();
 		java.util.ArrayDeque<String> open = new java.util.ArrayDeque<>();
@@ -221,6 +247,38 @@ public final class ComponentTranslator {
 		appendWithStyle(src, last, src.length(), open, styles, plain, styleList);
 		Style[] arr = new Style[styleList.size()];
 		for (int i = 0; i < arr.length; i++) arr[i] = styleList.get(i) == null ? Style.EMPTY : styleList.get(i);
+		Decoded d = new Decoded(plain.toString(), arr);
+		return expandIcons(d, icons);
+	}
+
+	private static Decoded expandIcons(Decoded d, Map<String, String> icons) {
+		if (icons == null || icons.isEmpty() || d.plain().indexOf("⟦i") < 0) return d;
+		StringBuilder plain = new StringBuilder();
+		List<Style> styles = new ArrayList<>();
+		String s = d.plain();
+		for (int i = 0; i < s.length(); ) {
+			if (s.charAt(i) == '⟦') {
+				int end = s.indexOf('⟧', i + 1);
+				if (end > i) {
+					String key = s.substring(i + 1, end);
+					String glyph = icons.get(key);
+					if (glyph != null) {
+						Style st = styleAt(d.styles(), i);
+						for (int k = 0; k < glyph.length(); k++) {
+							plain.append(glyph.charAt(k));
+							styles.add(st);
+						}
+						i = end + 1;
+						continue;
+					}
+				}
+			}
+			plain.append(s.charAt(i));
+			styles.add(styleAt(d.styles(), i));
+			i++;
+		}
+		Style[] arr = new Style[styles.size()];
+		for (int i = 0; i < arr.length; i++) arr[i] = styles.get(i);
 		return new Decoded(plain.toString(), arr);
 	}
 
@@ -239,17 +297,17 @@ public final class ComponentTranslator {
 	}
 
 	/** Собрать одну строку из стилевой разметки перевода. */
-	public static Component decodeMarkupLine(String markup, Map<String, Style> styles,
+	public static Component decodeMarkupLine(String markup, Map<String, Style> styles, Map<String, String> icons,
 			boolean stripHover, Component hoverOriginal) {
-		Decoded d = decodeMarkup(markup, styles);
+		Decoded d = decodeMarkup(markup, styles, icons);
 		return componentOf(d.plain(), d.styles(), 0, d.plain().length(), stripHover, hoverOriginal);
 	}
 
 	/** Собрать строки абзаца из стилевой разметки перевода, разбив текст на исходное число строк. */
-	public static List<Component> decodeMarkupParagraph(String markup, Map<String, Style> styles,
+	public static List<Component> decodeMarkupParagraph(String markup, Map<String, Style> styles, Map<String, String> icons,
 			List<Component> originals, boolean stripHover, Component hoverOriginal) {
 		List<Component> out = new ArrayList<>();
-		Decoded d = decodeMarkup(markup, styles);
+		Decoded d = decodeMarkup(markup, styles, icons);
 		List<String> origLines = new ArrayList<>();
 		for (Component c : originals) origLines.add(c == null ? "" : TextNormalizer.clean(c.getString()));
 		for (int[] r : splitRanges(d.plain(), origLines)) {
@@ -302,7 +360,7 @@ public final class ComponentTranslator {
 		MutableComponent out = Component.empty();
 		appendRange(out, runs, 0, lead, stripHover, hoverOriginal);
 		for (Run r : runsFromStyles(transCore, mapped)) {
-			out.append(Component.literal(r.text()).withStyle(sanitize(r.style(), stripHover, hoverOriginal)));
+			out.append(styledLiteral(r.text(), r.style(), stripHover, hoverOriginal));
 		}
 		appendRange(out, runs, trail, plain.length(), stripHover, hoverOriginal);
 		return out;
@@ -389,7 +447,7 @@ public final class ComponentTranslator {
 		int b = Math.max(a, Math.min(to, text.length()));
 		String sub = text.substring(a, b);
 		for (Run r : runsFromStyles(sub, slice(styles, a, b))) {
-			out.append(Component.literal(r.text()).withStyle(sanitize(r.style(), stripHover, hoverOriginal)));
+			out.append(styledLiteral(r.text(), r.style(), stripHover, hoverOriginal));
 		}
 		return out;
 	}
@@ -404,7 +462,7 @@ public final class ComponentTranslator {
 		MutableComponent out = Component.empty();
 		for (Run r : runs) {
 			if (r.text().isEmpty()) continue;
-			out.append(Component.literal(r.text()).withStyle(sanitize(r.style(), stripHover, hoverOriginal)));
+			out.append(styledLiteral(r.text(), r.style(), stripHover, hoverOriginal));
 		}
 		return out;
 	}
@@ -434,7 +492,7 @@ public final class ComponentTranslator {
 			int a = Math.max(from, s), b = Math.min(to, e);
 			if (b <= a) continue;
 			String sub = r.text().substring(a - s, b - s);
-			if (!sub.isEmpty()) out.append(Component.literal(sub).withStyle(sanitize(r.style(), stripHover, hoverOriginal)));
+			if (!sub.isEmpty()) out.append(styledLiteral(sub, r.style(), stripHover, hoverOriginal));
 		}
 	}
 

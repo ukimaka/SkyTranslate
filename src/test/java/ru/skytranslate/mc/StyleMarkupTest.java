@@ -51,17 +51,17 @@ class StyleMarkupTest {
 		List<Component> orig = lines("§7Deal §c+150% \ue050 Damage §7against wolves");
 		var md = ComponentTranslator.encodeMarkup(orig);
 		assertNotNull(md);
-		String tr = "⟦s0⟧Наносит ⟦/s0⟧⟦s1⟧+150% \ue050 урона⟦/s1⟧⟦s2⟧ волкам.⟦/s2⟧";
+		String tr = "⟦s0⟧Наносит ⟦/s0⟧⟦s1⟧+150% ⟦i0⟧ урона⟦/s1⟧⟦s2⟧ волкам.⟦/s2⟧";
 		assertTrue(StyleMarkup.validate(md.markup(), tr));
-		Component out = ComponentTranslator.decodeMarkupLine(tr, md.styles(), false, null);
+		Component out = ComponentTranslator.decodeMarkupLine(tr, md.styles(), md.icons(), false, null);
 		assertEquals(0xAAAAAA, colorOfAll(out, "Наносит"));
 		assertEquals(0xFF5555, colorOfAll(out, "+150%"));
 		assertEquals(0xFF5555, colorOfAll(out, "\ue050"));
 		assertEquals(0xFF5555, colorOfAll(out, "урона"));
 		assertEquals(0xAAAAAA, colorOfAll(out, "волкам"));
-		assertFalse(StyleMarkup.validate(md.markup(), tr.replace("\ue050", "")), "потерянная иконка — ошибка");
+		assertFalse(StyleMarkup.validate(md.markup(), tr.replace("⟦i0⟧", "")), "потерянная иконка — ошибка");
 		assertFalse(StyleMarkup.validate(md.markup(), tr.replace("⟦s2⟧", "")), "сломанный маркер — ошибка");
-		assertFalse(StyleMarkup.validate(md.markup(), tr.replace("\ue050", "\ue050\ue050")), "дубль иконки — ошибка");
+		assertFalse(StyleMarkup.validate(md.markup(), tr.replace("⟦i0⟧", "⟦i0⟧⟦i0⟧")), "дубль иконки — ошибка");
 	}
 
 	@Test
@@ -71,9 +71,9 @@ class StyleMarkupTest {
 				"§2Woodland§7 mobs by §a30%§7.");
 		var md = ComponentTranslator.encodeMarkup(orig);
 		assertNotNull(md);
-		String tr = "⟦s0⟧Увеличивает урон по ⟦/s0⟧⟦s1⟧\ue086 лесным мобам⟦/s1⟧⟦s2⟧ на ⟦/s2⟧⟦s3⟧30%⟦/s3⟧⟦s4⟧.⟦/s4⟧";
+		String tr = "⟦s0⟧Увеличивает урон по ⟦/s0⟧⟦s1⟧⟦i0⟧ лесным мобам⟦/s1⟧⟦s2⟧ на ⟦/s2⟧⟦s3⟧30%⟦/s3⟧⟦s4⟧.⟦/s4⟧";
 		assertTrue(StyleMarkup.validate(md.markup(), tr), md.markup());
-		List<Component> out = ComponentTranslator.decodeMarkupParagraph(tr, md.styles(), orig, false, null);
+		List<Component> out = ComponentTranslator.decodeMarkupParagraph(tr, md.styles(), md.icons(), orig, false, null);
 		String all = out.stream().map(Component::getString).reduce((a, b) -> a + "\n" + b).orElse("");
 		assertEquals("Увеличивает урон по \ue086\nлесным мобам на 30%.", all);
 		MutableComponent flat = Component.empty();
@@ -91,9 +91,9 @@ class StyleMarkupTest {
 				"§2Forest Shards §7caught with this Lasso.");
 		var md = ComponentTranslator.encodeMarkup(orig);
 		assertNotNull(md);
-		String tr = "⟦s0⟧Даёт ⟦/s0⟧⟦s1⟧+5\ue05b удачи охотника⟦/s1⟧⟦s2⟧ при поимке\n⟦/s2⟧⟦s3⟧лесных осколков ⟦/s3⟧⟦s4⟧этим лассо.⟦/s4⟧";
+		String tr = "⟦s0⟧Даёт ⟦/s0⟧⟦s1⟧+5⟦i0⟧ удачи охотника⟦/s1⟧⟦s2⟧ при поимке\n⟦/s2⟧⟦s3⟧лесных осколков ⟦/s3⟧⟦s4⟧этим лассо.⟦/s4⟧";
 		assertTrue(StyleMarkup.validate(md.markup(), tr), md.markup());
-		List<Component> out = ComponentTranslator.decodeMarkupParagraph(tr, md.styles(), orig, false, null);
+		List<Component> out = ComponentTranslator.decodeMarkupParagraph(tr, md.styles(), md.icons(), orig, false, null);
 		MutableComponent flat = Component.empty();
 		for (Component c : out) flat.append(c);
 		assertEquals(0xFF55FF, colorOfAll(flat, "\ue05b"));
@@ -110,7 +110,7 @@ class StyleMarkupTest {
 		assertNotNull(md);
 		String tr = "⟦s0⟧Смертоносность V, Добыча VI⟦/s0⟧⟦s1⟧, ⟦/s1⟧⟦s2⟧Нажива IV⟦/s2⟧";
 		assertTrue(StyleMarkup.validate(md.markup(), tr), md.markup());
-		Component out = ComponentTranslator.decodeMarkupLine(tr, md.styles(), false, null);
+		Component out = ComponentTranslator.decodeMarkupLine(tr, md.styles(), md.icons(), false, null);
 		String t = out.getString();
 		int c1 = t.indexOf(','), c2 = t.indexOf(',', c1 + 1);
 		assertEquals(0x5555FF, colorAtIndex(out, c1));
@@ -124,5 +124,23 @@ class StyleMarkupTest {
 			pos += r.text().length();
 		}
 		return -1;
+	}
+	@Test
+	void lostIconIsRepairedInsideItsSpanWithoutLeavingEnglish() {
+		List<Component> orig = lines(
+				"§7Gives a chance to drop §aSludge Juice",
+				"§7when mining in the \ue067 §2Jungle §7of the \ue067",
+				"§5Crystal Hollows§7.");
+		var md = ComponentTranslator.encodeMarkup(orig);
+		assertNotNull(md);
+		// Модель иногда теряет вторую иконку в s4, сливая фрагменты:
+		String broken = "⟦s0⟧Даёт шанс выпадения ⟦/s0⟧⟦s1⟧Сока из ила\n⟦/s1⟧⟦s2⟧при добыче в ⟦i0⟧ ⟦/s2⟧⟦s3⟧Джунглях ⟦/s3⟧⟦s4⟧Кристальных пещер⟦/s4⟧⟦s5⟧.⟦/s5⟧⟦s6⟧⟦/s6⟧";
+		assertFalse(StyleMarkup.validate(md.markup(), broken));
+		String repaired = StyleMarkup.repairIcons(md.markup(), broken);
+		assertNotNull(repaired);
+		assertTrue(StyleMarkup.validate(md.markup(), repaired), repaired);
+		List<Component> out = ComponentTranslator.decodeMarkupParagraph(repaired, md.styles(), md.icons(), orig, false, null);
+		String all = out.stream().map(Component::getString).reduce("", String::concat);
+		assertEquals(2, all.chars().filter(ch -> ch == 0xE067).count(), "обе иконки на месте");
 	}
 }
